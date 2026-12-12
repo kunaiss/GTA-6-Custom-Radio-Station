@@ -38,8 +38,12 @@ bool yt_started();
 // Reads one more link after the ones above (e.g. added in game); done(tracks, name) runs on the
 // background thread when it's read: an empty list = it failed. name = the playlist's / video's title.
 // Needs yt_start first (an empty url list is fine).
-void yt_add(const std::string& url, std::function<void(std::vector<YtTrack>, std::string)> done);
+void yt_add(const std::string& url, std::function<void(std::vector<YtTrack>, std::string)> done, bool retry_tools=false);
 
+// Independent of the downloader: resizing an existing cache never starts a network job.
+void yt_cache_init(const std::wstring& dir,int mb);
+void yt_set_cache_limit(int mb);
+void yt_pin_cache(const std::string& id,bool pin);
 bool yt_tools_ready();
 // A finished cached copy of the song, if there is one.
 bool yt_cached(const std::string& id, std::wstring& path);

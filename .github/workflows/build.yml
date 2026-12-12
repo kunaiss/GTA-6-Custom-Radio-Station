@@ -38,8 +38,20 @@ jobs:
       - name: MP4 decoding tests (Media Foundation)
         run: |
           cmake -S tests -B build/tests -A x64
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
           cmake --build build/tests --config Release
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
           build/tests/Release/gta6cr_tests.exe tests/data
+
+      - name: Radio regression tests
+        shell: pwsh
+        run: |
+          cmake --build build/mod --config Release --target gta6cr_menu_integration gta6cr_playback_tests --parallel 4
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          build/mod/Release/gta6cr_menu_integration.exe "$env:RUNNER_TEMP/menu-$([guid]::NewGuid())"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          build/mod/Release/gta6cr_playback_tests.exe "$env:RUNNER_TEMP/playback-$([guid]::NewGuid())"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
 
       - name: Package
         shell: pwsh
@@ -47,9 +59,12 @@ jobs:
           New-Item -ItemType Directory -Force dist/GTA6-Custom-Radio | Out-Null
           Copy-Item -Recurse package/* dist/GTA6-Custom-Radio/
           Copy-Item (Get-ChildItem -Recurse build/mod -Filter gta6-custom-radio.asi | Select-Object -First 1).FullName dist/GTA6-Custom-Radio/plugins/
+          Set-Content dist/GTA6-Custom-Radio/SOURCE.txt "https://github.com/$env:GITHUB_REPOSITORY/tree/$env:GITHUB_SHA"
+          Copy-Item VERSION dist/GTA6-Custom-Radio/
           Copy-Item installer/Install-GTA6-Custom-Radio.cmd dist/GTA6-Custom-Radio/
           Copy-Item installer/Install-GTA6-Custom-Radio.cmd dist/
           Compress-Archive -Path dist/GTA6-Custom-Radio -DestinationPath dist/GTA6-Custom-Radio.zip
+          ./tests/installer_payload.ps1 dist/GTA6-Custom-Radio.zip
           Get-ChildItem -Recurse dist | ForEach-Object FullName
 
       - uses: actions/upload-artifact@v4
@@ -93,9 +108,14 @@ jobs:
           git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" test-build
 
   installer-test:
+    needs: build
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: GTA6-Custom-Radio
+          path: candidate
 
       - name: Installer parses
         shell: pwsh
@@ -117,7 +137,8 @@ jobs:
           $bin = Join-Path $root 'bin'
           New-Item -ItemType Directory -Force $bin | Out-Null
           Set-Content (Join-Path $bin 'larp.exe') 'test'
-          $cmd = (Resolve-Path installer/Install-GTA6-Custom-Radio.cmd).Path
+          Expand-Archive candidate/GTA6-Custom-Radio.zip candidate
+          $cmd = (Resolve-Path candidate/GTA6-Custom-Radio/Install-GTA6-Custom-Radio.cmd).Path
           function Run($a) { & cmd.exe /c "`"$cmd`" $a"; if ($LASTEXITCODE -ne 0) { throw "installer exit $LASTEXITCODE for: $a" } }
 
           Run "/install `"$root`""
@@ -125,7 +146,8 @@ jobs:
                   'plugins\gta6-custom-radio\custom-index.lsix','plugins\gta6-custom-radio\dj-index.lsix',
                   'plugins\gta6-custom-radio\radio.ini','plugins\gta6-custom-radio\youtube.txt',
                   'plugins\gta6-custom-radio\README.txt','plugins\gta6-custom-radio\.installed-version',
-                  'plugins\gta6-custom-radio\music'
+                  'plugins\gta6-custom-radio\fonts\Barlow-SemiBold.ttf','plugins\gta6-custom-radio\fonts\BarlowCondensed-Bold.ttf',
+                  'plugins\gta6-custom-radio\fonts\barlow-OFL.txt','plugins\gta6-custom-radio\music'
           foreach ($f in $must) { if (-not (Test-Path (Join-Path $bin $f))) { throw "missing after install: $f" } }
           if (-not (Select-String -Path (Join-Path $bin 'vise.ini') -Pattern '^\s*enable_overlay\s*=\s*true' -Quiet)) { throw 'vise.ini has no enable_overlay = true' }
           if (Get-ChildItem -Recurse $bin -Filter *.zip) { throw 'a zip was left in the runner folder' }

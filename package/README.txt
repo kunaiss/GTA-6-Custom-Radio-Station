@@ -104,31 +104,35 @@ HOW TO USE
 - After you load a save, the game usually puts your car back on Custom by itself. If it doesn't,
   pick Custom on the wheel again.
 
+Copy the fonts folder when updating the plugin. Optional personal themes stay in radio-menu-theme.
+
 Controls (defaults)
 ~~~~~~~~~~~~~~~~~~~
 
   Action                                                    Controller             Keyboard
   -------------------------------------------------------   --------------------   --------
-  Next song                                                 RB + A                 End
-  Previous song (restarts the song if more than 3 s in)     RB + B                 Home
-  Pause / play                                              RB + X                 Pause
-  Scrub forward / back                                      Hold D-pad Left,       (not set)
-                                                            then RT / LT
+  Next song                                                 D-pad Up (wheel)       End
+  Previous song (restarts the song if more than 3 s in)     D-pad Down (wheel)     Home
+  Pause / play                                              (not set)              Pause
+  Seek forward / back on the Custom radio wheel             RT / LT                O / U
   Volume up / down, with the radio wheel open               Y / B
   Next music source, with the radio wheel open on Custom    X                      Page Down
                                                                                    (Page Up =
                                                                                    previous)
-  Custom volume up / down                                   (not set)              ] / [
-  Custom on / off without the wheel                         (not set)              F8
+  Custom volume up / down                                   (not set)              = / -
+  Custom on / off without the wheel                         (not set)              (not set)
 
-The song, pause and scrub buttons work with Custom in the car or at a nearby speaker
+The song and pause buttons work with Custom in the car or at a nearby speaker
 using game audio. DualSense, DualSense Edge and DualShock 4 work directly without DSX
 or DS4Windows. In the table above, RB/LB = R1/L1, A/B/X/Y = Cross/Circle/Square/Triangle,
 and RT/LT = R2/L2. On-screen prompts follow your controller (see button_names).
 
-Scrubbing: hold D-pad Left, then press RT to go forward or LT to go back. A half press moves
-1 second at a time, for precise seeking; a full press moves 5 seconds at a time. Keep the trigger
-held to keep moving.
+Seeking: with the Custom radio wheel or speaker screen open, press R2 / RT to fast-forward or L2 / LT to
+rewind. A light press moves one second; a full press uses scrub_step_seconds (default five seconds). Hold to repeat. Release the accelerator or brake first.
+On the same wheel, hold U to rewind or O to seek forward in one-second steps.
+
+With the car radio wheel open on Custom, tap D-pad Up for the next song or Down for the
+previous one. Keyboard End and Home still skip songs on Custom.
 
 Volume on the radio wheel: while the radio wheel is open, Y turns the volume up and B turns it
 down, 5 at a time (hold to keep going). It works on every station:
@@ -137,13 +141,17 @@ down, 5 at a time (hold to keep going). It works on every station:
 - On any game station it changes the volume of the game's radio stations, separately from the
   game's own Media volume setting (TV and other sounds aren't affected).
 
-Volume uses Y / B because A on the radio wheel is the game's own "Turn Off" button. Both volumes
-go back to their starting values (volume and game_radio_volume) when the game restarts.
+Volume uses Y / B because A on the radio wheel is the game's own "Turn Off" button. Both levels save automatically.
+The optional anytime volume shortcuts always adjust Custom, even when the wheel is closed.
 
-Music sources: Custom can play from several sources: Local Music (your files), Spotify, and one
+Music sources: Custom can play from several sources: Local Music (your files), Spotify, Plex, and one
 source for each YouTube link. With the radio wheel open on Custom, press X to go to the next one;
 the source's name shows on screen for a moment. Custom remembers the source you used last, so
 picking Custom on the wheel (or starting the game) goes straight back to it.
+
+Updates keep existing bindings, even older F8 or RB shortcuts. New installs leave the keyboard
+toggle and anytime controller shortcuts unassigned. The wheel legend has built-in keycaps
+and needs no additional artwork.
 
 On the radio wheel
 ~~~~~~~~~~~~~~~~~~
@@ -177,7 +185,7 @@ before.
 
 - Speakers in the world (portable speakers, stereos, parked cars): tune one to Custom and it plays
   your music. Its menu shows Custom's song, artist and logo, the progress bar and the controls box, and
-  the song, pause and scrub controls work there too. Use the configured source button (Square / X
+  song, pause and seek controls work there too (except seeking in live streams). Use the configured source button (Square / X
   by default) while the menu shows Custom, or Page Down / Page Up. A speaker more than 40 m away
   doesn't keep your music running.
 - No DJ, ads or talk: Custom plays songs only, and the DJ's lines at the end of songs are silenced by
@@ -274,9 +282,10 @@ Windows process loopback support (documented minimum build 20348). The app's dir
 turned down during capture. Automatic leveling and spotify_boost adjust the in-game level.
 Use game_sound=0 for direct playback if capture is unavailable or you're using the web player.
 
-Starting the game no longer pauses Spotify just because it was the last source. A pause you
-make in Spotify while Custom is playing is respected. Leaving the source returns its mixer
-volume to full; the mod also tries to reset the desktop app's volume as the game closes.
+Restoring a source at startup does not by itself open Spotify or change its mixer volume.
+Tune Custom or select Spotify to play. If the game loaded with Custom already tuned, switch
+away and back. When you leave the source or exit normally, the mod restores the old mixer
+volume and mute state, unless you have since changed them in Windows.
 
 - Web player: Windows sets volume per app, so with the web player Y / B and the fade change your
   whole browser's volume, not just the Spotify tab. Windows also only says which browser is
@@ -288,7 +297,8 @@ volume to full; the mod also tries to reset the desktop app's volume as the game
 Your own logo
 -------------
 
-Custom can show your own picture on the radio wheel instead of a borrowed logo:
+The plugin includes the CUSTOM artwork. Your personal logo.png takes priority.
+The installer and ZIP do not include a loose logo.png, so upgrades keep your picture.
 
 1. Pick a picture: square works best (ideally 256x256). PNG, JPG, BMP, GIF and TIFF all work;
    other sizes are resized automatically, and a non-square picture is stretched.
@@ -298,7 +308,9 @@ Custom can show your own picture on the radio wheel instead of a borrowed logo:
       <runner folder>\plugins\gta6-custom-radio\logo.png
 4. Restart the game. The logo is read once when the game starts, so changing it needs a restart.
 
-To go back to the normal logo, delete logo.png (or set custom_logo= to empty). No game files are
+To restore the included artwork, keep custom_logo=logo.png, set station_icon=-1 and move
+your personal logo.png out of the mod folder. Without a personal logo.png the old default
+slot (0) also gets the artwork. Use custom_logo= for a game icon only. No game files are
 changed. If the logo can't be applied, radio.log says why (lines starting with logo:) and Custom
 shows the Thrillbilly Mud Club Radio logo.
 
@@ -309,7 +321,7 @@ The controls box and the scrub hints can show PlayStation buttons (Cross, Circle
 Triangle, L1/R1, L2/R2) instead of Xbox ones (A, B, X, Y, LB/RB, LT/RT).
 
 - Automatic (default): a DualSense, DualSense Edge or DualShock 4 that the mod reads directly
-  shows PlayStation names; an Xbox-style controller shows Xbox names.
+  shows PlayStation icons on the wheel; an Xbox-style controller shows Xbox icons.
 - Always PlayStation, for example when DSX or DS4Windows makes your controller look like an
   Xbox one:
     1. Open plugins\gta6-custom-radio\radio.ini in Notepad.
@@ -323,7 +335,7 @@ vise-mnk.asi.off (see TROUBLESHOOTING). The mod reads your DualSense either way.
 
 The buttons themselves stay the same, only their names change: Cross = A, Circle = B,
 Square = X, Triangle = Y, L1/R1 = LB/RB, L2/R2 = LT/RT. You can also write the PlayStation names
-when you change buttons in radio.ini, for example pad_next_track=R1+CROSS.
+when you change buttons in radio.ini, for example pad_next_track=L1+CROSS.
 
 Song loudness (ReplayGain)
 --------------------------
@@ -379,22 +391,21 @@ station for now. Cars and places that are set to one fixed station never switch 
 SETTINGS (PLUGINS\GTA6-CUSTOM-RADIO\RADIO.INI)
 ------------------------------------
 
-Settings are read when the game starts, so restart the game after editing. Lines starting
-with ; are comments.
+Direct INI changes are read at startup. Lines starting with ; are comments.
 
 General
 ~~~~~~~
 
   mode   (default: wheel)
-      wheel: Custom is a station on the radio wheel. hotkey: no wheel entry, switch Custom
-      on/off with the toggle key/button. radio_off: Custom plays whenever the radio wheel is
+      wheel: Custom is a station on the radio wheel. hotkey: assign key_toggle or
+      pad_toggle first. radio_off: Custom plays whenever the radio wheel is
       set to OFF.
 
   station_name   (default: Custom)
       The name shown on the radio wheel.
 
-  station_icon   (default: 0)
-      Logo on the wheel. 0 = default, 1-22 = use the logo of that wheel station (copied,
+  station_icon   (default: -1)
+      Fallback icon. 0 = legacy, 1-22 = use the logo of that wheel station (copied,
       that station keeps its own). The numbers follow the game's internal station order, so
       try a few. -1 = the logo of Thrillbilly Mud Club Radio, a hidden station that is not on
       the wheel. A logo.png in this folder replaces station_icon (see custom_logo).
@@ -405,14 +416,14 @@ General
       file is there, Custom shows it; restart the game after changing it. Empty = off.
 
   volume   (default: 90)
-      Starting volume, 0-100. About 90 is as loud as the game's own stations, 100 as loud as a
+      Saved volume, 0-100. About 90 is as loud as the game's own stations, 100 as loud as a
       song gets cleanly; each halving of the number is about half as loud.
 
   shuffle   (default: 1)
       1 = play Local Music in random order (each song once before any repeats), 0 = folder
       order.
 
-  radio_clock   (default: 0)
+  radio_clock   (default: 1)
       1 = Custom keeps "playing" while you're away (another station, radio off, out of range),
       like the game's stations: when you come back, it has moved on by that much time, into
       later songs if needed. Pausing it yourself, the pause menu and loading screens don't
@@ -421,14 +432,14 @@ General
       the app plays on its own, and Custom only pauses and resumes it. 0 = it waits where you
       left it.
 
-  pause_when_unfocused   (default: 1)
+  pause_when_unfocused   (default: 0)
       1 = pause when you switch away from the game window.
 
   play_outside_car   (default: 1)
       1 = Custom stays on after you get out of the car and fades with distance.
 
   outside_range   (default: 35)
-      How far away (metres) Custom can still be heard from the car.
+      How far Custom can still be heard from the car (5-100 metres).
 
   outside_volume   (default: 0.7)
       Volume just outside the car, 0-1.
@@ -445,7 +456,7 @@ General
 
   level_songs, level_target, level_mode   (defaults: 1, -12, track)
       Even out how loud songs are (your music and YouTube); see "Song loudness" above.
-      level_songs=0 turns it off. level_target is the loudness in LUFS (higher = louder).
+      level_songs=0 turns it off. level_target is -20 to -10 LUFS (higher = louder).
       level_mode=album uses album ReplayGain tags when a song has them.
 
   music_boost   (default: 6)
@@ -463,7 +474,7 @@ General
       Custom (0-100). Places and cars set to one fixed station keep it.
 
   play_from_radios, radio_range, radio_volume   (defaults: 1, 15, 0.8)
-      With game_sound=0, play from world radios tuned to Custom. Range is in metres and
+      With game_sound=0, play from world radios tuned to Custom. Range is 5-100 metres and
       radio_volume is the level next to the radio (0-1).
 
   spatial_sound, car_muffle   (defaults: 1, 0.5)
@@ -490,12 +501,12 @@ General
       With song_lines=0, try "{station} | {song}" or "{station}~n~{title}~n~{artist}".
 
   song_max_chars   (default: 40)
-      Longest title, artist or song on the wheel, in characters; longer names end in "...".
+      Longest title, artist or song on the wheel, 1-128 characters; longer names end in "...".
       0 = no limit.
 
   custom_text   (default: 1)
       1 = Custom has its own name. 0 = safe mode: Custom shows a hidden station's name
-      instead (use only if the game has trouble loading).
+      instead. Wheel controls and the overlay still work without the custom labels.
 
 Radio wheel
 ~~~~~~~~~~~
@@ -515,26 +526,29 @@ Radio wheel
   bar_text   (default: 0.0250)
       Height of the times next to the bar, as a fraction of the window height.
 
-  bar_color   (default: FF8C00)
+  bar_color   (default: FD8AB4)
       Colour of the bar, RRGGBB (or RRGGBBAA).
 
   wheel_volume   (default: 1)
       1 = Y / B change the volume while the radio wheel is open.
 
+  pad_wheel_next_track, pad_wheel_prev_track   (default: UP, DOWN)
+      Next / previous song with Custom selected on the radio wheel or speaker screen.
+
   pad_wheel_vol_up, pad_wheel_vol_down   (default: Y, B)
       The volume buttons on the wheel. Avoid A (the game's "Turn Off").
 
   volume_step   (default: 5)
-      How much each press changes the volume.
+      Wheel volume change per press: 1 to 10 percentage points.
 
   game_radio_volume   (default: 100)
-      Starting volume of the game's radio stations, 0-100.
+      Saved volume of the game's radio stations, 0-100.
 
   vol_bar_height   (default: 0.085)
       Height of the volume bar, as a fraction of the window height.
 
   vol_bar_seconds   (default: 2)
-      How long the volume bar stays after the last press before it fades.
+      Seconds on the open wheel after a volume change (0-10), then a half-second fade.
 
   now_playing   (default: 1)
       "Now playing" card with the song and its artist, bottom left above the vehicle's name:
@@ -542,7 +556,7 @@ Radio wheel
       station) or switch Custom's music source, 2 = also every new song on Custom, 0 = off.
 
   now_playing_seconds   (default: 4)
-      How long the card stays before it fades.
+      How long the card stays before it fades (0.5-10 s).
 
   now_playing_x, now_playing_y   (default: 0.0165, 0.695)
       The card's left edge and bottom edge, as fractions of the window.
@@ -567,7 +581,7 @@ Music sources, YouTube and Spotify
       1 = update yt-dlp at each start.
 
   youtube_cache_mb   (default: 2048)
-      Size of the YouTube song cache in MB (0 = no cache).
+      YouTube cache in MiB (0 = off). Above 16 GiB a disk space warning appears.
 
   spotify   (default: 1)
       1 = add the Spotify source.
@@ -586,43 +600,40 @@ Music sources, YouTube and Spotify
 Scrubbing
 ~~~~~~~~~
 
-  pad_scrub_hold   (default: LEFT)
-      Button to hold while pressing RT / LT to scrub.
-
   scrub_step_seconds   (default: 5)
-      Seconds per step at full trigger press (a half press is always 1 second).
+      Full trigger press: 1 to 20 seconds per step. A light press always moves one second.
 
-  key_scrub_fwd, key_scrub_back   (default: empty)
-      Keyboard keys for scrubbing (held keys repeat), e.g. 0x27 / 0x25 for the arrow keys.
+  key_scrub_fwd, key_scrub_back   (default: O / U)
+      Hold to seek forward or back on the Custom radio wheel or speaker screen. Leave either binding blank to disable it.
 
 Keyboard
 ~~~~~~~~
 
 Values: F1-F12, PGUP, PGDN, HOME, END, INSERT, DELETE, PAUSE, NUMPLUS, NUMMINUS,
-a letter or digit, [ ] - = ,, or a key code like 0x77. Leave empty to turn a key off.
+a letter or digit, [ ] - = ,, or a hex key code. Leave empty to turn a key off.
 
   Setting          Default   Action
   --------------   -------   ------
   key_next_track   END       Next song
   key_prev_track   HOME      Previous song
   key_pause        PAUSE     Pause / play
-  key_vol_up       ]         Volume up
-  key_vol_down     [         Volume down
+  key_vol_up       =         Volume up
+  key_vol_down     -         Volume down
   key_shuffle      (empty)   Shuffle on / off
-  key_toggle       F8        Custom on / off (mainly for hotkey mode)
+  key_toggle       (empty)   Custom on / off (mainly for hotkey mode)
 
 Controller (Xbox and PlayStation)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Buttons are joined with +: RB LB A B X Y UP DOWN LEFT RIGHT BACK START LS RS, or
 PlayStation names R1 L1 CROSS CIRCLE SQUARE TRIANGLE OPTIONS CREATE SHARE L3 R3.
-Examples: RB+A, R1+CROSS. Leave empty to turn a button combo off.
+Examples: LB+A, L1+CROSS. Leave empty to turn a button combo off.
 
   Setting          Default   Action
   --------------   -------   ------
-  pad_next_track   RB+A      Next song
-  pad_prev_track   RB+B      Previous song
-  pad_pause        RB+X      Pause / play
+  pad_next_track   (empty)   Next song
+  pad_prev_track   (empty)   Previous song
+  pad_pause        (empty)   Pause / play
   pad_vol_up       (empty)   Volume up
   pad_vol_down     (empty)   Volume down
   pad_shuffle      (empty)   Shuffle on / off

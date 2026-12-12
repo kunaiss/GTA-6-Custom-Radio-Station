@@ -8,6 +8,7 @@
 #include <array>
 #include <atomic>
 #include <cstdint>
+#include <memory>
 #include <mutex>
 #include <string>
 #include <thread>
@@ -42,6 +43,15 @@ public:
 
     // Commands (any thread).
     void set_playing(bool playing);   // false = paused (device paused, stream dropped after a while)
+    // Merely loading a saved source or hearing a distant car is not a player request.
+    bool request_media() {
+        const int i=station_.load();
+        if(!is_spotify(i))return false;
+        requested_media_=i;
+        return true;
+    }
+    bool media_requested(int index) const { return index>=0 && requested_media_.load()==index; }
+    bool select_station(int index); // restore a previously saved, now available source
     void next_station();
     void prev_station();
     void next_track();                // local music: next file; stream: next station
@@ -61,6 +71,7 @@ public:
     void set_clock_running(bool on) { clock_running_ = on; }
     void heartbeat();                 // called every game tick; audio pauses if ticks stop (game paused)
     void set_tracks(int station, std::vector<YtTrack> tracks);   // a YouTube station's songs (any thread)
+    int track_list_state(int station); // 0 checking, 1 ready, 2 failed
     // A new list of local music files (any thread): new songs join the play order at random places among
     // the ones not played yet, removed ones drop out, the song playing goes on.
     void set_files(std::vector<std::wstring> files);
@@ -71,7 +82,7 @@ public:
     // Adds a music source while running (any thread; e.g. a YouTube link added in game). Returns its
     // index, or -1 when the list is full (kMaxStations).
     int          add_station(Station s);
-    static constexpr int kMaxStations = 64;
+    static constexpr int kMaxLibraryStations=64, kMaxStations=kMaxLibraryStations+1; // Spotify has its own slot
     std::wstring station_name(int i) const;
     // Takes a source off Custom (or puts it back), e.g. a link removed from youtube.txt while the game
     // runs. Its place stays (indices don't move); switching sources skips it. Taking off the source that
@@ -106,8 +117,8 @@ private:
     std::vector<std::wstring> new_files_;    // from set_files, picked up by the worker
     std::atomic<bool> files_new_{false};
     std::mutex yt_mu_;
-    std::vector<std::vector<YtTrack>> yt_;   // per station
-    std::vector<int> yt_state_;              // 0 = still loading, 1 = loaded, 2 = failed / empty
+    using Playlist = std::shared_ptr<const std::vector<YtTrack>>;
+    std::vector<Playlist> yt_;   // immutable per-station snapshots; null = loading, empty = failed
     std::atomic<bool> shuffle_{true};
     std::atomic<bool> clock_on_{false};
     std::atomic<bool> clock_running_{false};
@@ -115,6 +126,7 @@ private:
 
     std::thread thread_;
     std::atomic<bool> quit_{false};
+    std::atomic<int> requested_media_{-1};
     std::atomic<bool> playing_{false};
     std::atomic<int>  volume_{90};
     std::atomic<float> gain_{1.0f};
@@ -130,8 +142,8 @@ private:
     std::atomic<int>  seek_ms_{0};     // 0 = next file, 2 = previous file
     std::atomic<unsigned long long> np_pos_{0}, np_len_{0};   // frames
     std::atomic<unsigned> np_rate_{0};
-    bool is_stream(int i) const { return i >= 0 && i < (int)stations_.size() && !stations_[i].url.empty() && !stations_[i].youtube; }
-    bool is_spotify(int i) const { return i >= 0 && i < (int)stations_.size() && stations_[i].media != 0; }
+    bool is_stream(int i) const { return i >= 0 && i < count() && !stations_[i].url.empty() && !stations_[i].youtube; }
+    bool is_spotify(int i) const { return i >= 0 && i < count() && stations_[i].media != 0; }
 };
 
 } // namespace fm

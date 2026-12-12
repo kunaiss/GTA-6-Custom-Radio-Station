@@ -33,6 +33,29 @@ std::thread g_thread;
 std::atomic<bool> g_stop{false};
 
 // ---- the picture -------------------------------------------------------------------------------
+// Read the PNG from this module (the ASI, or the offline test executable).
+HRESULT open_picture(IWICImagingFactory* factory, const std::wstring& path, IWICBitmapDecoder** out)
+{
+    if (!path.empty())
+        return factory->CreateDecoderFromFilename(path.c_str(), nullptr, GENERIC_READ, WICDecodeMetadataCacheOnDemand, out);
+    HMODULE self = nullptr;
+    if (!GetModuleHandleExW(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT,
+                            reinterpret_cast<LPCWSTR>(&open_picture), &self))
+        return HRESULT_FROM_WIN32(GetLastError());
+    const auto info = FindResourceW(self, L"RADIO_DEFAULT_LOGO", MAKEINTRESOURCEW(10)); // RCDATA
+    if (!info) return HRESULT_FROM_WIN32(GetLastError());
+    const auto data = LoadResource(self, info);
+    auto bytes = data ? static_cast<BYTE*>(LockResource(data)) : nullptr;
+    const auto size = SizeofResource(self, info);
+    if (!bytes || !size) return E_FAIL;
+    ComPtr<IWICStream> stream;
+    HRESULT hr = factory->CreateStream(&stream);
+    if (FAILED(hr)) return hr;
+    hr = stream->InitializeFromMemory(bytes, size);
+    if (FAILED(hr)) return hr;
+    return factory->CreateDecoderFromStream(stream.Get(), nullptr, WICDecodeMetadataCacheOnDemand, out);
+}
+
 bool load_rgba(const std::wstring& path, std::vector<uint8_t>& rgba, std::string& error)
 {
     const HRESULT co = CoInitializeEx(nullptr, COINIT_MULTITHREADED);
@@ -49,7 +72,7 @@ bool load_rgba(const std::wstring& path, std::vector<uint8_t>& rgba, std::string
         if (FAILED(hr = CoCreateInstance(CLSID_WICImagingFactory, nullptr, CLSCTX_INPROC_SERVER, IID_PPV_ARGS(&f)))) {
             std::snprintf(code, sizeof(code), " (%08lX)", (unsigned long)hr);
             error = std::string("Windows' image decoder is not available") + code;
-        } else if (FAILED(hr = f->CreateDecoderFromFilename(path.c_str(), nullptr, GENERIC_READ, WICDecodeMetadataCacheOnDemand, &dec))) {
+        } else if (FAILED(hr = open_picture(f.Get(), path, &dec))) {
             std::snprintf(code, sizeof(code), " (%08lX)", (unsigned long)hr);
             error = std::string("cannot open the picture (missing, or not a format Windows can read)") + code;
         }

@@ -10,6 +10,12 @@ namespace fm {
 
 // The radio wheel's song title / artist lines for Custom (see song_hook.cpp).
 bool song_hook_install(LogFn log);
+// Don't confuse the plugin reading metadata with a wheel query by the game.
+struct SongLookupScope {
+    SongLookupScope();
+    ~SongLookupScope();
+    SongLookupScope(const SongLookupScope&)=delete;
+};
 // The vehicle whose radio is playing Custom right now (the 16-byte entity handle), or 0, 0 for none.
 void song_hook_set_vehicle(uint64_t lo, uint64_t hi);
 // GetTickCount64() of the last time a speaker's menu got Custom's song line (0 = never).

@@ -9,13 +9,63 @@
 
 namespace fm {
 
+// Keep device identity separate: "A" may be a keyboard key or an Xbox button.
+struct ControlHint {
+    std::string action,keyboard,buttons;
+};
+// SUB_Audio: the inventory list fades first. Its details stack (including
+// the playbar) and proxy prompts are children on entry, siblings on exit.
+// Both renderers sample this one clock, independently of the legend option.
+struct WheelFade {
+    static constexpr uint64_t list_ms=100, fade_ms=100;
+    uint64_t edge=0;
+    float from=0;
+    bool exiting=false;
+
+    // MOTION_DURATION_XFAST + CUSTOM_BEZIER_040_000_059_100.
+    // Time is the X coordinate, not the Bezier parameter.
+    static float ease(float x){
+        if(x<=0.f)return 0.f;
+        if(x>=1.f)return 1.f;
+        float lo=0,hi=1;
+        for(int i=0;i<16;++i){
+            const float t=(lo+hi)*.5f,u=1-t;
+            const float time=t*(1.2f*u*u+1.77f*t*u+t*t);
+            if(time<x)lo=t;else hi=t;
+        }
+        const float t=(lo+hi)*.5f;
+        return t*t*(3-2*t);
+    }
+    float sample(uint64_t now) const {
+        if(!edge)return 0.f;
+        const uint64_t age=now>edge ? now-edge : 0;
+        if(exiting)return from*(1-ease(float(age)/fade_ms));
+        const uint64_t delay=from>0 ? 0 : list_ms;
+        if(age<=delay)return from;
+        return from+(1-from)*ease(float(age-delay)/fade_ms);
+    }
+    void begin(uint64_t now){
+        from=sample(now);
+        edge=now;
+        exiting=false;
+    }
+    void end(uint64_t now){
+        if(!edge || exiting)return;
+        from=sample(now);
+        edge=now;
+        exiting=true;
+    }
+};
 struct OverlayState {
+    WheelFade wheel_fade;
+    bool wheel_source=false;       // source notification from a wheel action
     bool   show = false;           // draw now (radio wheel open on the Custom song)
+    bool   seek_prompts = false;  // speaker progress bars are read-only
     double pos_s = 0, len_s = 0;   // song position / length, seconds
     float  x = 0, y = 0, w = 0, h = 0;   // bar rectangle, fractions of the game window
     float  text_size = 0.019f;     // time text height, fraction of the window height
-    uint8_t fill[4] = {255, 140, 0, 255};     // RGBA, played part
-    uint8_t back[4] = {255, 255, 255, 64};    // RGBA, rest of the bar
+    uint8_t fill[4] = {253, 138, 180, 255};     // RGBA, played part
+    uint8_t back[4] = {255, 255, 255, 90};    // RGBA, rest of the bar
     // Volume: a vertical bar under the song bar, shown for a few seconds after a change.
     int    vol = 0;                // 0..100
     unsigned long long vol_ms = 0; // GetTickCount64() of the last change (0 = never)
@@ -36,7 +86,7 @@ struct OverlayState {
     bool xbox_names = false;      // button labels: Xbox (LT/RT) instead of PlayStation (L2/R2)
     int game_w = 0, game_h = 0;   // the game's output size (VISE's overlay draws in it); 0 = use the window
     std::string controls_title;
-    std::vector<std::pair<std::string, std::string>> controls;
+    std::vector<ControlHint> controls;
 };
 
 // The game's main window (null if not found).

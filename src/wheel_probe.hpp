@@ -18,6 +18,12 @@ struct ProbeInput {
 // Game image base (found by signature), or nullptr.
 uint8_t* find_game_base();
 
+// Quick-select is shared by multiple menus. Visibility alone never identifies
+// the radio. A missing or unrecognized HUD is not a close notification.
+enum class WheelHud : uint8_t { unknown, hidden, shown };
+WheelHud quick_select_hud();
+bool pause_hud_visible();
+
 // Read-only: logs where the PS5 radio-wheel fields live in the PC build.
 void run_wheel_probe(const ProbeInput& in, LogFn log);
 // Searches the current station (and what it points to) for the given label hashes.

@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.24)
-project(Gta6CustomRadio LANGUAGES C CXX)
+project(Gta6CustomRadio LANGUAGES C CXX RC)
 
 # VISE SDK: installed package (CMAKE_PREFIX_PATH) or a VISE checkout (VISE_ROOT).
 set(VISE_ROOT "" CACHE PATH "Path to a VISE repository checkout")
@@ -21,7 +21,10 @@ if(MSVC)
     target_compile_definitions(gta6fm_decoders PRIVATE _CRT_SECURE_NO_WARNINGS)
 endif()
 
-add_library(gta6-custom-radio MODULE src/plugin.cpp src/custom_logo.cpp src/radio_engine.cpp src/tags.cpp src/wheel_probe.cpp src/wheel_inject.cpp src/text_hook.cpp src/meta_hook.cpp src/song_hook.cpp src/overlay.cpp src/radio_volume_hook.cpp src/radio_objects.cpp src/game_audio.cpp src/ds_pad.cpp src/spotify_capture.cpp src/youtube.cpp src/plex.cpp src/spotify.cpp src/apple_uia.cpp src/world_mix.cpp src/loudness.cpp src/level.cpp src/mf_audio.cpp src/shell_tags.cpp)
+add_library(gta6-custom-radio MODULE src/menu_settings.cpp src/plugin.cpp src/custom_logo.cpp src/radio_engine.cpp src/tags.cpp src/wheel_probe.cpp src/wheel_inject.cpp src/text_hook.cpp src/meta_hook.cpp src/song_hook.cpp src/overlay.cpp src/radio_volume_hook.cpp src/radio_objects.cpp src/game_audio.cpp src/ds_pad.cpp src/spotify_capture.cpp src/youtube.cpp src/plex.cpp src/spotify.cpp src/apple_uia.cpp src/world_mix.cpp src/loudness.cpp src/level.cpp src/mf_audio.cpp src/shell_tags.cpp)
+# Ship the station artwork inside the ASI, never over a user's logo.png.
+configure_file(src/custom_logo.rc.in custom_logo.rc @ONLY)
+target_sources(gta6-custom-radio PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/custom_logo.rc")
 target_link_libraries(gta6-custom-radio PRIVATE vise::sdk_cpp gta6fm_decoders winmm winhttp ole32 gdi32 user32 windowsapp windowscodecs oleaut32 d3d11 dxgi mfplat mfreadwrite mfuuid propsys shell32)
 target_compile_features(gta6-custom-radio PRIVATE cxx_std_20)
 target_compile_definitions(gta6-custom-radio PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX _CRT_SECURE_NO_WARNINGS)
@@ -37,3 +40,21 @@ set_target_properties(gta6fm_decoders PROPERTIES MSVC_RUNTIME_LIBRARY "MultiThre
 if(MSVC)
     target_compile_options(gta6-custom-radio PRIVATE /W3 /permissive- /utf-8)
 endif()
+
+# Optional offline integration harness. Does not load the game or run YouTube tools.
+get_target_property(menu_test_sources gta6-custom-radio SOURCES)
+list(REMOVE_ITEM menu_test_sources src/plugin.cpp)
+add_executable(gta6cr_menu_integration EXCLUDE_FROM_ALL tests/menu_integration_test.cpp ${menu_test_sources})
+get_target_property(menu_test_libs gta6-custom-radio LINK_LIBRARIES)
+# The worker test supplies a timed silent output and a local stand-in for a cached remote song.
+list(REMOVE_ITEM menu_test_sources src/radio_engine.cpp)
+add_executable(gta6cr_playback_tests EXCLUDE_FROM_ALL tests/playback_test.cpp ${menu_test_sources})
+foreach(t gta6cr_menu_integration gta6cr_playback_tests)
+    target_link_libraries(${t} PRIVATE ${menu_test_libs})
+    target_compile_features(${t} PRIVATE cxx_std_20)
+    target_compile_definitions(${t} PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX _CRT_SECURE_NO_WARNINGS)
+    set_target_properties(${t} PROPERTIES MSVC_RUNTIME_LIBRARY "MultiThreaded")
+    if(MSVC)
+        target_compile_options(${t} PRIVATE /utf-8)
+    endif()
+endforeach()

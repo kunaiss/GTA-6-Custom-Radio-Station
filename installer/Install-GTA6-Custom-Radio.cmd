@@ -383,9 +383,47 @@ function Find-ModPayload([string]$dir) {
 function Copy-ModFiles([string]$src, [string]$dir) {
     $plugins = Join-Path $dir 'plugins'
     $data = Join-Path $plugins $DATA_NAME
+    $fonts = Join-Path $plugins "$DATA_NAME\fonts"
+    $srcFonts = Join-Path $src "plugins\$DATA_NAME\fonts"
+    $fontFiles = @('barlow-OFL.txt','Barlow-SemiBold.ttf','BarlowCondensed-Bold.ttf')
+    # Pre-HUD releases have neither SOURCE.txt nor a fonts folder.
+    # Validate the complete bundle before replacing any installed files.
+    if ((Test-Path -LiteralPath $srcFonts) -or (Test-Path -LiteralPath (Join-Path $src 'SOURCE.txt'))) {
+        foreach ($font in $fontFiles) {
+            $file = Join-Path $srcFonts $font
+            if (!(Test-Path -LiteralPath $file -PathType Leaf) -or !(Get-Item -LiteralPath $file).Length) {
+                throw "Incomplete radio package: missing or empty $font"
+            }
+        }
+        New-Item -ItemType Directory -Force -Path $fonts | Out-Null
+        foreach ($font in $fontFiles) {
+            Copy-Item -LiteralPath (Join-Path $srcFonts $font) -Destination $fonts -Force
+        }
+    } else {
+        Write-Info 'This older release has no HUD fonts. Keeping any installed fonts.'
+    }
     New-Item -ItemType Directory -Force -Path $data | Out-Null
     Copy-Item -LiteralPath (Join-Path $src "plugins\$DATA_NAME.asi") -Destination (Join-Path $plugins "$DATA_NAME.asi") -Force
     $srcData = Join-Path $src "plugins\$DATA_NAME"
+    # The HUD loads its theme next to the plugin, not from an integrated host's shared profile.
+    # Fill gaps on updates without replacing a player's own font or button artwork.
+    $srcTheme = Join-Path $srcData 'radio-menu-theme'
+    $theme = Join-Path $plugins "$DATA_NAME\radio-menu-theme"
+    if (Test-Path -LiteralPath $srcTheme -PathType Container) {
+        $assets = @('body.ttf','heading.ttf')
+        if (Test-Path -LiteralPath "$srcTheme\prompts" -PathType Container) {
+            $assets += @(Get-ChildItem -LiteralPath "$srcTheme\prompts" -File -Filter '*.png' |
+                ForEach-Object { "prompts\$($_.Name)" })
+        }
+        New-Item -ItemType Directory -Force -Path "$theme\prompts" | Out-Null
+        foreach ($asset in $assets) {
+            $from = Join-Path $srcTheme $asset
+            $to = Join-Path $theme $asset
+            if ((Test-Path -LiteralPath $from -PathType Leaf) -and !(Test-Path -LiteralPath $to)) {
+                Copy-Item -LiteralPath $from -Destination $to
+            }
+        }
+    }
     # The mod's own data: always the new version.
     foreach ($f in @('custom-index.lsix', 'dj-index.lsix')) {
         $s = Join-Path $srcData $f
@@ -413,6 +451,17 @@ function Copy-ModFiles([string]$src, [string]$dir) {
 function Install-Mod([string]$dir) {
     Write-Host ''
     Write-Host '  GTA6 Custom Radio' -ForegroundColor White
+    # An extracted release should install itself, not a different upstream build.
+    if ((Test-Path -LiteralPath (Join-Path $ScriptDir "plugins\$DATA_NAME.asi") -PathType Leaf) -and
+        (Test-Path -LiteralPath (Join-Path $ScriptDir 'SOURCE.txt') -PathType Leaf)) {
+        Copy-ModFiles $ScriptDir $dir
+        $version = 'packaged'
+        $sourceVersion = Join-Path $ScriptDir 'VERSION'
+        if (Test-Path -LiteralPath $sourceVersion -PathType Leaf) { $version = (Get-Content -Raw -LiteralPath $sourceVersion).Trim() }
+        Set-Content -LiteralPath (Join-Path $dir "plugins\$DATA_NAME\$VERSION_FILE") -Value $version -Encoding ASCII
+        Write-Ok 'Installed the Custom Radio build packaged with this installer.'
+        return $true
+    }
     $have = Get-InstalledModVersion $dir
     $src = $null
     $latest = $null

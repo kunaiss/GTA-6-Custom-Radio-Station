@@ -1,0 +1,8 @@
+{"volume","Volume","Playback & volume","90","int","",0,100,false,Tier::regular,"Adjust the volume of Custom Radio.","With game audio, a built-in station at 100% is about as loud as Custom Radio at 90%. This varies by song."},
+{"game_radio_volume","Built-in stations volume","Playback & volume","100","int","",0,100,false,Tier::regular,"Adjust the volume of built-in stations only.","100% keeps the original volume. The Media slider still applies."},
+{"level_target","Target loudness (LUFS)","Playback & volume","-12","float","",-20,-10,false,Tier::advanced,"Set how loud songs should sound after volume adjustment.","Values closer to zero are louder. Takes effect on the next track."},
+{"song_max_chars","Maximum title length","Wheel & appearance","40","int","",0,128,false,Tier::ini,"Limits wheel track text length. Zero removes the limit."},
+{"now_playing_seconds","Now playing duration (seconds)","Wheel & appearance","4","float","",0.5,10,false,Tier::advanced,"Set how long Now Playing stays on screen before fading.","Only applies when Now Playing is on."},
+{"vol_bar_seconds","Volume indicator duration (s)","Wheel & appearance","2","float","",0,10,false,Tier::ini,"Seconds the bar stays on the open wheel before a half-second fade."},
+{"outside_range","Outside car range (metres)","World radios","35","float","",5,100,false,Tier::ini,"Controls how far Custom carries from your car in own-player mode."},
+{"radio_range","Speaker range (metres)","World radios","15","float","",5,100,false,Tier::ini,"Controls how far Custom carries from speakers in own-player mode."},
