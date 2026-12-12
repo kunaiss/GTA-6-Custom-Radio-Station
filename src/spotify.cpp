@@ -1,5 +1,8 @@
 // spotify.cpp  --  Spotify through Windows' media controls (SMTC) and the per-app volume mixer.
 #include "spotify.hpp"
+#include "mixer_session.hpp"
+#include <map>
+#include <wrl/client.h>
 #include "apple_uia.hpp"
 
 #include <windows.h>
@@ -98,10 +101,36 @@ std::vector<std::wstring> mixer_names(const std::wstring& aumid)
     return {L"chrome.exe"};
 }
 
-// Sets (or, with restore, puts back) the volume of the player's audio sessions, on every output device:
-// Windows can send an app to a device of its own (Settings > Sound > Volume mixer), not the default one.
-// Only sessions not at that volume yet are changed. Returns how many were.
-int set_mixer_volume(const std::vector<std::wstring>& names, float v, bool unmute = false)
+// Only the controlling thread (in process or in the helper) owns mixer writes.
+// Hold a reference to exactly the session touched, not every future stream of
+// the same executable. Delayed release lets an outgoing player pause first.
+struct MixerSessions {
+    struct Entry {
+        Microsoft::WRL::ComPtr<ISimpleAudioVolume> volume;
+        MixerSession level;
+        ULONGLONG due=0;
+    };
+    std::map<std::wstring,Entry> sessions;
+    void release_later(){
+        const auto due=GetTickCount64()+1200;
+        for(auto& [id,e]:sessions) if(!e.due)e.due=due;
+    }
+    void restore_due(ULONGLONG now){
+        for(auto it=sessions.begin();it!=sessions.end();){
+            auto& e=it->second;
+            if(e.due && now>=e.due){
+                e.level.restore(e.volume.Get());
+                it=sessions.erase(it);
+            }else ++it;
+        }
+    }
+    void restore_all(){
+        for(auto& [id,e]:sessions)e.level.restore(e.volume.Get());
+        sessions.clear();
+    }
+    ~MixerSessions(){restore_all();}
+};
+int set_mixer_volume(MixerSessions& owner,const std::vector<std::wstring>& names,float v,bool unmute=false)
 {
     int changed = 0;
     v = std::clamp(v, 0.0f, 1.0f);
@@ -139,10 +168,14 @@ int set_mixer_volume(const std::vector<std::wstring>& names, float v, bool unmut
                         if (std::find(names.begin(), names.end(), exe) != names.end()) {
                             ISimpleAudioVolume* vol = nullptr;
                             if (SUCCEEDED(ctl->QueryInterface(__uuidof(ISimpleAudioVolume), reinterpret_cast<void**>(&vol)))) {
-                                float now = -1.f;
-                                vol->GetMasterVolume(&now);
-                                if (std::fabs(now - v) > 0.0001f) { vol->SetMasterVolume(v, nullptr); ++changed; }
-                                if (unmute) vol->SetMute(FALSE, nullptr);
+                                LPWSTR id=nullptr;
+                                if(SUCCEEDED(ctl2->GetSessionInstanceIdentifier(&id)) && id){
+                                    auto& entry=owner.sessions[id];
+                                    CoTaskMemFree(id);
+                                    entry.volume=vol;
+                                    entry.due=0;
+                                    if(entry.level.apply(vol,v,unmute))++changed;
+                                }
                                 vol->Release();
                             }
                         }
@@ -223,18 +256,18 @@ struct AppleApp {
     bool logged_missing = false, said_shuffle = false;
 };
 
-void apple_leave(AppleApp& a)
+void apple_leave(AppleApp& a, MixerSessions& mixer)
 {
     if (!a.on) return;
     if (a.have && a.ua.known_play && a.ua.playing) apple_uia_play_pause();
-    set_mixer_volume({L"applemusic.exe"}, 1.0f);
+    mixer.release_later();
     apple_uia_reset();
     const unsigned id = a.song_id;
     a = AppleApp{};
     a.song_id = id;
 }
 
-void apple_step(AppleApp& a, GlobalSystemMediaTransportControlsSessionManager const& mgr)
+void apple_step(AppleApp& a, GlobalSystemMediaTransportControlsSessionManager const& mgr, MixerSessions& mixer)
 {
     const ULONGLONG now = GetTickCount64();
     if (!a.on) {
@@ -275,6 +308,10 @@ void apple_step(AppleApp& a, GlobalSystemMediaTransportControlsSessionManager co
     const bool want = g_want_play.load();
     if (a.first || want != a.last_want) {
         a.first = false;
+        if (!want) {
+            mixer.release_later();
+            a.applied_vol = -1.f;
+        }
         a.last_want = want;
         a.pending = want ? 1 : 0;
         a.presses = 0;
@@ -311,9 +348,9 @@ void apple_step(AppleApp& a, GlobalSystemMediaTransportControlsSessionManager co
 
     // Volume.
     const float v = g_volume.load();
-    if (std::fabs(v - a.applied_vol) > 0.004f) {
+    if (want && std::fabs(v - a.applied_vol) > 0.004f) {
         a.applied_vol = v;
-        set_mixer_volume({L"applemusic.exe"}, v);
+        set_mixer_volume(mixer,{L"applemusic.exe"}, v);
     }
 
     // Song info. The app shows whole seconds: run a smooth clock and resync when it drifts.
@@ -394,39 +431,22 @@ void run()
     bool unmute_next = false;     // unmute it with the next volume change
     ULONGLONG next_poll = 0;
     AppleApp apple;
-    std::vector<std::wstring> restore_names;   // a player that just stopped being the source
-    ULONGLONG restore_at = 0;                  // when to give its mixer volume back (0 = nothing pending)
-    int restore_target = 0;                    // the source it was (1 Spotify, 2 Apple Music)
+    MixerSessions mixer;
     double seek_pos = 0;                 // Apple Music: where the last scrub sent it
     ULONGLONG seek_tick = 0, seek_hold_until = 0;
 
     while (!g_quit) {
         Sleep(50);
         apple_uia_tick();
-        if (restore_at && GetTickCount64() >= restore_at) {
-            // The player left as the source a moment ago: its own volume back (unless it's the source again).
-            restore_at = 0;
-            // Back on the same app as the source (sources flicked through quickly): keep its volume ours.
-            const bool again = g_target.load() == restore_target ||
-                               (cur && mixer_names(std::wstring{cur.SourceAppUserModelId()}) == restore_names);
-            if (!again) try { set_mixer_volume(restore_names, 1.0f); } catch (...) {}
-            restore_names.clear();
-            applied_vol = -1.f;   // whatever plays now gets its volume set again
-        }
+        mixer.restore_due(GetTickCount64());
         const int target = g_target.load();
         // Leaving a player (other source, other app, or none): pause it and give it its volume back.
         if (target != cur_target) {
             if (cur) {
-                // Pause it, and give its mixer volume back only once it has gone quiet: pausing takes a moment,
-                // and full volume before then was heard as a short burst when switching sources.
-                try {
-                    cur.TryPauseAsync().get();
-                    restore_names = mixer_names(std::wstring{cur.SourceAppUserModelId()});
-                    restore_target = cur_target;
-                    restore_at = GetTickCount64() + 1200;
-                } catch (...) {}
+                try { cur.TryPauseAsync().get(); } catch (...) {}
+                mixer.release_later();
             }
-            apple_leave(apple);
+            apple_leave(apple,mixer);
             cur = nullptr;
             cur_target = target;
             launched = logged_none = false;
@@ -446,11 +466,11 @@ void run()
         if (target == 2 && g_player[2] == "window") {
             const bool up = apple_uia_running();
             if (up) {
-                if (cur) { try { set_mixer_volume(mixer_names(last_aumid), 1.0f); } catch (...) {} cur = nullptr; last_aumid.clear(); }
-                apple_step(apple, mgr);
+                if (cur) { mixer.release_later(); cur = nullptr; last_aumid.clear(); }
+                apple_step(apple, mgr,mixer);
                 continue;
             }
-            apple_leave(apple);
+            apple_leave(apple,mixer);
             {
                 if (!logged_none) { logged_none = true; L("media: the Apple Music app isn't running"); }
                 if (g_launch[2] && !launched) { launched = true; launch_app(2); L("media: starting the Apple Music app"); }
@@ -489,7 +509,8 @@ void run()
         if (aumid != last_aumid) {
             // Switched to another player of the same app (e.g. app -> browser): restore the old one.
             if (cur && !last_aumid.empty()) {
-                try { set_mixer_volume(mixer_names(last_aumid), 1.0f); } catch (...) {}
+                mixer.release_later();
+                unmute_next=true;
             }
             last_aumid = aumid;
             L("media: %s: using the player '%s'", kName[target], narrow(aumid).c_str());
@@ -509,10 +530,10 @@ void run()
                 const float v = g_volume.load();
                 const ULONGLONG vnow = GetTickCount64();
                 const bool changed_v = std::fabs(v - applied_vol) > 0.004f || unmute_next;
-                if (changed_v || vnow >= vol_check_at) {
+                if (g_want_play && (changed_v || vnow >= vol_check_at || last_play!=1)) {
                     applied_vol = v;
                     vol_check_at = vnow + 100;
-                    const int n = set_mixer_volume(names, v, unmute_next);
+                    const int n = set_mixer_volume(mixer,names, v, unmute_next);
                     unmute_next = false;
                     if (!changed_v && n > 0 && !told_new_stream) {
                         told_new_stream = true;
@@ -547,7 +568,11 @@ void run()
                     if (want && !is_playing) s.TryPlayAsync().get();
                 } else if (want != last_play) {
                     last_play = want;
-                    if (!want && is_playing) s.TryPauseAsync().get();
+                    if (!want) {
+                        mixer.release_later();
+                        unmute_next=true;
+                        if(is_playing)s.TryPauseAsync().get();
+                    }
                     else if (want && !is_playing && !you_paused) s.TryPlayAsync().get();
                 } else if (want && seen_playing && !is_playing) {
                     you_paused = true;   // you paused it in the app while Custom played it
@@ -632,16 +657,15 @@ void run()
             // The player closed or is busy; try again next round.
         }
     }
-    apple_leave(apple);
+    apple_leave(apple,mixer);
     LockSetForegroundWindow(LSFW_UNLOCK);
     try {
-        if (restore_at) set_mixer_volume(restore_names, 1.0f);
         if (cur) {
             cur.TryPauseAsync().get();
-            Sleep(400);   // let it go quiet before its full volume comes back
-            set_mixer_volume(mixer_names(std::wstring{cur.SourceAppUserModelId()}), 1.0f);
+            Sleep(400);
         }
     } catch (...) {}
+    mixer.restore_all();
 }
 
 
@@ -855,7 +879,3 @@ extern "C" __declspec(dllexport) void CALLBACK SpotifyHelperW(HWND, HINSTANCE, L
     worker.join();
     CloseHandle(game);
 }
-
-namespace fm {
-
-} // namespace fm

@@ -1,0 +1,2 @@
+{"volume","Volume","Playback & volume","90","int","",0,100,false,Tier::regular,"Adjust the volume of Custom Radio.","With game audio, a built-in station at 100% is about as loud as Custom Radio at 90%. This varies by song."},
+{"game_radio_volume","Built-in stations volume","Playback & volume","100","int","",0,100,false,Tier::regular,"Adjust the volume of built-in stations only.","100% keeps the original volume. The Media slider still applies."},

@@ -20,6 +20,7 @@
 
 #include "custom_logo.hpp"
 #include "radio_engine.hpp"
+#include "menu_settings.hpp"
 #include "wheel_probe.hpp"
 #include "wheel_inject.hpp"
 #include "world_mix.hpp"
@@ -309,7 +310,7 @@ const char kDefaultIni[] =
     "pad_wheel_vol_up=Y\n"
     "pad_wheel_vol_down=B\n"
     "volume_step=5\n"
-    "; game stations' volume, 0-100 (changed in game with the volume buttons on the wheel; start value)\n"
+    "; game stations' volume, 0-100 (saved automatically when adjusted on the wheel)\n"
     "game_radio_volume=100\n"
     "vol_bar_height=0.085\n"
     "vol_bar_seconds=2\n"
@@ -1423,9 +1424,12 @@ void announce()
 
 int g_game_w = 0, g_game_h = 0;   // the game's output size (0 = unknown)
 
+#include "menu_integration.inc"
+
 void VISE_CALL on_tick(void*, double dt)
 {
     flush_log_to_host();
+    volume_saves.flush(GetTickCount64());
     if (!g_engine_started) return;
     g_engine.heartbeat();
 
@@ -1552,8 +1556,7 @@ void VISE_CALL on_tick(void*, double dt)
     if (k_pause && custom_selected_prev) { g_user_paused = !g_user_paused; logf("custom-radio: %s", g_user_paused ? "paused" : "playing"); }
     if (k_ntrack && custom_selected_prev) { g_engine.next_track(); g_np_skip_ms = GetTickCount64(); logf("custom-radio: next track"); }
     if (k_ptrack && custom_selected_prev) { g_engine.prev_track(); g_np_skip_ms = GetTickCount64(); logf("custom-radio: previous track"); }
-    if (k_up) { g_engine.change_volume(5); logf("custom-radio: volume %d", g_engine.volume()); }
-    if (k_down) { g_engine.change_volume(-5); logf("custom-radio: volume %d", g_engine.volume()); }
+    if (k_up!=k_down) volume_saves.adjust(true,k_up?5:-5,GetTickCount64());
 
     // Custom's own name: hook the game's text lookup and build a private text object for it.
     if (g_cfg.wheel_mode && g_text_state == 0 && !g_cfg.custom_text) {
@@ -1937,15 +1940,7 @@ void VISE_CALL on_tick(void*, double dt)
         else if (dir != 0 && (g_vol_repeat -= dt) <= 0.0) { step_now = true; g_vol_repeat = 0.12; }
         if (step_now) {
             const int d = dir * std::max(1, g_cfg.volume_step);
-            if (g_custom_live) {
-                g_engine.change_volume(d);
-                g_vol_shown = g_engine.volume();
-                logf("custom-radio: Custom volume %d", g_vol_shown);
-            } else {
-                g_game_vol = std::clamp(g_game_vol + d, 0, 100);
-                g_vol_shown = g_game_vol;
-                logf("custom-radio: game radio volume %d", g_vol_shown);
-            }
+            g_vol_shown = volume_saves.adjust(g_custom_live,d,GetTickCount64());
             g_vol_ms = GetTickCount64();
         }
         // A speaker's menu showing Custom's song: the bar goes under its lines (own position).
@@ -2142,6 +2137,7 @@ VISE_PLUGIN_ENTRY(const vise_host_api_v1* host, vise_plugin_info_v1* info)
         flush_log_to_host();
         return VISE_OK;
     }
+    volume_saves={};
     g_cfg = load_config(dir + L"\\radio.ini");
     fm::wheel_set_icon_slot(g_cfg.station_icon);
     // Game sound: the copied station keeps its songs, so the game streams them on Custom; their
@@ -2309,6 +2305,7 @@ VISE_PLUGIN_SHUTDOWN(const vise_host_api_v1* host)
     if (g_host.get() != host) return;
     if (g_tick_registered) g_host.unregister_tick(g_tick);
     g_tick_registered = false;
+    volume_saves.flush(GetTickCount64(),true);
     if (g_muted_veh.valid()) {
         const vise::game::NativeInvoker inv(g_host);
         set_vehicle_radio_volume(inv, g_muted_veh, 1.0f);

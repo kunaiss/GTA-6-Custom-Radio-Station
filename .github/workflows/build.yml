@@ -38,8 +38,18 @@ jobs:
       - name: MP4 decoding tests (Media Foundation)
         run: |
           cmake -S tests -B build/tests -A x64
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
           cmake --build build/tests --config Release
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
           build/tests/Release/gta6cr_tests.exe tests/data
+
+      - name: Radio regression tests
+        shell: pwsh
+        run: |
+          cmake --build build/mod --config Release --target gta6cr_menu_integration --parallel 4
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          build/mod/Release/gta6cr_menu_integration.exe "$env:RUNNER_TEMP/menu-$([guid]::NewGuid())"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
 
       - name: Package
         shell: pwsh

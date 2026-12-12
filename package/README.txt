@@ -137,8 +137,7 @@ down, 5 at a time (hold to keep going). It works on every station:
 - On any game station it changes the volume of the game's radio stations, separately from the
   game's own Media volume setting (TV and other sounds aren't affected).
 
-Volume uses Y / B because A on the radio wheel is the game's own "Turn Off" button. Both volumes
-go back to their starting values (volume and game_radio_volume) when the game restarts.
+Volume uses Y / B because A on the radio wheel is the game's own "Turn Off" button. Both levels save automatically.
 
 Music sources: Custom can play from several sources: Local Music (your files), Spotify, and one
 source for each YouTube link. With the radio wheel open on Custom, press X to go to the next one;
@@ -275,8 +274,8 @@ turned down during capture. Automatic leveling and spotify_boost adjust the in-g
 Use game_sound=0 for direct playback if capture is unavailable or you're using the web player.
 
 Starting the game no longer pauses Spotify just because it was the last source. A pause you
-make in Spotify while Custom is playing is respected. Leaving the source returns its mixer
-volume to full; the mod also tries to reset the desktop app's volume as the game closes.
+make in Spotify while Custom is playing is respected. The mod restores the old mixer volume
+and mute state on leaving, unless you have changed them yourself.
 
 - Web player: Windows sets volume per app, so with the web player Y / B and the fade change your
   whole browser's volume, not just the Spotify tab. Windows also only says which browser is

@@ -2,6 +2,7 @@
 #define NOMINMAX
 #endif
 #include "spotify_capture.hpp"
+#include "spotify.hpp"
 
 #include "game_audio.hpp"
 
@@ -71,13 +72,12 @@ DWORD spotify_root()
     return 0;
 }
 
-// Spotify's current mixer volume (the loudest of its sessions on any output device; 0 when muted, -1 when
-// Spotify has no sound session anywhere). With set >= 0, sets every Spotify session to that volume instead.
+// Capture is read-only. The player controller is the single owner of mixer changes.
 // Every device counts: Windows can send Spotify to a device of its own, not the default one.
 // Spotify's volume in the mixer (0 when muted, -1 = no Spotify sound session). With several sessions
 // (a stream opened later, another output device), the loudest one that is playing counts; with none
 // playing, the loudest one.
-float spotify_mixer_volume(float set = -1.f)
+float spotify_mixer_volume()
 {
     float best = -1.f, best_active = -1.f;
     ComPtr<IMMDeviceEnumerator> en;
@@ -111,7 +111,6 @@ float spotify_mixer_volume(float set = -1.f)
             if (!name || _wcsicmp(name + 1, L"Spotify.exe")) continue;
             ComPtr<ISimpleAudioVolume> vol;
             if (FAILED(c.As(&vol))) continue;
-            if (set >= 0.f) vol->SetMasterVolume(set, nullptr);
             float v = 0.f;
             BOOL mute = FALSE;
             vol->GetMasterVolume(&v);
@@ -182,14 +181,6 @@ void run()
     std::vector<int16_t> pcm;
     double lvl_ms = -1.0;   // Spotify's recent loudness (mean square), -1 = not measured yet
     double agc = 4.0;       // gain towards a normal music level (starts at +12 dB)
-    // Left turned down by a game that crashed while recording Spotify: give it its volume back.
-    {
-        const float v = spotify_mixer_volume();
-        if (v > 0.f && v <= kSpotifyQuietVolume * 1.5f) {
-            spotify_mixer_volume(1.0f);
-            if (g_log) g_log("spotify: Spotify's volume was still turned down from last time; put back to full");
-        }
-    }
     auto close = [&] {
         if (client) client->Stop();
         cap.Reset();
@@ -208,9 +199,7 @@ void run()
             else if (!IsWindow(game) && !closing) {
                 closing = true;
                 g_on = false;
-                const float v = spotify_mixer_volume();
-                if (v >= 0.f && v < 0.999f) spotify_mixer_volume(1.0f);
-                if (g_log) g_log("spotify: the game is closing; Spotify's volume is back to full");
+                spotify_set_active(0);
             }
         }
         if (closing) { if (client) close(); Sleep(50); continue; }
@@ -332,11 +321,6 @@ void spotcap_stop()
 {
     if (!g_run.exchange(false)) return;
     if (g_thread.joinable()) g_thread.join();
-    // The game is closing: if Spotify is still turned down for the recording, give it its volume back.
-    CoInitializeEx(nullptr, COINIT_MULTITHREADED);
-    const float v = spotify_mixer_volume();
-    if (v > 0.f && v <= kSpotifyQuietVolume * 1.5f) spotify_mixer_volume(1.0f);
-    CoUninitialize();
 }
 
 void spotcap_set(bool on, float gain)
