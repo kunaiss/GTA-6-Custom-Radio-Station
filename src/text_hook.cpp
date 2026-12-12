@@ -13,6 +13,7 @@
 // function, so no station's text is modified.
 
 #include "text_hook.hpp"
+#include <vise_game.hpp>
 #include "wheel_probe.hpp"
 
 #include <windows.h>
@@ -90,6 +91,8 @@ constexpr int kDicts = 8;
 std::atomic<uint32_t> g_dicts[kDicts];
 std::atomic<int> g_ndicts{0};
 
+std::atomic<bool> menu_dictionary{false};
+void* menu_label(uint32_t dict,uint32_t hash);
 void* __fastcall detour(uint32_t dict, uint32_t hash)
 {
     {
@@ -106,6 +109,10 @@ void* __fastcall detour(uint32_t dict, uint32_t hash)
         for (const SongText& s : g_song) {
             if (hash && hash == s.label.load(std::memory_order_acquire)) return g_mem + s.obj;
         }
+    }
+    if(((hash & 0xfffff000u)==0xc6ad0000u || hash==0x7021d371u) &&
+       menu_dictionary.load(std::memory_order_acquire)){
+        if(auto label=menu_label(dict,hash))return label;
     }
     void* r = g_orig(dict, hash);
     if (r && hash == g_template_label && !g_template.load()) g_template = r;
@@ -162,7 +169,41 @@ void* safe_lookup(uint32_t dict, uint32_t hash)
     __try { return g_orig(dict, hash); } __except (EXCEPTION_EXECUTE_HANDLER) { return nullptr; }
 }
 
+extern "C" const char* cr_radio_label(uint32_t hash);
+void* menu_label(uint32_t dict,uint32_t hash){
+    // Borrow the Settings label type, not the station-name buffers. The Rust
+    // side owns the UTF-8 text rings. Keep stable objects for both generations.
+    const char* text=cr_radio_label(hash);
+    if(!text)return nullptr;
+    struct Label { std::atomic<uintptr_t> type{}; std::atomic<const char*> text{}; };
+    static_assert(sizeof(Label)==16);
+    static Label labels[4097];
+    static std::atomic<uintptr_t> type{};
+    auto vt=type.load(std::memory_order_acquire);
+    if(!vt){
+        constexpr uint32_t settings=0x2226fb22u;
+        auto source=safe_lookup(dict,settings);
+        if(!source)source=safe_lookup(0xffffffffu,settings);
+        uintptr_t object[2]{};
+        if(!source || !rd(uintptr_t(source),object,sizeof(object)))return nullptr;
+        auto base=uintptr_t(find_game_base());
+        if(!base || object[0]<base || object[0]>=base+0x10000000u)return nullptr;
+        char sample[8]{};
+        if(text_kind(object[1],sample,sizeof(sample))!=1)return nullptr;
+        vt=object[0];
+        type.store(vt,std::memory_order_release);
+    }
+    auto& slot=labels[hash==0x7021d371u?4096u:hash&4095u];
+    slot.type.store(vt,std::memory_order_relaxed);
+    slot.text.store(text,std::memory_order_release);
+    return &slot;
+}
 } // namespace
+
+bool radio_menu_dictionary(bool enable){
+    menu_dictionary.store(enable && g_installed,std::memory_order_release);
+    return g_installed;
+}
 
 std::string text_hook_lookup(uint32_t hash)
 {

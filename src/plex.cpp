@@ -298,7 +298,7 @@ std::vector<YtTrack> playlist_tracks(const Playlist& p)
     return tracks_from(*mc);
 }
 
-void lister(std::vector<std::string> wanted, std::function<void(int, std::string, std::vector<YtTrack>)> on_list)
+void lister(std::vector<std::string> wanted, std::function<void(int, std::string, std::vector<YtTrack>, std::string)> on_list)
 {
     for (bool first = true; !reach_server(first); first = false)
         for (int i = 0; i < 300 && !g_quit; ++i) Sleep(100);
@@ -312,7 +312,7 @@ void lister(std::vector<std::string> wanted, std::function<void(int, std::string
     for (size_t i = 0; i < wanted.size() && !g_quit; ++i) {
         const std::string& w = wanted[i];
         if (lower(w) == "library") {
-            on_list((int)i, w, library_tracks());
+            on_list((int)i, w, library_tracks(), "library");
             continue;
         }
         if (!have_lists) {
@@ -325,19 +325,19 @@ void lister(std::vector<std::string> wanted, std::function<void(int, std::string
                 if (named.count(lower(p.name)) || g_quit) continue;
                 auto t = playlist_tracks(p);
                 L("plex: playlist '%s': %zu song(s)", p.name.c_str(), t.size());
-                if (!t.empty()) on_list(-1, p.name, std::move(t));
+                if (!t.empty()) on_list(-1, p.name, std::move(t), p.key);
             }
             continue;
         }
         const auto it = std::find_if(lists.begin(), lists.end(), [&](const Playlist& p) { return lower(p.name) == lower(w); });
         if (it == lists.end()) {
             L("plex: there's no music playlist named '%s' on the server", w.c_str());
-            on_list((int)i, w, {});
+            on_list((int)i, w, {}, {});
             continue;
         }
         auto t = playlist_tracks(*it);
         L("plex: playlist '%s': %zu song(s)", it->name.c_str(), t.size());
-        on_list((int)i, w, std::move(t));
+        on_list((int)i, w, std::move(t), it->key);
     }
 }
 
@@ -412,7 +412,7 @@ void loader()
 } // namespace
 
 void plex_start(LogFn log, const PlexConfig& cfg, std::vector<std::string> wanted,
-                std::function<void(int, std::string, std::vector<YtTrack>)> on_list)
+                std::function<void(int, std::string, std::vector<YtTrack>, std::string)> on_list)
 {
     g_log = log;
     g_cfg = cfg;

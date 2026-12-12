@@ -29,7 +29,7 @@ exit /b %GTA6CR_EXIT%
 # GTA6 Custom Radio installer.
 #  - Installs or updates VISE (letilav0/VISE): downloads the latest VISE Runner Bundle and runs VISE's own
 #    installer (Install-VISE.cmd /install), so VISE's files go exactly where VISE puts them.
-#  - Installs or updates GTA6 Custom Radio (kunaiss/GTA-6-Custom-Radio-Station) from its latest release.
+#  - Installs or updates GTA6 Custom Radio (kunaiss/GTA-6-Custom-Radio-Station) from the accompanying ZIP or, for the standalone installer, its latest release.
 #    Your settings (radio.ini), YouTube links, music, logo and cache are never overwritten.
 # Usage: double-click for the menu, drag your runner folder onto this file, or
 #        Install-GTA6-Custom-Radio.cmd /install "<runner folder>"  |  /uninstall "<runner folder>"  |  /help
@@ -52,7 +52,7 @@ $VERSION_FILE  = '.installed-version'              # written into the mod's fold
 # Runner executables (VISE's list, plus vodka).
 $RUNNER_EXES = @('larp.exe', 'larpslop.exe', 'vesper.exe', 'victory.exe', 'foxhound.exe', 'darner.exe',
                  'oceandrive.exe', 'vodka.exe')
-$LARP_EXES   = @('larp.exe', 'larpslop.exe')
+$LARP_EXES   = @('larp.exe', 'larpslop.exe', 'vodka.exe')
 
 $Interactive = ($env:GTA6CR_NONINTERACTIVE -ne '1')
 $ScriptDir   = ([System.IO.Path]::GetFullPath($env:GTA6CR_SCRIPT_DIR)).TrimEnd('\')
@@ -349,15 +349,18 @@ function Set-LarpMnk([string]$dir) {
     $mnk = Join-Path $dir 'plugins\vise-mnk.asi'
     if (-not $isLarp -or -not (Test-Path -LiteralPath $mnk -PathType Leaf)) { return }
     if (-not $Interactive) {
-        Write-Info 'Larp: renaming plugins\vise-mnk.asi to vise-mnk.asi.off is recommended (see README.txt).'
+        Write-Info 'Native input: renaming plugins\vise-mnk.asi to vise-mnk.asi.off is recommended (see README.txt).'
         return
     }
     Write-Host ''
-    Write-Host '  Larp has its own mouse-and-keyboard controls, and VISE''s vise-mnk.asi adds a second set,' -ForegroundColor Gray
+    Write-Host '  This runner has native mouse and keyboard controls. VISE''s vise-mnk.asi adds a second set,' -ForegroundColor Gray
     Write-Host '  which makes mouse, keyboard and controller act strangely (and hides DualSense buttons).' -ForegroundColor Gray
-    if (-not (Read-YesNo '  Turn off vise-mnk.asi (recommended on Larp)?' $true)) { return }
+    if (-not (Read-YesNo '  Turn off vise-mnk.asi (recommended for native input)?' $true)) { return }
     $off = $mnk + '.off'
-    if (Test-Path -LiteralPath $off) { Remove-Item -LiteralPath $off -Force }
+    if (Test-Path -LiteralPath $off) {
+        Write-Warn 'A saved copy of vise-mnk.asi already exists. Both files were left untouched.'
+        return
+    }
     Rename-Item -LiteralPath $mnk -NewName 'vise-mnk.asi.off'
     Write-Ok 'Renamed plugins\vise-mnk.asi to vise-mnk.asi.off'
 }
@@ -365,6 +368,66 @@ function Set-LarpMnk([string]$dir) {
 # ---------------------------------------------------------------------------
 # GTA6 Custom Radio
 # ---------------------------------------------------------------------------
+# Determine loader ownership before installing. Never change the runner's mods.ini.
+function Get-RadioLayout([string]$dir) {
+    # Keep this in sync with radio_host_layout in plugin.cpp. A damaged
+    # integrated install is never permission to add a standalone host.
+    $root = Join-Path $dir 'script-host'
+    $integrated = (Test-Path -LiteralPath (Join-Path $root 'profiles') -PathType Container) -and
+                  (Test-Path -LiteralPath (Join-Path $root $DATA_NAME) -PathType Container)
+    # If the executable is missing, Resolve-RunnerDir may hand us the parent.
+    $incomplete = ($dir -match '[\\/]script-host(?:[\\/]|$)') -or
+                  (Test-Path -LiteralPath (Join-Path $dir 'bin\script-host'))
+    if (!$integrated -and !$incomplete) {
+        $incomplete = Test-Path -LiteralPath $root
+        # BUILD.txt survives even when the whole script-host folder is gone.
+        foreach ($build in @("$dir\..\BUILD.txt", "$dir\BUILD.txt")) {
+            if ($incomplete) { break }
+            if (Test-Path -LiteralPath $build -PathType Leaf) {
+                $incomplete = [bool]((Get-Content -LiteralPath $build -Encoding UTF8 -TotalCount 2) -match
+                    '^\s*(?:larp-frontier(?:\s|$)|\(larp frontier;)')
+            }
+        }
+    }
+    $target = if ($incomplete) { $null } elseif ($integrated) { $root } else { $dir }
+    $data = if ($incomplete) { $null } elseif ($integrated) { Join-Path $root $DATA_NAME } else { Join-Path $dir "plugins\$DATA_NAME" }
+    [pscustomobject]@{ Bin=$dir; Integrated=$integrated; Incomplete=$incomplete; Target=$target; Data=$data }
+}
+
+function Test-RadioLayout($layout, [switch]$Uninstall) {
+    $bin = $layout.Bin
+    if ($layout.Incomplete) {
+        Write-Err 'Incomplete or misselected Frontier installation. Select the runner folder, not script-host. If bin\script-host\profiles or bin\script-host\gta6-custom-radio is missing, repair Frontier first. No files changed.'
+        return $false
+    }
+    if ($Uninstall) { return $true }
+    if ($layout.Integrated) {
+        $mods = if ($env:BBC_MODS_INI) { $env:BBC_MODS_INI } else { Join-Path (Split-Path -Parent $bin) 'mods.ini' }
+        if ($env:GTA6CR_HOME -or $env:LARP_SCRIPT_HOST -eq '0' -or $env:LARP_VISE -eq '1' -or
+            !(Test-Path -LiteralPath $mods -PathType Leaf) -or
+            !(Select-String -LiteralPath $mods -CaseSensitive -Quiet -Pattern '^\s*radio\.custom\s*=\s*(?i:0|off|false)\s*$')) {
+            Write-Err 'Integrated host: turn off the built-in Custom Radio in the launcher first. Keep the integrated script host enabled.'
+            return $false
+        }
+        foreach ($file in @('vise_core.dll',"plugins\$DATA_NAME.asi",'plugins\gta6-fm.asi','script-host\plugins\gta6-fm.asi')) {
+            if (Test-Path -LiteralPath (Join-Path $bin $file)) {
+                Write-Err "Conflicting standalone host or radio: $file. Resolve the duplicate first."
+                return $false
+            }
+        }
+        Write-Info 'Using the integrated host and its radio profile. Leave the built-in radio off.'
+    } elseif ((Test-Path -LiteralPath (Join-Path $bin 'xinput1_4.dll')) -and
+        (!(Test-Path -LiteralPath (Join-Path $bin 'vise_core.dll')) -or !(Get-InstalledViseVersion $bin))) {
+        Write-Warn 'This runner already has an XInput loader (possibly Weather Fix). VISE would replace it.'
+        if ((Test-Path -LiteralPath (Join-Path $bin 'xinput1_4.dll.pre-vise.bak')) -or
+            !(Read-YesNo '  Let VISE back up and replace the current loader?' $false)) {
+            Write-Err 'Installation stopped before replacing the loader. Verify the existing loader and backup first.'
+            return $false
+        }
+    }
+    return $true
+}
+
 function Get-InstalledModVersion([string]$dir) {
     $f = Join-Path $dir "plugins\$DATA_NAME\$VERSION_FILE"
     if (Test-Path -LiteralPath $f -PathType Leaf) { return (Get-Content -LiteralPath $f -Raw).Trim() }
@@ -380,19 +443,59 @@ function Find-ModPayload([string]$dir) {
     return (Split-Path -Parent $asi[0].DirectoryName)
 }
 
-function Copy-ModFiles([string]$src, [string]$dir) {
+function Copy-ModFiles([string]$src, [string]$dir, [string]$profilePath) {
     $plugins = Join-Path $dir 'plugins'
-    $data = Join-Path $plugins $DATA_NAME
+    $data = if ($profilePath) { $profilePath } else { Join-Path $plugins $DATA_NAME }
+    $fonts = Join-Path $plugins "$DATA_NAME\fonts"
+    $srcFonts = Join-Path $src "plugins\$DATA_NAME\fonts"
+    $fontFiles = @('barlow-OFL.txt','Barlow-SemiBold.ttf','BarlowCondensed-Bold.ttf')
+    # Pre-HUD releases have neither SOURCE.txt nor a fonts folder.
+    # Validate the complete bundle before replacing any installed files.
+    if ((Test-Path -LiteralPath $srcFonts) -or (Test-Path -LiteralPath (Join-Path $src 'SOURCE.txt'))) {
+        foreach ($font in $fontFiles) {
+            $file = Join-Path $srcFonts $font
+            if (!(Test-Path -LiteralPath $file -PathType Leaf) -or !(Get-Item -LiteralPath $file).Length) {
+                throw "Incomplete radio package: missing or empty $font"
+            }
+        }
+        New-Item -ItemType Directory -Force -Path $fonts | Out-Null
+        foreach ($font in $fontFiles) {
+            Copy-Item -LiteralPath (Join-Path $srcFonts $font) -Destination $fonts -Force
+        }
+    } else {
+        Write-Info 'This older release has no HUD fonts. Keeping any installed fonts.'
+    }
     New-Item -ItemType Directory -Force -Path $data | Out-Null
     Copy-Item -LiteralPath (Join-Path $src "plugins\$DATA_NAME.asi") -Destination (Join-Path $plugins "$DATA_NAME.asi") -Force
     $srcData = Join-Path $src "plugins\$DATA_NAME"
+    # The HUD loads its theme next to the plugin, not from an integrated host's shared profile.
+    # Fill gaps on updates without replacing a player's own font or button artwork.
+    $srcTheme = Join-Path $srcData 'radio-menu-theme'
+    $theme = Join-Path $plugins "$DATA_NAME\radio-menu-theme"
+    if (Test-Path -LiteralPath $srcTheme -PathType Container) {
+        $assets = @('body.ttf','heading.ttf')
+        if (Test-Path -LiteralPath "$srcTheme\prompts" -PathType Container) {
+            $assets += @(Get-ChildItem -LiteralPath "$srcTheme\prompts" -File -Filter '*.png' |
+                ForEach-Object { "prompts\$($_.Name)" })
+        }
+        New-Item -ItemType Directory -Force -Path "$theme\prompts" | Out-Null
+        foreach ($asset in $assets) {
+            $from = Join-Path $srcTheme $asset
+            $to = Join-Path $theme $asset
+            if ((Test-Path -LiteralPath $from -PathType Leaf) -and !(Test-Path -LiteralPath $to)) {
+                Copy-Item -LiteralPath $from -Destination $to
+            }
+        }
+    }
     # The mod's own data: always the new version.
     foreach ($f in @('custom-index.lsix', 'dj-index.lsix')) {
         $s = Join-Path $srcData $f
         if (Test-Path -LiteralPath $s -PathType Leaf) { Copy-Item -LiteralPath $s -Destination (Join-Path $data $f) -Force }
     }
-    $readme = Join-Path $src 'README.txt'
-    if (Test-Path -LiteralPath $readme -PathType Leaf) { Copy-Item -LiteralPath $readme -Destination (Join-Path $data 'README.txt') -Force }
+    foreach ($f in @('README.txt', 'LICENSE-NativeUI.txt', 'NOTICE-NativeUI.md', 'LICENSE-MinHook.txt', 'SOURCE.txt')) {
+        $s = Join-Path $src $f
+        if (Test-Path -LiteralPath $s -PathType Leaf) { Copy-Item -LiteralPath $s -Destination (Join-Path $data $f) -Force }
+    }
     # Your files: only when you don't have them yet (new settings are added to radio.ini by the mod itself).
     $kept = @()
     foreach ($f in @('radio.ini', 'youtube.txt')) {
@@ -410,9 +513,20 @@ function Copy-ModFiles([string]$src, [string]$dir) {
     if ($kept.Count -gt 0) { Write-Ok ("Kept your " + ($kept -join ' and ') + '; your music, logo and YouTube cache are untouched') }
 }
 
-function Install-Mod([string]$dir) {
+function Install-Mod([string]$dir, [string]$profilePath) {
     Write-Host ''
     Write-Host '  GTA6 Custom Radio' -ForegroundColor White
+    # An extracted release should install itself, not a different upstream build.
+    if ((Test-Path -LiteralPath (Join-Path $ScriptDir "plugins\$DATA_NAME.asi") -PathType Leaf) -and
+        (Test-Path -LiteralPath (Join-Path $ScriptDir 'SOURCE.txt') -PathType Leaf)) {
+        Copy-ModFiles $ScriptDir $dir $profilePath
+        $version = 'packaged'
+        $sourceVersion = Join-Path $ScriptDir 'VERSION'
+        if (Test-Path -LiteralPath $sourceVersion -PathType Leaf) { $version = (Get-Content -Raw -LiteralPath $sourceVersion).Trim() }
+        Set-Content -LiteralPath (Join-Path $dir "plugins\$DATA_NAME\$VERSION_FILE") -Value $version -Encoding ASCII
+        Write-Ok 'Installed the Custom Radio build packaged with this installer.'
+        return $true
+    }
     $have = Get-InstalledModVersion $dir
     $src = $null
     $latest = $null
@@ -438,7 +552,7 @@ function Install-Mod([string]$dir) {
         if ($src) { Write-Info "Using the mod files next to the installer instead: $src"; $latest = 'local' }
     }
     if (-not $src) { Write-Err 'No mod files to install.'; return $false }
-    Copy-ModFiles $src $dir
+    Copy-ModFiles $src $dir $profilePath
     if ($latest -and $latest -ne 'local') {
         Set-Content -LiteralPath (Join-Path $dir "plugins\$DATA_NAME\$VERSION_FILE") -Value $latest -Encoding ASCII
     }
@@ -455,11 +569,15 @@ function Invoke-Install([string]$preselected) {
     Write-Host ''
     Write-Host "  Installing into: $dir" -ForegroundColor White
     if (-not (Wait-RunnerClosed $dir)) { return 3 }
-    if (-not (Install-Vise $dir)) { Write-Err 'VISE is needed for the mod; nothing else was changed.'; return 1 }
-    Set-ViseOverlay $dir
-    if (-not (Install-Mod $dir)) { return 1 }
-    Set-LarpMnk $dir
-    $data = Join-Path $dir "plugins\$DATA_NAME"
+    $layout = Get-RadioLayout $dir
+    if (!(Test-RadioLayout $layout)) { return 1 }
+    if (!$layout.Integrated) {
+        if (-not (Install-Vise $dir)) { Write-Err 'VISE is needed for the mod.'; return 1 }
+        Set-ViseOverlay $dir
+    }
+    if (-not (Install-Mod $layout.Target $layout.Data)) { return 1 }
+    Set-LarpMnk $layout.Target
+    $data = $layout.Data
     Write-Host ''
     Write-Host '  ------------------------------------------------------------------' -ForegroundColor DarkGray
     Write-Ok 'All done.'
@@ -481,14 +599,24 @@ function Invoke-Uninstall([string]$preselected) {
     $dir = $null
     if ($preselected) { $dir = Resolve-RunnerDir $preselected } else { $dir = Select-RunnerFolder }
     if (-not $dir) { Write-Warn 'Cancelled.'; return 1 }
-    $asi = Join-Path $dir "plugins\$DATA_NAME.asi"
-    $data = Join-Path $dir "plugins\$DATA_NAME"
+    $layout = Get-RadioLayout $dir
+    if (!(Test-RadioLayout $layout -Uninstall)) { return 1 }
+    $asi = Join-Path $layout.Target "plugins\$DATA_NAME.asi"
+    $data = $layout.Data
+    if ($layout.Integrated -and !(Test-Path -LiteralPath $asi -PathType Leaf)) {
+        Write-Warn 'No external radio installed. The integrated radio belongs to this runner.'
+        return 4
+    }
     if (-not (Test-Path -LiteralPath $asi) -and -not (Test-Path -LiteralPath $data)) {
         Write-Warn "GTA6 Custom Radio isn't installed in $dir"
         return 4
     }
     if (-not (Wait-RunnerClosed $dir)) { return 3 }
     if (Test-Path -LiteralPath $asi) { Remove-Item -LiteralPath $asi -Force; Write-Ok "Removed plugins\$DATA_NAME.asi" }
+    if ($layout.Integrated) {
+        Write-Ok 'Shared profile kept. You can now re-enable the built-in radio.'
+        return 0
+    }
     if (Test-Path -LiteralPath $data) {
         Write-Host ''
         Write-Host "  $data holds your music, settings, YouTube links and YouTube cache." -ForegroundColor Gray

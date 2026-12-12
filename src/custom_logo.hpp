@@ -13,6 +13,8 @@ namespace fm {
 // BC7) with DirectStorage; the plugin hands that read the user's picture instead.
 // Nothing on disk is changed. The read is recognised by its place in ttdb_ui.ttpf (GTA VI 1.0.2.1); if
 // it does not come, the wheel shows the Thrillbilly logo.
+// An empty image_path selects the bundled CUSTOM artwork for both functions.
+// An explicit blank custom_logo INI entry skips the image loader altogether.
 bool custom_logo_start(LogFn log, const std::wstring& image_path);
 void custom_logo_stop();
 

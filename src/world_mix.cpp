@@ -19,6 +19,7 @@
 #include <windows.h>
 #include <intrin.h>
 
+#include <atomic>
 #include <cstring>
 #include <mutex>
 #include <string>
@@ -50,8 +51,8 @@ PickListFn g_orig_list = nullptr;
 ByHashFn g_orig_hash = nullptr;
 
 enum class Mode { genre, none, any };
-volatile Mode g_mode = Mode::genre;
-volatile int g_share = 10;
+std::atomic<Mode> g_mode{Mode::genre};
+std::atomic<int> g_share{10};
 
 struct Hook {
     uint8_t* target = nullptr;
@@ -258,7 +259,7 @@ void world_mix_set_policy(LogFn L, const char* world_genre, int share, bool hook
         L("world mix: never: a car or place whose pick lands on Custom picks again (world_genre=none)");
     else if (mode == Mode::any)
         L("world mix: any genre: about %d%% of the stations picked for cars and places become Custom "
-          "(world_genre=any, world_share=%d; fixed stations stay)", (int)g_share, (int)g_share);
+          "(world_genre=any, world_share=%d; fixed stations stay)", g_share.load(), g_share.load());
 }
 
 void world_mix_uninstall()

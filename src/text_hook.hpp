@@ -14,6 +14,9 @@ inline constexpr uint32_t kCustomLabel = 0xF60CF1EAu;
 // copied as the model for Custom's (it is only read, never changed).
 bool text_hook_install(LogFn log, uint32_t template_label);
 bool text_hook_have_template();
+// Allow the pause provider to publish only its own labels through the
+// existing dictionary when the runner already supplies UI translations.
+bool radio_menu_dictionary(bool enable);
 // Builds Custom's text object once a template has been seen. Returns true when Custom has a name.
 bool text_hook_build(LogFn log, const std::string& name);
 bool text_hook_ready();

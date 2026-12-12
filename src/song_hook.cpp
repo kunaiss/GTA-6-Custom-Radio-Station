@@ -25,6 +25,9 @@
 #include <cstring>
 
 namespace fm {
+static thread_local unsigned lookup_depth=0;
+SongLookupScope::SongLookupScope(){++lookup_depth;}
+SongLookupScope::~SongLookupScope(){--lookup_depth;}
 namespace {
 
 constexpr uintptr_t kSongTextRva = 0x4C0BBD0;
@@ -90,8 +93,8 @@ LogFn g_log = nullptr;
 uint32_t answer(int which, const uint64_t* entity)
 {
     const uint32_t r = g_orig[which](entity);
+    if (lookup_depth || !entity) return r;
     g_last_call_ms.store(GetTickCount64(), std::memory_order_relaxed);
-    if (!entity) return r;
     const uint64_t lo = entity[0], hi = entity[1];
     if (!r) {
         g_asked_lo.store(lo, std::memory_order_relaxed);
@@ -105,6 +108,7 @@ uint32_t answer(int which, const uint64_t* entity)
     }
     const bool known_car = lo == g_veh_lo.load(std::memory_order_relaxed) && hi == g_veh_hi.load(std::memory_order_relaxed);
     if (!player && !known_car) g_last_radio_answer_ms.store(GetTickCount64(), std::memory_order_relaxed);
+    if (!text_hook_ready()) return r;
     const uint32_t label = text_hook_song_label(which == 1);
     if (label) {
         g_answered.fetch_add(1, std::memory_order_relaxed);
