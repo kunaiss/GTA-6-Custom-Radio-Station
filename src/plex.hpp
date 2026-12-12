@@ -22,10 +22,10 @@ struct PlexConfig {
 };
 
 // wanted: the sources asked for in plex.txt: a playlist's name, "library" (all the music), "*" (every music
-// playlist). on_list(index, name, tracks) runs on Plex's thread: index = the entry of `wanted` it answers,
+// playlist). on_list(index, name, tracks, playlist key) runs on Plex's thread: index = the entry of `wanted` it answers,
 // or -1 for a playlist found through "*" (a new source to add). An empty list = it couldn't be read.
 void plex_start(LogFn log, const PlexConfig& cfg, std::vector<std::string> wanted,
-                std::function<void(int, std::string, std::vector<YtTrack>)> on_list);
+                std::function<void(int, std::string, std::vector<YtTrack>, std::string)> on_list);
 void plex_stop();
 
 // Plex songs share YouTube's track list type; their ids start with "plex-".
