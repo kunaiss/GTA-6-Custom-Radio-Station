@@ -1,0 +1,502 @@
+[08:08:06] game-sound: on (1623879 fingerprints, 2331 songs); Custom is heard through the game's own sound
+[08:08:06] game-sound: DJ silencer ready (58293 fingerprints of the DJ's own recordings)
+[08:08:06] custom-radio: 77 music files, mode=wheel, data folder Z:\Downloads\GTA6.Xbox.v1.0.2.1-CYBERLEEK\Nerr-Windows-x64\runtime\bin\plugins\gta6-custom-radio
+[08:08:06] custom-radio: Custom starts on its last source: Local Music
+[08:08:06] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[08:08:06] radios: watching the game's radio objects (hook at game+4BF73E0)
+[08:08:06] custom-radio: remembered: last choice another station
+[08:08:06] logo: using logo.png as Custom's logo
+[08:08:06] custom-radio: ready. Pick Custom on the radio wheel in a vehicle (F8 also toggles).
+[08:08:06] controller: no PlayStation controller found yet (keeps looking)
+[08:08:06] logo: your picture is ready (65536 bytes); the game will get it when it loads the logo
+[08:08:12] logo: the game's DirectStorage reads now pass through the plugin
+[08:10:17] overlay: game picture 3840x2160, game window 2560x1440
+[08:10:17] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[08:10:17] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[08:10:17] song: entity station lookup found; song lines follow each radio's station exactly
+[08:10:17] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[08:10:17] text: template +00: 00007fff3e201a20 0000002540562c72
+[08:10:17] text: template +10: 00007fff3e201a20 0000002540562c8d
+[08:10:17] text: template +20: 00007fff3e201a20 0000002540562c97
+[08:10:17] text: template +30: 00007fff3e201a20 0000002540562dac
+[08:10:17] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[08:10:17] text: Custom label F60CF1EA now reads "Leonida Hits"
+[08:10:17] custom-radio: Custom text label check: exists
+[08:10:17] wheel: obj 10e5cb8b0 count 141 wheel 22
+[08:10:17] wheel: tpl +000: 80938c2e01000000 0e002f2e01000000 2000000001000000 a0938c2e01000000
+[08:10:17] wheel: tpl +020: 30ec697f02000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +040: 60130000ff7f0000 ff00000000000000 0100000000000000 0000000000000000
+[08:10:17] wheel: tpl +060: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +080: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +0A0: c0130000ff7f0000 0000000000000000 0100000000000000 0000000000000000
+[08:10:17] wheel: tpl +0C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +0E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +100: 20140000ff7f0000 ff00000000000000 0100000000000000 0000000000000000
+[08:10:17] wheel: tpl +120: 0a0000000a000000 0000000000000000 bf77ef9d7aadb47c 79adb47cb92c9c1d
+[08:10:17] wheel: tpl +140: bb77ef9d1ef3f7ce 1daf09416190aa96 ffac7524bf2c9c1d 00000000ffffffff
+[08:10:17] wheel: tpl +160: 7f00000000000000 0000000000000000 01000000e8030000 0000000000000000
+[08:10:17] wheel: tpl +180: 0000000000000000 0100000000000000 18958c2e01000000 0000000000000000
+[08:10:17] wheel: tpl +1A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +1C0: 2400000000000000 ff00000000000000 0100000000000000 0000000000000000
+[08:10:17] wheel: tpl +1E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +200: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +220: 40150000ff7f0000 0000000000000000 0100000000000000 0000000000000000
+[08:10:17] wheel: tpl +240: 0000000000000000 0000000000000000 0000000000000000 ffffffff00000000
+[08:10:17] wheel: tpl +260: 0100000000000000 f0958c2e01000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[08:10:17] wheel: tpl +2A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +2C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +2E0: 00160000ff7f0000 0000000000000000 0100000000000000 0000000000000000
+[08:10:17] wheel: tpl +300: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +320: 0000000000000000 0000000000000000 ffffffff00000000 0000000000000000
+[08:10:17] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +360: e0d5f60d01000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +380: d886f50d01000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 4012952e01000000
+[08:10:17] wheel: tpl +3C0: 0b00000000000000 0700000000000001 b0f5f92e01000000 1d00000000000000
+[08:10:17] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +400: 00000000ff7f0000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +440: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +460: 00000000ff7f0000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +480: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +4A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +4C0: 00000000ff7f0000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +600: 0000000007000000 0000000000000000 0700000000000000 b5509624ffffffff
+[08:10:17] wheel: tpl +620: 0000000092ee1144 0000000000000000 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000000000000 0000000000000000
+[08:10:17] wheel: tpl +660: e0998c2e60060000 7006000000000104 f0998c2e01000000 11002f2e01000000
+[08:10:17] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[08:10:17] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[08:10:17] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[08:10:17] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[08:10:17] wheel: clone 000001CBD3460000 from template 12e8c9380 (4 self-pointers rebased, asset 224 bytes)
+[08:10:17] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[08:10:17] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010104000000
+[08:10:17] wheel: obj +020: b0d3dd2e01000000 0000000004000000 00e7dd2e01000000 0100000004000000
+[08:10:17] wheel: ui table 12ed7aca0 count 24 capacity 24
+[08:10:17] wheel: ui table moved to 000001CBD3470000 with a Custom record (label F60CF1EA) ok
+[08:10:17] game-sound: Custom set to songs only (no ads or talk segments)
+[08:10:17] radiovol: game volume sliders 10 6 10 10 10 0
+[08:10:17] bar: overlay ready
+[08:10:17] custom-radio: game paused (timer 98195, frame time 0.0333)
+[08:10:17] custom-radio: game resumed (timer 98328, frame time 0.0333)
+[08:10:18] custom-radio: game paused (timer 98461, frame time 0.0333)
+[08:10:18] custom-radio: game resumed (timer 98495, frame time 0.0333)
+[08:10:18] logo: the game is loading the logo texture; it gets your picture
+[08:10:18] radios: radio object 000200396B1A5E6A: off (station 00000000)
+[08:10:53] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[08:10:53] custom-radio: car radio off
+[08:10:53] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[08:10:53] radios: radio object 000200396B1A5E6A: off, on Custom (station F60CF1EA)
+[08:10:55] custom-radio: car radio on
+[08:10:55] custom-radio: [Local Music] Pendulum - Crush (Radio Edit)
+[08:10:55] custom-radio: wheel label now shows songs, e.g. "Leonida Hits"
+[08:10:55] radios: radio object 000200396B1A5E6A: on, on Custom (station F60CF1EA)
+[08:10:55] game-sound: a stream plays Custom's song (WAYMORES_BLUES, 155.7 s)
+[08:11:36] game-sound: silenced Custom's DJ (song intro), 78.2 s into Custom's song
+[08:11:36] game-sound: silenced Custom's DJ (song intro), 78.5 s into Custom's song
+[08:12:54] game-sound: silenced Custom's DJ (end-of-song line), 0.3 s into Custom's song
+[08:12:54] game-sound: a stream plays Custom's song (A_COUNTRY_BOY_CAN_SURVIVE, 252.4 s)
+[08:13:01] song: the radio wheel now gets Custom's song / artist lines
+[08:13:01] bar: shown
+[08:13:05] bar: hidden
+[08:13:05] bar: shown
+[08:13:17] custom-radio: game radio station 5869FB39 (wheel current=clone: 1)
+[08:13:17] bar: hidden
+[08:13:17] radios: radio object 000200396B1A5E6A: on (station 5869FB39)
+[08:13:20] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[08:13:20] radios: radio object 000200396B1A5E6A: on, on Custom (station F60CF1EA)
+[08:13:20] bar: shown
+[08:13:21] game-sound: a stream plays Custom's song (A_COUNTRY_BOY_CAN_SURVIVE, 252.4 s)
+[08:13:24] custom-radio: Custom volume 40
+[08:13:25] custom-radio: game radio station 5869FB39 (wheel current=clone: 1)
+[08:13:25] radios: radio object 000200396B1A5E6A: on (station 5869FB39)
+[08:13:25] bar: hidden
+[08:13:27] custom-radio: game radio volume 100
+[08:13:28] custom-radio: game radio volume 100
+[08:13:29] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[08:13:30] bar: shown
+[08:13:30] radios: radio object 000200396B1A5E6A: on, on Custom (station F60CF1EA)
+[08:13:30] game-sound: a stream plays Custom's song (A_COUNTRY_BOY_CAN_SURVIVE, 252.4 s)
+[08:13:31] custom-radio: Custom volume 45
+[08:13:32] custom-radio: Custom volume 50
+[08:13:39] custom-radio: game radio station 5869FB39 (wheel current=clone: 1)
+[08:13:39] bar: hidden
+[08:13:39] radios: radio object 000200396B1A5E6A: on (station 5869FB39)
+[08:13:40] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[08:13:40] bar: shown
+[08:13:40] game-sound: a stream plays Custom's song (A_COUNTRY_BOY_CAN_SURVIVE, 252.4 s)
+[08:13:40] radios: radio object 000200396B1A5E6A: on, on Custom (station F60CF1EA)
+[08:13:46] bar: hidden
+[08:14:50] game-sound: silenced Custom's DJ (song intro), 116.2 s into Custom's song
+[08:14:50] game-sound: silenced Custom's DJ (song intro), 116.5 s into Custom's song
+[08:14:50] game-sound: silenced Custom's DJ (song intro), 116.6 s into Custom's song
+[08:14:50] game-sound: silenced Custom's DJ (song intro), 116.7 s into Custom's song
+[08:15:48] game-sound: silenced Custom's DJ (song intro), 174.3 s into Custom's song
+[08:15:48] game-sound: silenced Custom's DJ (song intro), 174.4 s into Custom's song
+[08:15:48] game-sound: silenced Custom's DJ (song intro), 174.7 s into Custom's song
+[08:15:48] game-sound: silenced Custom's DJ (song intro), 175.1 s into Custom's song
+[08:15:50] game-sound: silenced Custom's DJ (song intro), 177.0 s into Custom's song
+[08:15:51] game-sound: silenced Custom's DJ (song intro), 177.2 s into Custom's song
+[08:16:40] game-sound: silenced Custom's DJ (song intro), 226.9 s into Custom's song
+[08:16:41] game-sound: silenced Custom's DJ (song intro), 227.8 s into Custom's song
+[08:16:49] custom-radio: [Local Music] Scoring The End Of The World Feat. Mick Gordon
+[08:17:04] game-sound: silenced Custom's DJ (song intro), 250.4 s into Custom's song
+[08:17:04] game-sound: silenced Custom's DJ (song intro), 250.9 s into Custom's song
+[08:17:04] game-sound: silenced Custom's DJ (song intro), 251.0 s into Custom's song
+[08:17:06] game-sound: silenced Custom's DJ (song intro), 0.2 s into Custom's song
+[08:17:07] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[08:17:08] game-sound: silenced Custom's DJ (song intro), 2.5 s into Custom's song
+[08:17:09] game-sound: silenced Custom's DJ (song intro), 3.1 s into Custom's song
+[08:17:10] game-sound: silenced Custom's DJ (song intro), 3.9 s into Custom's song
+[08:17:23] game-sound: silenced Custom's DJ (song intro), 17.5 s into Custom's song
+[08:17:23] game-sound: silenced Custom's DJ (song intro), 17.7 s into Custom's song
+[08:17:24] game-sound: silenced Custom's DJ (song intro), 17.8 s into Custom's song
+[08:17:24] game-sound: silenced Custom's DJ (song intro), 18.2 s into Custom's song
+[08:17:27] game-sound: silenced Custom's DJ (song intro), 21.1 s into Custom's song
+[08:17:28] game-sound: silenced Custom's DJ (song intro), 22.5 s into Custom's song
+[08:17:28] game-sound: silenced Custom's DJ (song intro), 22.6 s into Custom's song
+[08:17:29] game-sound: silenced Custom's DJ (song intro), 23.1 s into Custom's song
+[08:17:33] bar: shown
+[08:17:34] custom-radio: game radio station 5869FB39 (wheel current=clone: 1)
+[08:17:34] bar: hidden
+[08:17:34] radios: radio object 000200396B1A5E6A: on (station 5869FB39)
+[08:17:36] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[08:17:36] bar: shown
+[08:17:36] radios: radio object 000200396B1A5E6A: on, on Custom (station F60CF1EA)
+[08:17:36] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[08:17:37] custom-radio: Custom volume 55
+[08:17:38] custom-radio: Custom volume 60
+[08:17:40] custom-radio: Custom volume 65
+[08:17:40] custom-radio: Custom volume 70
+[08:17:41] custom-radio: Custom volume 75
+[08:17:41] custom-radio: Custom volume 80
+[08:17:41] custom-radio: Custom volume 85
+[08:17:41] custom-radio: Custom volume 90
+[08:17:41] custom-radio: Custom volume 95
+[08:17:42] custom-radio: Custom volume 100
+[08:17:42] custom-radio: Custom volume 100
+[08:17:45] custom-radio: game radio station 5869FB39 (wheel current=clone: 1)
+[08:17:45] bar: hidden
+[08:17:45] radios: radio object 000200396B1A5E6A: on (station 5869FB39)
+[08:17:49] custom-radio: game radio station E3D4F136 (wheel current=clone: 0)
+[08:17:49] radios: radio object 000200396B1A5E6A: on (station E3D4F136)
+[08:17:50] custom-radio: game radio station 5869FB39 (wheel current=clone: 0)
+[08:17:51] radios: radio object 000200396B1A5E6A: on (station 5869FB39)
+[08:17:51] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[08:17:51] bar: shown
+[08:17:51] radios: radio object 000200396B1A5E6A: on, on Custom (station F60CF1EA)
+[08:17:51] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[08:17:51] custom-radio: car radio off
+[08:17:51] bar: hidden
+[08:17:52] radios: radio object 000200396B1A5E6A: off, on Custom (station F60CF1EA)
+[08:17:52] custom-radio: car radio on
+[08:17:52] bar: shown
+[08:17:52] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[08:17:52] radios: radio object 000200396B1A5E6A: on, on Custom (station F60CF1EA)
+[08:17:53] bar: hidden
+[08:17:53] bar: shown
+[08:17:54] custom-radio: game radio station F2082835 (wheel current=clone: 1)
+[08:17:54] bar: hidden
+[08:17:54] radios: radio object 000200396B1A5E6A: on (station F2082835)
+[08:17:55] custom-radio: game radio station F3992334 (wheel current=clone: 0)
+[08:17:55] radios: radio object 000200396B1A5E6A: on (station F3992334)
+[08:17:55] custom-radio: game radio station F2082835 (wheel current=clone: 0)
+[08:17:55] radios: radio object 000200396B1A5E6A: on (station F2082835)
+[08:17:55] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[08:17:56] bar: shown
+[08:17:56] radios: radio object 000200396B1A5E6A: on, on Custom (station F60CF1EA)
+[08:17:56] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[08:18:00] custom-radio: Custom volume 95
+[08:18:00] custom-radio: Custom volume 90
+[08:18:00] custom-radio: Custom volume 85
+[08:18:00] custom-radio: Custom volume 80
+[08:18:01] custom-radio: Custom volume 75
+[08:18:01] custom-radio: Custom volume 70
+[08:18:01] custom-radio: Custom volume 65
+[08:18:02] custom-radio: Custom volume 60
+[08:18:04] custom-radio: game radio station F2082835 (wheel current=clone: 1)
+[08:18:04] bar: hidden
+[08:18:04] radios: radio object 000200396B1A5E6A: on (station F2082835)
+[08:18:05] custom-radio: game radio station F3992334 (wheel current=clone: 0)
+[08:18:05] radios: radio object 000200396B1A5E6A: on (station F3992334)
+[08:18:06] custom-radio: game radio station ACBC6409 (wheel current=clone: 0)
+[08:18:06] radios: radio object 000200396B1A5E6A: on (station ACBC6409)
+[08:18:07] custom-radio: game radio station 8AA15692 (wheel current=clone: 0)
+[08:18:07] radios: radio object 000200396B1A5E6A: on (station 8AA15692)
+[08:18:08] custom-radio: game radio station C93A6878 (wheel current=clone: 0)
+[08:18:08] song: the game had no song text for vehicle 5104142ccf2788e6:000200396b1a5e6a (Custom's vehicle 0000000000000000:0000000000000000)
+[08:18:08] radios: radio object 000200396B1A5E6A: on (station C93A6878)
+[08:18:10] custom-radio: game radio station F7AA5DA0 (wheel current=clone: 0)
+[08:18:10] radios: radio object 000200396B1A5E6A: on (station F7AA5DA0)
+[08:18:12] custom-radio: game radio station A7E557A1 (wheel current=clone: 0)
+[08:18:12] radios: radio object 000200396B1A5E6A: on (station A7E557A1)
+[08:18:12] custom-radio: game radio station CBCA9AA8 (wheel current=clone: 0)
+[08:18:12] radios: radio object 000200396B1A5E6A: on (station CBCA9AA8)
+[08:18:13] custom-radio: game radio station 52D5C2C4 (wheel current=clone: 0)
+[08:18:13] radios: radio object 000200396B1A5E6A: on (station 52D5C2C4)
+[08:18:14] custom-radio: game radio station CBECB4F9 (wheel current=clone: 0)
+[08:18:14] radios: radio object 000200396B1A5E6A: on (station CBECB4F9)
+[08:18:15] custom-radio: game radio station 2D31AB60 (wheel current=clone: 0)
+[08:18:15] radios: radio object 000200396B1A5E6A: on (station 2D31AB60)
+[08:18:15] custom-radio: game radio station 1E46DD6F (wheel current=clone: 0)
+[08:18:16] radios: radio object 000200396B1A5E6A: on (station 1E46DD6F)
+[08:18:17] custom-radio: game radio station 0D1D1DEF (wheel current=clone: 0)
+[08:18:17] radios: radio object 000200396B1A5E6A: on (station 0D1D1DEF)
+[08:18:17] custom-radio: game radio station EF31C3E4 (wheel current=clone: 0)
+[08:18:17] radios: radio object 000200396B1A5E6A: on (station EF31C3E4)
+[08:18:18] custom-radio: game radio station BD4F1E73 (wheel current=clone: 0)
+[08:18:18] radios: radio object 000200396B1A5E6A: on (station BD4F1E73)
+[08:18:19] custom-radio: game radio station BD3EE99F (wheel current=clone: 0)
+[08:18:19] radios: radio object 000200396B1A5E6A: on (station BD3EE99F)
+[08:18:19] custom-radio: game radio station 89290E4E (wheel current=clone: 0)
+[08:18:20] radios: radio object 000200396B1A5E6A: on (station 89290E4E)
+[08:18:21] custom-radio: game radio station 6C585BEC (wheel current=clone: 0)
+[08:18:21] radios: radio object 000200396B1A5E6A: on (station 6C585BEC)
+[08:18:22] custom-radio: game radio station CBC02B72 (wheel current=clone: 0)
+[08:18:22] radios: radio object 000200396B1A5E6A: on (station CBC02B72)
+[08:18:23] custom-radio: game radio station A9A65866 (wheel current=clone: 0)
+[08:18:23] radios: radio object 000200396B1A5E6A: on (station A9A65866)
+[08:18:24] custom-radio: game radio station E3D4F136 (wheel current=clone: 0)
+[08:18:24] radios: radio object 000200396B1A5E6A: on (station E3D4F136)
+[08:18:25] custom-radio: game radio station 5869FB39 (wheel current=clone: 0)
+[08:18:25] radios: radio object 000200396B1A5E6A: on (station 5869FB39)
+[08:18:26] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[08:18:26] radios: radio object 000200396B1A5E6A: on, on Custom (station F60CF1EA)
+[08:18:26] bar: shown
+[08:18:26] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[08:18:28] custom-radio: Custom volume 55
+[08:18:35] custom-radio: game radio station 5869FB39 (wheel current=clone: 1)
+[08:18:35] radios: radio object 000200396B1A5E6A: on (station 5869FB39)
+[08:18:35] bar: hidden
+[08:18:42] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[08:18:42] bar: shown
+[08:18:43] radios: radio object 000200396B1A5E6A: on, on Custom (station F60CF1EA)
+[08:18:43] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[08:18:46] bar: hidden
+[08:19:31] game-sound: silenced Custom's DJ (song intro), 145.2 s into Custom's song
+[08:19:31] game-sound: silenced Custom's DJ (song intro), 145.4 s into Custom's song
+[08:19:31] game-sound: silenced Custom's DJ (song intro), 145.5 s into Custom's song
+[08:19:31] game-sound: silenced Custom's DJ (song intro), 145.6 s into Custom's song
+[08:19:33] game-sound: silenced Custom's DJ (song intro), 146.9 s into Custom's song
+[08:19:33] game-sound: silenced Custom's DJ (song intro), 147.1 s into Custom's song
+[08:19:33] game-sound: silenced Custom's DJ (song intro), 147.5 s into Custom's song
+[08:19:33] game-sound: silenced Custom's DJ (song intro), 147.7 s into Custom's song
+[08:19:34] game-sound: silenced Custom's DJ (song intro), 147.7 s into Custom's song
+[08:19:34] game-sound: silenced Custom's DJ (song intro), 147.8 s into Custom's song
+[08:19:34] game-sound: silenced Custom's DJ (song intro), 148.1 s into Custom's song
+[08:19:34] game-sound: silenced Custom's DJ (song intro), 148.2 s into Custom's song
+[08:19:34] game-sound: silenced Custom's DJ (song intro), 148.2 s into Custom's song
+[08:19:34] game-sound: silenced Custom's DJ (song intro), 148.4 s into Custom's song
+[08:19:35] game-sound: silenced Custom's DJ (song intro), 148.8 s into Custom's song
+[08:19:35] game-sound: silenced Custom's DJ (song intro), 149.1 s into Custom's song
+[08:19:35] game-sound: silenced Custom's DJ (end-of-song line), 149.2 s into Custom's song
+[08:19:37] custom-radio: game paused (timer 557595, frame time 0.0339)
+[08:19:59] custom-radio: game resumed (timer 557629, frame time 0.0342)
+[08:19:59] game-sound: silenced Custom's DJ (end-of-song line), 173.2 s into Custom's song
+[08:19:59] game-sound: silenced Custom's DJ (song intro), 173.4 s into Custom's song
+[08:20:00] game-sound: silenced Custom's DJ (song intro), 173.8 s into Custom's song
+[08:20:02] game-sound: silenced Custom's DJ (song intro), 175.8 s into Custom's song
+[08:20:02] game-sound: silenced Custom's DJ (song intro), 175.9 s into Custom's song
+[08:20:02] game-sound: silenced Custom's DJ (song intro), 176.0 s into Custom's song
+[08:20:02] game-sound: silenced Custom's DJ (song intro), 176.1 s into Custom's song
+[08:20:02] game-sound: silenced Custom's DJ (song intro), 176.2 s into Custom's song
+[08:20:02] game-sound: silenced Custom's DJ (song intro), 176.2 s into Custom's song
+[08:20:02] game-sound: silenced Custom's DJ (song intro), 176.3 s into Custom's song
+[08:20:02] game-sound: silenced Custom's DJ (song intro), 176.4 s into Custom's song
+[08:20:02] game-sound: silenced Custom's DJ (song intro), 176.6 s into Custom's song
+[08:20:03] game-sound: silenced Custom's DJ (song intro), 177.0 s into Custom's song
+[08:20:10] game-sound: recognized Custom's song by its station (the game's length for it lagged)
+[08:20:10] game-sound: a stream plays Custom's song (GOLD_DUST_WOMAN, 225.3 s)
+[08:20:10] game-sound: silenced Custom's DJ (song intro), 1.2 s into Custom's song
+[08:20:10] game-sound: silenced Custom's DJ (song intro), 1.2 s into Custom's song
+[08:20:10] game-sound: silenced Custom's DJ (song intro), 1.4 s into Custom's song
+[08:20:11] game-sound: silenced Custom's DJ (song intro), 1.4 s into Custom's song
+[08:20:11] game-sound: silenced Custom's DJ (song intro), 1.5 s into Custom's song
+[08:20:11] game-sound: silenced Custom's DJ (song intro), 1.7 s into Custom's song
+[08:20:18] custom-radio: game paused (timer 577021, frame time 0.0333)
+[08:20:33] custom-radio: game resumed (timer 577054, frame time 0.0333)
+[08:21:25] game-sound: silenced Custom's DJ (song intro), 76.1 s into Custom's song
+[08:21:26] game-sound: silenced Custom's DJ (song intro), 76.7 s into Custom's song
+[08:21:28] game-sound: silenced Custom's DJ (song intro), 78.7 s into Custom's song
+[08:21:28] game-sound: silenced Custom's DJ (song intro), 78.8 s into Custom's song
+[08:21:28] game-sound: silenced Custom's DJ (song intro), 79.0 s into Custom's song
+[08:21:28] game-sound: silenced Custom's DJ (song intro), 79.4 s into Custom's song
+[08:21:47] custom-radio: [Local Music] D.R.I.L.D.O
+[08:21:59] game-sound: silenced Custom's DJ (song intro), 109.7 s into Custom's song
+[08:21:59] game-sound: silenced Custom's DJ (song intro), 109.9 s into Custom's song
+[08:22:01] game-sound: silenced Custom's DJ (song intro), 111.5 s into Custom's song
+[08:22:01] game-sound: silenced Custom's DJ (song intro), 111.8 s into Custom's song
+[08:22:01] game-sound: silenced Custom's DJ (song intro), 111.9 s into Custom's song
+[08:22:01] game-sound: silenced Custom's DJ (song intro), 112.0 s into Custom's song
+[08:22:01] radios: radio object 000201966B1A6129: off (station 00000000)
+[08:22:03] custom-radio: car radio off
+[08:22:03] radios: radio object 000200396B1A5E6A: off, on Custom (station F60CF1EA)
+[08:22:07] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[08:22:08] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[08:22:08] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[08:22:08] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[08:22:18] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[08:22:19] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[08:22:21] custom-radio: car radio on
+[08:22:21] radios: radio object 000200396B1A5E6A: on, on Custom (station F60CF1EA)
+[08:22:21] game-sound: recognized Custom's song by its station (the game's length for it lagged)
+[08:22:21] game-sound: a stream plays Custom's song (GOLD_DUST_WOMAN, 225.3 s)
+[08:22:24] radios: radio object 0002002C6B1A6140: off (station 00000000)
+[08:22:24] radios: radio object 000200296B1A6140: off (station 00000000)
+[08:22:24] radios: radio object 0002002B6B1A6140: off (station 00000000)
+[08:22:24] radios: radio object 0002002D6B1A6140: off (station 00000000)
+[08:22:24] radios: radio object 000200306B1A6140: off (station 00000000)
+[08:22:24] radios: radio object 000200406B1A6140: off (station 00000000)
+[08:22:24] radios: radio object 000200416B1A6140: off (station 00000000)
+[08:22:24] radios: radio object 000200626B1A6140: on (station C842379E)
+[08:22:33] game-sound: silenced Custom's DJ (song intro), 143.5 s into Custom's song
+[08:22:33] game-sound: silenced Custom's DJ (song intro), 143.8 s into Custom's song
+[08:22:38] radios: a radio object is gone
+[08:22:38] radios: a radio object is gone
+[08:22:39] radios: a radio object is gone
+[08:22:39] radios: a radio object is gone
+[08:22:39] radios: a radio object is gone
+[08:22:39] radios: a radio object is gone
+[08:22:39] radios: a radio object is gone
+[08:22:39] radios: a radio object is gone
+[08:22:40] radios: a radio object is gone
+[08:22:40] bar: shown
+[08:22:42] bar: hidden
+[08:22:56] game-sound: silenced Custom's DJ (song intro), 166.5 s into Custom's song
+[08:22:56] game-sound: silenced Custom's DJ (song intro), 166.6 s into Custom's song
+[08:22:58] game-sound: silenced Custom's DJ (song intro), 168.6 s into Custom's song
+[08:22:58] game-sound: silenced Custom's DJ (song intro), 169.0 s into Custom's song
+[08:23:07] game-sound: silenced Custom's DJ (song intro), 177.9 s into Custom's song
+[08:23:08] game-sound: silenced Custom's DJ (song intro), 178.8 s into Custom's song
+[08:23:08] game-sound: silenced Custom's DJ (song intro), 179.1 s into Custom's song
+[08:23:08] game-sound: silenced Custom's DJ (song intro), 179.2 s into Custom's song
+[08:23:08] game-sound: silenced Custom's DJ (song intro), 179.4 s into Custom's song
+[08:23:09] game-sound: silenced Custom's DJ (song intro), 179.5 s into Custom's song
+[08:23:09] game-sound: silenced Custom's DJ (song intro), 179.7 s into Custom's song
+[08:23:09] game-sound: silenced Custom's DJ (song intro), 179.8 s into Custom's song
+[08:23:09] game-sound: silenced Custom's DJ (song intro), 180.2 s into Custom's song
+[08:23:09] game-sound: silenced Custom's DJ (song intro), 180.3 s into Custom's song
+[08:23:10] game-sound: silenced Custom's DJ (song intro), 180.5 s into Custom's song
+[08:23:11] game-sound: silenced Custom's DJ (song intro), 181.6 s into Custom's song
+[08:23:12] game-sound: silenced Custom's DJ (song intro), 182.4 s into Custom's song
+[08:23:12] game-sound: silenced Custom's DJ (song intro), 182.8 s into Custom's song
+[08:23:17] game-sound: silenced Custom's DJ (song intro), 188.2 s into Custom's song
+[08:23:17] game-sound: silenced Custom's DJ (song intro), 188.4 s into Custom's song
+[08:23:18] game-sound: silenced Custom's DJ (song intro), 188.6 s into Custom's song
+[08:23:19] game-sound: silenced Custom's DJ (song intro), 189.9 s into Custom's song
+[08:23:19] game-sound: silenced Custom's DJ (song intro), 190.1 s into Custom's song
+[08:23:19] game-sound: silenced Custom's DJ (song intro), 190.1 s into Custom's song
+[08:23:19] game-sound: silenced Custom's DJ (song intro), 190.2 s into Custom's song
+[08:23:19] game-sound: silenced Custom's DJ (song intro), 190.4 s into Custom's song
+[08:23:19] game-sound: silenced Custom's DJ (song intro), 190.4 s into Custom's song
+[08:23:20] game-sound: silenced Custom's DJ (song intro), 190.4 s into Custom's song
+[08:23:20] game-sound: silenced Custom's DJ (song intro), 190.5 s into Custom's song
+[08:23:20] game-sound: silenced Custom's DJ (song intro), 190.6 s into Custom's song
+[08:23:20] game-sound: silenced Custom's DJ (song intro), 190.7 s into Custom's song
+[08:23:20] game-sound: silenced Custom's DJ (song intro), 190.7 s into Custom's song
+[08:23:23] game-sound: silenced Custom's DJ (song intro), 194.0 s into Custom's song
+[08:23:23] game-sound: silenced Custom's DJ (song intro), 194.3 s into Custom's song
+[08:23:24] game-sound: silenced Custom's DJ (song intro), 194.6 s into Custom's song
+[08:23:25] game-sound: silenced Custom's DJ (song intro), 195.5 s into Custom's song
+[08:23:26] game-sound: silenced Custom's DJ (song intro), 196.8 s into Custom's song
+[08:23:26] game-sound: silenced Custom's DJ (song intro), 197.0 s into Custom's song
+[08:23:27] bar: shown
+[08:23:29] custom-radio: car radio off
+[08:23:29] bar: hidden
+[08:23:29] radios: radio object 000200396B1A5E6A: off, on Custom (station F60CF1EA)
+[08:23:31] game-sound: silenced Custom's DJ (song intro), 201.7 s into Custom's song
+[08:23:31] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[08:23:32] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[08:23:32] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[08:23:33] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[08:23:33] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[08:23:36] custom-radio: game radio station 5869FB39 (wheel current=clone: 1)
+[08:23:36] custom-radio: car radio on
+[08:23:36] radios: radio object 000200396B1A5E6A: on (station 5869FB39)
+[08:23:39] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[08:23:39] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[08:23:41] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[08:23:41] bar: shown
+[08:23:41] game-sound: a stream plays Custom's song (GOLD_DUST_WOMAN, 225.3 s)
+[08:23:41] radios: radio object 000200396B1A5E6A: on, on Custom (station F60CF1EA)
+[08:23:43] bar: hidden
+[08:23:44] game-sound: silenced Custom's DJ (song intro), 214.8 s into Custom's song
+[08:23:45] game-sound: silenced Custom's DJ (song intro), 215.9 s into Custom's song
+[08:23:45] game-sound: silenced Custom's DJ (song intro), 216.3 s into Custom's song
+[08:23:46] game-sound: silenced Custom's DJ (song intro), 216.8 s into Custom's song
+[08:24:00] game-sound: silenced Custom's DJ (song intro), 230.7 s into Custom's song
+[08:24:00] game-sound: silenced Custom's DJ (song intro), 230.8 s into Custom's song
+[08:24:00] game-sound: silenced Custom's DJ (song intro), 230.9 s into Custom's song
+[08:24:00] game-sound: silenced Custom's DJ (song intro), 231.3 s into Custom's song
+[08:24:10] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[08:24:12] game-sound: silenced Custom's DJ (song intro), 2.8 s into Custom's song
+[08:24:12] game-sound: silenced Custom's DJ (song intro), 3.3 s into Custom's song
+[08:24:14] game-sound: silenced Custom's DJ (song intro), 4.6 s into Custom's song
+[08:24:18] game-sound: silenced Custom's DJ (song intro), 8.6 s into Custom's song
+[08:24:18] game-sound: silenced Custom's DJ (song intro), 9.0 s into Custom's song
+[08:24:18] game-sound: silenced Custom's DJ (song intro), 9.2 s into Custom's song
+[08:24:18] game-sound: silenced Custom's DJ (song intro), 9.3 s into Custom's song
+[08:24:19] game-sound: silenced Custom's DJ (song intro), 9.4 s into Custom's song
+[08:24:19] game-sound: silenced Custom's DJ (song intro), 9.4 s into Custom's song
+[08:24:19] game-sound: silenced Custom's DJ (song intro), 9.6 s into Custom's song
+[08:24:19] game-sound: silenced Custom's DJ (song intro), 9.7 s into Custom's song
+[08:24:19] game-sound: silenced Custom's DJ (song intro), 9.9 s into Custom's song
+[08:24:19] game-sound: silenced Custom's DJ (song intro), 10.0 s into Custom's song
+[08:24:20] game-sound: silenced Custom's DJ (song intro), 10.4 s into Custom's song
+[08:24:20] game-sound: silenced Custom's DJ (song intro), 10.9 s into Custom's song
+[08:24:20] game-sound: silenced Custom's DJ (song intro), 11.2 s into Custom's song
+[08:24:21] game-sound: silenced Custom's DJ (song intro), 11.3 s into Custom's song
+[08:24:21] game-sound: silenced Custom's DJ (song intro), 11.5 s into Custom's song
+[08:24:38] game-sound: silenced Custom's DJ (song intro), 28.6 s into Custom's song
+[08:24:38] game-sound: silenced Custom's DJ (song intro), 29.0 s into Custom's song
+[08:24:38] game-sound: silenced Custom's DJ (song intro), 29.2 s into Custom's song
+[08:24:39] game-sound: silenced Custom's DJ (song intro), 29.7 s into Custom's song
+[08:25:19] game-sound: silenced Custom's DJ (song intro), 70.2 s into Custom's song
+[08:25:21] game-sound: silenced Custom's DJ (song intro), 71.5 s into Custom's song
+[08:25:21] game-sound: silenced Custom's DJ (song intro), 72.0 s into Custom's song
+[08:25:21] game-sound: silenced Custom's DJ (song intro), 72.1 s into Custom's song
+[08:25:22] game-sound: silenced Custom's DJ (song intro), 72.6 s into Custom's song
+[08:25:22] game-sound: silenced Custom's DJ (song intro), 72.6 s into Custom's song
+[08:25:40] game-sound: silenced Custom's DJ (song intro), 90.5 s into Custom's song
+[08:25:40] game-sound: silenced Custom's DJ (song intro), 90.5 s into Custom's song
+[08:25:40] game-sound: silenced Custom's DJ (song intro), 90.8 s into Custom's song
+[08:25:40] game-sound: silenced Custom's DJ (song intro), 90.9 s into Custom's song
+[08:25:40] game-sound: silenced Custom's DJ (song intro), 91.2 s into Custom's song
+[08:25:41] game-sound: silenced Custom's DJ (song intro), 91.4 s into Custom's song
+[08:25:41] game-sound: silenced Custom's DJ (song intro), 91.8 s into Custom's song
+[08:25:41] game-sound: silenced Custom's DJ (song intro), 91.9 s into Custom's song
+[08:25:41] game-sound: silenced Custom's DJ (song intro), 92.1 s into Custom's song
+[08:25:41] game-sound: silenced Custom's DJ (song intro), 92.2 s into Custom's song
+[08:25:42] game-sound: silenced Custom's DJ (song intro), 92.4 s into Custom's song
+[08:25:42] game-sound: silenced Custom's DJ (song intro), 92.4 s into Custom's song
+[08:25:42] game-sound: silenced Custom's DJ (song intro), 92.7 s into Custom's song
+[08:25:42] game-sound: silenced Custom's DJ (song intro), 92.7 s into Custom's song
+[08:25:42] game-sound: silenced Custom's DJ (song intro), 93.2 s into Custom's song
+[08:25:42] game-sound: silenced Custom's DJ (song intro), 93.2 s into Custom's song
+[08:25:43] game-sound: silenced Custom's DJ (song intro), 93.5 s into Custom's song
+[08:25:43] game-sound: silenced Custom's DJ (song intro), 93.5 s into Custom's song
+[08:25:43] game-sound: silenced Custom's DJ (song intro), 93.7 s into Custom's song
+[08:25:43] game-sound: silenced Custom's DJ (song intro), 93.8 s into Custom's song
+[08:25:43] game-sound: silenced Custom's DJ (song intro), 94.0 s into Custom's song
+[08:25:43] game-sound: silenced Custom's DJ (song intro), 94.0 s into Custom's song
+[08:25:43] game-sound: silenced Custom's DJ (song intro), 94.2 s into Custom's song
+[08:25:44] game-sound: silenced Custom's DJ (song intro), 94.3 s into Custom's song
+[08:25:57] radios: radio object 000200AD6B1A6214: off (station 00000000)
+[08:26:03] game-sound: silenced Custom's DJ (song intro), 114.0 s into Custom's song
+[08:26:03] game-sound: silenced Custom's DJ (song intro), 114.1 s into Custom's song
+[08:26:10] radios: radio object 0002032A6B1A6222: off (station 00000000)
+[08:26:20] custom-radio: [Local Music] Salma Hayek
+[08:26:34] game-sound: silenced Custom's DJ (song intro), 144.7 s into Custom's song
+[08:26:35] game-sound: silenced Custom's DJ (song intro), 145.6 s into Custom's song
+[08:27:15] custom-radio: game paused (timer 971158, frame time 0.0336)

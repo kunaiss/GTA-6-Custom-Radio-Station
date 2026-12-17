@@ -1,0 +1,152 @@
+[05:22:08] custom-radio: session started
+[05:22:08] game-sound: on (1623879 fingerprints, 2331 songs); Custom is heard through the game's own sound
+[05:22:08] game-sound: DJ silencer ready (39650 fingerprints of the DJ's own recordings)
+[05:22:08] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any; fixed stations stay)
+[05:22:08] custom-radio: 0 music files, mode=wheel, data folder D:\Games\GTA IV\vodka\plugins\gta6-custom-radio
+[05:22:08] controller: no PlayStation controller found yet (keeps looking)
+[05:22:08] custom-radio: Custom starts on its last source: Apple Music
+[05:22:08] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[05:22:08] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[05:22:08] radios: watching the game's radio objects (hook at game+4BF73E0)
+[05:22:08] custom-radio: remembered: last choice Custom
+[05:22:08] logo: using bundled CUSTOM artwork as Custom's logo
+[05:22:08] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[05:22:08] logo: your picture is ready (65536 bytes); the game will get it when it loads the logo
+[05:22:08] native radio: sharing pause commands with VISE (verified UI handler)
+[05:22:08] native radio: registered Settings callbacks, 73 rows
+[05:22:08] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[05:22:13] logo: the game's DirectStorage reads now pass through the plugin
+[05:22:55] overlay: game picture 3840x2160, game window 2560x1440
+[05:22:55] song: entity station lookup found; song lines follow each radio's station exactly
+[05:22:55] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[05:22:55] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[05:22:55] text: template +00: 00007fffa5df1a20 0000001d40562c72
+[05:22:55] text: template +10: 00007fffa5df1a20 0000001d40562c8d
+[05:22:55] text: template +20: 00007fffa5df1a20 0000001d40562c97
+[05:22:55] text: template +30: 00007fffa5df1a20 0000001d40562dac
+[05:22:55] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[05:22:55] text: Custom label F60CF1EA now reads "Custom"
+[05:22:55] custom-radio: Custom text label check: exists
+[05:22:55] wheel: obj 10ea485f0 count 141 wheel 22
+[05:22:55] wheel: tpl +000: 7053b42e01000000 0e00012f01000000 2000000004000000 9053b42e01000000
+[05:22:55] wheel: tpl +020: 30ec697f02000000 f0d26b7f02000000 90876f7f02000000 80af6f7f02000000
+[05:22:55] wheel: tpl +040: 0000000000000000 0000000000000000 c3138c850001d321 4000000001230042
+[05:22:55] wheel: tpl +060: 0129000000800080 4021001201020808 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +080: 5b3d37570001d321 4000000001230042 0121000000800080 4021001201020808
+[05:22:55] wheel: tpl +0A0: 0000000000000000 0000000000000000 8ee917092081db23 602027c00923005a
+[05:22:55] wheel: tpl +0C0: 01710780498038a0 74290c92210e0848 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +0E0: 22040e2e00008801 0000060000218000 0160000000000020 0000001081010000
+[05:22:55] wheel: tpl +100: 0000000000000000 0000000000000000 9c4dc0542001db23 600007cc01230042
+[05:22:55] wheel: tpl +120: 0a0000000a000000 0000000000000000 63579db48123585d 6af87d3264e5bf95
+[05:22:55] wheel: tpl +140: 0aa66310bb2c9c1d 2bd2d224d9d0f926 64adb47cb92c9c1d 00000000ffffffff
+[05:22:55] wheel: tpl +160: 7f00000000000000 0000000000000000 5d0557fde8030000 0000000000000000
+[05:22:55] wheel: tpl +180: 0000000000000000 0100000000000000 0855b42e01000000 0000000000000000
+[05:22:55] wheel: tpl +1A0: 7f3bd4a300008801 0000000000000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +1C0: 2400000000000000 0000000000000000 e5faaf2300008801 0000060000218000
+[05:22:55] wheel: tpl +1E0: 0160000000000020 0000001081010000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +200: 9d33e85700008801 0000060000218000 0160000000000020 0000001081010000
+[05:22:55] wheel: tpl +220: 0000000000000000 0000000000000000 6196643b0001d823 7800060001230042
+[05:22:55] wheel: tpl +240: 01610400008008a0 4421009201020808 0000000000000000 ffffffff00000000
+[05:22:55] wheel: tpl +260: 0100000000000000 e055b42e01000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[05:22:55] wheel: tpl +2A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +2C0: 965e07d200000000 0000000000000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +2E0: 0000000000000000 0000000000000000 75b7bd8300008801 8001060000218000
+[05:22:55] wheel: tpl +300: 0160000000000020 0000001081010000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +320: e7b59dc300008801 8001060000218000 ffffffff00000000 0000000081010000
+[05:22:55] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +360: f02e050e01000000 0000000000000000 0000000000000000 6468050e01000000
+[05:22:55] wheel: tpl +380: e8df030e01000000 0000000000000000 0000000000000000 708207f344fddb3f
+[05:22:55] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 8069832e01000000
+[05:22:55] wheel: tpl +3C0: 0b00000000000000 0700000001d20801 10e9362f01000000 1d00000000000000
+[05:22:55] wheel: tpl +3E0: 130000002001db01 0000000000000000 0000000048c008a0 0000000000000000
+[05:22:55] wheel: tpl +400: 0000000000000000 0000000000000000 0000000000008801 0000000000000000
+[05:22:55] wheel: tpl +420: 0000000000000020 0000000000000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +440: 000000000001d321 0000000000000000 0000000000800080 0000000000000000
+[05:22:55] wheel: tpl +460: 0000000000000000 0000000000000000 000000000001db23 0000000000000000
+[05:22:55] wheel: tpl +480: 00000000088038a0 0000000000000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +4A0: 000000002001db23 0000000000000000 00000000488008a0 0000000000000000
+[05:22:55] wheel: tpl +4C0: 0000000000000000 0000000000000000 000000002001db21 0000000000000000
+[05:22:55] wheel: tpl +4E0: 00000000488008a0 0000000000000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +600: 0000000007000000 00000c9200000000 0700000000000000 a8c813f9ffffffff
+[05:22:55] wheel: tpl +620: 0000000072d15544 0000000000000000 0000000000000000 0000000000000000
+[05:22:55] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000100000000 000007c001230042
+[05:22:55] wheel: tpl +660: d059b42e60060000 7006000001020104 e059b42e01000000 1100012f01000000
+[05:22:55] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[05:22:55] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[05:22:55] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[05:22:55] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[05:22:55] wheel: clone 000001A5EFDC0000 from template 12eb45370 (4 self-pointers rebased, asset 224 bytes)
+[05:22:55] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[05:22:55] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[05:22:55] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 010001014c571f00
+[05:22:55] wheel: obj +020: f0f3bd2e01000000 000000005c571f00 4007be2e01000000 010000006c571f00
+[05:22:55] wheel: ui table 12ea5fa20 count 24 capacity 24
+[05:22:55] wheel: ui table moved to 000001A5EFDD0000 with a Custom record (label F60CF1EA) ok
+[05:22:55] custom-radio: on foot, no car radio to restore; the restore wait is over
+[05:22:55] game-sound: Custom set to songs only (no ads or talk segments)
+[05:22:55] radiovol: game volume sliders 10 10 10 10 10 0
+[05:22:55] radio HUD: overlay windows bar=1 controls=1 note=1 track=1
+[05:22:55] radio HUD: renderer=window
+[05:22:55] custom-radio: game paused (timer 22237, frame time 0.0167)
+[05:22:55] custom-radio: game resumed (timer 22337, frame time 0.0167)
+[05:22:55] custom-radio: game paused (timer 22404, frame time 0.0167)
+[05:22:55] custom-radio: game resumed (timer 22428, frame time 0.0246)
+[05:22:56] logo: the game is loading the logo texture; it gets your picture
+[05:22:56] radios: radio object 0002004E6B220410: off (station 00000000)
+[05:22:57] radios: radio object 000200D86B220411: off (station 00000000)
+[05:23:05] radios: radio object 0002038E6B220419: off (station 00000000)
+[05:23:05] radios: radio object 0002038E6B220419: off (station E3D4F136)
+[05:23:05] radios: radio object 0002038E6B220419: off (station 00000000)
+[05:23:21] radios: a radio object is gone
+[05:23:33] radio HUD: speaker enter, quick-select shown, last query 31 ms ago
+[05:23:33] bar: shown
+[05:23:33] radio HUD fit: speaker wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[05:23:33] game-sound: a stream plays Custom's song (LOUISIANA_SATURDAY_NIGHT, 130.8 s)
+[05:23:33] game-sound: Custom's sound ran short (1 time(s) so far); a short gap while it buffers
+[05:23:33] media: no Apple Music player is open (start the Apple Music app, or play something in the web player)
+[05:23:33] custom-radio: wheel label now shows songs, e.g. "Custom"
+[05:23:33] radios: radio object 000200036B22040F: on, on Custom (station F60CF1EA)
+[05:23:33] media: starting the Apple Music app
+[05:23:33] song: the radio wheel now gets Custom's song / artist lines
+[05:23:35] bar: hidden
+[05:23:46] radio HUD: speaker enter, quick-select shown, last query 31 ms ago
+[05:23:46] bar: shown
+[05:23:49] radio HUD: speaker exit, quick-select hidden, last query 47 ms ago
+[05:23:49] bar: hidden
+[05:23:50] custom-radio: game paused (timer 63605, frame time 0.0250)
+[05:23:50] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[05:23:52] native radio: sidebar: radio action accepted
+[05:23:52] native radio: sidebar: launching radio tabs
+[05:23:52] native radio: opening Custom Radio Settings
+[05:25:18] native radio: radio context changed: 3 visible rows
+[05:25:19] custom-radio: game resumed (timer 63630, frame time 0.0242)
+[05:25:21] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[05:25:21] custom-radio: game paused (timer 64509, frame time 0.0244)
+[05:25:39] controller: reading the DualShock 4 directly (product 05C4)
+[05:25:41] custom-radio: game resumed (timer 64526, frame time 0.0169)
+[05:25:42] radio HUD: speaker enter, quick-select shown, last query 15 ms ago
+[05:25:42] bar: shown
+[05:25:43] radios: radio object 000200036B22040F: off, on Custom (station F60CF1EA)
+[05:25:43] radio HUD: speaker exit, quick-select shown, last query 406 ms ago
+[05:25:43] bar: hidden
+[05:25:44] radio HUD: speaker enter, quick-select shown, last query 31 ms ago
+[05:25:44] bar: shown
+[05:25:44] radios: radio object 000200036B22040F: on, on Custom (station F60CF1EA)
+[05:25:44] game-sound: a stream plays Custom's song (LOUISIANA_SATURDAY_NIGHT, 130.8 s)
+[05:25:44] game-sound: Custom's sound ran short (2 time(s) so far); a short gap while it buffers
+[05:25:50] radio HUD: speaker exit, quick-select hidden, last query 203 ms ago
+[05:25:50] bar: hidden
+[05:25:51] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[05:25:51] custom-radio: game paused (timer 66559, frame time 0.0234)
+[05:25:52] native radio: sidebar: radio action accepted
+[05:25:52] native radio: sidebar: launching radio tabs
+[05:25:52] native radio: opening Custom Radio Settings

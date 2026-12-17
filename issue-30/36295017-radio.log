@@ -1,0 +1,1864 @@
+[11:32:12] custom-radio: session started
+[11:32:12] game-sound: on (1623879 fingerprints, 2331 songs); Custom is heard through the game's own sound
+[11:32:12] game-sound: DJ silencer ready (39650 fingerprints of the DJ's own recordings)
+[11:32:12] world mix: any genre: about 10% of the stations picked for cars and places become Custom (world_genre=any, world_share=10; fixed stations stay)
+[11:32:12] custom-radio: 0 music files, mode=wheel, data folder C:\Users\Moose\AppData\Local\VODKA\plugins\gta6-custom-radio
+[11:32:12] custom-radio: Custom starts on its last source: Spotify
+[11:32:12] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[11:32:12] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[11:32:12] radios: watching the game's radio objects (hook at game+4BF73E0)
+[11:32:12] custom-radio: remembered: last choice Custom
+[11:32:12] logo: using logo.png as Custom's logo
+[11:32:12] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[11:32:12] controller: reading the DualSense directly (product 0CE6)
+[11:32:12] logo: your picture is ready (65536 bytes); the game will get it when it loads the logo
+[11:32:12] native radio: deferring VISE pause entry until first script tick
+[11:32:12] native radio: registered Settings callbacks, 53 rows
+[11:32:12] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[11:32:25] logo: the game's DirectStorage reads now pass through the plugin
+[11:38:19] overlay: game picture 3840x2160, game window 1920x1080
+[11:38:19] native radio: Custom Radio Settings registered via VISE pause_menu API on first script tick
+[11:38:19] song: entity station lookup found; song lines follow each radio's station exactly
+[11:38:19] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[11:38:19] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[11:38:19] text: template +00: 00007ffbe8c11a20 0000002040562c72
+[11:38:19] text: template +10: 00007ffbe8c11a20 0000002040562c8d
+[11:38:19] text: template +20: 00007ffbe8c11a20 0000002040562c97
+[11:38:19] text: template +30: 00007ffbe8c11a20 0000002040562dac
+[11:38:19] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[11:38:19] text: Custom label F60CF1EA now reads "Custom"
+[11:38:19] custom-radio: Custom text label check: exists
+[11:38:19] wheel: obj 10dea85c0 count 141 wheel 22
+[11:38:19] wheel: tpl +000: 10d4cf2e01000000 0e00000000000000 2000000001000000 30d4cf2e01000000
+[11:38:19] wheel: tpl +020: 70ec697f02000000 000000000000803f 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +040: 0000000000000000 0000000000000000 00010000cdcccc3d cdcccc3d00000000
+[11:38:19] wheel: tpl +060: f8bd4e7e00000000 0000000000000000 c70df69900000000 0000003f00000000
+[11:38:19] wheel: tpl +080: 0000003f00000000 0000003f00000000 cdcc4c3e00000000 cdcc4c3e0000003f
+[11:38:19] wheel: tpl +0A0: 0000003f00000000 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +0C0: 01000100cdcccc3d 9a99993e00000000 d3e14a7f00000000 0000000000000000
+[11:38:19] wheel: tpl +0E0: f9a45f1100000000 0000803e0000803f 000000000000003f 0000803f00000000
+[11:38:19] wheel: tpl +100: 0000000000000000 000000000000803f 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +120: 0a0000000a000000 0000000000000000 bd2c9c1dbc77ef9d 6cadb47c75251442
+[11:38:19] wheel: tpl +140: 735aa947ad2c9c1d b877ef9da85fdd37 bb77ef9d64e5bf95 00000000ffffffff
+[11:38:19] wheel: tpl +160: 7f00000000000000 0000000000000000 00000000e8030000 0000000000000000
+[11:38:19] wheel: tpl +180: 0000000000000000 0100000000000000 a8d5cf2e01000000 0000000000000000
+[11:38:19] wheel: tpl +1A0: 01000100cdcccc3d 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +1C0: 2400000000000000 0000803f00000000 0000803f0000003f 0000803fb81e053f
+[11:38:19] wheel: tpl +1E0: 9a99193f00000000 9a99193f9a99993e 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +200: 0000000000000000 0000000000000000 01000100295c8f3d 295c8f3d00000000
+[11:38:19] wheel: tpl +220: 12953f8700000000 0000000000000000 76f0143c00000000 6666263f00000000
+[11:38:19] wheel: tpl +240: 0000403f0000803f 0000803f00000000 0000000000000000 ffffffff00000000
+[11:38:19] wheel: tpl +260: 0100000000000000 80d6cf2e01000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[11:38:19] wheel: tpl +2A0: 60abbe8800000000 cdcc4c3e00000000 0000803f0000003f 0000403fae47e13d
+[11:38:19] wheel: tpl +2C0: e17a143f00000000 cdcccc3d9a99993e cdcccc3e00000000 0000000000000000
+[11:38:19] wheel: tpl +2E0: 0000000000000000 0000000000000000 01000100cdcccc3d cdcccc3d00000000
+[11:38:19] wheel: tpl +300: 5406e68c00000000 0000000000000000 2efab13600000000 0000803f00000000
+[11:38:19] wheel: tpl +320: 0000803f0000003f 0000803f295c8f3d ffffffff00000000 000000009a99993e
+[11:38:19] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +360: 8013fd0d01000000 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +380: 78c4fb0d01000000 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 40aaad2e01000000
+[11:38:19] wheel: tpl +3C0: 0b00000000000000 0700000000000001 60df252f01000000 1d00000000000000
+[11:38:19] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +400: 000000000000803f 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +440: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +460: 0000000000000000 0000000000000000 000000000000803f 0000000000000000
+[11:38:19] wheel: tpl +480: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +4A0: 0000000000000000 0000000000000000 000000000000003f 0000000000000000
+[11:38:19] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +4E0: 000000000000003f 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +600: 0000000007000000 0000003f00000000 0700000000000000 44d67753ffffffff
+[11:38:19] wheel: tpl +620: 00000000c07a0f44 0000000000000000 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000000000000 0000000000000000
+[11:38:19] wheel: tpl +660: 70dacf2e60060000 7006000000000104 80dacf2e01000000 1100000000000000
+[11:38:19] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[11:38:19] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[11:38:19] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[11:38:19] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[11:38:19] wheel: clone 000001668F840000 from template 12ecfd410 (4 self-pointers rebased, asset 224 bytes)
+[11:38:19] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[11:38:19] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[11:38:19] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 01000101a05bb900
+[11:38:19] wheel: obj +020: c059cf2e01000000 00000000385db900 106dcf2e01000000 01000000745db900
+[11:38:19] wheel: ui table 12e48eb60 count 24 capacity 24
+[11:38:19] wheel: ui table moved to 000001668F850000 with a Custom record (label F60CF1EA) ok
+[11:38:19] game-sound: Custom set to songs only (no ads or talk segments)
+[11:38:19] radiovol: game volume sliders 8 8 10 8 8 0
+[11:38:19] radio HUD: overlay windows bar=1 controls=1 note=1 track=1
+[11:38:19] radio HUD: renderer=window
+[11:38:20] custom-radio: game paused (timer 340074, frame time 0.0167)
+[11:38:20] custom-radio: game resumed (timer 340157, frame time 0.0167)
+[11:38:20] custom-radio: game paused (timer 340241, frame time 0.0167)
+[11:38:21] custom-radio: game resumed (timer 340257, frame time 0.0167)
+[11:38:21] logo: the game is loading the logo texture; it gets your picture
+[11:38:21] radios: radio object 0002004B6B1EE61D: off (station 00000000)
+[11:38:23] radios: radio object 000200B46B1EE61E: off (station 00000000)
+[11:38:24] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[11:38:24] custom-radio: car radio off
+[11:38:25] custom-radio: the game did not restore Custom after the load; pick it on the wheel
+[11:38:26] radios: radio object 000202936B1EE622: off (station 00000000)
+[11:38:27] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[11:38:28] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[11:38:38] radios: a radio object is gone
+[11:38:59] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[11:38:59] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[11:39:00] custom-radio: car radio on
+[11:39:00] bar: shown
+[11:39:00] media: Spotify: using the player 'Spotify.exe'
+[11:39:00] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[11:39:00] media: Spotify reports paused, song 'Cooties (Remix)', artist 'Real Dimez', length 164 s
+[11:39:00] custom-radio: [Spotify] Real Dimez - Cooties (Remix)
+[11:39:00] custom-radio: wheel label now shows songs, e.g. "Custom"
+[11:39:00] spotify: Spotify's sound goes through the game (recorded from the app)
+[11:39:00] song: the radio wheel now gets Custom's song / artist lines
+[11:39:00] game-sound: a stream plays Custom's song (LOVE_IS_ALIVE, 224.1 s)
+[11:39:00] game-sound: Custom's sound ran short (1 time(s) so far) on a live source; a short gap while it buffers
+[11:39:00] media: Spotify reports playing, song 'Cooties (Remix)', artist 'Real Dimez', length 164 s
+[11:39:00] radio HUD: car exit, quick-select unknown, last query 16 ms ago
+[11:39:00] bar: hidden
+[11:39:00] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[11:39:01] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:39:02] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[11:39:02] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[11:39:02] bar: shown
+[11:39:08] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[11:39:08] bar: hidden
+[11:39:09] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[11:39:09] bar: shown
+[11:39:10] radio HUD: car exit, quick-select unknown, last query 16 ms ago
+[11:39:10] bar: hidden
+[11:39:11] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:39:13] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[11:39:13] bar: shown
+[11:39:14] custom-radio: next track
+[11:39:14] media: Spotify reports playing, song 'RCKSTRL!VING', artist 'HXG', length 213 s
+[11:39:14] custom-radio: [Spotify] HXG - RCKSTRL!VING
+[11:39:19] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:39:26] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:39:27] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[11:39:27] bar: hidden
+[11:39:28] custom-radio: game paused (timer 387384, frame time 0.0311)
+[11:39:29] media: Spotify reports paused, song 'RCKSTRL!VING', artist 'HXG', length 213 s
+[11:39:39] custom-radio: game resumed (timer 387404, frame time 0.0209)
+[11:39:39] media: Spotify reports playing, song 'RCKSTRL!VING', artist 'HXG', length 213 s
+[11:39:47] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:39:48] radios: radio object 0002022E6B1EE674: off (station A7E557A1)
+[11:39:49] radios: radio object 0002022E6B1EE674: off (station 00000000)
+[11:39:52] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:39:56] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:40:00] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:40:02] radios: a radio object is gone
+[11:40:03] game-sound: Custom's sound ran short (9 time(s) so far) on a live source; a short gap while it buffers
+[11:40:04] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:40:04] radios: a radio object is gone
+[11:40:08] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:40:13] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:40:19] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:40:24] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:40:30] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:40:32] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[11:40:32] bar: shown
+[11:40:32] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[11:40:32] bar: hidden
+[11:40:33] radios: radio object 000202946B1EE6A1: off (station 00000000)
+[11:40:34] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[11:40:34] bar: shown
+[11:40:34] custom-radio: next track
+[11:40:35] media: Spotify reports playing, song 'Playa Rosa (from GTAVI: The Album)', artist 'Alex Frankel', length 238 s
+[11:40:35] custom-radio: [Spotify] Alex Frankel - Playa Rosa (from GTAVI: The Album)
+[11:40:35] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:40:35] radio HUD: car exit, quick-select unknown, last query 16 ms ago
+[11:40:35] bar: hidden
+[11:40:35] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[11:40:39] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:40:40] radios: radio object 000200736B1EE6A8: off (station A9A65866)
+[11:40:40] radios: radio object 000200736B1EE6A8: off (station 00000000)
+[11:40:40] radios: radio object 000200856B1EE6A8: off (station 00000000)
+[11:40:41] radios: radio object 000200B86B1EE6A9: off (station 00000000)
+[11:40:41] radios: radio object 000200BB6B1EE6A9: off (station 00000000)
+[11:40:42] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:40:47] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:40:51] radios: a radio object is gone
+[11:40:51] radios: a radio object is gone
+[11:40:51] radios: a radio object is gone
+[11:40:51] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:40:51] radios: a radio object is gone
+[11:40:54] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:40:57] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:41:02] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:41:05] game-sound: Custom's sound ran short (23 time(s) so far) on a live source; a short gap while it buffers
+[11:41:05] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:41:09] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:41:12] radios: radio object 0002016E6B1EE6C8: off (station 00000000)
+[11:41:12] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:41:16] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:41:17] radios: a radio object is gone
+[11:41:20] radios: radio object 0002027F6B1EE6D0: off (station 00000000)
+[11:41:20] radios: radio object 000202846B1EE6D0: off (station A7E557A1)
+[11:41:20] radios: radio object 000202856B1EE6D0: off (station A7E557A1)
+[11:41:20] radios: radio object 000202866B1EE6D0: off (station A7E557A1)
+[11:41:20] radios: radio object 000202836B1EE6D0: off (station A7E557A1)
+[11:41:20] radios: radio object 000202876B1EE6D0: off (station A7E557A1)
+[11:41:20] radios: radio object 000202846B1EE6D0: off (station 00000000)
+[11:41:20] radios: radio object 000202856B1EE6D0: off (station 00000000)
+[11:41:20] radios: radio object 000202866B1EE6D0: off (station 00000000)
+[11:41:20] radios: radio object 000202836B1EE6D0: off (station 00000000)
+[11:41:20] radios: radio object 000202876B1EE6D0: off (station 00000000)
+[11:41:20] radios: radio object 000202896B1EE6D0: on (station A7E557A1)
+[11:41:20] radios: radio object 000202886B1EE6D0: off (station 00000000)
+[11:41:21] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:41:26] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:41:31] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:41:36] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:41:40] radios: a radio object is gone
+[11:41:40] radios: a radio object is gone
+[11:41:40] radios: a radio object is gone
+[11:41:40] radios: a radio object is gone
+[11:41:40] radios: a radio object is gone
+[11:41:41] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:41:41] radios: a radio object is gone
+[11:41:41] radios: a radio object is gone
+[11:41:41] radios: a radio object is gone
+[11:41:41] radios: radio object 000200D66B1EE6E5: off (station 00000000)
+[11:41:41] radios: radio object 000200D76B1EE6E5: off (station 00000000)
+[11:41:41] radios: radio object 000200DD6B1EE6E5: off (station A7E557A1)
+[11:41:41] radios: radio object 000200DE6B1EE6E5: off (station A7E557A1)
+[11:41:41] radios: radio object 000200DF6B1EE6E5: off (station A7E557A1)
+[11:41:41] radios: radio object 000200DC6B1EE6E5: off (station A7E557A1)
+[11:41:41] radios: radio object 000200E06B1EE6E5: off (station A7E557A1)
+[11:41:41] radios: radio object 000200DD6B1EE6E5: off (station 00000000)
+[11:41:41] radios: radio object 000200DE6B1EE6E5: off (station 00000000)
+[11:41:41] radios: radio object 000200DF6B1EE6E5: off (station 00000000)
+[11:41:41] radios: radio object 000200DC6B1EE6E5: off (station 00000000)
+[11:41:41] radios: radio object 000200E06B1EE6E5: off (station 00000000)
+[11:41:41] radios: radio object 000200E56B1EE6E5: on (station A7E557A1)
+[11:41:45] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:41:51] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:41:56] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:41:59] game-sound: silenced Custom's DJ (end-of-song line), 219.2 s into Custom's song
+[11:42:01] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:42:05] game-sound: Custom's sound ran short (36 time(s) so far) on a live source; a short gap while it buffers
+[11:42:05] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:42:10] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:42:15] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:42:16] game-sound: a stream plays Custom's song (WAYMORES_BLUES, 155.7 s)
+[11:42:19] game-sound: silenced Custom's DJ (end-of-song line), 3.7 s into Custom's song
+[11:42:27] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:42:31] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:42:34] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:42:38] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:42:41] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:42:45] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:42:49] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:42:52] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:42:57] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:43:01] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:43:04] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:43:08] game-sound: Custom's sound ran short (50 time(s) so far) on a live source; a short gap while it buffers
+[11:43:08] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:43:12] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:43:16] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:43:20] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:43:25] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:43:28] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:43:32] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:43:32] radios: a radio object is gone
+[11:43:32] radios: a radio object is gone
+[11:43:36] radios: a radio object is gone
+[11:43:36] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:43:36] radios: a radio object is gone
+[11:43:40] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:43:41] radios: radio object 0002025A6B1EE757: on (station A7E557A1)
+[11:43:44] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:43:48] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:43:53] custom-radio: game radio station 5869FB39 (wheel current=clone: 1)
+[11:43:53] radios: radio object 000200B46B1EE61E: on (station 5869FB39)
+[11:43:54] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[11:43:54] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[11:43:54] game-sound: a stream plays Custom's song (WAYMORES_BLUES, 155.7 s)
+[11:43:54] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[11:44:03] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:44:08] custom-radio: car radio off
+[11:44:08] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[11:44:08] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:44:10] radios: a radio object is gone
+[11:44:12] game-sound: Custom's sound ran short (64 time(s) so far) on a live source; a short gap while it buffers
+[11:44:12] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:44:16] game-sound: a stream plays Custom's song (WAYMORES_BLUES, 155.7 s)
+[11:44:25] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:44:31] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:44:33] media: Spotify reports playing, song 'Dance With Me (feat. elkan)', artist 'A Boogie Wit da Hoodie', length 148 s
+[11:44:33] custom-radio: [Spotify] A Boogie Wit da Hoodie - Dance With Me (feat. elkan)
+[11:44:34] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:44:38] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:44:39] game-sound: silenced Custom's DJ (end-of-song line), 143.4 s into Custom's song
+[11:44:39] radios: a radio object is gone
+[11:44:40] radios: a radio object is gone
+[11:44:40] radios: a radio object is gone
+[11:44:41] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:44:43] game-sound: silenced Custom's DJ (end-of-song line), 147.3 s into Custom's song
+[11:44:44] game-sound: silenced Custom's DJ (end-of-song line), 149.0 s into Custom's song
+[11:44:44] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:44:47] media: Spotify reports paused, song 'Dance With Me (feat. elkan)', artist 'A Boogie Wit da Hoodie', length 148 s
+[11:45:12] radios: radio object 000200DD6B1EE7B7: on (station 13302F6D)
+[11:45:22] game-sound: a stream plays Custom's song (IVE_BEEN_DOWN, 217.8 s)
+[11:45:23] media: Spotify reports playing, song 'Dance With Me (feat. elkan)', artist 'A Boogie Wit da Hoodie', length 148 s
+[11:45:29] game-sound: Custom's sound ran short (72 time(s) so far) on a live source; a short gap while it buffers
+[11:45:30] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:45:31] radios: a radio object is gone
+[11:45:32] radios: a radio object is gone
+[11:45:32] media: Spotify reports paused, song 'Dance With Me (feat. elkan)', artist 'A Boogie Wit da Hoodie', length 148 s
+[11:46:51] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[11:46:51] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[11:46:54] custom-radio: car radio on
+[11:46:54] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[11:46:54] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[11:46:54] game-sound: a stream plays Custom's song (IVE_BEEN_DOWN, 217.8 s)
+[11:46:54] media: Spotify reports playing, song 'Dance With Me (feat. elkan)', artist 'A Boogie Wit da Hoodie', length 148 s
+[11:46:57] radios: radio object 000202AF6B1EE820: off (station 00000000)
+[11:46:57] radios: radio object 000202B06B1EE820: off (station 00000000)
+[11:46:57] radios: radio object 000202AE6B1EE820: off (station 00000000)
+[11:46:57] radios: radio object 000202B36B1EE821: off (station 00000000)
+[11:46:57] radios: radio object 000202B56B1EE821: off (station 00000000)
+[11:46:57] radios: radio object 000202B66B1EE821: off (station 00000000)
+[11:46:57] radios: radio object 000202B46B1EE821: off (station 00000000)
+[11:46:57] radios: radio object 000202BA6B1EE821: on (station A7E557A1)
+[11:47:00] game-sound: Custom's sound ran short (73 time(s) so far) on a live source; a short gap while it buffers
+[11:47:01] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:47:04] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:47:05] radios: a radio object is gone
+[11:47:06] radios: radio object 000202BA6B1EE821: off (station 00000000)
+[11:47:06] radios: a radio object is gone
+[11:47:06] radios: a radio object is gone
+[11:47:07] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:47:07] radios: a radio object is gone
+[11:47:08] radios: a radio object is gone
+[11:47:08] radios: a radio object is gone
+[11:47:09] radios: a radio object is gone
+[11:47:09] radios: a radio object is gone
+[11:47:11] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:47:14] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:47:15] custom-radio: game paused (timer 808161, frame time 0.0345)
+[11:47:15] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[11:47:15] media: Spotify reports paused, song 'Dance With Me (feat. elkan)', artist 'A Boogie Wit da Hoodie', length 148 s
+[11:47:25] custom-radio: game resumed (timer 808178, frame time 0.0172)
+[11:47:25] media: Spotify reports playing, song 'Dance With Me (feat. elkan)', artist 'A Boogie Wit da Hoodie', length 148 s
+[11:47:31] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:47:35] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:47:38] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:47:42] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:47:46] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:47:50] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:47:54] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:47:57] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:47:58] custom-radio: game paused (timer 841173, frame time 0.0333)
+[11:47:58] media: Spotify reports paused, song 'Dance With Me (feat. elkan)', artist 'A Boogie Wit da Hoodie', length 148 s
+[11:48:02] custom-radio: game resumed (timer 841199, frame time 0.0264)
+[11:48:02] media: Spotify reports playing, song 'Dance With Me (feat. elkan)', artist 'A Boogie Wit da Hoodie', length 148 s
+[11:48:02] radios: radio object 000201D96B1EE858: on (station A7E557A1)
+[11:48:04] custom-radio: car radio off
+[11:48:04] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[11:48:06] game-sound: Custom's sound ran short (86 time(s) so far) on a live source; a short gap while it buffers
+[11:48:07] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:48:11] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:48:14] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:48:17] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:48:21] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:48:26] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:48:31] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:48:34] song: the game had no song text for vehicle d4aeda85565858fc:000200466b1ee880 (Custom's vehicle 0000000000000000:0000000000000000)
+[11:48:34] radios: radio object 000200466B1EE880: on (station F2082835)
+[11:48:34] game-sound: a stream plays Custom's song (IVE_BEEN_DOWN, 217.8 s)
+[11:48:34] radios: radio object 000200466B1EE880: on, on Custom (station F60CF1EA)
+[11:48:38] radios: a radio object is gone
+[11:48:38] game-sound: silenced Custom's DJ (end-of-song line), 226.8 s into Custom's song
+[11:48:44] game-sound: a stream plays Custom's song (YOU_CAN_HAVE_HER, 181.5 s)
+[11:48:52] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:48:55] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:48:56] radios: radio object 0002009C6B1EE88B: on (station BD3EE99F)
+[11:48:59] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:49:03] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:49:07] controller: the PlayStation controller went away (keeps looking)
+[11:49:07] controller: no PlayStation controller found yet (keeps looking)
+[11:49:07] custom-radio: game paused (timer 900744, frame time 0.0422)
+[11:49:07] custom-radio: game resumed (timer 900810, frame time 0.0667)
+[11:49:08] media: Spotify reports paused, song 'Dance With Me (feat. elkan)', artist 'A Boogie Wit da Hoodie', length 148 s
+[11:49:08] custom-radio: game paused (timer 900927, frame time 0.0300)
+[11:49:08] custom-radio: game resumed (timer 900993, frame time 0.0667)
+[11:49:09] controller: reading the DualSense directly (product 0CE6)
+[11:49:09] game-sound: Custom's sound ran short (97 time(s) so far) on a live source; a short gap while it buffers
+[11:49:09] custom-radio: game paused (timer 902055, frame time 0.0225)
+[11:49:09] custom-radio: game resumed (timer 902122, frame time 0.0667)
+[11:49:10] game-sound: Custom's sound ran out for 1.1 s (the player fell behind)
+[11:49:17] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:49:24] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:49:31] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:49:35] media: Spotify reports playing, song 'Dance With Me (feat. elkan)', artist 'A Boogie Wit da Hoodie', length 148 s
+[11:49:37] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:49:40] media: Spotify reports playing, song 'You Move Me', artist 'NEIL FRANCES', length 266 s
+[11:49:40] custom-radio: [Spotify] NEIL FRANCES - You Move Me
+[11:49:42] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:49:48] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:49:52] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:49:57] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:50:02] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:50:06] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:50:10] game-sound: Custom's sound ran short (108 time(s) so far) on a live source; a short gap while it buffers
+[11:50:10] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:50:14] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:50:18] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:50:22] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:50:27] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:50:31] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:50:34] radios: a radio object is gone
+[11:50:36] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:50:39] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:50:42] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:50:44] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:50:49] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:50:55] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:51:00] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:51:07] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:51:14] game-sound: Custom's sound ran short (122 time(s) so far) on a live source; a short gap while it buffers
+[11:51:14] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:51:23] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:51:32] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:51:38] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:51:44] custom-radio: game paused (timer 1056386, frame time 0.0227)
+[11:51:44] media: Spotify reports paused, song 'You Move Me', artist 'NEIL FRANCES', length 266 s
+[11:52:38] custom-radio: game resumed (timer 1056403, frame time 0.0167)
+[11:52:38] media: Spotify reports playing, song 'You Move Me', artist 'NEIL FRANCES', length 266 s
+[11:52:39] game-sound: a stream plays Custom's song (NEED_A_LITTLE_TIME_OFF, 171.5 s)
+[11:52:52] game-sound: Custom's sound ran short (126 time(s) so far) on a live source; a short gap while it buffers
+[11:52:52] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:52:59] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:53:04] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:53:08] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[11:53:08] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[11:53:08] custom-radio: game paused (timer 1086583, frame time 0.0295)
+[11:53:09] media: Spotify reports paused, song 'You Move Me', artist 'NEIL FRANCES', length 266 s
+[11:53:52] custom-radio: game resumed (timer 1086606, frame time 0.0229)
+[11:53:52] media: Spotify reports playing, song 'You Move Me', artist 'NEIL FRANCES', length 266 s
+[11:53:56] custom-radio: car radio on
+[11:53:56] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[11:53:56] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[11:54:01] radios: radio object 000200466B1EE880: off (station 00000000)
+[11:54:02] game-sound: Custom's sound ran short (129 time(s) so far) on a live source; a short gap while it buffers
+[11:54:03] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:54:08] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:54:14] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:54:14] radios: a radio object is gone
+[11:54:17] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:54:22] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:54:26] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:54:27] radios: radio object 000201766B1EE9E2: off (station 00000000)
+[11:54:30] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:54:35] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:54:39] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:54:40] radios: radio object 000200A66B1EE9EF: off (station 00000000)
+[11:54:40] radios: radio object 000200BF6B1EE9F0: off (station 00000000)
+[11:54:43] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:54:48] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:54:52] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:54:53] radios: a radio object is gone
+[11:54:54] radios: radio object 000200BF6B1EE9F0: on (station D1394ACD)
+[11:54:56] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:54:59] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:55:03] game-sound: Custom's sound ran short (143 time(s) so far) on a live source; a short gap while it buffers
+[11:55:04] radios: radio object 0002016E6B1EEA07: off (station 00000000)
+[11:55:04] radios: radio object 0002016F6B1EEA07: off (station 00000000)
+[11:55:04] radios: radio object 0002016C6B1EEA07: off (station 00000000)
+[11:55:04] radios: radio object 000201706B1EEA07: off (station 00000000)
+[11:55:04] radios: radio object 000201716B1EEA07: off (station 00000000)
+[11:55:04] radios: radio object 000201736B1EEA07: off (station A9A65866)
+[11:55:04] radios: radio object 000201726B1EEA07: off (station A9A65866)
+[11:55:04] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:55:04] radios: radio object 000201736B1EEA07: off (station 00000000)
+[11:55:04] radios: radio object 000201726B1EEA07: off (station 00000000)
+[11:55:04] radios: radio object 000201776B1EEA07: off (station 00000000)
+[11:55:04] radios: radio object 000201786B1EEA07: off (station 00000000)
+[11:55:04] radios: radio object 000201766B1EEA07: off (station 00000000)
+[11:55:04] radios: radio object 0002017E6B1EEA07: off (station 00000000)
+[11:55:04] radios: radio object 0002018C6B1EEA08: off (station 00000000)
+[11:55:04] radios: radio object 000201926B1EEA08: off (station 00000000)
+[11:55:04] radios: radio object 000201936B1EEA08: off (station 00000000)
+[11:55:04] radios: radio object 000201946B1EEA08: off (station 00000000)
+[11:55:04] radios: radio object 000201916B1EEA08: off (station 00000000)
+[11:55:04] radios: radio object 000201986B1EEA08: off (station 00000000)
+[11:55:08] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:55:11] radios: a radio object is gone
+[11:55:12] radios: a radio object is gone
+[11:55:13] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:55:18] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:55:19] radios: a radio object is gone
+[11:55:19] radios: a radio object is gone
+[11:55:19] radios: a radio object is gone
+[11:55:19] radios: a radio object is gone
+[11:55:19] radios: a radio object is gone
+[11:55:19] radios: a radio object is gone
+[11:55:19] radios: a radio object is gone
+[11:55:19] radios: a radio object is gone
+[11:55:19] radios: a radio object is gone
+[11:55:19] radios: a radio object is gone
+[11:55:19] radios: a radio object is gone
+[11:55:19] radios: a radio object is gone
+[11:55:19] radios: a radio object is gone
+[11:55:20] radios: a radio object is gone
+[11:55:20] radios: a radio object is gone
+[11:55:21] radios: a radio object is gone
+[11:55:21] radios: a radio object is gone
+[11:55:24] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:55:30] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:55:37] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:55:42] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:55:45] media: Spotify reports playing, song 'Blood In Your Eyes', artist 'Tove Lo', length 161 s
+[11:55:45] custom-radio: [Spotify] Tove Lo - Blood In Your Eyes
+[11:55:47] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:55:53] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:55:58] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:56:04] game-sound: Custom's sound ran short (154 time(s) so far) on a live source; a short gap while it buffers
+[11:56:04] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:56:10] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:56:13] game-sound: silenced Custom's DJ (end-of-song line), 214.0 s into Custom's song
+[11:56:15] game-sound: a stream plays Custom's song (WHEN_YOURE_HOT, 132.2 s)
+[11:56:24] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:56:31] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:56:37] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:56:44] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:56:49] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:56:55] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:56:59] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[11:57:05] game-sound: Custom's sound ran short (163 time(s) so far) on a live source; a short gap while it buffers
+[11:57:05] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:57:11] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:57:15] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:57:19] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:57:25] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:57:29] custom-radio: game paused (timer 1303649, frame time 0.0270)
+[11:57:30] media: Spotify reports paused, song 'Blood In Your Eyes', artist 'Tove Lo', length 161 s
+[11:57:32] custom-radio: game resumed (timer 1303673, frame time 0.0240)
+[11:57:32] media: Spotify reports playing, song 'Blood In Your Eyes', artist 'Tove Lo', length 161 s
+[11:57:41] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:57:46] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:57:52] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:57:54] custom-radio: car radio off
+[11:57:54] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[11:57:56] media: Spotify reports paused, song 'Blood In Your Eyes', artist 'Tove Lo', length 161 s
+[11:58:53] game-sound: a stream plays Custom's song (WALK_SOFTLY_ON_THIS_HEART, 215.3 s)
+[11:58:54] media: Spotify reports playing, song 'Blood In Your Eyes', artist 'Tove Lo', length 161 s
+[11:59:05] game-sound: Custom's sound ran short (171 time(s) so far) on a live source; a short gap while it buffers
+[11:59:05] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:59:10] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[11:59:10] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[11:59:12] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:59:13] custom-radio: car radio on
+[11:59:13] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[11:59:13] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[11:59:19] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:59:26] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:59:26] media: Spotify reports playing, song 'CASHOUT', artist 'SoFaygo', length 115 s
+[11:59:26] custom-radio: [Spotify] SoFaygo - CASHOUT
+[11:59:30] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:59:36] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:59:42] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:59:47] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[11:59:51] custom-radio: game paused (timer 1432957, frame time 0.0444)
+[11:59:51] media: Spotify reports paused, song 'CASHOUT', artist 'SoFaygo', length 115 s
+[12:00:02] custom-radio: game resumed (timer 1432981, frame time 0.0238)
+[12:00:02] media: Spotify reports playing, song 'CASHOUT', artist 'SoFaygo', length 115 s
+[12:00:08] game-sound: Custom's sound ran short (179 time(s) so far) on a live source; a short gap while it buffers
+[12:00:08] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:00:12] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:00:15] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:00:19] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:00:23] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:00:28] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[12:00:28] bar: shown
+[12:00:28] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[12:00:28] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:00:31] custom-radio: Custom volume 100
+[12:00:32] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:00:33] radio HUD: car exit, quick-select unknown, last query 32 ms ago
+[12:00:33] bar: hidden
+[12:00:36] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:00:37] custom-radio: game paused (timer 1463595, frame time 0.0322)
+[12:00:37] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[12:00:38] media: Spotify reports paused, song 'CASHOUT', artist 'SoFaygo', length 115 s
+[12:00:39] native radio: opening Custom Radio Settings
+[12:02:12] native radio: sidebar: Back kept native radio path
+[12:02:12] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[12:02:13] custom-radio: game resumed (timer 1463612, frame time 0.0167)
+[12:02:14] media: Spotify reports playing, song 'CASHOUT', artist 'SoFaygo', length 115 s
+[12:02:21] game-sound: Custom's sound ran short (187 time(s) so far) on a live source; a short gap while it buffers
+[12:02:21] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:02:25] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:02:30] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:02:35] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:02:39] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:02:44] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:02:48] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:02:53] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:02:57] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:03:02] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:03:07] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:03:08] media: Spotify reports playing, song 'Eighty Eight Comet', artist 'Overmono', length 166 s
+[12:03:08] custom-radio: [Spotify] Overmono - Eighty Eight Comet
+[12:03:12] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:03:17] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:03:23] game-sound: Custom's sound ran short (200 time(s) so far) on a live source; a short gap while it buffers
+[12:03:23] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:03:28] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:03:33] game-sound: silenced Custom's DJ (end-of-song line), 304.0 s into Custom's song
+[12:03:34] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:03:40] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:03:44] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:03:50] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:03:52] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[12:03:58] game-sound: silenced Custom's DJ (end-of-song line), 6.0 s into Custom's song
+[12:04:03] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:04:10] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:04:14] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:04:21] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:04:27] game-sound: Custom's sound ran short (210 time(s) so far) on a live source; a short gap while it buffers
+[12:04:27] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:04:33] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:04:40] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:04:45] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:04:51] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:05:04] radio HUD: speaker enter, quick-select shown, last query 16 ms ago
+[12:05:04] bar: shown
+[12:05:04] radio HUD fit: speaker wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[12:05:04] radios: radio object 000203ED6B1EEC06: on, on Custom (station F60CF1EA)
+[12:05:05] radio HUD: speaker exit, quick-select hidden, last query 125 ms ago
+[12:05:05] bar: hidden
+[12:05:06] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:05:17] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:05:24] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:05:28] game-sound: Custom's sound ran short (218 time(s) so far) on a live source; a short gap while it buffers
+[12:05:28] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:05:32] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[12:05:32] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[12:05:34] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:05:39] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:05:44] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:05:45] radios: radio object 000203ED6B1EEC06: off (station 9B76AC83)
+[12:05:46] radios: radio object 000203ED6B1EEC06: off (station 00000000)
+[12:05:47] radios: radio object 000203ED6B1EEC06: off (station 9B76AC83)
+[12:05:47] radios: radio object 000203ED6B1EEC06: off (station 00000000)
+[12:05:48] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:05:50] custom-radio: car radio off
+[12:05:50] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[12:05:50] radios: radio object 000203ED6B1EEC06: off (station 9B76AC83)
+[12:05:52] media: Spotify reports paused, song 'Eighty Eight Comet', artist 'Overmono', length 166 s
+[12:05:59] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[12:06:00] media: Spotify reports playing, song 'Eighty Eight Comet', artist 'Overmono', length 166 s
+[12:06:03] media: Spotify reports playing, song 'There Is Only Us (from GTAVI: The Album)', artist 'Favored Nations', length 275 s
+[12:06:03] custom-radio: [Spotify] Favored Nations - There Is Only Us (from GTAVI: The Album)
+[12:06:07] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:06:14] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:06:20] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:06:25] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:06:31] game-sound: Custom's sound ran short (227 time(s) so far) on a live source; a short gap while it buffers
+[12:06:32] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:06:37] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:06:38] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[12:06:41] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:06:45] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:06:49] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:06:57] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:07:07] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:07:08] custom-radio: game radio station 5869FB39 (wheel current=clone: 0)
+[12:07:11] radios: radio object 000203ED6B1EEC06: off (station 00000000)
+[12:07:12] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:07:12] radios: a radio object is gone
+[12:07:13] radios: radio object 000200B46B1EE61E: off (station 00000000)
+[12:07:16] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:07:20] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:07:25] custom-radio: game paused (timer 1763728, frame time 0.0293)
+[12:07:26] media: Spotify reports paused, song 'There Is Only Us (from GTAVI: The Album)', artist 'Favored Nations', length 275 s
+[12:08:51] custom-radio: game resumed (timer 1763750, frame time 0.0220)
+[12:08:51] media: Spotify reports playing, song 'There Is Only Us (from GTAVI: The Album)', artist 'Favored Nations', length 275 s
+[12:08:57] game-sound: Custom's sound ran short (237 time(s) so far) on a live source; a short gap while it buffers
+[12:08:58] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:09:02] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:09:03] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[12:09:10] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:09:12] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[12:09:18] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[12:09:20] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[12:09:21] media: Spotify reports paused, song 'There Is Only Us (from GTAVI: The Album)', artist 'Favored Nations', length 275 s
+[12:09:24] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:09:28] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:09:34] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:09:37] custom-radio: game paused (timer 1809298, frame time 0.0318)
+[12:09:58] custom-radio: game resumed (timer 1809322, frame time 0.0232)
+[12:10:04] game-sound: Custom's sound ran short (243 time(s) so far) on a live source; a short gap while it buffers
+[12:10:05] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:10:09] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:10:14] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:10:19] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:10:26] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:10:30] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[12:10:35] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[12:11:02] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[12:11:11] game-sound: Custom's sound ran short (248 time(s) so far) on a live source; a short gap while it buffers
+[12:11:11] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:11:16] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[12:11:24] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:11:30] custom-radio: game paused (timer 1901221, frame time 0.0245)
+[12:21:12] custom-radio: game resumed (timer 1901239, frame time 0.0186)
+[12:21:20] game-sound: Custom's sound ran short (250 time(s) so far) on a live source; a short gap while it buffers
+[12:21:21] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:21:26] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:21:33] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:21:39] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:21:45] game-sound: silenced Custom's DJ (end-of-song line), 762.9 s into Custom's song
+[12:21:45] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:21:48] game-sound: a stream plays Custom's song (SOMEONE_TO_GIVE_MY_LOVE_TO, 168.9 s)
+[12:21:57] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:22:02] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:22:05] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:22:10] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:22:14] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:22:17] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[12:22:17] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[12:22:17] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[12:22:20] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:22:22] custom-radio: game paused (timer 1970773, frame time 0.0303)
+[12:22:22] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[12:22:26] custom-radio: game resumed (timer 1970790, frame time 0.0167)
+[12:22:28] radio HUD: car enter, quick-select shown, last query 15 ms ago
+[12:22:28] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[12:22:29] custom-radio: car radio on
+[12:22:29] bar: shown
+[12:22:29] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[12:22:29] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[12:22:29] bar: hidden
+[12:22:29] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[12:22:33] game-sound: Custom's sound ran short (261 time(s) so far) on a live source; a short gap while it buffers
+[12:22:34] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:22:37] media: Spotify reports playing, song 'There Is Only Us (from GTAVI: The Album)', artist 'Favored Nations', length 275 s
+[12:22:39] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:22:44] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:22:49] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:22:53] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:22:58] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:23:02] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:23:07] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:23:11] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:23:15] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:23:20] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:23:26] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:23:31] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:23:32] radios: radio object 000200136B1EF0B4: off (station 00000000)
+[12:23:33] radios: radio object 000200456B1EF0B5: off (station 00000000)
+[12:23:33] radios: radio object 0002005C6B1EF0B5: off (station 00000000)
+[12:23:33] radios: radio object 0002005D6B1EF0B5: off (station 00000000)
+[12:23:36] game-sound: Custom's sound ran short (274 time(s) so far) on a live source; a short gap while it buffers
+[12:23:37] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:23:39] radios: radio object 000200DD6B1EF0B8: on, on Custom (station F60CF1EA)
+[12:23:39] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[12:23:39] radios: radio object 000202946B1EE6A1: off (station 00000000)
+[12:23:40] radios: a radio object is gone
+[12:23:40] radios: a radio object is gone
+[12:23:40] radios: a radio object is gone
+[12:23:40] radios: a radio object is gone
+[12:23:41] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:23:44] radios: radio object 000203276B1EF0BF: off (station 00000000)
+[12:23:45] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:23:47] radios: a radio object is gone
+[12:23:49] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:23:53] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:23:57] radios: radio object 000200F16B1EF0C6: on (station 89290E4E)
+[12:23:57] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:24:01] radios: a radio object is gone
+[12:24:02] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:24:02] radios: radio object 000200B56B1EF0D2: off (station 00000000)
+[12:24:05] radios: a radio object is gone
+[12:24:08] radios: radio object 000201E16B1EF0D8: off (station 00000000)
+[12:24:08] radios: radio object 000201E26B1EF0D8: off (station 00000000)
+[12:24:08] radios: radio object 000201E36B1EF0D8: off (station 00000000)
+[12:24:08] radios: radio object 000201E86B1EF0D8: off (station 00000000)
+[12:24:08] radios: radio object 000201EA6B1EF0D8: off (station 00000000)
+[12:24:08] radios: radio object 000201EB6B1EF0D8: off (station 00000000)
+[12:24:08] radios: radio object 000201E96B1EF0D8: off (station 00000000)
+[12:24:08] radios: radio object 000201F16B1EF0D8: on, on Custom (station F60CF1EA)
+[12:24:08] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:24:15] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:24:20] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:24:23] radios: a radio object is gone
+[12:24:26] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:24:31] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:24:37] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:24:40] game-sound: a stream plays Custom's song (A_COUNTRY_BOY_CAN_SURVIVE, 252.4 s)
+[12:24:43] game-sound: silenced Custom's DJ (end-of-song line), 2.7 s into Custom's song
+[12:24:53] game-sound: Custom's sound ran short (287 time(s) so far) on a live source; a short gap while it buffers
+[12:24:53] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:24:57] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:25:03] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:25:07] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:25:12] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:25:13] radios: radio object 0002038C6B1EF110: on, on Custom (station F60CF1EA)
+[12:25:14] custom-radio: game paused (timer 2137536, frame time 0.0345)
+[12:25:14] media: Spotify reports paused, song 'There Is Only Us (from GTAVI: The Album)', artist 'Favored Nations', length 275 s
+[12:25:25] custom-radio: game resumed (timer 2137563, frame time 0.0268)
+[12:25:25] media: Spotify reports playing, song 'There Is Only Us (from GTAVI: The Album)', artist 'Favored Nations', length 275 s
+[12:25:25] custom-radio: car radio off
+[12:25:25] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[12:25:30] media: Spotify reports playing, song 'Besito De Coco', artist 'Celia Cruz', length 268 s
+[12:25:30] custom-radio: [Spotify] Celia Cruz - Besito De Coco
+[12:25:31] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[12:25:31] custom-radio: game paused (timer 2143604, frame time 0.0335)
+[12:25:31] media: Spotify reports paused, song 'Besito De Coco', artist 'Celia Cruz', length 268 s
+[12:26:05] custom-radio: game resumed (timer 2143621, frame time 0.0167)
+[12:26:05] media: Spotify reports playing, song 'Besito De Coco', artist 'Celia Cruz', length 268 s
+[12:26:15] game-sound: Custom's sound ran short (292 time(s) so far) on a live source; a short gap while it buffers
+[12:26:15] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:26:18] radios: radio object 000201C96B1EF15A: on (station 13302F6D)
+[12:26:20] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:26:25] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:26:29] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:26:33] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:26:37] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:26:41] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:26:47] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:26:52] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:26:58] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:27:02] custom-radio: game paused (timer 2200480, frame time 0.0339)
+[12:27:02] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[12:27:03] media: Spotify reports paused, song 'Besito De Coco', artist 'Celia Cruz', length 268 s
+[12:28:11] custom-radio: game resumed (timer 2200497, frame time 0.0168)
+[12:28:11] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:28:11] media: Spotify reports playing, song 'Besito De Coco', artist 'Celia Cruz', length 268 s
+[12:28:19] radios: a radio object is gone
+[12:28:21] game-sound: Custom's sound ran short (303 time(s) so far) on a live source; a short gap while it buffers
+[12:28:21] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:28:27] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:28:35] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:28:43] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:28:51] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:28:57] radios: a radio object is gone
+[12:29:02] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:29:18] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:29:26] game-sound: Custom's sound ran short (310 time(s) so far) on a live source; a short gap while it buffers
+[12:29:27] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:29:35] custom-radio: game paused (timer 2274516, frame time 0.0259)
+[12:29:35] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[12:29:35] media: Spotify reports paused, song 'Besito De Coco', artist 'Celia Cruz', length 268 s
+[12:29:44] custom-radio: game resumed (timer 2274533, frame time 0.0167)
+[12:29:44] media: Spotify reports playing, song 'Besito De Coco', artist 'Celia Cruz', length 268 s
+[12:29:46] custom-radio: game paused (timer 2276383, frame time 0.0278)
+[12:29:46] media: Spotify reports paused, song 'Besito De Coco', artist 'Celia Cruz', length 268 s
+[12:29:55] custom-radio: game resumed (timer 2276401, frame time 0.0185)
+[12:29:55] media: Spotify reports playing, song 'Besito De Coco', artist 'Celia Cruz', length 268 s
+[12:30:07] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[12:30:07] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[12:30:08] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:30:12] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:30:13] custom-radio: car radio on
+[12:30:13] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[12:30:14] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[12:30:14] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[12:30:14] bar: shown
+[12:30:15] radio HUD: car exit, quick-select unknown, last query 32 ms ago
+[12:30:15] bar: hidden
+[12:30:15] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[12:30:17] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:30:20] custom-radio: game paused (timer 2300312, frame time 0.0437)
+[12:30:20] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[12:30:20] media: Spotify reports paused, song 'Besito De Coco', artist 'Celia Cruz', length 268 s
+[12:30:26] native radio: opening Custom Radio Settings
+[12:30:41] native radio: sidebar: Back kept native radio path
+[12:30:41] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[12:30:43] custom-radio: game resumed (timer 2300329, frame time 0.0172)
+[12:30:43] media: Spotify reports playing, song 'Besito De Coco', artist 'Celia Cruz', length 268 s
+[12:30:48] custom-radio: game paused (timer 2305129, frame time 0.0410)
+[12:30:48] media: Spotify reports paused, song 'Besito De Coco', artist 'Celia Cruz', length 268 s
+[12:31:01] custom-radio: game resumed (timer 2305164, frame time 0.0347)
+[12:31:01] media: Spotify reports playing, song 'Besito De Coco', artist 'Celia Cruz', length 268 s
+[12:31:09] game-sound: Custom's sound ran short (314 time(s) so far) on a live source; a short gap while it buffers
+[12:31:09] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:31:13] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:31:15] radios: a radio object is gone
+[12:31:16] radios: a radio object is gone
+[12:31:16] radios: a radio object is gone
+[12:31:16] radios: a radio object is gone
+[12:31:16] radios: a radio object is gone
+[12:31:16] radios: a radio object is gone
+[12:31:16] radios: a radio object is gone
+[12:31:16] radios: a radio object is gone
+[12:31:19] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:31:25] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:31:29] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:31:36] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:31:42] game-sound: silenced Custom's DJ (end-of-song line), 0.5 s into Custom's song
+[12:31:42] game-sound: a stream plays Custom's song (WAYMORES_BLUES, 155.7 s)
+[12:31:54] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:32:01] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:32:08] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:32:17] game-sound: Custom's sound ran short (323 time(s) so far) on a live source; a short gap while it buffers
+[12:32:17] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:32:23] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:32:30] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:32:34] media: Spotify reports playing, song 'People Are People', artist 'Depeche Mode', length 232 s
+[12:32:34] custom-radio: [Spotify] Depeche Mode - People Are People
+[12:32:36] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:32:41] radios: radio object 000203026B1EF2C5: on, on Custom (station F60CF1EA)
+[12:32:43] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:32:44] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[12:32:44] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[12:32:47] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:32:48] custom-radio: game paused (timer 2409891, frame time 0.0445)
+[12:32:48] media: Spotify reports paused, song 'People Are People', artist 'Depeche Mode', length 232 s
+[12:33:14] custom-radio: game resumed (timer 2409918, frame time 0.0277)
+[12:33:14] media: Spotify reports playing, song 'People Are People', artist 'Depeche Mode', length 232 s
+[12:33:23] game-sound: Custom's sound ran short (329 time(s) so far) on a live source; a short gap while it buffers
+[12:33:23] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:33:23] radios: radio object 000200A46B1EF303: off (station 00000000)
+[12:33:23] radios: radio object 000200A36B1EF303: off (station 00000000)
+[12:33:29] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:33:35] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:33:40] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:33:43] radios: a radio object is gone
+[12:33:43] radios: a radio object is gone
+[12:33:43] radios: a radio object is gone
+[12:33:45] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:33:50] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:33:53] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:33:58] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:34:03] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:34:08] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:34:13] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:34:18] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:34:23] game-sound: Custom's sound ran short (341 time(s) so far) on a live source; a short gap while it buffers
+[12:34:24] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:34:26] game-sound: silenced Custom's DJ (end-of-song line), 165.2 s into Custom's song
+[12:34:33] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:34:39] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:34:43] game-sound: a stream plays Custom's song (THANKS_TO_THE_CATHOUSE, 160.3 s)
+[12:35:02] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:35:06] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:35:12] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:35:17] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:35:23] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:35:30] game-sound: Custom's sound ran short (349 time(s) so far) on a live source; a short gap while it buffers
+[12:35:31] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:35:37] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:35:45] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:35:50] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:35:54] custom-radio: car radio off
+[12:35:54] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[12:35:56] media: Spotify reports paused, song 'People Are People', artist 'Depeche Mode', length 232 s
+[12:38:01] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[12:39:44] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[12:39:46] custom-radio: car radio on
+[12:39:46] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[12:39:46] game-sound: a stream plays Custom's song (LET_YOUR_LOVE_FLOW, 188.0 s)
+[12:39:46] media: Spotify reports playing, song 'People Are People', artist 'Depeche Mode', length 232 s
+[12:39:56] game-sound: Custom's sound ran short (353 time(s) so far) on a live source; a short gap while it buffers
+[12:39:56] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:40:00] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:40:03] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:40:08] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:40:11] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:40:13] custom-radio: game paused (timer 2796065, frame time 0.0325)
+[12:40:14] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[12:40:14] media: Spotify reports paused, song 'People Are People', artist 'Depeche Mode', length 232 s
+[12:40:31] custom-radio: game resumed (timer 2796082, frame time 0.0168)
+[12:40:31] media: Spotify reports playing, song 'People Are People', artist 'Depeche Mode', length 232 s
+[12:40:37] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:40:41] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:40:47] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:40:49] game-sound: silenced Custom's DJ (end-of-song line), 0.3 s into Custom's song
+[12:40:49] game-sound: a stream plays Custom's song (DNT_CM_HM_A_DRNKN, 126.0 s)
+[12:40:59] game-sound: Custom's sound ran short (361 time(s) so far) on a live source; a short gap while it buffers
+[12:41:00] custom-radio: game paused (timer 2825114, frame time 0.0288)
+[12:41:00] media: Spotify reports playing, song 'Got Dat', artist 'Pooh Shiesty', length 191 s
+[12:41:00] custom-radio: [Spotify] Pooh Shiesty - Got Dat
+[12:41:00] media: Spotify reports paused, song 'Got Dat', artist 'Pooh Shiesty', length 191 s
+[12:41:08] custom-radio: game resumed (timer 2825140, frame time 0.0257)
+[12:41:08] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:41:08] media: Spotify reports playing, song 'Got Dat', artist 'Pooh Shiesty', length 191 s
+[12:41:26] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:41:32] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:41:40] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:41:47] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:41:51] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:41:58] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:42:00] custom-radio: car radio off
+[12:42:00] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[12:42:07] media: Spotify reports paused, song 'Got Dat', artist 'Pooh Shiesty', length 191 s
+[12:43:48] custom-radio: game paused (timer 2984817, frame time 0.0241)
+[12:43:49] custom-radio: game resumed (timer 2984833, frame time 0.0167)
+[12:44:02] custom-radio: game paused (timer 2998009, frame time 0.0302)
+[12:44:08] custom-radio: game resumed (timer 2998036, frame time 0.0269)
+[12:44:14] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[12:44:14] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[12:44:16] custom-radio: car radio on
+[12:44:16] game-sound: a stream plays Custom's song (STOP_THE_WORLD_AND_LET_ME_OFF, 192.9 s)
+[12:44:16] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[12:44:16] media: Spotify reports playing, song 'Got Dat', artist 'Pooh Shiesty', length 191 s
+[12:44:19] radios: radio object 000202AD6B1EF593: off (station C93A6878)
+[12:44:19] radios: radio object 000202AD6B1EF593: off (station 00000000)
+[12:44:26] game-sound: Custom's sound ran short (368 time(s) so far) on a live source; a short gap while it buffers
+[12:44:27] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:44:34] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:44:37] radios: a radio object is gone
+[12:44:41] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:44:50] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:44:56] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:45:02] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:45:09] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:45:17] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:45:20] radios: radio object 0002024F6B1EF5C9: on (station F2082835)
+[12:45:21] radios: a radio object is gone
+[12:45:26] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:45:31] game-sound: Custom's sound ran short (377 time(s) so far) on a live source; a short gap while it buffers
+[12:45:31] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:45:35] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:45:39] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:45:41] custom-radio: car radio off
+[12:45:41] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[12:45:45] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:45:59] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:46:04] media: Spotify reports paused, song 'Got Dat', artist 'Pooh Shiesty', length 191 s
+[12:49:47] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[12:50:33] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[12:50:42] custom-radio: car radio on
+[12:50:42] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[12:50:42] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[12:50:42] game-sound: a stream plays Custom's song (THE_FIREMAN, 150.1 s)
+[12:50:42] media: Spotify reports playing, song 'Got Dat', artist 'Pooh Shiesty', length 191 s
+[12:50:53] custom-radio: game paused (timer 3369233, frame time 0.0305)
+[12:50:53] media: Spotify reports paused, song 'Got Dat', artist 'Pooh Shiesty', length 191 s
+[12:51:13] custom-radio: game resumed (timer 3369256, frame time 0.0237)
+[12:51:14] media: Spotify reports playing, song 'Got Dat', artist 'Pooh Shiesty', length 191 s
+[12:51:16] custom-radio: game paused (timer 3371855, frame time 0.0295)
+[12:51:17] media: Spotify reports paused, song 'Got Dat', artist 'Pooh Shiesty', length 191 s
+[12:51:21] custom-radio: game resumed (timer 3371881, frame time 0.0260)
+[12:51:21] media: Spotify reports playing, song 'Got Dat', artist 'Pooh Shiesty', length 191 s
+[12:51:27] game-sound: Custom's sound ran short (382 time(s) so far) on a live source; a short gap while it buffers
+[12:51:27] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:51:30] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:51:31] media: Spotify reports playing, song 'Windsor Drop', artist 'Overmono', length 182 s
+[12:51:31] custom-radio: [Spotify] Overmono - Windsor Drop
+[12:51:33] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:51:38] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:51:42] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:51:47] custom-radio: car radio off
+[12:51:47] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[12:51:48] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:51:49] custom-radio: car radio on
+[12:51:49] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[12:51:49] game-sound: a stream plays Custom's song (WALK_SOFTLY_ON_THIS_HEART, 215.3 s)
+[12:51:57] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[12:51:58] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:52:03] media: Spotify reports paused, song 'Windsor Drop', artist 'Overmono', length 182 s
+[12:52:07] custom-radio: car radio off
+[12:52:08] custom-radio: car radio on
+[12:52:08] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[12:52:08] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[12:52:08] game-sound: a stream plays Custom's song (WALK_SOFTLY_ON_THIS_HEART, 215.3 s)
+[12:52:08] media: Spotify reports playing, song 'Windsor Drop', artist 'Overmono', length 182 s
+[12:52:09] custom-radio: game paused (timer 3419594, frame time 0.0304)
+[12:52:09] media: Spotify reports paused, song 'Windsor Drop', artist 'Overmono', length 182 s
+[12:52:12] custom-radio: game resumed (timer 3419630, frame time 0.0367)
+[12:52:12] media: Spotify reports playing, song 'Windsor Drop', artist 'Overmono', length 182 s
+[12:52:23] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:52:28] game-sound: Custom's sound ran short (390 time(s) so far) on a live source; a short gap while it buffers
+[12:52:28] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:52:32] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:52:36] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:52:41] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:52:46] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:52:50] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:52:54] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:52:57] custom-radio: car radio off
+[12:52:57] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[12:53:02] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:53:09] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:53:20] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:53:30] game-sound: Custom's sound ran short (400 time(s) so far) on a live source; a short gap while it buffers
+[12:53:30] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:53:36] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:53:42] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:53:51] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:53:57] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:54:04] game-sound: a stream plays Custom's song (POLK_SALAD_ANNIE, 216.5 s)
+[12:54:09] game-sound: silenced Custom's DJ (end-of-song line), 5.4 s into Custom's song
+[12:54:13] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:54:23] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:54:28] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:54:37] game-sound: Custom's sound ran short (408 time(s) so far) on a live source; a short gap while it buffers
+[12:54:37] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:54:42] media: Spotify reports playing, song 'Cookin', artist '21 Savage', length 163 s
+[12:54:42] custom-radio: [Spotify] 21 Savage - Cookin
+[12:54:48] media: Spotify reports paused, song 'Cookin', artist '21 Savage', length 163 s
+[12:55:09] game-sound: a stream plays Custom's song (POLK_SALAD_ANNIE, 216.5 s)
+[12:55:10] media: Spotify reports playing, song 'Cookin', artist '21 Savage', length 163 s
+[12:55:17] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:55:25] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:55:30] game-sound: silenced Custom's DJ (end-of-song line), 86.2 s into Custom's song
+[12:55:33] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:55:35] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[12:55:35] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[12:55:38] custom-radio: car radio on
+[12:55:38] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[12:55:40] game-sound: Custom's sound ran short (412 time(s) so far) on a live source; a short gap while it buffers
+[12:55:40] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:55:45] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:55:52] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:55:57] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:55:59] custom-radio: game paused (timer 3638509, frame time 0.0335)
+[12:56:00] media: Spotify reports paused, song 'Cookin', artist '21 Savage', length 163 s
+[12:57:04] controller: the PlayStation controller went away (keeps looking)
+[12:57:04] controller: no PlayStation controller found yet (keeps looking)
+[12:57:06] controller: reading the DualSense directly (product 0CE6)
+[12:57:24] custom-radio: game resumed (timer 3638530, frame time 0.0206)
+[12:57:25] media: Spotify reports playing, song 'Cookin', artist '21 Savage', length 163 s
+[12:57:25] custom-radio: game paused (timer 3639629, frame time 0.0353)
+[12:57:26] media: Spotify reports paused, song 'Cookin', artist '21 Savage', length 163 s
+[12:57:35] custom-radio: game resumed (timer 3639654, frame time 0.0249)
+[12:57:35] media: Spotify reports playing, song 'Cookin', artist '21 Savage', length 163 s
+[12:57:42] game-sound: Custom's sound ran short (416 time(s) so far) on a live source; a short gap while it buffers
+[12:57:42] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:57:48] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:57:48] custom-radio: game paused (timer 3652675, frame time 0.0321)
+[12:57:49] media: Spotify reports paused, song 'Cookin', artist '21 Savage', length 163 s
+[12:58:04] custom-radio: game resumed (timer 3652695, frame time 0.0209)
+[12:58:04] media: Spotify reports playing, song 'Cookin', artist '21 Savage', length 163 s
+[12:58:12] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:58:17] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:58:18] controller: the PlayStation controller went away (keeps looking)
+[12:58:18] controller: no PlayStation controller found yet (keeps looking)
+[12:58:19] custom-radio: game paused (timer 3667276, frame time 0.0340)
+[12:58:19] custom-radio: game resumed (timer 3667342, frame time 0.0667)
+[12:58:20] custom-radio: game paused (timer 3667644, frame time 0.0301)
+[12:58:20] custom-radio: game resumed (timer 3667711, frame time 0.0667)
+[12:58:20] media: Spotify reports paused, song 'Cookin', artist '21 Savage', length 163 s
+[12:58:20] controller: reading the DualSense directly (product 0CE6)
+[12:58:21] custom-radio: game paused (timer 3668615, frame time 0.0319)
+[12:58:21] custom-radio: game resumed (timer 3668682, frame time 0.0667)
+[12:58:22] custom-radio: game paused (timer 3669359, frame time 0.0300)
+[12:58:22] custom-radio: game resumed (timer 3669426, frame time 0.0667)
+[12:58:23] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:58:28] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:58:32] media: Spotify reports playing, song 'Cookin', artist '21 Savage', length 163 s
+[12:58:35] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:58:39] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:58:45] game-sound: Custom's sound ran short (424 time(s) so far) on a live source; a short gap while it buffers
+[12:58:45] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:58:49] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:58:53] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:58:59] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:59:05] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:59:09] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:59:15] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:59:17] radios: radio object 000200D86B1EF915: off (station 00000000)
+[12:59:17] radios: radio object 000200D96B1EF915: off (station 00000000)
+[12:59:17] radios: radio object 000200DB6B1EF915: off (station A7E557A1)
+[12:59:17] radios: radio object 000200DA6B1EF915: off (station A7E557A1)
+[12:59:17] radios: radio object 000200DB6B1EF915: off (station 00000000)
+[12:59:17] radios: radio object 000200DA6B1EF915: off (station 00000000)
+[12:59:17] radios: radio object 000200DD6B1EF915: off (station 00000000)
+[12:59:17] radios: radio object 000200DC6B1EF915: off (station 00000000)
+[12:59:17] radios: radio object 000200EB6B1EF915: off (station 00000000)
+[12:59:17] radios: radio object 000200ED6B1EF915: off (station 00000000)
+[12:59:17] radios: radio object 000200EC6B1EF915: off (station 00000000)
+[12:59:17] radios: radio object 000200F06B1EF915: off (station 00000000)
+[12:59:17] radios: radio object 000200EF6B1EF915: off (station 00000000)
+[12:59:19] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:59:20] radios: a radio object is gone
+[12:59:23] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:59:25] radios: a radio object is gone
+[12:59:25] radios: a radio object is gone
+[12:59:26] radios: a radio object is gone
+[12:59:26] radios: a radio object is gone
+[12:59:26] radios: a radio object is gone
+[12:59:27] radios: a radio object is gone
+[12:59:27] radios: a radio object is gone
+[12:59:27] radios: a radio object is gone
+[12:59:28] radios: a radio object is gone
+[12:59:29] radios: a radio object is gone
+[12:59:30] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:59:31] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[12:59:35] radios: radio object 000202AB6B1EF926: off (station 00000000)
+[12:59:35] radios: radio object 000202A96B1EF926: off (station 00000000)
+[12:59:35] radios: radio object 000202B76B1EF927: off (station 00000000)
+[12:59:35] radios: radio object 000202BF6B1EF927: off (station 00000000)
+[12:59:35] radios: radio object 000202C16B1EF927: off (station 00000000)
+[12:59:35] radios: radio object 000202D06B1EF927: off (station 00000000)
+[12:59:35] radios: radio object 000202DE6B1EF927: off (station 00000000)
+[12:59:35] radios: radio object 000202E06B1EF927: off (station 00000000)
+[12:59:35] radios: radio object 000202DF6B1EF927: off (station 00000000)
+[12:59:35] radios: radio object 000202F36B1EF927: off (station A7E557A1)
+[12:59:35] radios: radio object 000202F46B1EF927: off (station A7E557A1)
+[12:59:36] radios: radio object 000202F36B1EF927: off (station 00000000)
+[12:59:36] radios: radio object 000202F46B1EF927: off (station 00000000)
+[12:59:37] game-sound: silenced Custom's DJ (end-of-song line), 6.2 s into Custom's song
+[12:59:40] radios: radio object 000200086B1EF92C: off (station 00000000)
+[12:59:40] radios: radio object 000200096B1EF92C: off (station 00000000)
+[12:59:40] radios: radio object 000200076B1EF92C: off (station 00000000)
+[12:59:40] radios: radio object 000200106B1EF92C: off (station 00000000)
+[12:59:40] radios: radio object 0002000C6B1EF92C: off (station 00000000)
+[12:59:40] radios: radio object 0002000F6B1EF92C: off (station 00000000)
+[12:59:40] radios: radio object 0002000D6B1EF92C: off (station 00000000)
+[12:59:40] radios: radio object 000200126B1EF92C: off (station 00000000)
+[12:59:40] radios: radio object 0002000B6B1EF92C: off (station 00000000)
+[12:59:40] radios: radio object 0002000E6B1EF92C: off (station 00000000)
+[12:59:40] radios: radio object 000200116B1EF92C: off (station 00000000)
+[12:59:41] radios: radio object 000200186B1EF92C: off (station 00000000)
+[12:59:41] radios: radio object 0002002E6B1EF92C: off (station 00000000)
+[12:59:41] radios: radio object 0002002D6B1EF92C: off (station 00000000)
+[12:59:42] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[12:59:43] radios: radio object 000200CB6B1EF92F: off (station 00000000)
+[12:59:43] radios: radio object 000200D36B1EF92F: off (station 00000000)
+[12:59:43] radios: radio object 000200D46B1EF92F: off (station 00000000)
+[12:59:43] radios: radio object 000200D76B1EF92F: off (station 00000000)
+[12:59:43] radios: radio object 000200D16B1EF92F: off (station 00000000)
+[12:59:43] radios: radio object 000200D56B1EF92F: off (station 00000000)
+[12:59:43] radios: radio object 000200D66B1EF92F: off (station 00000000)
+[12:59:43] radios: radio object 000200E06B1EF92F: off (station 00000000)
+[12:59:43] radios: radio object 000200E26B1EF92F: off (station 00000000)
+[12:59:43] radios: radio object 000200E36B1EF92F: off (station 00000000)
+[12:59:43] radios: radio object 000200DB6B1EF92F: off (station 00000000)
+[12:59:43] radios: radio object 000200DD6B1EF92F: off (station 00000000)
+[12:59:43] radios: radio object 000200DE6B1EF92F: off (station 00000000)
+[12:59:43] radios: radio object 000200DF6B1EF92F: off (station 00000000)
+[12:59:44] radios: radio object 000200EA6B1EF92F: off (station 00000000)
+[12:59:45] radios: a radio object is gone
+[12:59:46] radios: a radio object is gone
+[12:59:46] radios: a radio object is gone
+[12:59:46] radios: a radio object is gone
+[12:59:46] radios: a radio object is gone
+[12:59:46] radios: a radio object is gone
+[12:59:46] radios: a radio object is gone
+[12:59:46] radios: a radio object is gone
+[12:59:46] radios: a radio object is gone
+[12:59:46] radios: a radio object is gone
+[12:59:48] game-sound: Custom's sound ran short (435 time(s) so far) on a live source; a short gap while it buffers
+[12:59:48] media: Spotify reports playing, song 'Bigger', artist 'Burna Boy', length 169 s
+[12:59:48] custom-radio: [Spotify] Burna Boy - Bigger
+[12:59:48] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:59:50] radios: a radio object is gone
+[12:59:50] radios: a radio object is gone
+[12:59:51] radios: a radio object is gone
+[12:59:52] radios: a radio object is gone
+[12:59:52] radios: a radio object is gone
+[12:59:53] radios: a radio object is gone
+[12:59:53] radios: a radio object is gone
+[12:59:53] radios: a radio object is gone
+[12:59:54] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[12:59:54] radios: a radio object is gone
+[12:59:54] radios: a radio object is gone
+[12:59:54] radios: a radio object is gone
+[12:59:54] radios: a radio object is gone
+[12:59:54] radios: a radio object is gone
+[12:59:54] radios: a radio object is gone
+[12:59:54] radios: a radio object is gone
+[12:59:54] radios: a radio object is gone
+[12:59:54] radios: a radio object is gone
+[12:59:54] radios: a radio object is gone
+[12:59:54] radios: a radio object is gone
+[12:59:54] radios: a radio object is gone
+[12:59:55] radios: a radio object is gone
+[12:59:55] radios: a radio object is gone
+[13:00:00] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:00:06] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:00:12] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:00:19] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:00:25] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:00:35] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:00:40] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:00:50] game-sound: Custom's sound ran short (444 time(s) so far) on a live source; a short gap while it buffers
+[13:00:51] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:01:01] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:01:09] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:01:15] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:01:15] radios: radio object 000201E96B1EF98B: off (station 00000000)
+[13:01:15] radios: radio object 000201EB6B1EF98B: off (station 00000000)
+[13:01:15] radios: radio object 000201EC6B1EF98B: off, on Custom (station F60CF1EA)
+[13:01:16] radios: radio object 000201EC6B1EF98B: off (station 00000000)
+[13:01:16] radios: radio object 000202016B1EF98B: off (station 00000000)
+[13:01:16] radios: radio object 000202006B1EF98B: off (station 00000000)
+[13:01:16] radios: radio object 000202096B1EF98B: off (station 00000000)
+[13:01:20] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:01:28] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:01:39] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[13:01:41] custom-radio: game paused (timer 3868071, frame time 0.0263)
+[13:01:41] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[13:01:41] media: Spotify reports paused, song 'Bigger', artist 'Burna Boy', length 169 s
+[13:03:22] custom-radio: game resumed (timer 3868089, frame time 0.0174)
+[13:03:22] media: Spotify reports playing, song 'Bigger', artist 'Burna Boy', length 169 s
+[13:03:23] custom-radio: car radio off
+[13:03:25] media: Spotify reports paused, song 'Bigger', artist 'Burna Boy', length 169 s
+[13:03:45] custom-radio: game paused (timer 3887952, frame time 0.0287)
+[13:03:45] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[13:03:50] custom-radio: game resumed (timer 3887969, frame time 0.0167)
+[13:03:58] radios: radio object 000203EB6B1EFA2E: off (station 00000000)
+[13:04:13] radios: radio object 000203EB6B1EFA2E: on (station A9A65866)
+[13:04:21] radios: radio object 000203EB6B1EFA2E: off (station A9A65866)
+[13:04:21] radios: radio object 000203EB6B1EFA2E: off (station 00000000)
+[13:05:02] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[13:05:02] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[13:05:02] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[13:05:19] game-sound: a stream plays Custom's song (YOU_CAN_HAVE_HER, 181.5 s)
+[13:05:19] media: Spotify reports playing, song 'Bigger', artist 'Burna Boy', length 169 s
+[13:05:22] media: Spotify reports paused, song 'Bigger', artist 'Burna Boy', length 169 s
+[13:05:22] game-sound: a stream plays Custom's song (YOU_CAN_HAVE_HER, 181.5 s)
+[13:05:23] media: Spotify reports playing, song 'Bigger', artist 'Burna Boy', length 169 s
+[13:05:24] radios: a radio object is gone
+[13:05:24] radios: a radio object is gone
+[13:05:24] radios: a radio object is gone
+[13:05:24] radios: a radio object is gone
+[13:05:25] radios: a radio object is gone
+[13:05:25] radios: a radio object is gone
+[13:05:26] radios: a radio object is gone
+[13:05:30] media: Spotify reports paused, song 'Bigger', artist 'Burna Boy', length 169 s
+[13:05:37] game-sound: a stream plays Custom's song (YOU_CAN_HAVE_HER, 181.5 s)
+[13:05:37] custom-radio: car radio on
+[13:05:37] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[13:05:37] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[13:05:37] media: Spotify reports playing, song 'Bigger', artist 'Burna Boy', length 169 s
+[13:05:41] custom-radio: game paused (timer 3997412, frame time 0.0481)
+[13:05:42] media: Spotify reports paused, song 'Bigger', artist 'Burna Boy', length 169 s
+[13:05:49] custom-radio: game resumed (timer 3997434, frame time 0.0225)
+[13:05:49] media: Spotify reports playing, song 'Bigger', artist 'Burna Boy', length 169 s
+[13:05:54] custom-radio: game paused (timer 4002459, frame time 0.0284)
+[13:05:54] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[13:05:55] media: Spotify reports paused, song 'Bigger', artist 'Burna Boy', length 169 s
+[13:06:12] custom-radio: game resumed (timer 4002476, frame time 0.0167)
+[13:06:12] media: Spotify reports playing, song 'Bigger', artist 'Burna Boy', length 169 s
+[13:06:15] custom-radio: car radio off
+[13:06:16] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[13:06:24] game-sound: Custom's sound ran short (451 time(s) so far) on a live source; a short gap while it buffers
+[13:06:25] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:06:33] media: Spotify reports paused, song 'Bigger', artist 'Burna Boy', length 169 s
+[13:06:52] game-sound: a stream plays Custom's song (YOU_CAN_HAVE_HER, 181.5 s)
+[13:06:52] media: Spotify reports playing, song 'Bigger', artist 'Burna Boy', length 169 s
+[13:06:59] media: Spotify reports paused, song 'Bigger', artist 'Burna Boy', length 169 s
+[13:07:16] game-sound: a stream plays Custom's song (YOU_CAN_HAVE_HER, 181.5 s)
+[13:07:17] media: Spotify reports playing, song 'Bigger', artist 'Burna Boy', length 169 s
+[13:07:22] media: Spotify reports playing, song 'I Just Came To Pop It', artist 'Offset', length 154 s
+[13:07:22] custom-radio: [Spotify] Offset - I Just Came To Pop It
+[13:07:48] custom-radio: game paused (timer 4094744, frame time 0.0277)
+[13:07:48] media: Spotify reports paused, song 'I Just Came To Pop It', artist 'Offset', length 154 s
+[13:07:51] custom-radio: game resumed (timer 4094766, frame time 0.0218)
+[13:07:51] media: Spotify reports playing, song 'I Just Came To Pop It', artist 'Offset', length 154 s
+[13:07:57] custom-radio: game paused (timer 4100869, frame time 0.0314)
+[13:07:57] media: Spotify reports paused, song 'I Just Came To Pop It', artist 'Offset', length 154 s
+[13:08:00] custom-radio: game resumed (timer 4100904, frame time 0.0347)
+[13:08:01] media: Spotify reports playing, song 'I Just Came To Pop It', artist 'Offset', length 154 s
+[13:08:15] game-sound: silenced Custom's DJ (end-of-song line), 194.0 s into Custom's song
+[13:08:22] media: Spotify reports paused, song 'I Just Came To Pop It', artist 'Offset', length 154 s
+[13:08:31] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[13:08:31] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[13:08:31] game-sound: a stream plays Custom's song (YOU_CAN_HAVE_HER, 181.5 s)
+[13:08:31] game-sound: silenced Custom's DJ (end-of-song line), 209.9 s into Custom's song
+[13:08:31] media: Spotify reports playing, song 'I Just Came To Pop It', artist 'Offset', length 154 s
+[13:08:32] game-sound: silenced Custom's DJ (end-of-song line), 211.3 s into Custom's song
+[13:08:36] media: Spotify reports paused, song 'I Just Came To Pop It', artist 'Offset', length 154 s
+[13:09:24] custom-radio: game paused (timer 4184594, frame time 0.0371)
+[13:09:27] custom-radio: game resumed (timer 4184630, frame time 0.0357)
+[13:09:34] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[13:09:34] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[13:09:36] custom-radio: car radio on
+[13:09:36] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[13:09:36] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[13:09:36] game-sound: a stream plays Custom's song (IVE_BEEN_DOWN, 217.8 s)
+[13:09:37] media: Spotify reports playing, song 'I Just Came To Pop It', artist 'Offset', length 154 s
+[13:09:45] game-sound: Custom's sound ran short (452 time(s) so far) on a live source; a short gap while it buffers
+[13:09:46] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:09:54] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:10:02] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:10:10] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:10:22] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:10:35] custom-radio: game paused (timer 4235551, frame time 0.0324)
+[13:10:35] media: Spotify reports paused, song 'I Just Came To Pop It', artist 'Offset', length 154 s
+[13:10:37] custom-radio: game resumed (timer 4235576, frame time 0.0259)
+[13:10:37] media: Spotify reports playing, song 'I Just Came To Pop It', artist 'Offset', length 154 s
+[13:10:42] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[13:10:42] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[13:10:42] custom-radio: game paused (timer 4240121, frame time 0.0290)
+[13:10:42] media: Spotify reports paused, song 'I Just Came To Pop It', artist 'Offset', length 154 s
+[13:10:51] custom-radio: game resumed (timer 4240146, frame time 0.0249)
+[13:10:51] media: Spotify reports playing, song 'I Just Came To Pop It', artist 'Offset', length 154 s
+[13:11:02] game-sound: Custom's sound ran short (457 time(s) so far) on a live source; a short gap while it buffers
+[13:11:03] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:11:09] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:11:10] radios: radio object 0002038D6B1EFBDE: off (station 00000000)
+[13:11:10] radios: radio object 0002038C6B1EFBDE: off (station 00000000)
+[13:11:10] radios: radio object 0002038E6B1EFBDE: off (station 00000000)
+[13:11:10] radios: radio object 000203926B1EFBDE: off (station 00000000)
+[13:11:16] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:11:17] radios: radio object 000200206B1EFBE5: off (station 00000000)
+[13:11:23] media: Spotify reports playing, song 'Inner Light', artist 'Elderbrook', length 258 s
+[13:11:23] custom-radio: [Spotify] Elderbrook - Inner Light
+[13:11:24] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:11:26] radios: radio object 000200826B1EFBEE: off (station F2082835)
+[13:11:26] radios: radio object 000200826B1EFBEE: off (station 00000000)
+[13:11:29] radios: a radio object is gone
+[13:11:37] radios: a radio object is gone
+[13:11:46] custom-radio: car radio off
+[13:11:46] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[13:12:14] game-sound: silenced Custom's DJ (end-of-song line), 218.0 s into Custom's song
+[13:12:29] game-sound: a stream plays Custom's song (TENNESSEE_FLAT_TOP_BOX, 181.6 s)
+[13:15:30] game-sound: a stream plays Custom's song (A_COUNTRY_BOY_CAN_SURVIVE, 252.4 s)
+[13:15:41] media: Spotify reports playing, song 'Go Easy', artist 'Dua Lipa', length 192 s
+[13:15:41] custom-radio: [Spotify] Dua Lipa - Go Easy
+[13:18:53] media: Spotify reports playing, song 'Thunder Island', artist 'Jay Ferguson', length 241 s
+[13:18:53] custom-radio: [Spotify] Jay Ferguson - Thunder Island
+[13:19:25] radios: a radio object is gone
+[13:19:25] radios: a radio object is gone
+[13:19:25] radios: a radio object is gone
+[13:19:43] game-sound: a stream plays Custom's song (THANKS_TO_THE_CATHOUSE, 160.3 s)
+[13:21:29] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[13:21:29] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[13:21:32] custom-radio: car radio on
+[13:21:32] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[13:21:39] custom-radio: game paused (timer 4879649, frame time 0.0275)
+[13:21:40] media: Spotify reports paused, song 'Thunder Island', artist 'Jay Ferguson', length 241 s
+[13:22:23] custom-radio: game resumed (timer 4879676, frame time 0.0270)
+[13:22:23] media: Spotify reports playing, song 'Thunder Island', artist 'Jay Ferguson', length 241 s
+[13:22:24] custom-radio: game paused (timer 4881015, frame time 0.0287)
+[13:22:25] media: Spotify reports paused, song 'Thunder Island', artist 'Jay Ferguson', length 241 s
+[13:22:30] custom-radio: game resumed (timer 4881042, frame time 0.0270)
+[13:22:30] media: Spotify reports playing, song 'Thunder Island', artist 'Jay Ferguson', length 241 s
+[13:22:41] radios: a radio object is gone
+[13:23:13] game-sound: a stream plays Custom's song (WAYMORES_BLUES, 155.7 s)
+[13:23:17] game-sound: silenced Custom's DJ (end-of-song line), 5.3 s into Custom's song
+[13:23:43] media: Spotify reports playing, song 'Hot Together', artist 'The Pointer Sisters', length 253 s
+[13:23:43] custom-radio: [Spotify] The Pointer Sisters - Hot Together
+[13:24:04] custom-radio: car radio off
+[13:24:04] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[13:25:03] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[13:25:03] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[13:25:07] custom-radio: game paused (timer 5037999, frame time 0.0224)
+[13:25:07] media: Spotify reports paused, song 'Hot Together', artist 'The Pointer Sisters', length 253 s
+[13:25:39] controller: the PlayStation controller went away (keeps looking)
+[13:25:39] controller: no PlayStation controller found yet (keeps looking)
+[13:25:41] controller: reading the DualSense directly (product 0CE6)
+[13:28:13] custom-radio: game resumed (timer 5038024, frame time 0.0248)
+[13:28:13] media: Spotify reports playing, song 'Hot Together', artist 'The Pointer Sisters', length 253 s
+[13:28:54] game-sound: a stream plays Custom's song (SOMEONE_TO_GIVE_MY_LOVE_TO, 168.9 s)
+[13:29:57] game-sound: Custom's sound ran short (461 time(s) so far) on a live source; a short gap while it buffers
+[13:29:58] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:30:06] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:30:17] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:30:24] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:30:26] custom-radio: game paused (timer 5171174, frame time 0.0283)
+[13:30:27] media: Spotify reports paused, song 'Hot Together', artist 'The Pointer Sisters', length 253 s
+[13:30:41] custom-radio: game resumed (timer 5171199, frame time 0.0244)
+[13:30:41] media: Spotify reports playing, song 'Hot Together', artist 'The Pointer Sisters', length 253 s
+[13:30:43] custom-radio: game paused (timer 5172469, frame time 0.0369)
+[13:30:43] media: Spotify reports paused, song 'Hot Together', artist 'The Pointer Sisters', length 253 s
+[13:30:52] custom-radio: game resumed (timer 5172490, frame time 0.0207)
+[13:30:53] media: Spotify reports playing, song 'Hot Together', artist 'The Pointer Sisters', length 253 s
+[13:30:54] custom-radio: car radio on
+[13:30:54] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[13:30:54] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[13:31:14] radios: radio object 0002037B6B1F0092: off (station 00000000)
+[13:31:21] radios: radio object 0002037B6B1F0092: on (station F2082835)
+[13:31:22] game-sound: Custom's sound ran short (465 time(s) so far) on a live source; a short gap while it buffers
+[13:31:23] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:31:27] media: Spotify reports playing, song 'WAKIN UP FLEX', artist 'Young Thug', length 116 s
+[13:31:27] custom-radio: [Spotify] Young Thug - WAKIN UP FLEX
+[13:31:30] radios: a radio object is gone
+[13:31:31] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[13:31:42] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:31:47] radios: radio object 000201BD6B1F00B3: on (station C842379E)
+[13:31:50] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:31:57] radios: radio object 000203436B1F00BC: off (station 00000000)
+[13:31:57] radios: radio object 000203446B1F00BC: off (station 00000000)
+[13:31:57] radios: radio object 000203456B1F00BC: off (station 00000000)
+[13:31:57] radios: radio object 000203466B1F00BC: off (station 00000000)
+[13:31:57] radios: radio object 000203476B1F00BC: off (station 00000000)
+[13:31:57] radios: radio object 0002035A6B1F00BD: off (station A9A65866)
+[13:31:57] radios: radio object 0002035A6B1F00BD: off (station 00000000)
+[13:31:57] radios: radio object 000203606B1F00BD: off (station 00000000)
+[13:31:57] radios: radio object 000203626B1F00BD: off (station 00000000)
+[13:31:57] radios: radio object 000203636B1F00BD: off (station 00000000)
+[13:31:57] radios: radio object 000203616B1F00BD: off (station 00000000)
+[13:31:57] radios: radio object 000203656B1F00BD: off (station 00000000)
+[13:31:57] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:32:00] radios: a radio object is gone
+[13:32:02] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:32:08] game-sound: a stream plays Custom's song (WHEN_YOURE_HOT, 132.2 s)
+[13:32:09] game-sound: silenced Custom's DJ (end-of-song line), 1.8 s into Custom's song
+[13:32:16] custom-radio: car radio off
+[13:32:16] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[13:32:16] game-sound: silenced Custom's DJ (end-of-song line), 8.9 s into Custom's song
+[13:32:25] game-sound: Custom's sound ran short (471 time(s) so far) on a live source; a short gap while it buffers
+[13:32:25] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:32:27] custom-radio: game paused (timer 5265524, frame time 0.0265)
+[13:32:27] media: Spotify reports paused, song 'WAKIN UP FLEX', artist 'Young Thug', length 116 s
+[13:32:31] custom-radio: game resumed (timer 5265542, frame time 0.0180)
+[13:32:31] media: Spotify reports playing, song 'WAKIN UP FLEX', artist 'Young Thug', length 116 s
+[13:32:48] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:32:59] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:33:06] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:33:14] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:33:21] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:33:27] game-sound: Custom's sound ran short (477 time(s) so far) on a live source; a short gap while it buffers
+[13:33:28] media: Spotify reports playing, song 'TRDWFE', artist 'Rina Sawayama', length 157 s
+[13:33:28] custom-radio: [Spotify] Rina Sawayama - TRDWFE
+[13:33:28] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:33:39] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:33:41] custom-radio: game paused (timer 5333941, frame time 0.0285)
+[13:33:42] media: Spotify reports paused, song 'TRDWFE', artist 'Rina Sawayama', length 157 s
+[13:33:46] custom-radio: game resumed (timer 5333963, frame time 0.0227)
+[13:33:46] media: Spotify reports playing, song 'TRDWFE', artist 'Rina Sawayama', length 157 s
+[13:33:50] radios: a radio object is gone
+[13:33:50] radios: a radio object is gone
+[13:33:50] radios: a radio object is gone
+[13:33:50] radios: a radio object is gone
+[13:34:06] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:34:15] game-sound: silenced Custom's DJ (end-of-song line), 128.1 s into Custom's song
+[13:34:19] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:34:20] game-sound: silenced Custom's DJ (end-of-song line), 133.1 s into Custom's song
+[13:34:27] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:34:29] game-sound: a stream plays Custom's song (LOVE_IS_ALIVE, 224.1 s)
+[13:34:45] game-sound: Custom's sound ran short (482 time(s) so far) on a live source; a short gap while it buffers
+[13:34:46] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[13:34:48] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[13:34:56] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:35:04] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:35:14] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:35:21] custom-radio: game paused (timer 5429191, frame time 0.0270)
+[13:35:22] media: Spotify reports paused, song 'TRDWFE', artist 'Rina Sawayama', length 157 s
+[13:35:30] custom-radio: game resumed (timer 5429211, frame time 0.0198)
+[13:35:31] media: Spotify reports playing, song 'TRDWFE', artist 'Rina Sawayama', length 157 s
+[13:35:41] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:35:47] game-sound: Custom's sound ran short (488 time(s) so far) on a live source; a short gap while it buffers
+[13:35:47] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:35:54] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:35:59] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:36:05] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:36:10] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:36:16] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:36:18] media: Spotify reports playing, song 'Love Is A Long Road', artist 'Tom Petty', length 248 s
+[13:36:18] custom-radio: [Spotify] Tom Petty - Love Is A Long Road
+[13:36:21] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[13:36:22] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[13:36:22] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[13:36:27] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:36:32] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:36:38] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:36:43] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:36:49] game-sound: Custom's sound ran short (499 time(s) so far) on a live source; a short gap while it buffers
+[13:36:49] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[13:36:54] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:36:56] custom-radio: game paused (timer 5513296, frame time 0.0269)
+[13:36:57] media: Spotify reports paused, song 'Love Is A Long Road', artist 'Tom Petty', length 248 s
+[13:37:11] custom-radio: game resumed (timer 5513318, frame time 0.0225)
+[13:37:11] media: Spotify reports playing, song 'Love Is A Long Road', artist 'Tom Petty', length 248 s
+[13:37:13] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[13:37:13] custom-radio: game paused (timer 5515372, frame time 0.0244)
+[13:37:13] media: Spotify reports paused, song 'Love Is A Long Road', artist 'Tom Petty', length 248 s
+[13:38:20] custom-radio: game resumed (timer 5515389, frame time 0.0167)
+[13:38:20] media: Spotify reports playing, song 'Love Is A Long Road', artist 'Tom Petty', length 248 s
+[13:38:20] custom-radio: game paused (timer 5515809, frame time 0.0233)
+[13:38:21] media: Spotify reports paused, song 'Love Is A Long Road', artist 'Tom Petty', length 248 s
+[13:38:36] custom-radio: game resumed (timer 5515828, frame time 0.0191)
+[13:38:36] media: Spotify reports playing, song 'Love Is A Long Road', artist 'Tom Petty', length 248 s
+[13:38:37] custom-radio: game paused (timer 5516943, frame time 0.0235)
+[13:38:38] media: Spotify reports paused, song 'Love Is A Long Road', artist 'Tom Petty', length 248 s
+[13:38:47] custom-radio: game resumed (timer 5516965, frame time 0.0218)
+[13:38:47] media: Spotify reports playing, song 'Love Is A Long Road', artist 'Tom Petty', length 248 s
+[13:38:56] game-sound: Custom's sound ran short (501 time(s) so far) on a live source; a short gap while it buffers
+[13:38:56] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:38:58] radios: a radio object is gone
+[13:38:58] radios: a radio object is gone
+[13:38:58] radios: a radio object is gone
+[13:38:58] radios: a radio object is gone
+[13:38:58] radios: a radio object is gone
+[13:38:59] radios: a radio object is gone
+[13:38:59] radios: a radio object is gone
+[13:38:59] game-sound: a stream plays Custom's song (LOVE_IS_ALIVE, 224.1 s)
+[13:39:04] custom-radio: car radio on
+[13:39:04] radios: radio object 000200B46B1EE61E: on, on Custom (station F60CF1EA)
+[13:39:09] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[13:39:16] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:39:27] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:39:32] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:39:38] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:39:44] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:39:45] radios: radio object 000203366B1F0291: off, on Custom (station F60CF1EA)
+[13:39:45] radios: radio object 000203396B1F0291: off, on Custom (station F60CF1EA)
+[13:39:45] radios: radio object 000203336B1F0291: off, on Custom (station F60CF1EA)
+[13:39:45] radios: radio object 000203386B1F0291: off, on Custom (station F60CF1EA)
+[13:39:46] radios: radio object 000203366B1F0291: off (station 00000000)
+[13:39:46] radios: radio object 000203396B1F0291: off (station 00000000)
+[13:39:46] radios: radio object 000203336B1F0291: off (station 00000000)
+[13:39:46] radios: radio object 000203386B1F0291: off (station 00000000)
+[13:39:46] radios: radio object 0002033F6B1F0291: off (station 00000000)
+[13:39:46] radios: radio object 000203466B1F0292: off (station 00000000)
+[13:39:46] radios: radio object 000203476B1F0292: off, on Custom (station F60CF1EA)
+[13:39:46] radios: radio object 000203486B1F0292: off, on Custom (station F60CF1EA)
+[13:39:46] radios: radio object 000203476B1F0292: off (station 00000000)
+[13:39:46] radios: radio object 000203486B1F0292: off (station 00000000)
+[13:39:46] radios: radio object 0002034E6B1F0292: off (station 00000000)
+[13:39:46] radios: radio object 000203506B1F0292: off (station 00000000)
+[13:39:46] radios: radio object 000203516B1F0292: off (station 00000000)
+[13:39:46] radios: radio object 000203536B1F0292: off (station 00000000)
+[13:39:46] radios: radio object 0002034D6B1F0292: off (station 00000000)
+[13:39:46] radios: radio object 000203526B1F0292: off (station 00000000)
+[13:39:46] radios: radio object 0002034F6B1F0292: off (station 00000000)
+[13:39:48] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:39:53] radios: radio object 000200066B1F0299: off (station 00000000)
+[13:39:53] radios: radio object 000200056B1F0299: off (station 00000000)
+[13:39:53] radios: radio object 000200096B1F0299: off (station 00000000)
+[13:39:53] radios: radio object 0002000A6B1F0299: off (station 00000000)
+[13:39:53] radios: radio object 0002000E6B1F0299: off (station 00000000)
+[13:39:53] radios: radio object 000200126B1F0299: off (station 00000000)
+[13:39:53] radios: radio object 000200106B1F0299: off (station 00000000)
+[13:39:53] radios: radio object 000200146B1F0299: off (station 00000000)
+[13:39:53] radios: radio object 0002000F6B1F0299: off (station 00000000)
+[13:39:53] radios: radio object 000200136B1F0299: off (station 00000000)
+[13:39:53] radios: radio object 0002000D6B1F0299: off (station 00000000)
+[13:39:53] radios: radio object 000200116B1F0299: off (station 00000000)
+[13:39:53] radios: radio object 000200156B1F0299: off (station 00000000)
+[13:39:53] radios: radio object 000200176B1F0299: off (station 00000000)
+[13:39:54] radios: radio object 0002003C6B1F0299: off (station 00000000)
+[13:39:54] radios: radio object 0002003F6B1F0299: off (station 00000000)
+[13:39:54] radios: radio object 000200396B1F0299: off (station 00000000)
+[13:39:54] radios: radio object 0002003D6B1F0299: off (station 00000000)
+[13:39:54] radios: radio object 000200486B1F0299: off (station 00000000)
+[13:39:54] radios: radio object 000200496B1F0299: off (station 00000000)
+[13:39:54] radios: radio object 000200466B1F0299: off (station 00000000)
+[13:39:54] radios: radio object 0002004A6B1F0299: off (station 00000000)
+[13:39:54] radios: radio object 0002004E6B1F029A: off (station 00000000)
+[13:39:54] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:39:54] radios: radio object 000200586B1F029A: off (station 00000000)
+[13:39:54] radios: radio object 000200686B1F029A: off (station A7E557A1)
+[13:39:55] radios: radio object 000200686B1F029A: off (station 00000000)
+[13:39:57] game-sound: Custom's sound ran short (510 time(s) so far) on a live source; a short gap while it buffers
+[13:39:57] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:39:59] radios: a radio object is gone
+[13:39:59] radios: a radio object is gone
+[13:39:59] radios: a radio object is gone
+[13:39:59] radios: a radio object is gone
+[13:39:59] radios: a radio object is gone
+[13:39:59] radios: a radio object is gone
+[13:40:00] radios: a radio object is gone
+[13:40:04] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:40:05] custom-radio: car radio off
+[13:40:09] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[13:40:45] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:40:47] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[13:40:49] custom-radio: game radio station 5869FB39 (wheel current=clone: 0)
+[13:40:50] custom-radio: car radio on
+[13:40:56] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:40:56] custom-radio: game paused (timer 5645002, frame time 0.0284)
+[13:40:57] media: Spotify reports paused, song 'Love Is A Long Road', artist 'Tom Petty', length 248 s
+[13:41:03] custom-radio: game resumed (timer 5645027, frame time 0.0248)
+[13:41:04] media: Spotify reports playing, song 'Love Is A Long Road', artist 'Tom Petty', length 248 s
+[13:41:06] radios: radio object 000203896B1F02E1: off (station 00000000)
+[13:41:06] radios: radio object 0002038A6B1F02E1: off (station 00000000)
+[13:41:06] radios: radio object 000203876B1F02E1: off (station 00000000)
+[13:41:06] radios: radio object 0002038B6B1F02E1: off (station 00000000)
+[13:41:06] radios: radio object 000203926B1F02E1: off (station 00000000)
+[13:41:06] radios: radio object 000203916B1F02E1: off (station 00000000)
+[13:41:06] radios: radio object 000203936B1F02E1: off (station 00000000)
+[13:41:06] radios: radio object 000203906B1F02E1: off (station 00000000)
+[13:41:06] radios: radio object 000203946B1F02E1: off (station 00000000)
+[13:41:06] radios: radio object 000203966B1F02E1: off (station 00000000)
+[13:41:06] radios: radio object 000203986B1F02E1: off (station 00000000)
+[13:41:06] radios: radio object 0002039A6B1F02E1: off (station 00000000)
+[13:41:06] radios: radio object 000203976B1F02E1: off (station 00000000)
+[13:41:06] radios: radio object 000203996B1F02E1: off (station 00000000)
+[13:41:06] radios: radio object 000203A36B1F02E2: off (station 00000000)
+[13:41:12] game-sound: Custom's sound ran short (514 time(s) so far) on a live source; a short gap while it buffers
+[13:41:13] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:41:15] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[13:41:15] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[13:41:16] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[13:41:16] bar: shown
+[13:41:16] radios: radio object 000200CA6B1F029D: on, on Custom (station F60CF1EA)
+[13:41:17] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[13:41:17] bar: hidden
+[13:41:17] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[13:41:17] radios: a radio object is gone
+[13:41:17] radios: a radio object is gone
+[13:41:17] radios: a radio object is gone
+[13:41:17] radios: a radio object is gone
+[13:41:17] radios: a radio object is gone
+[13:41:17] radios: a radio object is gone
+[13:41:17] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:41:18] radios: a radio object is gone
+[13:41:18] radios: a radio object is gone
+[13:41:18] radios: a radio object is gone
+[13:41:18] radios: a radio object is gone
+[13:41:18] radios: a radio object is gone
+[13:41:18] radios: a radio object is gone
+[13:41:18] radios: a radio object is gone
+[13:41:18] radios: a radio object is gone
+[13:41:18] radios: a radio object is gone
+[13:41:22] radios: a radio object is gone
+[13:41:22] radios: a radio object is gone
+[13:41:22] radios: a radio object is gone
+[13:41:22] radios: a radio object is gone
+[13:41:22] radios: a radio object is gone
+[13:41:23] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[13:41:27] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:41:32] radios: a radio object is gone
+[13:41:32] radios: a radio object is gone
+[13:41:32] radios: a radio object is gone
+[13:41:32] radios: a radio object is gone
+[13:41:32] radios: a radio object is gone
+[13:41:32] radios: a radio object is gone
+[13:41:32] radios: a radio object is gone
+[13:41:32] radios: a radio object is gone
+[13:41:32] radios: a radio object is gone
+[13:41:32] radios: a radio object is gone
+[13:41:32] radios: a radio object is gone
+[13:41:33] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:41:38] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:41:44] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:41:50] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:41:58] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:42:04] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:42:09] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[13:42:15] game-sound: Custom's sound ran short (525 time(s) so far) on a live source; a short gap while it buffers
+[13:42:16] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:42:18] media: Spotify reports playing, song 'Last Thing You Need', artist 'Morgan Wallen', length 196 s
+[13:42:18] custom-radio: [Spotify] Morgan Wallen - Last Thing You Need
+[13:42:20] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:42:26] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:42:32] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:42:44] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:42:45] game-sound: silenced Custom's DJ (end-of-song line), 156.2 s into Custom's song
+[13:42:50] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:42:57] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:42:57] game-sound: recognized Custom's song by its station (the game's length for it lagged)
+[13:42:57] game-sound: a stream plays Custom's song (LOUISIANA_SATURDAY_NIGHT, 130.8 s)
+[13:43:08] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[13:43:12] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[13:43:16] game-sound: Custom's sound ran short (534 time(s) so far) on a live source; a short gap while it buffers
+[13:43:17] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:43:24] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:43:29] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:43:38] custom-radio: car radio off
+[13:43:38] radios: radio object 000200CA6B1F029D: off, on Custom (station F60CF1EA)
+[13:43:39] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:43:40] custom-radio: car radio on
+[13:43:40] radios: radio object 000200CA6B1F029D: on, on Custom (station F60CF1EA)
+[13:43:40] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[13:43:40] game-sound: recognized Custom's song by its station (the game's length for it lagged)
+[13:43:40] game-sound: a stream plays Custom's song (NEED_A_LITTLE_TIME_OFF, 171.5 s)
+[13:43:51] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:43:56] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:43:59] custom-radio: car radio off
+[13:43:59] radios: radio object 000200CA6B1F029D: off, on Custom (station F60CF1EA)
+[13:44:08] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:44:23] game-sound: Custom's sound ran short (541 time(s) so far) on a live source; a short gap while it buffers
+[13:44:23] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:44:30] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:44:37] radios: radio object 000200B46B1EE61E: off (station 00000000)
+[13:44:40] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:45:01] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:45:16] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:45:25] game-sound: Custom's sound ran short (546 time(s) so far) on a live source; a short gap while it buffers
+[13:45:26] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[13:45:33] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:45:35] media: Spotify reports playing, song 'Off The Grid', artist '!!!', length 228 s
+[13:45:35] custom-radio: [Spotify] !!! - Off The Grid
+[13:45:39] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:45:39] game-sound: a stream plays Custom's song (DNT_CM_HM_A_DRNKN, 126.0 s)
+[13:45:43] custom-radio: game paused (timer 5920049, frame time 0.0332)
+[13:45:43] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[13:45:44] media: Spotify reports paused, song 'Off The Grid', artist '!!!', length 228 s
+[13:47:02] custom-radio: game resumed (timer 5920066, frame time 0.0169)
+[13:47:03] media: Spotify reports playing, song 'Off The Grid', artist '!!!', length 228 s
+[13:47:05] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[13:47:05] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[13:47:05] radios: radio object 000200B46B1EE61E: off, on Custom (station F60CF1EA)
+[13:47:05] custom-radio: game paused (timer 5922692, frame time 0.0345)
+[13:47:05] media: Spotify reports paused, song 'Off The Grid', artist '!!!', length 228 s
+[13:49:30] custom-radio: game resumed (timer 5922723, frame time 0.0318)
+[13:49:30] media: Spotify reports playing, song 'Off The Grid', artist '!!!', length 228 s
+[13:49:30] custom-radio: game paused (timer 5923456, frame time 0.0291)
+[13:49:31] media: Spotify reports paused, song 'Off The Grid', artist '!!!', length 228 s
+[13:49:40] custom-radio: game resumed (timer 5923480, frame time 0.0241)
+[13:49:40] media: Spotify reports playing, song 'Off The Grid', artist '!!!', length 228 s
+[13:49:50] game-sound: Custom's sound ran short (549 time(s) so far) on a live source; a short gap while it buffers
+[13:49:51] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:49:53] game-sound: a stream plays Custom's song (DNT_CM_HM_A_DRNKN, 126.0 s)
+[13:50:00] radios: radio object 000200CA6B1F029D: off (station 00000000)
+[13:50:02] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:50:07] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:50:09] radios: a radio object is gone
+[13:50:11] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:50:17] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:50:25] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[13:50:29] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:50:34] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:50:39] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[13:50:45] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:50:50] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[13:50:53] game-sound: Custom's sound ran short (560 time(s) so far) on a live source; a short gap while it buffers
+[13:50:54] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:50:58] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:51:05] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:51:11] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:51:15] radios: radio object 000201E76B1F053C: on, on Custom (station F60CF1EA)
+[13:51:15] radios: a radio object is gone
+[13:51:17] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:51:27] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:51:27] game-sound: silenced Custom's DJ (end-of-song line), 347.8 s into Custom's song
+[13:51:33] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:51:39] game-sound: a stream plays Custom's song (POLK_SALAD_ANNIE, 216.5 s)
+[13:52:02] game-sound: Custom's sound ran short (567 time(s) so far) on a live source; a short gap while it buffers
+[13:52:03] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:52:22] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:52:57] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:53:16] media: Spotify reports playing, song 'Pop Bottles - Main', artist 'Birdman', length 205 s
+[13:53:16] custom-radio: [Spotify] Birdman - Pop Bottles - Main
+[13:53:31] game-sound: Custom's sound ran short (570 time(s) so far) on a live source; a short gap while it buffers
+[13:53:31] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:53:44] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:54:09] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:54:21] game-sound: a stream plays Custom's song (IVE_BEEN_DOWN, 217.8 s)
+[13:54:38] game-sound: Custom's sound ran short (573 time(s) so far) on a live source; a short gap while it buffers
+[13:54:39] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:54:40] custom-radio: game paused (timer 6219358, frame time 0.0258)
+[13:54:40] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[13:54:40] media: Spotify reports paused, song 'Pop Bottles - Main', artist 'Birdman', length 205 s
+[13:54:55] custom-radio: game resumed (timer 6219380, frame time 0.0216)
+[13:54:55] media: Spotify reports playing, song 'Pop Bottles - Main', artist 'Birdman', length 205 s
+[13:54:57] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[13:54:57] custom-radio: game paused (timer 6221370, frame time 0.0268)
+[13:54:57] media: Spotify reports paused, song 'Pop Bottles - Main', artist 'Birdman', length 205 s
+[13:54:59] custom-radio: game resumed (timer 6221387, frame time 0.0170)
+[13:55:00] media: Spotify reports playing, song 'Pop Bottles - Main', artist 'Birdman', length 205 s
+[13:55:40] game-sound: Custom's sound ran short (574 time(s) so far) on a live source; a short gap while it buffers
+[13:55:40] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:55:51] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:55:59] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[13:55:59] custom-radio: game paused (timer 6280751, frame time 0.0302)
+[13:55:59] media: Spotify reports paused, song 'Pop Bottles - Main', artist 'Birdman', length 205 s
+[13:56:39] custom-radio: game resumed (timer 6280768, frame time 0.0173)
+[13:56:39] media: Spotify reports playing, song 'Pop Bottles - Main', artist 'Birdman', length 205 s
+[13:56:44] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[13:56:44] custom-radio: game paused (timer 6286139, frame time 0.0254)
+[13:56:45] media: Spotify reports paused, song 'Pop Bottles - Main', artist 'Birdman', length 205 s
+[13:57:38] custom-radio: game resumed (timer 6286157, frame time 0.0183)
+[13:57:39] media: Spotify reports playing, song 'Pop Bottles - Main', artist 'Birdman', length 205 s
+[13:57:41] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[13:57:41] custom-radio: game paused (timer 6288541, frame time 0.0275)
+[13:57:41] media: Spotify reports paused, song 'Pop Bottles - Main', artist 'Birdman', length 205 s
+[13:58:00] custom-radio: game resumed (timer 6288561, frame time 0.0203)
+[13:58:00] media: Spotify reports playing, song 'Pop Bottles - Main', artist 'Birdman', length 205 s
+[13:58:01] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[13:58:01] custom-radio: game paused (timer 6289621, frame time 0.0311)
+[13:58:01] media: Spotify reports paused, song 'Pop Bottles - Main', artist 'Birdman', length 205 s

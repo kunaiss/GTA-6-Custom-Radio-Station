@@ -1,0 +1,125 @@
+[13:49:57] game-sound: on (1623879 fingerprints, 2331 songs); Custom is heard through the game's own sound
+[13:49:57] game-sound: DJ silencer ready (39650 fingerprints of the DJ's own recordings)
+[13:49:57] world mix: any genre: about 10% of the stations picked for cars and places become Custom (world_genre=any, world_share=10; fixed stations stay)
+[13:49:57] custom-radio: 0 music files, mode=wheel, data folder C:\Users\neuum\Downloads\vodka-win64\plugins\gta6-custom-radio
+[13:49:57] custom-radio: Custom starts on its last source: Spotify
+[13:49:57] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[13:49:57] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[13:49:57] radios: watching the game's radio objects (hook at game+4BF73E0)
+[13:49:57] custom-radio: remembered: last choice Custom
+[13:49:57] custom-radio: ready. Pick Custom on the radio wheel in a vehicle (F8 also toggles).
+[13:49:57] level: 0 music files: 0 with ReplayGain tags, 0 measured before, 0 to measure in the background
+[13:49:57] controller: no PlayStation controller found yet (keeps looking)
+[13:49:57] media: no Spotify player is open (start the Spotify app, or play something in the web player)
+[13:49:58] media: starting the Spotify app
+[13:50:02] media: Spotify: using the player 'Spotify.exe'
+[13:50:02] media: Spotify reports paused, song '', artist '', length 154 s
+[13:50:02] custom-radio: [Spotify] nothing loaded in the player yet
+[13:50:02] media: Spotify reports paused, song 'BABY GANGSTA', artist 'CA7RIEL & Paco Amoroso', length 154 s
+[13:50:02] custom-radio: [Spotify] CA7RIEL & Paco Amoroso - BABY GANGSTA
+[13:50:55] overlay: game picture 3840x2160, game window 1920x1080
+[13:50:55] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[13:50:55] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[13:50:55] song: entity station lookup found; song lines follow each radio's station exactly
+[13:50:55] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[13:50:55] text: template +00: 00007ffb31271a20 000000150c16dbac
+[13:50:55] text: template +10: 00007ffb31271a20 000000150c16dbc7
+[13:50:55] text: template +20: 00007ffb31271a20 000000150c16dbd1
+[13:50:55] text: template +30: 00007ffb31271a20 000000150c16dd23
+[13:50:55] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[13:50:55] text: Custom label F60CF1EA now reads "Custom"
+[13:50:55] custom-radio: Custom text label check: exists
+[13:50:55] custom-radio: wheel label now shows songs, e.g. "Custom"
+[13:50:55] wheel: obj 10e57e2d0 count 141 wheel 22
+[13:50:55] wheel: tpl +000: d0d2892e01000000 0e00fb2e01000000 2000000004000000 f0d2892e01000000
+[13:50:55] wheel: tpl +020: b003f5d402000000 20c6f8d402000000 c8bab85402000000 00f0fcd402000000
+[13:50:55] wheel: tpl +040: 0100000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +060: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +080: 0000000000000000 0000000000000000 00130000fb7f0000 0000000000000000
+[13:50:55] wheel: tpl +0A0: 0100000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +0C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +0E0: 0000000000000000 0000000000000000 60130000fb7f0000 ff00000000000000
+[13:50:55] wheel: tpl +100: 0100000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +120: 0a0000000a000000 0000000000000000 bf2c9c1da59a4505 ac2c9c1dbd77ef9d
+[13:50:55] wheel: tpl +140: 735aa9477cadb47c 6fadb47cbf77ef9d 6cadb47c6d8d746b 00000000ffffffff
+[13:50:55] wheel: tpl +160: 7f00000000000000 0000000000000000 00000000e8030000 0000000000000000
+[13:50:55] wheel: tpl +180: 0000000000000000 0100000000000000 68d4892e01000000 0000000000000000
+[13:50:55] wheel: tpl +1A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +1C0: 2400000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +1E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +200: 0000000000000000 0000000000000000 80140000fb7f0000 0000000000000000
+[13:50:55] wheel: tpl +220: 0100000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +240: 0000000000000000 0000000000000000 0000000000000000 ffffffff00000000
+[13:50:55] wheel: tpl +260: 0100000000000000 40d5892e01000000 e0140000fb7f0000 ff00000000000000
+[13:50:55] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[13:50:55] wheel: tpl +2A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +2C0: 0000000000000000 0000000000000000 40150000fb7f0000 0000000000000000
+[13:50:55] wheel: tpl +2E0: 0100000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +300: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +320: 0000000000000000 0000000000000000 ffffffff00000000 0000000000000000
+[13:50:55] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +360: a0aae60d01000000 0000000000000000 0000000000000000 14e4e60d01000000
+[13:50:55] wheel: tpl +380: 985be50d01000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 8008842e01000000
+[13:50:55] wheel: tpl +3C0: 0b00000000000000 0700000000000001 c0c3572e01000000 1d00000000000000
+[13:50:55] wheel: tpl +3E0: 1300000000000001 0000000000000000 00000000fb7f0000 0000000000000000
+[13:50:55] wheel: tpl +400: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +440: 0000000000000000 0000000000000000 00000000fb7f0000 0000000000000000
+[13:50:55] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +480: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +4A0: 0000000000000000 0000000000000000 00000000fb7f0000 0000000000000000
+[13:50:55] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +600: 0000000007000000 0000000000000000 0700000000000000 61c05383ffffffff
+[13:50:55] wheel: tpl +620: 00000000acfe7b42 0000000000000000 0000000000000000 0000000000000000
+[13:50:55] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000100000000 0000000000000000
+[13:50:55] wheel: tpl +660: 30d9892e60060000 7006000000000104 40d9892e01000000 1100fb2e01000000
+[13:50:55] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[13:50:55] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[13:50:55] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[13:50:55] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[13:50:55] wheel: clone 0000016045A80000 from template 12e89d2d0 (4 self-pointers rebased, asset 224 bytes)
+[13:50:55] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[13:50:55] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[13:50:55] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010104000000
+[13:50:55] wheel: obj +020: b053342e01000000 0000000004000000 0067342e01000000 0100000002000000
+[13:50:55] wheel: ui table 12e40b1c0 count 24 capacity 24
+[13:50:55] wheel: ui table moved to 0000016045A90000 with a Custom record (label F60CF1EA) ok
+[13:50:55] game-sound: Custom set to songs only (no ads or talk segments)
+[13:50:55] radiovol: game volume sliders 10 10 10 10 10 0
+[13:50:55] bar: overlay ready
+[13:50:55] spotify: Spotify's sound goes through the game (recorded from the app)
+[13:50:55] custom-radio: game paused (timer 19651, frame time 0.0180)
+[13:50:55] custom-radio: game resumed (timer 19717, frame time 0.0667)
+[13:50:55] custom-radio: game paused (timer 19836, frame time 0.0214)
+[13:50:56] custom-radio: game resumed (timer 19853, frame time 0.0167)
+[13:50:59] radios: radio object 000200A86B1C29F3: off (station 00000000)
+[13:51:03] spotify: Spotify has no sound on any output device the mod can see (is it playing? a device of its own in Windows' volume mixer?)
+[13:51:18] custom-radio: game paused (timer 37178, frame time 0.0369)
+[13:51:18] custom-radio: game resumed (timer 37205, frame time 0.0270)
+[13:51:30] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[13:51:30] custom-radio: car radio off
+[13:51:31] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[13:51:31] custom-radio: the game restored Custom by itself
+[13:51:31] radios: radio object 000200A86B1C29F3: off, on Custom (station F60CF1EA)
+[13:51:33] custom-radio: car radio on
+[13:51:33] song: the radio wheel now gets Custom's song / artist lines
+[13:51:33] bar: shown
+[13:51:34] radios: radio object 000200A86B1C29F3: on, on Custom (station F60CF1EA)
+[13:51:34] game-sound: a stream plays Custom's song (IS_THERE_ANY_WAY, 157.6 s)
+[13:51:34] media: Spotify reports playing, song 'BABY GANGSTA', artist 'CA7RIEL & Paco Amoroso', length 154 s
+[13:51:35] bar: hidden
+[13:52:35] media: Spotify reports playing, song 'GLOCKS', artist 'ACRU', length 210 s
+[13:52:35] custom-radio: [Spotify] ACRU - GLOCKS
+[13:53:34] game-sound: a stream plays Custom's song (A_COUNTRY_BOY_CAN_SURVIVE, 252.4 s)
+[13:54:45] media: Spotify reports paused, song 'GLOCKS', artist 'ACRU', length 210 s
+[13:55:28] media: Spotify reports playing, song 'GLOCKS', artist 'ACRU', length 210 s

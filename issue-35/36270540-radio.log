@@ -1,0 +1,204 @@
+[14:39:19] game-sound: on (1623879 fingerprints, 2331 songs); Custom is heard through the game's own sound
+[14:39:19] game-sound: DJ silencer ready (39650 fingerprints of the DJ's own recordings)
+[14:39:19] world mix: any genre: about 10% of the stations picked for cars and places become Custom (world_genre=any, world_share=10; fixed stations stay)
+[14:39:19] custom-radio: 46 music files, mode=wheel, data folder C:\Games\Vodka\plugins\gta6-custom-radio
+[14:39:19] custom-radio: Custom starts on its last source: Local Music
+[14:39:19] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[14:39:19] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[14:39:19] radios: watching the game's radio objects (hook at game+4BF73E0)
+[14:39:19] custom-radio: remembered: last choice Custom
+[14:39:19] custom-radio: ready. Pick Custom on the radio wheel in a vehicle (F8 also toggles).
+[14:39:19] controller: reading the DualSense directly (product 0CE6)
+[14:39:19] level: 46 music files: 0 with ReplayGain tags, 46 measured before, 0 to measure in the background
+[14:55:35] overlay: game picture 3840x2160, game window 2560x1440
+[14:55:35] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[14:55:35] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[14:55:35] song: entity station lookup found; song lines follow each radio's station exactly
+[14:55:35] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[14:55:35] text: template +00: 00007ff84bd11a20 0000001f40562c72
+[14:55:35] text: template +10: 00007ff84bd11a20 0000001f40562c8d
+[14:55:35] text: template +20: 00007ff84bd11a20 0000001f40562c97
+[14:55:35] text: template +30: 00007ff84bd11a20 0000001f40562dac
+[14:55:35] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[14:55:35] text: Custom label F60CF1EA now reads "Custom"
+[14:55:35] custom-radio: Custom text label check: exists
+[14:55:35] wheel: obj 10f5889a0 count 141 wheel 22
+[14:55:35] wheel: tpl +000: 8007172e01000000 0e00000000000000 2000000003000000 a007172e01000000
+[14:55:35] wheel: tpl +020: 30ec697f02000000 f0d26b7f02000000 80af6f7f02000000 c2ffd3cfcf59930d
+[14:55:35] wheel: tpl +040: 724ddfd090ded132 9ecbc8a507f27116 6c15f9a6686b07ee 7852caba24a6fc1c
+[14:55:35] wheel: tpl +060: 8d7d718a78f6fe9c 0bb38a2eabf34430 0b71aecdf2b9cdf5 85f49e4026063bb1
+[14:55:35] wheel: tpl +080: 242f8032b7f1d4c3 711aef15376ed3ab d44eba6e9d7f1325 c6454434315810cb
+[14:55:35] wheel: tpl +0A0: a9f666c325d31bb5 f77b4d69071ed699 03c027364e81f73a 1096ff84ca92fd0c
+[14:55:35] wheel: tpl +0C0: 9bff6ac10dbdcb23 8532037ef65210cc 50b42d2777656ca3 8889757670f80ee4
+[14:55:35] wheel: tpl +0E0: b795007aca27cc3f 10a5f524565e83b7 1d2c99d27332a1d1 4cf5893ec49c454d
+[14:55:35] wheel: tpl +100: f4845c5c2a2f89af 81c734c439270d3b 889cb68bd85bfcea 2bba28540b389a32
+[14:55:35] wheel: tpl +120: 0a0000000a000000 0000000000000000 ba2c9c1d64e5bf95 520dc398be77ef9d
+[14:55:35] wheel: tpl +140: 6d8d746b6cadb47c 6eadb47c62adb47c 63579db49e3591ba 00000000ffffffff
+[14:55:35] wheel: tpl +160: 7f00000000000000 00000000ab59fd3c 34aba676e8030000 0000000000000000
+[14:55:35] wheel: tpl +180: 0000000000000000 0100000000000000 1809172e01000000 92c4b86fc906c5c2
+[14:55:35] wheel: tpl +1A0: 805ba1e2971d5ba7 0000000000000000 0000000000000000 0000000000000000
+[14:55:35] wheel: tpl +1C0: 2400000000000000 bb43f42072f8f7e5 efb10a3b89513c6e 6b9e8fb369ea95f3
+[14:55:35] wheel: tpl +1E0: 274f9b5d111d34f1 d840207ba62a94d0 618af418156c8dcc 5bb9790cc72f5cf7
+[14:55:35] wheel: tpl +200: c7ae6fd33bccc368 de33ee8a08872f5e 2f47e7a14db86183 998adc5daf142f33
+[14:55:35] wheel: tpl +220: f072827bb496d53b accaaa29685d108d e22164a3db5579ba c7d3601cb79b2c0c
+[14:55:35] wheel: tpl +240: 9b8bf5fd40daa299 1df4b72973cce386 8d55f79a9f24956c ffffffff00000000
+[14:55:35] wheel: tpl +260: 0100000000000000 f009172e01000000 a4fbad8067c9f36b d49bf14bf8ee9850
+[14:55:35] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[14:55:35] wheel: tpl +2A0: 1e8965464ffce2cb 1ba544fcc333acb2 344ba3a746e848d2 9ea6038988e0abee
+[14:55:35] wheel: tpl +2C0: ba58283144f204cf 7ce3b937b4848b01 fab0dcc15817ac79 2f1450b448eda647
+[14:55:35] wheel: tpl +2E0: 4980a50ffdfa0296 a73019cce8250a98 7fd122c1fa2792a2 04b9ecf3e0078eeb
+[14:55:35] wheel: tpl +300: 71309ded7efb65c3 d9ee1b571530019c b538de9a5a8db74e 8fbb6130bfcf1787
+[14:55:35] wheel: tpl +320: 4b587130b5ddc0bb b7f352c80860d36c ffffffff00000000 00000000b60382d5
+[14:55:35] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[14:55:35] wheel: tpl +360: 70b3970e01000000 0000000000000000 0000000000000000 e4ec970e01000000
+[14:55:35] wheel: tpl +380: 6864960e01000000 0000000000000000 0000000000000000 cfb02b40ee35b73f
+[14:55:35] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 60a59c2e01000000
+[14:55:35] wheel: tpl +3C0: 0b00000000000000 070000002a6bdc01 e0f85a2f01000000 1d00000000000000
+[14:55:35] wheel: tpl +3E0: 13000000590c5f01 0000000000000000 00000000c2a3a7e7 0000000000000000
+[14:55:35] wheel: tpl +400: 00000000f94166a5 0000000000000000 0000000053bda41b 0000000000000000
+[14:55:35] wheel: tpl +420: 00000000508bbe1b 0000000000000000 00000000f7fda877 0000000000000000
+[14:55:35] wheel: tpl +440: 00000000d224937a 0000000000000000 00000000f662ed80 0000000000000000
+[14:55:35] wheel: tpl +460: 000000008333442e 0000000000000000 00000000644c1199 0000000000000000
+[14:55:35] wheel: tpl +480: 00000000d0b7ade4 0000000000000000 000000007d1d822c 0000000000000000
+[14:55:35] wheel: tpl +4A0: 0000000099cca8a9 0000000000000000 00000000e1aa6930 0000000000000000
+[14:55:35] wheel: tpl +4C0: 000000008d2819f2 0000000000000000 00000000a1dd1a77 0000000000000000
+[14:55:35] wheel: tpl +4E0: 00000000a939b6d3 0000000000000000 0000000000000000 0000000000000000
+[14:55:35] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:55:35] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:55:35] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:55:35] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:55:35] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:55:35] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:55:35] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:55:35] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:55:35] wheel: tpl +600: 0000000007000000 00007da200000000 07000000000021cf c743ed0fffffffff
+[14:55:35] wheel: tpl +620: 00000000d74a0b41 0000000000000000 0000000000000000 0000000000000000
+[14:55:35] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000100000000 0000972878413c31
+[14:55:35] wheel: tpl +660: e00d172e60060000 70060000bc2b0104 f00d172e01000000 1100000000000000
+[14:55:35] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:55:35] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:55:35] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:55:35] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:55:35] wheel: clone 0000014D8C0E0000 from template 12e170780 (4 self-pointers rebased, asset 224 bytes)
+[14:55:35] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[14:55:35] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[14:55:35] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010180622300
+[14:55:35] wheel: obj +020: 308d162e01000000 000000008862e3c9 80a0162e01000000 01000000d862430b
+[14:55:35] wheel: ui table 12f07d2f0 count 24 capacity 24
+[14:55:35] wheel: ui table moved to 0000014D8C0F0000 with a Custom record (label F60CF1EA) ok
+[14:55:35] game-sound: Custom set to songs only (no ads or talk segments)
+[14:55:35] radiovol: game volume sliders 10 10 10 10 10 0
+[14:55:35] bar: overlay ready
+[14:55:35] custom-radio: game paused (timer 961316, frame time 0.0333)
+[14:55:35] custom-radio: game resumed (timer 961382, frame time 0.0667)
+[14:55:35] custom-radio: game paused (timer 961582, frame time 0.0333)
+[14:55:36] custom-radio: game resumed (timer 961616, frame time 0.0333)
+[14:55:36] custom-radio: game paused (timer 961749, frame time 0.0333)
+[14:55:36] custom-radio: game resumed (timer 961782, frame time 0.0333)
+[14:55:37] radios: radio object 000200176B1DC2D8: off (station 00000000)
+[14:55:37] custom-radio: game paused (timer 963397, frame time 0.0333)
+[14:55:37] custom-radio: game resumed (timer 963497, frame time 0.0333)
+[14:57:41] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[14:57:41] custom-radio: car radio off
+[14:57:41] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[14:57:41] custom-radio: the game restored Custom by itself
+[14:57:41] radios: radio object 000200176B1DC2D8: off, on Custom (station F60CF1EA)
+[14:57:46] custom-radio: car radio on
+[14:57:46] level: The Human League - Human: measured -17.4 LUFS, gain +5.4 dB
+[14:57:46] custom-radio: [Local Music] The Human League - Human
+[14:57:46] custom-radio: wheel label now shows songs, e.g. "Custom"
+[14:57:46] radios: radio object 000200176B1DC2D8: on, on Custom (station F60CF1EA)
+[14:57:46] game-sound: a stream plays Custom's song (IVE_BEEN_DOWN, 217.8 s)
+[14:57:46] song: the radio wheel now gets Custom's song / artist lines
+[14:57:46] bar: shown
+[14:57:47] bar: hidden
+[14:59:13] game-sound: silenced Custom's DJ (end-of-song line), 218.0 s into Custom's song
+[14:59:15] game-sound: a stream plays Custom's song (TENNESSEE_FLAT_TOP_BOX, 181.6 s)
+[15:00:45] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[15:00:45] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[15:01:15] custom-radio: car radio off
+[15:01:16] radios: radio object 000200176B1DC2D8: off, on Custom (station F60CF1EA)
+[15:02:08] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[15:02:08] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[15:02:11] custom-radio: car radio on
+[15:02:11] radios: radio object 000200176B1DC2D8: on, on Custom (station F60CF1EA)
+[15:02:11] game-sound: a stream plays Custom's song (TENNESSEE_FLAT_TOP_BOX, 181.6 s)
+[15:02:15] game-sound: recognized Custom's song by its station (the game's length for it lagged)
+[15:02:15] game-sound: a stream plays Custom's song (GOLD_DUST_WOMAN, 225.3 s)
+[15:02:16] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[15:02:31] bar: shown
+[15:02:33] bar: hidden
+[15:02:40] bar: shown
+[15:02:41] bar: hidden
+[15:02:42] bar: shown
+[15:02:43] bar: hidden
+[15:02:43] level: Huey Lewis and the News - The Power of Love: measured -8.7 LUFS, gain -3.3 dB
+[15:02:43] custom-radio: [Local Music] Huey Lewis and the News - The Power of Love
+[15:03:34] radios: radio object 000201A46B1DC4B0: on (station CBCA9AA8)
+[15:03:53] radios: a radio object is gone
+[15:03:55] custom-radio: forward to 1:16 / 3:54
+[15:03:57] custom-radio: forward to 1:24 / 3:54
+[15:03:58] custom-radio: forward to 1:30 / 3:54
+[15:04:00] custom-radio: forward to 1:37 / 3:54
+[15:04:02] bar: shown
+[15:04:03] bar: hidden
+[15:04:05] custom-radio: forward to 1:48 / 3:54
+[15:04:05] bar: shown
+[15:04:06] bar: hidden
+[15:04:15] custom-radio: car radio off
+[15:04:15] radios: radio object 000200176B1DC2D8: off, on Custom (station F60CF1EA)
+[15:04:37] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[15:04:59] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[15:04:59] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[15:05:02] custom-radio: car radio on
+[15:05:02] radios: radio object 000200176B1DC2D8: on, on Custom (station F60CF1EA)
+[15:05:07] custom-radio: forward to 2:35 / 3:54
+[15:05:11] custom-radio: forward to 2:43 / 3:54
+[15:05:22] bar: shown
+[15:05:27] custom-radio: back to 2:58 / 3:54
+[15:05:27] custom-radio: back to 2:58 / 3:54
+[15:05:28] custom-radio: back to 2:58 / 3:54
+[15:05:30] custom-radio: back to 2:59 / 3:54
+[15:05:30] custom-radio: back to 2:59 / 3:54
+[15:05:30] custom-radio: back to 2:54 / 3:54
+[15:05:30] custom-radio: back to 2:50 / 3:54
+[15:05:31] custom-radio: back to 2:45 / 3:54
+[15:05:31] custom-radio: back to 2:45 / 3:54
+[15:05:34] bar: hidden
+[15:05:36] custom-radio: forward to 2:51 / 3:54
+[15:05:36] custom-radio: forward to 2:53 / 3:54
+[15:05:37] custom-radio: forward to 2:54 / 3:54
+[15:05:37] custom-radio: car radio off
+[15:05:37] custom-radio: forward to 2:56 / 3:54
+[15:05:37] radios: radio object 000200176B1DC2D8: off, on Custom (station F60CF1EA)
+[15:05:38] custom-radio: forward to 2:59 / 3:54
+[15:05:40] custom-radio: forward to 3:05 / 3:54
+[15:05:41] custom-radio: car radio on
+[15:05:42] bar: shown
+[15:05:42] custom-radio: forward to 3:11 / 3:54
+[15:05:42] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[15:05:42] radios: radio object 000200176B1DC2D8: on, on Custom (station F60CF1EA)
+[15:05:42] custom-radio: forward to 3:16 / 3:54
+[15:05:42] bar: hidden
+[15:05:44] custom-radio: forward to 3:20 / 3:54
+[15:05:45] custom-radio: forward to 3:23 / 3:54
+[15:05:46] radios: radio object 0002012D6B1DC53A: off (station 00000000)
+[15:05:46] custom-radio: forward to 3:25 / 3:54
+[15:05:47] custom-radio: forward to 3:27 / 3:54
+[15:05:48] custom-radio: forward to 3:29 / 3:54
+[15:05:49] custom-radio: forward to 3:31 / 3:54
+[15:05:50] bar: shown
+[15:05:55] bar: hidden
+[15:05:55] custom-radio: forward to 3:42 / 3:54
+[15:05:56] bar: shown
+[15:05:58] bar: hidden
+[15:06:00] game-sound: a stream plays Custom's song (LOUISIANA_SATURDAY_NIGHT, 130.8 s)
+[15:06:02] game-sound: silenced Custom's DJ (end-of-song line), 2.6 s into Custom's song
+[15:06:06] level: Van Halen - Jump: measured -17.2 LUFS, gain +5.2 dB
+[15:06:06] custom-radio: [Local Music] Van Halen - Jump
+[15:07:02] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[15:07:02] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[15:07:28] radios: a radio object is gone
+[15:07:49] custom-radio: forward to 1:47 / 4:04
+[15:07:50] custom-radio: forward to 1:54 / 4:04
+[15:07:55] custom-radio: game paused (timer 1681779, frame time 0.0333)

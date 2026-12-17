@@ -1,0 +1,153 @@
+[20:21:41] custom-radio: session started
+[20:21:41] game-sound: on (1623879 fingerprints, 2331 songs); Custom is heard through the game's own sound
+[20:21:41] game-sound: DJ silencer ready (39650 fingerprints of the DJ's own recordings)
+[20:21:41] world mix: never: a car or place whose pick lands on Custom picks again (world_genre=none)
+[20:21:41] custom-radio: 3 music files, mode=wheel, data folder Z:\home\USER\Games\Emulators\VI\mythical-larp\SRC\target\x86_64-pc-windows-msvc\release\plugins\gta6-custom-radio
+[20:21:41] custom-radio: Custom starts on its last source: Local Music
+[20:21:41] controller: no PlayStation controller found yet (keeps looking)
+[20:21:41] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[20:21:41] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[20:21:41] radios: watching the game's radio objects (hook at game+4BF73E0)
+[20:21:41] custom-radio: remembered: last choice Custom
+[20:21:41] logo: using logo.png as Custom's logo
+[20:21:41] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[20:21:41] native radio: unrecognized pause input handler; keeping the existing provider
+[20:21:41] native radio: pause entries: radio page commands entry bytes differ; nothing installed
+[20:21:41] native radio: Settings already in use. Using the pause-only compatibility panel.
+[20:21:41] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[20:21:41] logo: your picture is ready (65536 bytes); the game will get it when it loads the logo
+[20:21:43] logo: the game's DirectStorage reads now pass through the plugin
+[20:22:07] overlay: game picture 3840x2160, game window 2552x1406
+[20:22:07] song: entity station lookup found; song lines follow each radio's station exactly
+[20:22:07] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[20:22:07] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[20:22:07] text: template +00: 00006ffff5851a20 0000001030762c72
+[20:22:07] text: template +10: 00006ffff5851a20 0000001030762c8d
+[20:22:07] text: template +20: 00006ffff5851a20 0000001030762c97
+[20:22:07] text: template +30: 00006ffff5851a20 0000001030762dac
+[20:22:07] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[20:22:07] text: Custom label F60CF1EA now reads "WG93"
+[20:22:07] custom-radio: Custom text label check: exists
+[20:22:07] wheel: obj 18d9ae9e0 count 141 wheel 22
+[20:22:07] wheel: tpl +000: 60808cae01000000 0e00000000000000 2000000004000000 80808cae01000000
+[20:22:07] wheel: tpl +020: b0ecc96501000000 20d7cb6501000000 1088cf6501000000 4889cf6501000000
+[20:22:07] wheel: tpl +040: 67b05aff5528ca5e 21147da206f4f42b 955fed07c7bd21cf cfa0ed2027d6703d
+[20:22:07] wheel: tpl +060: 0676a192555b183e 877dfdf35591f0f8 d496b01df8ca15c2 b44caa93610a7c91
+[20:22:07] wheel: tpl +080: fdb28fb37f56b5ab 5c157a1ebddff497 3621d9e7d56c2bbc c57c972878413c31
+[20:22:07] wheel: tpl +0A0: 4039f3fee57f1835 23dc795abc2b7eb0 105fc1bf50e763c7 e2bbd821084929a7
+[20:22:07] wheel: tpl +0C0: 7298e4d6d41f9c32 9e251ed71d5aaf2c 422c0720fb550a09 24964692606ef1f9
+[20:22:07] wheel: tpl +0E0: dc1de28643b0b0ab f2f8b3d1b6596da2 00a8dc106556d836 d293dd12794a096b
+[20:22:07] wheel: tpl +100: f9c4f3e243e19229 b65554d4b1d274a0 1b0a1e225713bab4 ebc7f30d75f035f0
+[20:22:07] wheel: tpl +120: 0a0000000a000000 0000000000000000 7dadb47c8123585d 65463456a59a4505
+[20:22:07] wheel: tpl +140: b877ef9deac836b9 d86e11aa69adb47c bd77ef9da52c9c1d 00000000ffffffff
+[20:22:07] wheel: tpl +160: 7f00000000000000 00000000e436ff1f a6310420e8030000 0000000000000000
+[20:22:07] wheel: tpl +180: 0000000000000000 0100000000000000 f8818cae01000000 3a5e53a53b153197
+[20:22:07] wheel: tpl +1A0: 7b4b8d08a9637039 0000000000000000 0000000000000000 0000000000000000
+[20:22:07] wheel: tpl +1C0: 2400000000000000 5bb59276b4423592 421bec35f562aa77 70f304bf1725b6f9
+[20:22:07] wheel: tpl +1E0: c3db305cec83575d c40e917d6227c7d0 bff7c10a5a89c4ea 38fd5c1df57a84d2
+[20:22:07] wheel: tpl +200: e7e55057b640ea84 a1f99fb0f25b8644 df8b2ac2ec8180c0 b277bc0aa3b11029
+[20:22:07] wheel: tpl +220: 6f87e7c7d951fa03 80af1a31c3d32d4e b0cafaed8ddef5dd 6bda67f625ed3372
+[20:22:07] wheel: tpl +240: 029f8a7b7b686a0d 0eaa60f9ff3f6d5d 03c4545a9ef7507d ffffffff00000000
+[20:22:07] wheel: tpl +260: 0100000000000000 d0828cae01000000 f507814ecc6704df 44f93589669ba7d7
+[20:22:07] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[20:22:07] wheel: tpl +2A0: 38b7139e49d3f686 1b7f76b05988a822 ca250db455ad8ece 710fa80e74fbd66c
+[20:22:07] wheel: tpl +2C0: 25528d19e58d142f 6824a116bcbdda87 f2820972562b33b3 8ceba2efdafafb1a
+[20:22:07] wheel: tpl +2E0: 11f09e39ab4ec8ea 47e9592574567e4a 45aaec04defe1c75 948005c46ea58885
+[20:22:07] wheel: tpl +300: f29adc85af308c6a 9a9d8ec2d0ea8520 5041deb1e7fbd442 cf7573565337a968
+[20:22:07] wheel: tpl +320: fc9cd10a9605e8d6 990cb45122bc4149 ffffffff00000000 0000000069f6bbf6
+[20:22:07] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[20:22:07] wheel: tpl +360: b028c88d01000000 0000000000000000 0000000000000000 2462c88d01000000
+[20:22:07] wheel: tpl +380: a8d9c68d01000000 0000000000000000 0000000000000000 0000000000000000
+[20:22:07] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 8091acae01000000
+[20:22:07] wheel: tpl +3C0: 0b00000000000000 070000007f97ed01 007f35af01000000 1d00000000000000
+[20:22:07] wheel: tpl +3E0: 13000000cd671c01 0000000000000000 0000000041d50080 0000000000000000
+[20:22:07] wheel: tpl +400: 000000008aac0268 0000000000000000 000000009e015936 0000000000000000
+[20:22:07] wheel: tpl +420: 000000002c8a1dce 0000000000000000 00000000976819c0 0000000000000000
+[20:22:07] wheel: tpl +440: 00000000611d2f3b 0000000000000000 00000000d03db809 0000000000000000
+[20:22:07] wheel: tpl +460: 000000006ec0eaad 0000000000000000 00000000179c412f 0000000000000000
+[20:22:07] wheel: tpl +480: 00000000297b4286 0000000000000000 00000000e57c4238 0000000000000000
+[20:22:07] wheel: tpl +4A0: 000000004c6797db 0000000000000000 00000000b058b002 0000000000000000
+[20:22:07] wheel: tpl +4C0: 00000000f1f40c9a 0000000000000000 000000007c06d2ed 0000000000000000
+[20:22:07] wheel: tpl +4E0: 0000000025490334 0000000000000000 0000000000000000 0000000000000000
+[20:22:07] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[20:22:07] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[20:22:07] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[20:22:07] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[20:22:07] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[20:22:07] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[20:22:07] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[20:22:07] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[20:22:07] wheel: tpl +600: 0000000007000000 00000c9200000000 0700000000000000 59bec3bcffffffff
+[20:22:07] wheel: tpl +620: 000000009fc5b543 0000000000000000 0000000000000000 0000000000000000
+[20:22:07] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000100000000 000007cc01230042
+[20:22:07] wheel: tpl +660: c0868cae60060000 7006000001020104 d0868cae01000000 1100000000000000
+[20:22:07] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[20:22:07] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[20:22:07] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[20:22:07] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[20:22:07] wheel: clone 0000000007F30000 from template 1ae8c8060 (4 self-pointers rebased, asset 224 bytes)
+[20:22:07] world mix: Custom has no genre (world_genre=none)
+[20:22:07] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[20:22:07] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010100000000
+[20:22:07] wheel: obj +020: d07934af01000000 000000003333f33f 208d34af01000000 0100000001000000
+[20:22:07] wheel: ui table 1af678260 count 24 capacity 24
+[20:22:07] wheel: ui table moved to 0000000007F40000 with a Custom record (label F60CF1EA) ok
+[20:22:07] game-sound: Custom set to songs only (no ads or talk segments)
+[20:22:07] radiovol: game volume sliders 10 10 10 5 10 0
+[20:22:07] radio HUD: overlay windows bar=1 controls=1 note=1 track=1
+[20:22:07] radio HUD: renderer=window
+[20:22:07] custom-radio: game paused (timer 19719, frame time 0.0167)
+[20:22:07] custom-radio: game resumed (timer 19736, frame time 0.0172)
+[20:22:07] logo: the game is loading the logo texture; it gets your picture
+[20:22:08] radios: radio object 000200636B1E0150: off (station 00000000)
+[20:22:08] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[20:22:08] custom-radio: car radio off
+[20:22:09] radios: radio object 0002013F6B1E0151: off (station 00000000)
+[20:22:09] radios: radio object 0002013C6B1E0151: off (station 00000000)
+[20:22:09] radios: radio object 000201456B1E0151: off (station 00000000)
+[20:22:09] radios: radio object 000201466B1E0151: off (station 00000000)
+[20:22:09] radios: radio object 000201426B1E0151: off (station 00000000)
+[20:22:09] radios: radio object 000201446B1E0151: off (station 00000000)
+[20:22:09] radios: radio object 000201436B1E0151: off (station 00000000)
+[20:22:09] radios: radio object 000201486B1E0151: off (station 00000000)
+[20:22:09] radios: radio object 000201676B1E0151: off (station 00000000)
+[20:22:10] custom-radio: the game did not restore Custom after the load; pick it on the wheel
+[20:22:11] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[20:22:11] radios: radio object 000200636B1E0150: off, on Custom (station F60CF1EA)
+[20:22:26] radio HUD: car enter, quick-select shown, last query 20 ms ago
+[20:22:26] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[20:22:27] custom-radio: car radio on
+[20:22:27] bar: shown
+[20:22:27] level: Three 6 Mafia - N 2 Deep: measured -11.7 LUFS, gain -0.3 dB
+[20:22:27] custom-radio: [Local Music] Three 6 Mafia - N 2 Deep
+[20:22:27] custom-radio: radio clock: 20 s away, on to 0:20
+[20:22:27] custom-radio: wheel label now shows songs, e.g. "WG93"
+[20:22:27] song: the radio wheel now gets Custom's song / artist lines
+[20:22:27] radios: radio object 000200636B1E0150: on, on Custom (station F60CF1EA)
+[20:22:27] game-sound: a stream plays Custom's song (WAYMORES_BLUES, 155.7 s)
+[20:22:27] radio HUD: car exit, quick-select unknown, last query 37 ms ago
+[20:22:27] bar: hidden
+[20:22:27] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[20:22:28] radio HUD: car enter, quick-select shown, last query 23 ms ago
+[20:22:28] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[20:22:29] bar: shown
+[20:22:30] radio HUD: car exit, quick-select unknown, last query 25 ms ago
+[20:22:30] bar: hidden
+[20:22:30] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[20:22:34] radio HUD: car enter, quick-select shown, last query 21 ms ago
+[20:22:34] bar: shown
+[20:22:34] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[20:22:38] custom-radio: next track
+[20:22:38] level: Three 6 Mafia - Land of the Lost: measured -10.2 LUFS, gain -1.8 dB
+[20:22:38] custom-radio: [Local Music] Three 6 Mafia - Land of the Lost
+[20:22:41] radio HUD: car exit, quick-select unknown, last query 29 ms ago
+[20:22:41] bar: hidden
+[20:22:41] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[20:22:43] custom-radio: next track
+[20:22:43] level: Three 6 Mafia - Who Got Dem 9's: measured -9.9 LUFS, gain -2.1 dB
+[20:22:43] custom-radio: [Local Music] Three 6 Mafia - Who Got Dem 9's
+[20:22:57] custom-radio: game paused (timer 60467, frame time 0.0285)
+[20:23:08] custom-radio: game resumed (timer 60484, frame time 0.0167)
+[20:23:18] custom-radio: game paused (timer 70268, frame time 0.0259)
+[20:23:24] custom-radio: game resumed (timer 70294, frame time 0.0260)
+[20:23:26] custom-radio: game paused (timer 72640, frame time 0.0276)

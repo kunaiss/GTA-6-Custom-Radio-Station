@@ -1,0 +1,337 @@
+[21:40:45] custom-radio: session started
+[21:40:46] game-sound: on (1623879 fingerprints, 2331 songs); Custom is heard through the game's own sound
+[21:40:46] game-sound: DJ silencer ready (39650 fingerprints of the DJ's own recordings)
+[21:40:46] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any; fixed stations stay)
+[21:40:46] custom-radio: TIDAL is not installed; its source stays hidden
+[21:40:46] custom-radio: 0 music files, mode=wheel, data folder D:\Games\GTA6\larp-more-better-v0.6.3-universal\bin\plugins\gta6-custom-radio
+[21:40:46] custom-radio: Custom starts on its last source: Spotify
+[21:40:46] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[21:40:46] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[21:40:46] radios: watching the game's radio objects (hook at game+4BF73E0)
+[21:40:46] custom-radio: remembered: last choice Custom
+[21:40:46] logo: using logo.png as Custom's logo
+[21:40:46] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[21:40:46] controller: no PlayStation controller found yet (keeps looking)
+[21:40:46] logo: your picture is ready (65536 bytes); the game will get it when it loads the logo
+[21:40:46] native radio: deferring VISE pause entry until first script tick
+[21:40:46] native radio: registered Settings callbacks, 74 rows
+[21:40:46] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[21:40:49] logo: the game's DirectStorage reads now pass through the plugin
+[21:41:37] overlay: game picture 3840x2160, game window 2048x1152
+[21:41:37] controller: reading 1 controller(s) through the runner's SDL3
+[21:41:37] native radio: Custom Radio Settings registered via VISE pause_menu API on first script tick
+[21:41:37] song: entity station lookup found; song lines follow each radio's station exactly
+[21:41:37] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[21:41:37] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[21:41:37] text: template +00: 00007ffab2f61a20 0000001d40562c72
+[21:41:37] text: template +10: 00007ffab2f61a20 0000001d40562c8d
+[21:41:37] text: template +20: 00007ffab2f61a20 0000001d40562c97
+[21:41:37] text: template +30: 00007ffab2f61a20 0000001d40562dac
+[21:41:37] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[21:41:37] text: Custom label F60CF1EA now reads "Custom"
+[21:41:37] custom-radio: Custom text label check: exists
+[21:41:37] wheel: obj 10bd3e5a0 count 141 wheel 22
+[21:41:37] wheel: tpl +000: c040692f01000000 0e00622f01000000 2000000001000000 e040692f01000000
+[21:41:37] wheel: tpl +020: 30360f9302000000 0000000000000000 0000000000000000 d546dfe400000000
+[21:41:37] wheel: tpl +040: 0000000000000000 0000000000000000 0001000000000000 0000000000000000
+[21:41:37] wheel: tpl +060: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +080: 0000000000000000 0001000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +0A0: 0000000000000000 0100000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +0C0: e920d45f00000000 f82340e300000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +0E0: 0001000000000000 0000000000000000 0000000000000000 0001000000000000
+[21:41:37] wheel: tpl +100: d546dfe400000000 0000000000000000 0000000000000000 0001000000000000
+[21:41:37] wheel: tpl +120: 0a0000000a000000 0000000000000000 cec96998963e8f47 69f4bf5664e5bf95
+[21:41:37] wheel: tpl +140: 0aa663106dadb47c 7fadb47c68f87d32 7cadb47cd86e11aa 00000000ffffffff
+[21:41:37] wheel: tpl +160: 7f00000000000000 0000000000000000 00000000e8030000 0000000000000000
+[21:41:37] wheel: tpl +180: 0000000000000000 0100000000000000 5842692f01000000 0000000000000000
+[21:41:37] wheel: tpl +1A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +1C0: 2400000000000000 19868bfe00000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +1E0: 0001000000000000 0000000000000000 0000000000000000 0001000000000000
+[21:41:37] wheel: tpl +200: d546dfe400000000 0000000000000000 0000000000000000 0001000000000000
+[21:41:37] wheel: tpl +220: 0000000000000000 0000000000000000 0000000000000000 d546dfe400000000
+[21:41:37] wheel: tpl +240: 0000000000000000 0000000000000000 0001000000000000 ffffffff00000000
+[21:41:37] wheel: tpl +260: 0100000000000000 3043692f01000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[21:41:37] wheel: tpl +2A0: 0000000000000000 0100000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +2C0: 953a53bf00000000 a10db68a00000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +2E0: 0001000000000000 0000000000000000 0000000000000000 0001000000000000
+[21:41:37] wheel: tpl +300: d546dfe400000000 0000000000000000 0000000000000000 0001000000000000
+[21:41:37] wheel: tpl +320: 0000000000000000 0000000000000000 ffffffff00000000 0000000000000000
+[21:41:37] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +360: f09ee30d01000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +380: e84fe20d01000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 4021e12e01000000
+[21:41:37] wheel: tpl +3C0: 0b00000000000000 0700000000000001 70e43d2f01000000 1d00000000000000
+[21:41:37] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +400: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +440: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +480: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +4A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +600: 0000000007000000 0000000000000000 0700000000000000 3565804bffffffff
+[21:41:37] wheel: tpl +620: 00000000052a6e43 0000000000000000 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000000000000 0000000000000000
+[21:41:37] wheel: tpl +660: 2047692f60060000 7006000000000104 3047692f01000000 1100622f01000000
+[21:41:37] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[21:41:37] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[21:41:37] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[21:41:37] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[21:41:37] wheel: clone 000001AA93CF0000 from template 12f6940c0 (4 self-pointers rebased, asset 224 bytes)
+[21:41:37] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[21:41:37] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[21:41:37] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010101000000
+[21:41:37] wheel: obj +020: e098f52e01000000 0000000001000000 30acf52e01000000 0100000001000000
+[21:41:37] wheel: ui table 12f0d7010 count 24 capacity 24
+[21:41:37] wheel: ui table moved to 000001AA93D00000 with a Custom record (label F60CF1EA) ok
+[21:41:37] custom-radio: on foot, no car radio to restore; the restore wait is over
+[21:41:37] game-sound: Custom set to songs only (no ads or talk segments)
+[21:41:37] radiovol: game volume sliders 9 5 10 4 7 0
+[21:41:37] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[21:41:37] radio HUD: renderer=VISE
+[21:41:37] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[21:41:38] logo: the game is loading the logo texture; it gets your picture
+[21:41:38] radios: radio object 000200326B237612: off (station 00000000)
+[21:41:39] radios: radio object 000201326B237613: off (station 00000000)
+[21:41:39] radios: radio object 000201346B237613: off (station 00000000)
+[21:41:39] radios: radio object 000201336B237613: off (station 00000000)
+[21:41:39] radios: radio object 000201366B237613: off (station 00000000)
+[21:41:39] radios: radio object 0002013A6B237613: off (station 00000000)
+[21:41:39] radios: radio object 000201396B237613: off (station 00000000)
+[21:41:39] radios: radio object 000201376B237613: off (station 00000000)
+[21:41:39] radios: radio object 0002013E6B237613: off (station 00000000)
+[21:41:39] radios: radio object 0002013F6B237613: off (station 00000000)
+[21:41:39] radios: radio object 000201406B237613: off (station 00000000)
+[21:41:39] radios: radio object 0002013D6B237613: off (station 00000000)
+[21:41:39] radios: radio object 0002014D6B237613: off (station 00000000)
+[21:41:39] radios: radio object 000201386B237613: off (station 00000000)
+[21:41:40] radios: radio object 000201686B237613: off (station 00000000)
+[21:41:40] radios: radio object 000201356B237613: off (station 00000000)
+[21:41:40] radios: radio object 0002013B6B237613: off (station 00000000)
+[21:41:40] radios: radio object 000201416B237613: off (station 00000000)
+[21:41:42] radio HUD: renderer=waiting for game
+[21:41:42] radios: radio object 000201416B237613: on (station 5869FB39)
+[21:41:43] radio HUD: renderer=VISE
+[21:41:59] radios: radio object 000201346B237613: on (station 5869FB39)
+[21:42:02] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[21:42:02] custom-radio: car radio off
+[21:42:03] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[21:42:03] radios: radio object 000200326B237612: off, on Custom (station F60CF1EA)
+[21:42:04] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[21:42:05] custom-radio: car radio on
+[21:42:05] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[21:42:05] radios: radio object 000200326B237612: on, on Custom (station F60CF1EA)
+[21:42:05] media: Spotify: using the player 'Spotify.exe'
+[21:42:05] media: Spotify reports paused, song 'Take My Breath Away - Love Theme from "Top Gun"', artist 'Berlin', length 256 s
+[21:42:05] custom-radio: [Spotify] Berlin - Take My Breath Away - Love Theme from "Top Gun"
+[21:42:05] custom-radio: wheel label now shows songs, e.g. "Custom"
+[21:42:05] spotify: Spotify's sound goes through the game (recorded from the app)
+[21:42:05] song: the radio wheel now gets Custom's song / artist lines
+[21:42:05] game-sound: a stream plays Custom's song (LET_YOUR_LOVE_FLOW, 188.0 s)
+[21:42:05] game-sound: Custom's sound ran short (1 time(s) so far) on a live source; a short gap while it buffers
+[21:42:05] media: Spotify reports playing, song 'Take My Breath Away - Love Theme from "Top Gun"', artist 'Berlin', length 256 s
+[21:42:05] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[21:42:06] radio HUD: car exit, quick-select unknown, last query 32 ms ago
+[21:42:06] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[21:42:07] radio HUD: car exit, quick-select unknown, last query 32 ms ago
+[21:42:07] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[21:42:08] media: Spotify reports paused, song 'Take My Breath Away - Love Theme from "Top Gun"', artist 'Berlin', length 256 s
+[21:42:09] game-sound: the game switched Custom's song after a 1750 ms gap; your music carries on
+[21:42:09] media: Spotify reports playing, song 'Take My Breath Away - Love Theme from "Top Gun"', artist 'Berlin', length 256 s
+[21:42:16] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[21:42:17] media: Spotify reports paused, song 'Take My Breath Away - Love Theme from "Top Gun"', artist 'Berlin', length 256 s
+[21:42:17] native radio: opening Custom Radio Settings
+[21:42:22] native radio: radio context changed: 3 visible rows
+[21:42:22] native radio: radio context changed: 1 visible rows
+[21:42:23] native radio: radio context changed: 3 visible rows
+[21:42:24] native radio: radio context changed: 27 visible rows
+[21:42:25] native radio: radio context changed: 3 visible rows
+[21:42:26] native radio: radio context changed: 1 visible rows
+[21:42:27] native radio: radio context changed: 3 visible rows
+[21:42:27] native radio: radio context changed: 27 visible rows
+[21:42:31] native radio: radio context changed: 3 visible rows
+[21:42:32] native radio: radio context changed: 1 visible rows
+[21:42:34] native radio: radio context changed: 3 visible rows
+[21:42:34] native radio: radio context changed: 27 visible rows
+[21:42:46] native radio: radio context changed: 2 visible rows
+[21:42:47] native radio: radio context changed: 27 visible rows
+[21:42:57] native radio: radio context changed: 3 visible rows
+[21:42:58] native radio: radio context changed: 1 visible rows
+[21:42:58] native radio: radio context changed: 3 visible rows
+[21:42:58] native radio: radio context changed: 27 visible rows
+[21:42:59] native radio: radio context changed: 3 visible rows
+[21:43:00] native radio: radio context changed: 2 visible rows
+[21:43:02] native radio: radio context changed: 27 visible rows
+[21:43:06] native radio: radio context changed: 3 visible rows
+[21:43:08] native radio: radio context changed: 1 visible rows
+[21:43:08] native radio: radio context changed: 3 visible rows
+[21:43:09] native radio: radio context changed: 27 visible rows
+[21:43:10] native radio: radio context changed: 3 visible rows
+[21:43:11] native radio: radio context changed: 1 visible rows
+[21:43:11] native radio: radio context changed: 3 visible rows
+[21:43:12] native radio: radio context changed: 27 visible rows
+[21:43:22] native radio: radio context changed: 6 visible rows
+[21:43:23] native radio: radio context changed: 7 visible rows
+[21:43:24] native radio: radio context changed: 6 visible rows
+[21:43:28] native radio: radio context changed: 7 visible rows
+[21:43:32] native radio: sidebar: Back kept native radio path
+[21:43:32] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[21:43:33] game-sound: the game switched Custom's song after a 77391 ms gap; your music had moved on
+[21:43:33] media: Spotify reports playing, song 'Take My Breath Away - Love Theme from "Top Gun"', artist 'Berlin', length 256 s
+[21:43:33] lyrics: 35 line(s) for Berlin - Take My Breath Away - Love Theme from "Top Gun"
+[21:43:34] radio HUD: car enter, quick-select shown, last query 15 ms ago
+[21:43:35] radio HUD: car exit, quick-select unknown, last query 32 ms ago
+[21:44:00] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[21:44:00] media: Spotify reports paused, song 'Take My Breath Away - Love Theme from "Top Gun"', artist 'Berlin', length 256 s
+[21:44:01] native radio: opening Custom Radio Settings
+[21:44:15] native radio: sidebar: Back kept native radio path
+[21:44:15] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[21:44:16] game-sound: the game switched Custom's song after a 16047 ms gap; your music had moved on
+[21:44:16] media: Spotify reports playing, song 'Take My Breath Away - Love Theme from "Top Gun"', artist 'Berlin', length 256 s
+[21:44:16] radio HUD: car enter, quick-select shown, last query 15 ms ago
+[21:44:16] bar: shown
+[21:44:16] bar: VISE overlay draws at 2048x1152 (game window 2048x1152)
+[21:44:16] bar: VISE overlay draws at 2560x1440 (game window 2048x1152)
+[21:44:19] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[21:44:19] bar: hidden
+[21:44:19] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[21:44:20] media: Spotify reports paused, song 'Take My Breath Away - Love Theme from "Top Gun"', artist 'Berlin', length 256 s
+[21:44:32] native radio: opening Custom Radio Settings
+[21:45:00] native radio: radio context changed: 3 visible rows
+[21:45:01] native radio: radio context changed: 1 visible rows
+[21:45:01] native radio: radio context changed: 3 visible rows
+[21:45:02] native radio: radio context changed: 27 visible rows
+[21:45:03] native radio: radio context changed: 3 visible rows
+[21:45:04] native radio: radio context changed: 1 visible rows
+[21:45:04] native radio: radio context changed: 3 visible rows
+[21:45:04] native radio: radio context changed: 27 visible rows
+[21:45:35] native radio: sidebar: Back kept native radio path
+[21:45:35] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[21:45:38] game-sound: the game switched Custom's song after a 78469 ms gap; your music had moved on
+[21:45:38] media: Spotify reports playing, song 'Take My Breath Away - Love Theme from "Top Gun"', artist 'Berlin', length 256 s
+[21:45:38] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[21:45:38] custom-radio: Custom volume 85
+[21:45:39] custom-radio: Custom volume 90
+[21:45:39] custom-radio: previous track
+[21:45:39] custom-radio: Custom volume 85
+[21:45:39] custom-radio: Custom volume 90
+[21:45:40] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[21:45:41] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[21:45:42] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[21:45:43] radio HUD: car enter, quick-select shown, last query 15 ms ago
+[21:45:43] custom-radio: next track
+[21:45:44] media: Spotify reports playing, song 'One of These Nights - 2013 Remaster', artist 'Eagles', length 292 s
+[21:45:44] custom-radio: [Spotify] Eagles - One of These Nights - 2013 Remaster
+[21:45:46] custom-radio: next track
+[21:45:46] media: Spotify reports playing, song 'Sunglasses At Night', artist 'Corey Hart', length 320 s
+[21:45:46] custom-radio: [Spotify] Corey Hart - Sunglasses At Night
+[21:45:48] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[21:45:49] custom-radio: car radio off
+[21:45:49] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[21:45:50] radios: radio object 000200326B237612: off, on Custom (station F60CF1EA)
+[21:45:50] media: Spotify reports paused, song 'Sunglasses At Night', artist 'Corey Hart', length 320 s
+[21:45:50] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[21:45:51] game-sound: a stream plays Custom's song (LET_YOUR_LOVE_FLOW, 188.0 s)
+[21:45:51] game-sound: the game switched Custom's song after a 1062 ms gap; your music carries on
+[21:45:51] media: Spotify reports playing, song 'Sunglasses At Night', artist 'Corey Hart', length 320 s
+[21:46:09] game-sound: silenced Custom's DJ (end-of-song line), 271.4 s into Custom's song
+[21:46:09] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[21:46:09] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[21:46:09] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[21:46:10] media: Spotify reports paused, song 'Sunglasses At Night', artist 'Corey Hart', length 320 s
+[21:46:13] custom-radio: car radio on
+[21:46:13] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[21:46:13] game-sound: Custom's sound ran short (2 time(s) so far); a short gap while it buffers
+[21:46:13] game-sound: the game switched Custom's song after a 3140 ms gap; your music carries on
+[21:46:13] media: Spotify reports playing, song 'Sunglasses At Night', artist 'Corey Hart', length 320 s
+[21:46:13] radios: radio object 000200326B237612: on, on Custom (station F60CF1EA)
+[21:46:14] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[21:46:17] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[21:46:17] media: Spotify reports paused, song 'Sunglasses At Night', artist 'Corey Hart', length 320 s
+[21:46:18] native radio: opening Custom Radio Settings
+[21:46:34] world mix: Custom has no genre (world_genre=none)
+[21:46:34] world mix: never: a car or place whose pick lands on Custom picks again (world_genre=none)
+[21:46:45] native radio: sidebar: Back kept native radio path
+[21:46:45] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[21:46:46] game-sound: the game switched Custom's song after a 29437 ms gap; your music had moved on
+[21:46:46] media: Spotify reports playing, song 'Sunglasses At Night', artist 'Corey Hart', length 320 s
+[21:46:46] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[21:46:46] bar: shown
+[21:46:48] custom-radio: next track
+[21:46:48] media: Spotify reports playing, song 'Everybody Wants To Rule The World', artist 'Tears For Fears', length 251 s
+[21:46:48] custom-radio: [Spotify] Tears For Fears - Everybody Wants To Rule The World
+[21:46:49] custom-radio: next track
+[21:46:50] media: Spotify reports playing, song 'Easy Lover', artist 'Philip Bailey', length 306 s
+[21:46:50] custom-radio: [Spotify] Philip Bailey - Easy Lover
+[21:46:51] custom-radio: next track
+[21:46:51] media: Spotify reports playing, song 'The Power Of Love', artist 'Huey Lewis & The News', length 234 s
+[21:46:52] custom-radio: [Spotify] Huey Lewis & The News - The Power Of Love
+[21:46:55] custom-radio: game radio station 5869FB39 (wheel current=clone: 1)
+[21:46:55] bar: hidden
+[21:46:55] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[21:46:55] radios: radio object 000200326B237612: on (station 5869FB39)
+[21:46:55] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[21:46:56] media: Spotify reports paused, song 'The Power Of Love', artist 'Huey Lewis & The News', length 234 s
+[21:47:03] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[21:47:07] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[21:47:07] bar: shown
+[21:47:07] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[21:47:07] radios: radio object 000200326B237612: on, on Custom (station F60CF1EA)
+[21:47:07] media: Spotify reports playing, song 'The Power Of Love', artist 'Huey Lewis & The News', length 234 s
+[21:47:07] game-sound: a stream plays Custom's song (LET_YOUR_LOVE_FLOW, 188.0 s)
+[21:47:07] game-sound: the game switched Custom's song after a 10953 ms gap; your music had moved on
+[21:47:10] radio HUD: car exit, quick-select unknown, last query 32 ms ago
+[21:47:10] bar: hidden
+[21:47:24] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[21:47:24] bar: shown
+[21:47:26] custom-radio: game radio station 5869FB39 (wheel current=clone: 1)
+[21:47:26] bar: hidden
+[21:47:26] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[21:47:26] radios: radio object 000200326B237612: on (station 5869FB39)
+[21:47:26] media: Spotify reports paused, song 'The Power Of Love', artist 'Huey Lewis & The News', length 234 s
+[21:47:27] radio HUD: car exit, quick-select unknown, last query 32 ms ago
+[21:47:28] radios: radio object 000201526B237770: off (station 00000000)
+[21:47:28] radios: radio object 000201556B237770: off (station 00000000)
+[21:47:28] radios: radio object 000201546B237770: off (station 00000000)
+[21:47:28] radios: radio object 000201576B237770: off (station 00000000)
+[21:47:28] radios: radio object 000201586B237770: off (station 00000000)
+[21:47:28] radios: radio object 000201596B237770: off (station 00000000)
+[21:47:28] radios: radio object 000201566B237770: off (station 00000000)
+[21:47:28] radios: radio object 0002015F6B237770: off (station 00000000)
+[21:47:28] radios: radio object 000201766B237770: off (station 00000000)
+[21:47:44] radios: a radio object is gone
+[21:47:44] radios: a radio object is gone
+[21:47:44] radios: a radio object is gone
+[21:47:44] radios: a radio object is gone
+[21:47:52] radios: a radio object is gone
+[21:47:52] radios: a radio object is gone
+[21:47:52] radios: a radio object is gone
+[21:47:52] radios: a radio object is gone
+[21:47:52] radios: a radio object is gone
+[21:47:54] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[21:47:55] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[21:47:55] radios: radio object 000200326B237612: on, on Custom (station F60CF1EA)
+[21:47:55] bar: shown
+[21:47:55] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[21:47:55] media: Spotify reports playing, song 'The Power Of Love', artist 'Huey Lewis & The News', length 234 s
+[21:47:55] game-sound: a stream plays Custom's song (LET_YOUR_LOVE_FLOW, 188.0 s)
+[21:47:55] game-sound: the game switched Custom's song after a 29141 ms gap; your music had moved on
+[21:47:56] radio HUD: car exit, quick-select unknown, last query 32 ms ago
+[21:47:56] bar: hidden
+[21:48:08] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[21:48:09] media: Spotify reports paused, song 'The Power Of Love', artist 'Huey Lewis & The News', length 234 s
+[21:48:09] native radio: opening Custom Radio Settings
+[21:48:23] native radio: sidebar: Back kept native radio path
+[21:48:23] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[21:48:24] game-sound: the game switched Custom's song after a 16078 ms gap; your music had moved on
+[21:48:24] media: Spotify reports playing, song 'The Power Of Love', artist 'Huey Lewis & The News', length 234 s

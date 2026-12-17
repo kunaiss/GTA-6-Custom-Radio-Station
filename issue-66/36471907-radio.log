@@ -1,0 +1,363 @@
+[17:59:27] custom-radio: session started
+[17:59:27] game-sound: on (1623879 fingerprints, 2331 songs); Custom is heard through the game's own sound
+[17:59:27] game-sound: DJ silencer ready (39650 fingerprints of the DJ's own recordings)
+[17:59:27] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any; fixed stations stay)
+[17:59:27] custom-radio: TIDAL is not installed; its source stays hidden
+[17:59:27] custom-radio: 0 music files, mode=wheel, data folder C:\Users\brand\OneDrive\Documents\Vodka\plugins\gta6-custom-radio
+[17:59:27] custom-radio: Custom starts on its last source: Wife
+[17:59:27] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[17:59:27] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[17:59:27] radios: watching the game's radio objects (hook at game+4BF73E0)
+[17:59:27] custom-radio: remembered: last choice Custom
+[17:59:27] logo: using bundled CUSTOM artwork as Custom's logo
+[17:59:27] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[17:59:27] logo: your picture is ready (65536 bytes); the game will get it when it loads the logo
+[17:59:27] controller: reading the DualSense directly (product 0CE6)
+[17:59:28] native radio: deferring VISE pause entry until first script tick
+[17:59:28] native radio: registered Settings callbacks, 74 rows
+[17:59:28] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[17:59:29] youtube: reading https://youtube.com/playlist?list=PLw57MtTtFL1XM0cUveUvWwqK1rbBI_owV&si=bmz4u24_uz8_nCb8
+[17:59:33] youtube: 405 song(s) in https://youtube.com/playlist?list=PLw57MtTtFL1XM0cUveUvWwqK1rbBI_owV&si=bmz4u24_uz8_nCb8
+[17:59:33] youtube: reading https://youtube.com/playlist?list=PLdnMWeCbvt3I&si=bi3B8SE8JaYfKSnC
+[17:59:33] level: background measuring done: 0 songs in 0 s
+[17:59:34] logo: the game's DirectStorage reads now pass through the plugin
+[17:59:35] youtube: 51 song(s) in https://youtube.com/playlist?list=PLdnMWeCbvt3I&si=bi3B8SE8JaYfKSnC
+[17:59:35] level: background measuring done: 0 songs in 0 s
+[18:01:16] overlay: game picture 3840x2160, game window 1536x864
+[18:01:16] native radio: Custom Radio Settings registered via VISE pause_menu API on first script tick
+[18:01:16] song: entity station lookup found; song lines follow each radio's station exactly
+[18:01:16] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[18:01:16] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[18:01:16] text: template +00: 00007ffe6e321a20 00000016a3862c72
+[18:01:16] text: template +10: 00007ffe6e321a20 00000016a3862c8d
+[18:01:16] text: template +20: 00007ffe6e321a20 00000016a3862c97
+[18:01:16] text: template +30: 00007ffe6e321a20 00000016a3862dac
+[18:01:16] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[18:01:16] text: Custom label F60CF1EA now reads "Custom"
+[18:01:16] custom-radio: Custom text label check: exists
+[18:01:16] wheel: obj 10f43e9f0 count 141 wheel 22
+[18:01:16] wheel: tpl +000: b0b3492e01000000 0e00000000000000 2000000004000000 d0b3492e01000000
+[18:01:16] wheel: tpl +020: b00327c702000000 d0c92ac702000000 50cdb85402000000 e0f32ec702000000
+[18:01:16] wheel: tpl +040: 1ba70e6400000000 0000000000000000 8cbcb80700000000 0000803e0000803f
+[18:01:16] wheel: tpl +060: 000000000000003f 0000803f00000000 0000000000000000 000000000000803f
+[18:01:16] wheel: tpl +080: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +0A0: 010101010000003f 0000003f00000000 5a76d66600000000 0000000000000000
+[18:01:16] wheel: tpl +0C0: f9a45f1100000000 0000803e0000803f 000000000000803e 0000803f00000000
+[18:01:16] wheel: tpl +0E0: 0000000000000000 000000000000803f 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +100: 0000000000000000 0000000000000000 010101000000003f 0000003f00000000
+[18:01:16] wheel: tpl +120: 0a0000000a000000 0000000000000000 64e5bf957badb47c aef5ba95adf5ba95
+[18:01:16] wheel: tpl +140: 7eadb47cbe77ef9d 76e87e2e7fadb47c cec9699868f87d32 00000000ffffffff
+[18:01:16] wheel: tpl +160: 7f00000000000000 0000000000000000 00000000e8030000 0000000000000000
+[18:01:16] wheel: tpl +180: 0000000000000000 0100000000000000 48b5492e01000000 0000000000000000
+[18:01:16] wheel: tpl +1A0: 085dbcaa00000000 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +1C0: 2400000000000000 000000000000803f 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +1E0: 0000000000000000 0000000000000000 010101010000003f 0000003f00000000
+[18:01:16] wheel: tpl +200: f7e4426b00000000 0000000000000000 29895adc00000000 9a99993f0000803f
+[18:01:16] wheel: tpl +220: 0000803f0000003f 0000803f00000000 0000000000000000 0000803fcdcccc3d
+[18:01:16] wheel: tpl +240: 0000000000000000 0000000000000000 0000000000000000 ffffffff00000000
+[18:01:16] wheel: tpl +260: 0100000000000000 20b6492e01000000 6064506d00000000 0000000000000000
+[18:01:16] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[18:01:16] wheel: tpl +2A0: 0000000000000000 3333333f9a99193e 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +2C0: 0000000000000000 0000000000000000 01000100ec51383e ec51383e00000000
+[18:01:16] wheel: tpl +2E0: 686df76f00000000 0000000000000000 60abbe8801000000 cdcc4c3e00000000
+[18:01:16] wheel: tpl +300: 0000003f0000003f 0000803fae47e13d e17a143f00000000 cdcccc3d9a99993e
+[18:01:16] wheel: tpl +320: 0000003f00000000 0000000000000000 ffffffff00000000 0000000000000000
+[18:01:16] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +360: 00bd590e01000000 0000000000000000 0000000000000000 74f6590e01000000
+[18:01:16] wheel: tpl +380: f86d580e01000000 0000000000000000 0000000000000000 708207f344fddb3f
+[18:01:16] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 80b5352e01000000
+[18:01:16] wheel: tpl +3C0: 0b00000000000000 0700000000000001 305e512e01000000 1d00000000000000
+[18:01:16] wheel: tpl +3E0: 1300000033333301 0000000000000000 000000000ad7233d 0000000000000000
+[18:01:16] wheel: tpl +400: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +420: 000000000000003f 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +440: 0000000000000000 0000000000000000 000000000000803e 0000000000000000
+[18:01:16] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +480: 0000000000000000 0000000000000000 000000000000003f 0000000000000000
+[18:01:16] wheel: tpl +4A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +4C0: 000000000000803e 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +600: 0000000007000000 0000cc3d00000000 070000000000803e cf62241dffffffff
+[18:01:16] wheel: tpl +620: 000000007293f343 0000000000000000 0000000000000000 0000000000000000
+[18:01:16] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000000000000 0000003f00000000
+[18:01:16] wheel: tpl +660: 10ba492e60060000 7006000000000104 20ba492e01000000 1100000000000000
+[18:01:16] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[18:01:16] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[18:01:16] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[18:01:16] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[18:01:16] wheel: clone 000001637C8D0000 from template 12e49b3b0 (4 self-pointers rebased, asset 224 bytes)
+[18:01:16] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[18:01:16] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[18:01:16] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010148dc5e00
+[18:01:16] wheel: obj +020: 6039492e01000000 0000000058dc5e00 b04c492e01000000 0100000068dc5e00
+[18:01:16] wheel: ui table 12e5369f0 count 24 capacity 24
+[18:01:16] wheel: ui table moved to 000001637C8E0000 with a Custom record (label F60CF1EA) ok
+[18:01:16] custom-radio: on foot, no car radio to restore; the restore wait is over
+[18:01:16] game-sound: Custom set to songs only (no ads or talk segments)
+[18:01:16] radiovol: game volume sliders 5 10 10 10 10 0
+[18:01:16] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[18:01:16] radio HUD: renderer=VISE
+[18:01:16] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[18:01:17] logo: the game is loading the logo texture; it gets your picture
+[18:01:19] radios: radio object 000200076B23183E: off (station 00000000)
+[18:01:19] radios: radio object 0002000B6B23183F: off (station 00000000)
+[18:01:32] radios: a radio object is gone
+[18:02:25] radios: radio object 0002005F6B231881: off (station 00000000)
+[18:02:43] game-sound: a stream plays Custom's song (TALKIN_TO_MYSELF_AGAIN, 199.6 s)
+[18:02:43] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[18:02:43] game-sound: Custom's sound ran short (1 time(s) so far); a short gap while it buffers
+[18:02:43] level: NateWantsToBattle - Phantom (Official Music Video): measured -7.3 LUFS, gain -4.7 dB
+[18:02:43] custom-radio: [Wife] NateWantsToBattle - Phantom (Official Music Video)
+[18:02:43] custom-radio: wheel label now shows songs, e.g. "Custom"
+[18:02:43] custom-radio: radio clock: 85 s away, on to 1:25
+[18:03:18] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[18:03:18] custom-radio: car radio off
+[18:03:18] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:03:18] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[18:03:18] radios: radio object 000200076B23183E: off, on Custom (station F60CF1EA)
+[18:03:19] custom-radio: car radio on
+[18:03:19] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[18:03:19] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[18:03:19] bar: VISE overlay draws at 1536x864 (game window 1536x864)
+[18:03:19] bar: VISE overlay draws at 1920x1080 (game window 1536x864)
+[18:03:19] radios: radio object 000200076B23183E: on, on Custom (station F60CF1EA)
+[18:03:28] custom-radio: car radio off
+[18:03:28] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[18:03:29] radios: radio object 000200076B23183E: off, on Custom (station F60CF1EA)
+[18:03:30] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[18:03:34] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[18:03:34] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:03:34] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[18:03:37] radio HUD: opener held but no car HUD; quick-select=unknown, recent metadata=0
+[18:03:37] custom-radio: car radio on
+[18:03:37] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[18:03:37] song: the radio wheel now gets Custom's song / artist lines
+[18:03:37] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[18:03:37] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[18:03:37] custom-radio: radio clock: 4 s away, on to 2:19
+[18:03:37] bar: shown
+[18:03:37] radios: radio object 000200076B23183E: on, on Custom (station F60CF1EA)
+[18:03:42] radio HUD: car exit, quick-select unknown, last query 125 ms ago
+[18:03:43] bar: hidden
+[18:03:43] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[18:03:43] bar: shown
+[18:03:46] custom-radio: repeat on for this song (1 time(s), 0 = until stopped)
+[18:03:46] custom-radio: This song plays once more
+[18:03:49] custom-radio: repeat off (1 time(s), 0 = until stopped)
+[18:03:49] custom-radio: Repeat off
+[18:03:50] radio HUD: car exit, quick-select unknown, last query 156 ms ago
+[18:03:50] bar: hidden
+[18:03:51] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[18:03:56] native radio: opening Custom Radio Settings
+[18:04:04] native radio: sidebar: Back kept native radio path
+[18:04:04] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[18:04:06] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[18:04:07] native radio: opening Custom Radio Settings
+[18:04:35] native radio: sidebar: Back kept native radio path
+[18:04:35] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[18:04:54] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[18:04:55] native radio: opening Custom Radio Settings
+[18:05:14] controller: the PlayStation controller went away (keeps looking)
+[18:05:14] controller: no PlayStation controller found yet (keeps looking)
+[18:05:18] controller: reading the DualSense directly (product 0CE6)
+[18:07:13] native radio: radio context changed: 6 visible rows
+[18:07:30] native radio: radio context changed: 7 visible rows
+[18:07:51] world mix: Custom has no genre (world_genre=none)
+[18:07:51] world mix: never: a car or place whose pick lands on Custom picks again (world_genre=none)
+[18:07:52] world mix: Custom has the genre 'modern_hip_hop': cars and world radios that like it may play Custom
+[18:07:52] world mix: the game changed Custom's genre (0); set back
+[18:07:52] world mix: Custom has the genre 'classic_hip_hop': cars and world radios that like it may play Custom
+[18:07:52] world mix: the game changed Custom's genre (10e586cd8); set back
+[18:07:52] world mix: Custom has the genre 'latin_hip_hop': cars and world radios that like it may play Custom
+[18:07:52] world mix: the game changed Custom's genre (10e586cc8); set back
+[18:07:53] world mix: Custom has the genre 'grime': cars and world radios that like it may play Custom
+[18:07:53] world mix: Custom has the genre 'hip_hop': cars and world radios that like it may play Custom
+[18:07:53] world mix: Custom has the genre 'eighties_pop': cars and world radios that like it may play Custom
+[18:07:53] world mix: Custom has the genre 'synth_pop': cars and world radios that like it may play Custom
+[18:07:53] world mix: Custom has the genre 'pop_rnb': cars and world radios that like it may play Custom
+[18:07:54] world mix: Custom has the genre 'pop_ballads': cars and world radios that like it may play Custom
+[18:07:54] world mix: Custom has the genre 'pop': cars and world radios that like it may play Custom
+[18:07:54] world mix: Custom has the genre 'classic_rock': cars and world radios that like it may play Custom
+[18:07:54] world mix: Custom has the genre 'modern_rock': cars and world radios that like it may play Custom
+[18:07:55] world mix: Custom has the genre 'punk': cars and world radios that like it may play Custom
+[18:07:55] world mix: Custom has the genre 'surf': cars and world radios that like it may play Custom
+[18:07:55] world mix: Custom has the genre 'rock_ballads': cars and world radios that like it may play Custom
+[18:07:55] world mix: Custom has the genre 'rock': cars and world radios that like it may play Custom
+[18:07:55] world mix: Custom has the genre 'club_edm': cars and world radios that like it may play Custom
+[18:07:56] world mix: Custom has the genre 'club_house': cars and world radios that like it may play Custom
+[18:07:56] world mix: Custom has the genre 'club_techno': cars and world radios that like it may play Custom
+[18:07:56] world mix: Custom has the genre 'latin_dance': cars and world radios that like it may play Custom
+[18:07:57] world mix: Custom has the genre 'dance': cars and world radios that like it may play Custom
+[18:07:57] world mix: Custom has the genre 'latin_pop': cars and world radios that like it may play Custom
+[18:07:57] world mix: Custom has the genre 'latin_classic_pop': cars and world radios that like it may play Custom
+[18:07:57] world mix: Custom has the genre 'latin_modern_pop': cars and world radios that like it may play Custom
+[18:07:57] world mix: Custom has the genre 'mexican': cars and world radios that like it may play Custom
+[18:07:57] world mix: Custom has the genre 'latin': cars and world radios that like it may play Custom
+[18:07:58] world mix: Custom has the genre 'country_classic': cars and world radios that like it may play Custom
+[18:07:58] world mix: Custom has the genre 'country_modern': cars and world radios that like it may play Custom
+[18:07:58] world mix: Custom has the genre 'country': cars and world radios that like it may play Custom
+[18:07:58] world mix: Custom has the genre 'reggae_classic': cars and world radios that like it may play Custom
+[18:07:58] world mix: Custom has the genre 'reggae_modern': cars and world radios that like it may play Custom
+[18:07:58] world mix: Custom has the genre 'reggae': cars and world radios that like it may play Custom
+[18:07:59] world mix: Custom has the genre 'smooth_jazz': cars and world radios that like it may play Custom
+[18:07:59] world mix: Custom has the genre 'jazz': cars and world radios that like it may play Custom
+[18:07:59] world mix: Custom has the genre 'soul': cars and world radios that like it may play Custom
+[18:07:59] world mix: Custom has the genre 'funk': cars and world radios that like it may play Custom
+[18:07:59] world mix: Custom has the genre 'motown': cars and world radios that like it may play Custom
+[18:07:59] world mix: Custom has the genre 'blues': cars and world radios that like it may play Custom
+[18:08:00] world mix: Custom has the genre 'left_wing_talk': cars and world radios that like it may play Custom
+[18:08:00] world mix: Custom has the genre 'right_wing_talk': cars and world radios that like it may play Custom
+[18:08:00] world mix: Custom has the genre 'talk_radio': cars and world radios that like it may play Custom
+[18:08:00] world mix: Custom has the genre 'club_hiphop_classic': cars and world radios that like it may play Custom
+[18:08:00] world mix: Custom has the genre 'club_hiphop_modern': cars and world radios that like it may play Custom
+[18:08:00] world mix: Custom has the genre 'club_rock_classic': cars and world radios that like it may play Custom
+[18:08:01] world mix: Custom has the genre 'haitian': cars and world radios that like it may play Custom
+[18:08:01] world mix: Custom has the genre 'eighties': cars and world radios that like it may play Custom
+[18:08:01] world mix: Custom has the genre 'ballads': cars and world radios that like it may play Custom
+[18:08:01] world mix: Custom has the genre 'classical': cars and world radios that like it may play Custom
+[18:08:01] world mix: Custom has the genre 'meditation': cars and world radios that like it may play Custom
+[18:08:01] world mix: Custom has the genre 'all': cars and world radios that like it may play Custom
+[18:08:02] world mix: Custom has the genre 'metal': cars and world radios that like it may play Custom
+[18:08:02] world mix: Custom has the genre 'nu_metal': cars and world radios that like it may play Custom
+[18:08:02] world mix: Custom has the genre 'thrash_metal': cars and world radios that like it may play Custom
+[18:08:02] world mix: Custom has the genre 'club_dance': cars and world radios that like it may play Custom
+[18:08:02] world mix: Custom has the genre 'club_pop': cars and world radios that like it may play Custom
+[18:08:02] world mix: Custom has the genre 'club_latin_dance': cars and world radios that like it may play Custom
+[18:08:03] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[18:08:03] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any; fixed stations stay)
+[18:08:03] world mix: Custom has no genre (world_genre=none)
+[18:08:03] world mix: never: a car or place whose pick lands on Custom picks again (world_genre=none)
+[18:08:03] world mix: Custom has the genre 'modern_hip_hop': cars and world radios that like it may play Custom
+[18:08:04] world mix: Custom has the genre 'classic_hip_hop': cars and world radios that like it may play Custom
+[18:08:04] world mix: Custom has the genre 'latin_hip_hop': cars and world radios that like it may play Custom
+[18:08:05] world mix: Custom has the genre 'grime': cars and world radios that like it may play Custom
+[18:08:05] world mix: Custom has the genre 'hip_hop': cars and world radios that like it may play Custom
+[18:08:05] world mix: Custom has the genre 'eighties_pop': cars and world radios that like it may play Custom
+[18:08:05] world mix: Custom has the genre 'synth_pop': cars and world radios that like it may play Custom
+[18:08:06] world mix: Custom has the genre 'pop_rnb': cars and world radios that like it may play Custom
+[18:08:06] world mix: Custom has the genre 'pop_ballads': cars and world radios that like it may play Custom
+[18:08:06] world mix: Custom has the genre 'pop': cars and world radios that like it may play Custom
+[18:08:06] world mix: Custom has the genre 'classic_rock': cars and world radios that like it may play Custom
+[18:08:06] world mix: Custom has the genre 'modern_rock': cars and world radios that like it may play Custom
+[18:08:06] world mix: Custom has the genre 'punk': cars and world radios that like it may play Custom
+[18:08:07] world mix: Custom has the genre 'surf': cars and world radios that like it may play Custom
+[18:08:07] world mix: Custom has the genre 'rock_ballads': cars and world radios that like it may play Custom
+[18:08:07] world mix: Custom has the genre 'rock': cars and world radios that like it may play Custom
+[18:08:07] world mix: Custom has the genre 'club_edm': cars and world radios that like it may play Custom
+[18:08:07] world mix: Custom has the genre 'club_house': cars and world radios that like it may play Custom
+[18:08:07] world mix: Custom has the genre 'club_techno': cars and world radios that like it may play Custom
+[18:08:08] world mix: Custom has the genre 'latin_dance': cars and world radios that like it may play Custom
+[18:08:08] world mix: Custom has the genre 'dance': cars and world radios that like it may play Custom
+[18:08:08] world mix: Custom has the genre 'latin_pop': cars and world radios that like it may play Custom
+[18:08:08] world mix: Custom has the genre 'latin_classic_pop': cars and world radios that like it may play Custom
+[18:08:08] world mix: Custom has the genre 'latin_modern_pop': cars and world radios that like it may play Custom
+[18:08:08] world mix: Custom has the genre 'mexican': cars and world radios that like it may play Custom
+[18:08:09] world mix: Custom has the genre 'latin': cars and world radios that like it may play Custom
+[18:08:09] world mix: Custom has the genre 'country_classic': cars and world radios that like it may play Custom
+[18:08:09] world mix: Custom has the genre 'country_modern': cars and world radios that like it may play Custom
+[18:08:09] world mix: Custom has the genre 'country': cars and world radios that like it may play Custom
+[18:08:09] world mix: Custom has the genre 'reggae_classic': cars and world radios that like it may play Custom
+[18:08:09] world mix: Custom has the genre 'reggae_modern': cars and world radios that like it may play Custom
+[18:08:10] world mix: Custom has the genre 'reggae': cars and world radios that like it may play Custom
+[18:08:10] world mix: Custom has the genre 'smooth_jazz': cars and world radios that like it may play Custom
+[18:08:11] world mix: Custom has the genre 'jazz': cars and world radios that like it may play Custom
+[18:08:11] world mix: Custom has the genre 'soul': cars and world radios that like it may play Custom
+[18:08:12] world mix: Custom has the genre 'funk': cars and world radios that like it may play Custom
+[18:08:12] world mix: Custom has the genre 'motown': cars and world radios that like it may play Custom
+[18:08:13] world mix: Custom has the genre 'blues': cars and world radios that like it may play Custom
+[18:08:15] world mix: Custom has the genre 'left_wing_talk': cars and world radios that like it may play Custom
+[18:08:15] world mix: Custom has the genre 'right_wing_talk': cars and world radios that like it may play Custom
+[18:08:15] world mix: Custom has the genre 'talk_radio': cars and world radios that like it may play Custom
+[18:08:16] world mix: Custom has the genre 'club_hiphop_classic': cars and world radios that like it may play Custom
+[18:08:16] world mix: Custom has the genre 'club_hiphop_modern': cars and world radios that like it may play Custom
+[18:08:16] world mix: Custom has the genre 'club_rock_classic': cars and world radios that like it may play Custom
+[18:08:17] world mix: Custom has the genre 'haitian': cars and world radios that like it may play Custom
+[18:08:17] world mix: Custom has the genre 'eighties': cars and world radios that like it may play Custom
+[18:08:17] world mix: Custom has the genre 'ballads': cars and world radios that like it may play Custom
+[18:08:18] world mix: Custom has the genre 'classical': cars and world radios that like it may play Custom
+[18:08:18] world mix: Custom has the genre 'meditation': cars and world radios that like it may play Custom
+[18:08:18] world mix: Custom has the genre 'all': cars and world radios that like it may play Custom
+[18:08:18] world mix: Custom has the genre 'metal': cars and world radios that like it may play Custom
+[18:08:19] world mix: Custom has the genre 'nu_metal': cars and world radios that like it may play Custom
+[18:08:20] world mix: Custom has the genre 'thrash_metal': cars and world radios that like it may play Custom
+[18:08:21] world mix: Custom has the genre 'club_dance': cars and world radios that like it may play Custom
+[18:08:22] world mix: Custom has the genre 'club_pop': cars and world radios that like it may play Custom
+[18:08:23] world mix: Custom has the genre 'club_latin_dance': cars and world radios that like it may play Custom
+[18:08:24] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[18:08:24] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any; fixed stations stay)
+[18:08:24] world mix: Custom has no genre (world_genre=none)
+[18:08:24] world mix: never: a car or place whose pick lands on Custom picks again (world_genre=none)
+[18:08:28] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[18:08:28] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any; fixed stations stay)
+[18:08:30] world mix: Custom has no genre (world_genre=none)
+[18:08:30] world mix: never: a car or place whose pick lands on Custom picks again (world_genre=none)
+[18:08:33] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[18:08:33] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any; fixed stations stay)
+[18:09:08] native radio: sidebar: Back kept native radio path
+[18:09:08] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[18:09:15] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[18:09:15] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[18:09:15] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[18:09:15] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[18:09:16] lyrics: no synced lyrics for NateWantsToBattle - Phantom (Official Music Video)
+[18:09:23] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[18:09:23] bar: shown
+[18:09:23] custom-radio: game radio station F2082835 (wheel current=clone: 1)
+[18:09:23] bar: hidden
+[18:09:23] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[18:09:23] radios: radio object 000200076B23183E: on (station F2082835)
+[18:09:24] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[18:09:24] bar: shown
+[18:09:24] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[18:09:24] radios: radio object 000200076B23183E: on, on Custom (station F60CF1EA)
+[18:09:24] game-sound: a stream plays Custom's song (TALKIN_TO_MYSELF_AGAIN, 199.6 s)
+[18:09:24] game-sound: the game switched Custom's song after a 641 ms gap; your music carries on
+[18:09:25] radio HUD: car exit, quick-select unknown, last query 62 ms ago
+[18:09:25] bar: hidden
+[18:09:25] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[18:09:26] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[18:09:28] native radio: opening Custom Radio Settings
+[18:09:55] native radio: sidebar: Back kept native radio path
+[18:09:55] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[18:10:05] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[18:10:08] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[18:10:09] bar: shown
+[18:10:09] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[18:10:10] radio HUD: car exit, quick-select unknown, last query 62 ms ago
+[18:10:10] bar: hidden
+[18:10:10] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[18:10:19] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[18:10:19] bar: shown
+[18:10:22] custom-radio: car radio off
+[18:10:22] radios: radio object 000200076B23183E: off, on Custom (station F60CF1EA)
+[18:10:22] bar: hidden
+[18:10:22] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:10:22] radio HUD: car exit, quick-select shown, last query 406 ms ago
+[18:10:24] custom-radio: car radio on
+[18:10:24] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[18:10:24] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[18:10:24] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[18:10:24] radios: radio object 000200076B23183E: on, on Custom (station F60CF1EA)
+[18:10:24] bar: shown
+[18:10:24] game-sound: a stream plays Custom's song (TALKIN_TO_MYSELF_AGAIN, 199.6 s)
+[18:10:24] game-sound: the game switched Custom's song after a 2375 ms gap; your music carries on
+[18:10:24] radio HUD: car exit, quick-select unknown, last query 172 ms ago
+[18:10:24] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[18:10:25] bar: hidden
+[18:10:25] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[18:10:27] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[18:10:46] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[18:10:48] native radio: opening Custom Radio Settings
+[18:11:48] native radio: sidebar: Back kept native radio path
+[18:11:48] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[18:15:34] native radio: opening Custom Radio Settings
+[18:15:36] native radio: sidebar: Back kept native radio path
+[18:15:36] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[18:15:40] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
