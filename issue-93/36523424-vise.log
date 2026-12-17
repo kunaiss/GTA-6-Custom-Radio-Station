@@ -1,0 +1,1398 @@
+[INFO] vise_core bootstrap started; version=0.7.1; root=E:\Games\GTA 6\Launchers\Lapcity Main\Larp\bin
+[INFO] loaded config from 'vise.ini': tick_hz=60 game_tick=frame enable_plugin_watch=false poll_interval_ms=25 log_level=INFO enable_luau_watch=true enable_overlay=true profiles_dir='profiles' plugins_dir='plugins' scripts_dir='scripts'
+[INFO] loaded native map build='1.0.2.1' entries=6829 from 'natives.1.0.2.1.json'
+[INFO] loaded profile build='1.0.2.1' executable='game_scarlett_master.exe' image_size=184995840 coff_timestamp=0x6AF783D4 from '1.0.2.1.json'
+[INFO] native map catalog load complete: files=1, entries=6829
+[INFO] matched target image: build='1.0.2.1' executable='game_scarlett_master.exe' base=0x000001F566EC0000 image_size=184995840 coff_timestamp=0x6AF783D4
+[INFO] game ui: archive factory hooks installed
+[INFO] live native handler verification: verified=6829, skipped=0
+[INFO] profile code patterns searched 95 MiB of code (1 readable runs) in 1323 ms
+[WARN] VISE::_SET_TEXT_LABEL not offered: its game code was not found ('words_of': the code at 0x0375D280 is not what it should be)
+[INFO] save blob installed (story saves carry the scripts' blobs)
+[INFO] VISE::_SHOW_HINT ready (the game's hint box; found by the profile's code patterns)
+[INFO] VISE::_SET_INTERACTION_PROMPT_TEXT ready (found by the profile's code patterns)
+[INFO] VISE::_ADD_TEXT_MESSAGE ready (found by the profile's code patterns)
+[INFO] VISE::_LOAD_OUTFIT_COLLECTION ready (found by the profile's code patterns)
+[INFO] VISE::_REQUEST_MODEL_OUTFIT ready (found by the profile's code patterns)
+[INFO] VISE::_GET_OUTFIT_COLLECTION_ITEM ready (found by the profile's code patterns)
+[INFO] VISE::_CREATE_VEHICLE ready (found by the profile's code patterns)
+[INFO] VISE::_SET_TIMECYCLE_VAR_OVERRIDE, VISE::_CLEAR_TIMECYCLE_VAR_OVERRIDE and VISE::_GET_TIMECYCLE_VAR ready (found by the profile's code patterns)
+[INFO] VISE::_CREATE_PED ready (PED::_CREATE_PED_OUTFIT)
+[INFO] VISE::_CREATE_OBJECT ready (OBJECT::CREATE_OBJECT_NO_OFFSET)
+[INFO] VISE::_GIVE_ITEM_TO_PED ready (WEAPON::_GIVE_WEAPON_TO_PED_WITH_OPTIONS)
+[INFO] VISE::_SHOW_OBJECTIVE and VISE::_CLEAR_OBJECTIVE ready (found by the profile's code patterns)
+[INFO] VISE::_START_GPS_ROUTE ready
+[INFO] VISE::_ADD_CASH ready
+[INFO] VISE::_GET_BANK_BALANCE ready
+[INFO] VISE::_LX_BANK ready
+[INFO] VISE::_SHOW_SUBTITLE and VISE::_CLEAR_SUBTITLE ready (1.0.2.1 SubtitleData verified)
+[INFO] VISE::_WARDROBE_ITEM_COUNT / _GET_ITEM / _HAS_ITEM / _ADD_ITEM ready
+[INFO] live native discovery complete: named=6829, pdata_total=6820, total_registered=6854
+[INFO] game ui: text lookup hook installed
+[INFO] game ui: alert button hook installed
+[INFO] game ui pages: ready (text and button hooks installed)
+[INFO] game ui pause rows: ready (four detours installed)
+[INFO] game ui pause rows: ready
+[INFO] game ui settings rows: ready (two detours installed)
+[INFO] game ui settings rows: ready
+[INFO] game ui: picture asset override and image gates installed
+[INFO] game ui picture override: ready
+[INFO] game ui: radio station parser hook installed
+[INFO] game ui radio: ready
+[INFO] game ui: phone home and grid hooks installed
+[INFO] game ui: phone item source hook installed
+[INFO] game ui phone: ready
+[INFO] game ui: map style search and style set test hooks installed
+[INFO] game ui map styles: ready
+[INFO] game ui: map sprite hooks installed (lookup=1 list=1 sizing=1)
+[INFO] game ui map sprites: ready
+[INFO] game ui: map filter row hooks installed (colour=1)
+[INFO] game ui address table: hud verified=15 missing=0; pause verified=7 of 7; settings verified=7 of 7 (no game call is made until every required byte matches); ready=yes
+[INFO] native registry attached to core (count=6854)
+[INFO] script ticks wait for a game script with a resource container (check at 0x000001F567914D90, rva=0x00A54D90, found by the profile's code pattern)
+[INFO] script-thread inline hook installed at 0x000001F56ACA2550 (rva=0x03DE2550, patch_len=19)
+[INFO] VISE::_IS_MISSION_ACTIVE ready
+[INFO] VISE::_FLOW_RUN ready
+[INFO] VISE::_FLOW_STATUS ready
+[INFO] VISE::_STORY_SAVE_WRITE_COUNT ready
+[INFO] VISE::_FLOW_IS_RUNNING ready
+[INFO] VISE::_FLOW_ACTIVE_COUNT ready
+[INFO] VISE::_FLOW_ACTIVE_NODE ready
+[INFO] VISE::_FLOW_REFRESH ready
+[INFO] VISE::_FLOW_PASS_NODE ready
+[INFO] game ui map rows: ready
+[INFO] game ui surfaces: hud=ready (types 0,1,3,4,6,7,8,11,12; verified 15 of 15); prompt=ready (verified 2 of 2); groups=prompts; pictures=ready (verified 10 of 10, override=ready); text=ready; pages=ready (verified 6 of 6); radio=ready (verified 2 of 2); phone=ready (verified 14 of 14); phone_app_events=ready; phone_contacts=ready; phone_call_screen=ready; phone_grid_v1=ready; map=ready (verified 24 of 24); map_sprites=ready (verified 17 of 17); map_rows=ready (verified 24 of 24); pause/settings=ready
+[INFO] attached ViceHook compatibility bridge from 'E:\Games\GTA 6\Launchers\Lapcity Main\Larp\bin\ViceHook.dll'
+[INFO] custom-radio: session started
+[INFO] game-sound: on (1623879 fingerprints, 2331 songs); Custom is heard through the game's own sound
+[INFO] game-sound: DJ silencer ready (39650 fingerprints of the DJ's own recordings)
+[INFO] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any; fixed stations stay)
+[INFO] custom-radio: TIDAL is not installed; its source stays hidden
+[INFO] custom-radio: 238 music files, mode=wheel, data folder E:\Games\GTA 6\Launchers\Lapcity Main\Larp\bin\plugins\gta6-custom-radio
+[INFO] custom-radio: Custom starts on its last source: Local Music
+[INFO] controller: no PlayStation controller found yet (keeps looking)
+[INFO] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[INFO] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[INFO] radios: watching the game's radio objects (hook at game+4BF73E0)
+[INFO] custom-radio: remembered: last choice Custom
+[INFO] logo: using bundled CUSTOM artwork as Custom's logo
+[INFO] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[INFO] native radio: pause entries: failed to hook settings tabs: UI callback unavailable
+[INFO] native radio: game UI check or registration failed; original Settings unchanged
+[INFO] native radio: VISE sharing unavailable; using the pause-only compatibility panel.
+[INFO] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[INFO] vise-menu: loaded profile settings & 0 bookmark(s)
+[INFO] vise-menu loaded (live D3D11 overlay active; press F5)
+[INFO] [vise-mnk] standby: larp.exe provides native mouse and keyboard (larp). Set enabled=1 in vise-mnk.ini to opt in.
+[INFO] [vise-mnk] registered submenu inside vise-menu Extensions
+[INFO] [vise-vfs] initial scan: 0 loose override(s) across 0 mount(s) [none] (0 KB)
+[INFO] [vise-vfs] initial stream scan: 0 stream asset(s) (0 KB, ignored=1)
+[INFO] [vise-vfs] standby: 0 loose overrides (fiDevice hook stays unpatched for zero I/O overhead until Rescan)
+[INFO] [vise-vfs] standby: 0 stream assets (RawStreamer hook stays unpatched until Rescan)
+[INFO] [vise-vfs] registered submenu inside vise-menu Extensions
+[INFO] loaded plugin 'gta6-custom-radio.asi'
+[INFO] loaded plugin 'vise-luau.asi'
+[INFO] loaded plugin 'vise-menu.asi'
+[INFO] loaded plugin 'vise-mnk.asi'
+[INFO] loaded plugin 'vise-vfs.asi'
+[INFO] plugin directory load complete: loaded=5, failed=0, plain=0
+[INFO] Luau game UI bridge bound (available=yes)
+[INFO] Luau spawn interception bridge bound
+[INFO] luau directory watch active: 'E:\Games\GTA 6\Launchers\Lapcity Main\Larp\bin\scripts'
+[INFO] Luau custom UI/HUD bridge bound to DX12 ImGui overlay
+[INFO] DX12 ImGui overlay installed (Insert toggle yielded to vise-menu.asi)
+[WARN] game ui atlas: read gfxfontlib_efigs.gfx by its place in scaleform_fontlib.rpf (0: 5377451 GFX, 1: 5376191 GFX, 2: 926563 GFX, 3: 5391677 GFX, 4: 6605786 GFX, 5: 1867821 GFX)
+[WARN] game ui atlas: read input_icons.gfx by its place in scaleform_platform_xbsx.rpf (0: refused, 1: refused, 2: refused, 3: 28148 GFX, 4: 777092 GFX, 5: 824949 GFX, 6: 314641 GFX)
+[INFO] save blob: SARC0001 read by the title (read_async, caller +0x55DF989): 0 of ours, new generation
+[INFO] save blob: SARC0001 read by the title (read_async, caller +0x55DF989): 0 of ours, same load
+[INFO] logo: your picture is ready (65536 bytes); the game will get it when it loads the logo
+[INFO] logo: the game's DirectStorage reads now pass through the plugin
+[INFO] [vise-menu] live tick active: ped=(0xB16E73A5BC931F7D,0x200016B2450BC) pos=(-1206.2,89.5,0.5) clock=18:35 base=0x1F566EC0000 weathers=168
+[INFO] script-thread bridge locked onto rich scrProgram=0x0000000E86A00000 (script_hash=0x5B5EEFFE, ped_task=true, obj_task=true, veh_task=true, ranges=2)
+[INFO] overlay: game picture 3840x2160, game window 2560x1440
+[INFO] song: entity station lookup found; song lines follow each radio's station exactly
+[INFO] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[INFO] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[INFO] text: template +00: 000001f56d3c1a20 0000000ec3562c72
+[INFO] text: template +10: 000001f56d3c1a20 0000000ec3562c8d
+[INFO] text: template +20: 000001f56d3c1a20 0000000ec3562c97
+[INFO] text: template +30: 000001f56d3c1a20 0000000ec3562dac
+[INFO] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[INFO] text: Custom label F60CF1EA now reads "Custom"
+[INFO] custom-radio: Custom text label check: exists
+[INFO] wheel: obj d0e38e640 count 141 wheel 22
+[INFO] wheel: tpl +000: 8033fc2e0d000000 0e00000000000000 2000000003000000 a033fc2e0d000000
+[INFO] wheel: tpl +020: 30ec497f0e000000 f0d24b7f0e000000 80af4f7f0e000000 0000000000000000
+[INFO] wheel: tpl +040: 0000000000000000 0000000000000000 6c185d7000000000 0000000000000000
+[INFO] wheel: tpl +060: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +080: b0d8be3000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +0A0: 0000000000000000 0000000000000000 e3166a2e00000000 0000000000000000
+[INFO] wheel: tpl +0C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +0E0: be7d8f8e00000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +100: 0000000000000000 0000000000000000 4031987200008001 0000000000010000
+[INFO] wheel: tpl +120: 0a0000000a000000 0000000000000000 64adb47c2faeb08d ab2c9c1dd8d0f926
+[INFO] wheel: tpl +140: a72c9c1d717b9bfc a93699a608caee3d a42c9c1dbc77ef9d 00000000ffffffff
+[INFO] wheel: tpl +160: 7f00000000000000 0000000000000000 495dc2f5e8030000 0000000000000000
+[INFO] wheel: tpl +180: 0000000000000000 0100000000000000 1835fc2e0d000000 0000000000000000
+[INFO] wheel: tpl +1A0: 0f24ddbf00000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +1C0: 2400000000000000 0000000000000000 5fedd50800000000 0000000000000000
+[INFO] wheel: tpl +1E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +200: d31c1cd900000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +220: 0000000000000000 0000000000000000 0ee8f7b900000000 0000000000000000
+[INFO] wheel: tpl +240: 0000000000000000 0000000000000000 0000000000000000 ffffffff00000000
+[INFO] wheel: tpl +260: 0100000000000000 f035fc2e0d000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[INFO] wheel: tpl +2A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +2C0: 2d77001800000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +2E0: 0000000000000000 0000000000000000 6ee300ef00000000 0000000000000000
+[INFO] wheel: tpl +300: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +320: cf736fff00000000 0000000000000000 ffffffff00000000 0000000000000000
+[INFO] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +360: 2052d20d0d000000 0000000000000000 0000000000000000 948bd20d0d000000
+[INFO] wheel: tpl +380: 1803d10d0d000000 0000000000000000 0000000000000000 09c8bde642d2d43f
+[INFO] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 8026e42e0d000000
+[INFO] wheel: tpl +3C0: 0b00000000000000 0700000000000001 20de602e0d000000 1d00000000000000
+[INFO] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +400: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +440: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +480: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +4A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +600: 0000000007000000 0000001000000000 0700000000000000 cf08888dffffffff
+[INFO] wheel: tpl +620: 000000000bb9a144 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000100000000 0000000000000000
+[INFO] wheel: tpl +660: e039fc2e60060000 7006000000000104 f039fc2e0d000000 1100000000000000
+[INFO] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[INFO] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[INFO] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[INFO] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[INFO] wheel: clone 000001F8136D0000 from template d2efc3380 (4 self-pointers rebased, asset 224 bytes)
+[INFO] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[INFO] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[INFO] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010104000000
+[INFO] wheel: obj +020: 60536c2f0d000000 0000000004000000 b0666c2f0d000000 0100000004000000
+[INFO] wheel: ui table d2eacbab0 count 24 capacity 24
+[INFO] wheel: ui table moved to 000001F8136E0000 with a Custom record (label F60CF1EA) ok
+[INFO] custom-radio: on foot, no car radio to restore; the restore wait is over
+[INFO] game-sound: Custom set to songs only (no ads or talk segments)
+[INFO] radiovol: game volume sliders 10 10 10 10 10 0
+[INFO] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[INFO] radio HUD: renderer=VISE
+[INFO] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[INFO] logo: the game is loading the logo texture; it gets your picture
+[INFO] radios: radio object 000200796B2450C1: off (station 00000000)
+[INFO] radios: radio object 0002017E6B2450C2: off (station 00000000)
+[INFO] radios: radio object 000201976B2450C2: off (station 00000000)
+[INFO] radios: radio object 000201A16B2450C2: off (station 00000000)
+[INFO] radios: radio object 000201AC6B2450C3: off (station 00000000)
+[INFO] radios: radio object 000201AD6B2450C3: off (station 00000000)
+[INFO] script ticks: 385 in the last 10 s (38.5 Hz, every game frame); 1095 game script contexts passed over (no resource container)
+[INFO] game-sound: a stream plays Custom's song (THANKS_TO_THE_CATHOUSE, 160.3 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: Custom's sound ran short (1 time(s) so far); a short gap while it buffers
+[INFO] level: Arctic Monkeys - 505: ReplayGain track tag -9.0 dB, gain -3.0 dB
+[INFO] custom-radio: [Local Music] Arctic Monkeys - 505
+[INFO] custom-radio: wheel label now shows songs, e.g. "Custom"
+[INFO] custom-radio: radio clock: 12 s away, on to 0:12
+[INFO] script ticks: 259 in the last 10 s (25.9 Hz, every game frame); 1558 game script contexts passed over (no resource container)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (THANKS_TO_THE_CATHOUSE, 160.3 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 3 s away, on to 0:21
+[INFO] script ticks: 174 in the last 10 s (17.4 Hz, every game frame); 1650 game script contexts passed over (no resource container)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[INFO] radios: radio object 000200796B2450C1: off, on Custom (station F60CF1EA)
+[INFO] script ticks: 52 in the last 10 s (5.2 Hz, every game frame); 1800 game script contexts passed over (no resource container)
+[INFO] custom-radio: car radio on
+[INFO] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 5 s away, on to 0:30
+[INFO] bar: VISE overlay draws at 2560x1440 (game window 2560x1440)
+[INFO] song: the radio wheel now gets Custom's song / artist lines
+[INFO] radios: radio object 000200796B2450C1: on, on Custom (station F60CF1EA)
+[INFO] radios: radio object 0002017E6B2450C2: on (station A9A65866)
+[INFO] script ticks: 215 in the last 10 s (21.5 Hz, every game frame); 13894 game script contexts passed over (no resource container)
+[INFO] script ticks: 143 in the last 10 s (14.3 Hz, every game frame); 6878 game script contexts passed over (no resource container)
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 0002017E6B2450C2: off (station 00000000)
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 000201526B245119: off (station 00000000)
+[INFO] custom-radio: Custom volume 75
+[INFO] custom-radio: Custom Radio volume 75%
+[INFO] custom-radio: Custom volume 80
+[INFO] custom-radio: Custom Radio volume 80%
+[INFO] radios: radio object 000200806B245127: on (station A9A65866)
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 0002025B6B245137: off (station A9A65866)
+[INFO] radios: radio object 000202616B245137: off (station 00000000)
+[INFO] radios: radio object 000202626B245137: off (station 00000000)
+[INFO] radios: radio object 000202756B245137: off (station 00000000)
+[INFO] radios: radio object 000202746B245137: off (station 00000000)
+[INFO] radios: radio object 0002025B6B245137: off (station 00000000)
+[WARN] game ui phone: home registered home=0000001A83D0FBB8
+[WARN] game ui phone: call screen registered screen=0000001A839C00C8
+[WARN] game ui phone: grid clear field=0000001A83D0FBE8 home=0000001A83D0FBB8 (not home+0x28)
+[WARN] game ui phone: call screen registered screen=0000001A83EB6058
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[WARN] game ui phone: grid clear field=0000001A83D0FBE0 home=0000001A83D0FBB8
+[WARN] game ui phone: call screen unregistered
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 203.0 s into Custom's song
+[INFO] radios: radio object 000200A26B245193: off (station 00000000)
+[INFO] radios: radio object 000200A26B245193: off (station A9A65866)
+[INFO] radios: radio object 000200A26B245193: off (station 00000000)
+[INFO] game-sound: a stream plays Custom's song (NEED_A_LITTLE_TIME_OFF, 171.5 s)
+[INFO] game-sound: the game switched Custom's song after a 469 ms gap; your music carries on
+[INFO] radios: radio object 000203926B24519C: off (station 00000000)
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 0002006F6B24519F: on (station 6C585BEC)
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 000201DB6B2451BF: off (station 00000000)
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 000201D26B2451DB: off (station 00000000)
+[INFO] level: Michael Andrews & Gary Jules - Mad World: ReplayGain track tag -8.2 dB, gain -2.2 dB
+[INFO] custom-radio: [Local Music] Michael Andrews & Gary Jules - Mad World
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 0002028F6B2451F3: on, on Custom (station F60CF1EA)
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[INFO] radios: radio object 000200796B2450C1: off, on Custom (station F60CF1EA)
+[INFO] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[INFO] game-sound: Custom's sound ran short (3 time(s) so far); a short gap while it buffers
+[INFO] radios: a radio object is gone
+[WARN] game ui phone: home registered home=0000001A83EE42B8
+[WARN] game ui phone: call screen registered screen=0000001A839C07E0
+[WARN] game ui phone: grid clear field=0000001A83EE42E8 home=0000001A83EE42B8 (not home+0x28)
+[WARN] game ui phone: call screen registered screen=0000001A83D93C78
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] radios: a radio object is gone
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[WARN] game ui phone: grid clear field=0000001A83EE42E0 home=0000001A83EE42B8
+[WARN] game ui phone: call screen unregistered
+[INFO] radios: radio object 000202E96B245273: on (station A7E557A1)
+[INFO] radios: radio object 000202E96B245273: off (station 00000000)
+[INFO] radios: radio object 000202E96B245273: off (station A9A65866)
+[INFO] radios: radio object 000202E96B245273: off (station 00000000)
+[INFO] radios: a radio object is gone
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[INFO] radios: radio object 000203C46B245363: off (station 00000000)
+[INFO] radios: radio object 000203C36B245363: off (station 00000000)
+[INFO] radios: radio object 000203C86B245363: off (station 00000000)
+[INFO] radios: radio object 000203CA6B245363: off (station 00000000)
+[INFO] radios: radio object 000203C96B245363: off (station 00000000)
+[INFO] radios: radio object 000203C76B245363: off (station 00000000)
+[INFO] radios: radio object 000203CB6B245363: off (station 00000000)
+[INFO] radios: radio object 000203D06B245363: off (station 00000000)
+[INFO] radios: radio object 000203D36B245363: off (station 00000000)
+[INFO] radios: radio object 000203D26B245363: off (station 00000000)
+[INFO] radios: radio object 000203E66B245363: off (station 00000000)
+[INFO] radios: radio object 000203E56B245363: off (station 00000000)
+[INFO] radios: radio object 000203ED6B245363: off (station 00000000)
+[INFO] radios: radio object 000203EE6B245363: off (station 00000000)
+[INFO] radios: radio object 000203EC6B245363: off (station 00000000)
+[INFO] radios: radio object 000203F46B245363: off (station 00000000)
+[INFO] radios: radio object 000203F36B245363: off (station 00000000)
+[INFO] radios: radio object 000203FB6B245363: off (station 00000000)
+[INFO] radios: radio object 000200006B245364: off (station A7E557A1)
+[INFO] radios: radio object 000200006B245364: off (station 00000000)
+[INFO] radios: radio object 0002001E6B245364: off (station 00000000)
+[INFO] custom-radio: car radio on
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: on to 2:27
+[INFO] level: Tame Impala - My Old Ways: ReplayGain track tag -8.2 dB, gain -2.2 dB
+[INFO] custom-radio: [Local Music] Tame Impala - My Old Ways
+[INFO] radios: radio object 000200796B2450C1: on, on Custom (station F60CF1EA)
+[INFO] game-sound: a stream plays Custom's song (DNT_CM_HM_A_DRNKN, 126.0 s)
+[INFO] game-sound: the game switched Custom's song after a 285875 ms gap; your music had moved on
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 0002033F6B24537B: off (station 00000000)
+[INFO] radios: radio object 0002011E6B245382: off (station A7E557A1)
+[INFO] radios: radio object 000201256B245382: off (station A7E557A1)
+[INFO] radios: radio object 000201276B245382: off (station A7E557A1)
+[INFO] radios: radio object 0002012A6B245382: off (station A7E557A1)
+[INFO] radios: radio object 000201266B245382: off (station A7E557A1)
+[INFO] radios: radio object 000201286B245382: off (station A7E557A1)
+[INFO] radios: radio object 000201296B245382: off (station A7E557A1)
+[INFO] radios: radio object 0002012B6B245382: off (station 00000000)
+[INFO] radios: radio object 0002012D6B245382: off (station 00000000)
+[INFO] radios: radio object 000201246B245382: off (station 00000000)
+[INFO] radios: radio object 0002011E6B245382: off (station 00000000)
+[INFO] radios: radio object 000201256B245382: off (station 00000000)
+[INFO] radios: radio object 000201276B245382: off (station 00000000)
+[INFO] radios: radio object 0002012A6B245382: off (station 00000000)
+[INFO] radios: radio object 000201266B245382: off (station 00000000)
+[INFO] radios: radio object 000201286B245382: off (station 00000000)
+[INFO] radios: radio object 000201296B245382: off (station 00000000)
+[INFO] radios: radio object 0002012C6B245382: off (station 00000000)
+[INFO] radios: radio object 0002014C6B245382: off (station A7E557A1)
+[INFO] radios: radio object 0002014C6B245382: off (station 00000000)
+[INFO] radios: radio object 000201556B245382: off (station 00000000)
+[INFO] radios: radio object 0002015A6B245382: off (station 00000000)
+[INFO] radios: radio object 0002015F6B245382: off (station 00000000)
+[INFO] radios: radio object 000201626B245382: off (station 00000000)
+[INFO] radios: radio object 000201606B245382: off (station 00000000)
+[INFO] radios: radio object 000201636B245382: off (station 00000000)
+[INFO] radios: radio object 000201616B245382: off (station 00000000)
+[INFO] radios: radio object 000201646B245382: off (station 00000000)
+[INFO] radios: radio object 0002015E6B245382: off (station 00000000)
+[INFO] radios: radio object 0002017E6B245383: off (station A7E557A1)
+[INFO] radios: radio object 0002017E6B245383: off (station 00000000)
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 0002021E6B245386: off (station 00000000)
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 120.8 s into Custom's song
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 130.6 s into Custom's song
+[INFO] radios: a radio object is gone
+[INFO] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[INFO] game-sound: the game switched Custom's song after a 766 ms gap; your music carries on
+[INFO] radios: radio object 000200286B2453A0: off (station 00000000)
+[INFO] radios: radio object 0002001F6B2453A0: off, on Custom (station F60CF1EA)
+[INFO] radios: radio object 000200306B2453A0: off (station C93A6878)
+[INFO] radios: radio object 000200796B2450C1: on, on Custom (station F60CF1EA)
+[INFO] radios: radio object 0002001F6B2453A0: off (station 00000000)
+[INFO] radios: radio object 000200306B2453A0: off (station 00000000)
+[INFO] radios: radio object 0002001A6B2453A0: off (station 00000000)
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[INFO] radios: radio object 000200796B2450C1: off, on Custom (station F60CF1EA)
+[INFO] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[INFO] game-sound: Custom's sound ran short (4 time(s) so far); a short gap while it buffers
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[INFO] custom-radio: car radio on
+[INFO] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[INFO] radios: radio object 000200796B2450C1: on, on Custom (station F60CF1EA)
+[INFO] radios: radio object 000201EF6B2453E9: off (station 00000000)
+[INFO] radios: radio object 000201F76B2453E9: off (station 00000000)
+[INFO] radios: radio object 000202106B2453EA: off (station 00000000)
+[INFO] radios: radio object 000202146B2453EA: off (station 00000000)
+[INFO] radios: radio object 000202176B2453EA: off (station A9A65866)
+[INFO] radios: radio object 000202176B2453EA: off (station 00000000)
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 000201976B2453F5: off (station 00000000)
+[INFO] radios: a radio object is gone
+[INFO] level: HEALTH - MAX: THEME: measured -14.3 LUFS, gain +2.3 dB
+[INFO] custom-radio: [Local Music] HEALTH - MAX: THEME
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 000200F76B245405: off (station 00000000)
+[INFO] radios: radio object 000200FE6B245405: off (station 00000000)
+[INFO] radios: radio object 0002010F6B245405: off (station 00000000)
+[INFO] radios: radio object 0002011F6B245405: off (station 00000000)
+[INFO] radios: radio object 000201206B245405: off (station 00000000)
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[INFO] radios: radio object 000200796B2450C1: off, on Custom (station F60CF1EA)
+[INFO] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[INFO] radios: radio object 000200FA6B24541C: off (station 00000000)
+[INFO] radios: radio object 000200FD6B24541D: off (station 00000000)
+[INFO] radios: radio object 000200FC6B24541D: off (station 00000000)
+[INFO] radios: radio object 000201056B24541D: on (station A9A65866)
+[INFO] radios: radio object 000201076B24541D: off (station 00000000)
+[INFO] radios: radio object 000201086B24541D: off (station A9A65866)
+[INFO] radios: radio object 000201086B24541D: off (station 00000000)
+[INFO] radios: radio object 000201106B24541D: off (station 00000000)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 4 s away, on to 0:30
+[INFO] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[INFO] game-sound: the game switched Custom's song after a 125 ms gap; your music carries on
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 156.3 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 157.6 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 160.0 s into Custom's song
+[INFO] game-sound: a stream plays Custom's song (TENNESSEE_FLAT_TOP_BOX, 181.6 s)
+[INFO] game-sound: the game switched Custom's song after a 828 ms gap; your music carries on
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 3.7 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 6.7 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 10.2 s into Custom's song
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[WARN] game ui phone: home registered home=0000001A83EE59F8
+[WARN] game ui phone: grid clear field=0000001A83EE5A20 home=0000001A83EE59F8
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x000000008AA9DD09,0x0000001A839C6E18
+[WARN] game ui phone: fill end args=0x0000000000000000,0x00000000A7853678,0x0000001A839C8E18
+[INFO] game-sound: Custom's sound ran short (6 time(s) so far); a short gap while it buffers
+[WARN] game ui phone: grid clear field=0000001A83EE5A20 home=0000001A83EE59F8
+[WARN] game ui phone: grid clear field=0000001A83EE5A28 home=0000001A83EE59F8 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83EE5A20 home=0000001A83EE59F8
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[INFO] custom-radio: car radio on
+[INFO] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 3 s away, on to 2:03
+[INFO] radios: radio object 000200796B2450C1: on, on Custom (station F60CF1EA)
+[INFO] custom-radio: next track
+[INFO] level: Ren - Hi Ren: ReplayGain track tag -10.7 dB, gain -4.7 dB
+[INFO] custom-radio: [Local Music] Ren - Hi Ren
+[INFO] custom-radio: next track
+[INFO] level: Lorien Testard & Alice Duport-Percier - Lumière: ReplayGain track tag -13.5 dB, gain -7.5 dB
+[INFO] custom-radio: [Local Music] Lorien Testard & Alice Duport-Percier - Lumière
+[INFO] custom-radio: next track
+[INFO] level: Gustavo Santaolalla - Allowed to be Happy: ReplayGain track tag -16.0 dB, gain -10.0 dB
+[INFO] custom-radio: [Local Music] Gustavo Santaolalla - Allowed to be Happy
+[INFO] custom-radio: next track
+[INFO] level: Sixx:A.M. - We Will Not Go Quietly: ReplayGain track tag -6.6 dB, gain -0.6 dB
+[INFO] custom-radio: [Local Music] Sixx:A.M. - We Will Not Go Quietly
+[INFO] custom-radio: next track
+[INFO] level: Max Payne (Max Theme): measured -12.6 LUFS, gain +0.6 dB
+[INFO] custom-radio: [Local Music] Max Payne (Max Theme)
+[INFO] custom-radio: next track
+[INFO] level: Soen - Lotus: ReplayGain track tag -11.4 dB, gain -5.4 dB
+[INFO] custom-radio: [Local Music] Soen - Lotus
+[INFO] radios: radio object 0002003D6B2454C5: off (station 00000000)
+[INFO] radios: radio object 0002003F6B2454C5: off (station 00000000)
+[INFO] radios: radio object 000200406B2454C5: off (station 00000000)
+[INFO] radios: radio object 0002003E6B2454C5: off (station 00000000)
+[INFO] radios: radio object 0002004D6B2454C5: off (station 00000000)
+[INFO] radios: radio object 000200796B2450C1: off, on Custom (station F60CF1EA)
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: car radio on
+[INFO] radios: radio object 000200796B2450C1: on, on Custom (station F60CF1EA)
+[INFO] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[INFO] custom-radio: car radio off
+[INFO] radios: radio object 000200796B2450C1: off, on Custom (station F60CF1EA)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: car radio on
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[INFO] game-sound: the game switched Custom's song after a 890 ms gap; your music carries on
+[INFO] radios: radio object 000200796B2450C1: on, on Custom (station F60CF1EA)
+[INFO] game-sound: a stream plays Custom's song (PICKUP_MAN, 204.4 s)
+[INFO] game-sound: the game switched Custom's song after a 157 ms gap; your music carries on
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[WARN] game ui phone: home registered home=0000001A83D0FEB8
+[WARN] game ui phone: call screen registered screen=0000001A839C0728
+[WARN] game ui phone: grid clear field=0000001A83D0FEE8 home=0000001A83D0FEB8 (not home+0x28)
+[WARN] game ui phone: call screen registered screen=0000001A83EB5878
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[INFO] radios: radio object 000200796B2450C1: off, on Custom (station F60CF1EA)
+[WARN] game ui phone: grid clear field=0000001A83D0FEE0 home=0000001A83D0FEB8
+[WARN] game ui phone: call screen unregistered
+[INFO] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[INFO] custom-radio: music stops (car 0, left car 1, speaker 0, paused 0)
+[WARN] game ui phone: home registered home=0000001A83D0FD38
+[WARN] game ui phone: grid clear field=0000001A83D0FD60 home=0000001A83D0FD38
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x000000006285FBF1,0x0000001A83E6FF40
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x0000000000000000,0x0000000000000000
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x000000008AA9DD09,0x0000001A839C2AD0
+[WARN] game ui phone: fill end args=0x0000000000000000,0x00000000A7853678,0x0000001A839C4AC0
+[WARN] game ui phone: contacts registered object=0000001A839C2B00
+[WARN] game ui phone: home registered home=0000001A83EE5F38
+[WARN] game ui phone: call screen registered screen=0000001A839C00F0
+[INFO] game-sound: a stream plays Custom's song (PICKUP_MAN, 204.4 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 11 s away, on to 1:48
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[WARN] game ui phone: grid clear field=0000001A83EE5F68 home=0000001A83EE5F38 (not home+0x28)
+[WARN] game ui phone: call screen registered screen=0000001A83EB65F8
+[WARN] game ui phone: grid clear field=0000001A83EE5F60 home=0000001A83EE5F38
+[WARN] game ui phone: call screen unregistered
+[INFO] game-sound: a stream plays Custom's song (LOVE_IS_ALIVE, 224.1 s)
+[INFO] game-sound: the game switched Custom's song after a 687 ms gap; your music carries on
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 4.2 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 4.8 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 5.0 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 5.0 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 5.6 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 5.9 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 6.0 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 6.2 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 6.9 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 7.1 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 7.9 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 8.0 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 10.1 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 10.2 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 10.3 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 10.4 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 11.0 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 11.4 s into Custom's song
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (LOVE_IS_ALIVE, 224.1 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 61 s away, on to 4:56
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[INFO] custom-radio: car radio on
+[INFO] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[INFO] game-sound: Custom's sound ran short (13 time(s) so far); a short gap while it buffers
+[INFO] radios: radio object 000200796B2450C1: on, on Custom (station F60CF1EA)
+[INFO] level: Village People - YMCA (Original Version 1978): ReplayGain track tag -9.6 dB, gain -3.6 dB
+[INFO] custom-radio: [Local Music] Village People - YMCA (Original Version 1978)
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 000203836B245854: off (station 00000000)
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 547.2 s into Custom's song
+[INFO] radios: a radio object is gone
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 0.7 s into Custom's song
+[INFO] game-sound: a stream plays Custom's song (LET_YOUR_LOVE_FLOW, 188.0 s)
+[INFO] game-sound: the game switched Custom's song after a 812 ms gap; your music carries on
+[WARN] game ui phone: home registered home=0000001A83EE4678
+[WARN] game ui phone: grid clear field=0000001A83EE46A0 home=0000001A83EE4678
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x000000006285FBF1,0x0000001A83E6FF40
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x0000000000000000,0x0000000000000000
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x000000008AA9DD09,0x0000001A839C2760
+[WARN] game ui phone: fill end args=0x0000000000000000,0x00000000A7853678,0x0000001A839C4750
+[WARN] game ui phone: grid clear field=0000001A83EE46A0 home=0000001A83EE4678
+[WARN] game ui phone: grid clear field=0000001A83EE46A8 home=0000001A83EE4678 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83EE46A0 home=0000001A83EE4678
+[INFO] game-sound: Custom's sound ran short (14 time(s) so far); a short gap while it buffers
+[INFO] game-sound: a stream plays Custom's song (A_COUNTRY_BOY_CAN_SURVIVE, 252.4 s)
+[INFO] game-sound: the game switched Custom's song after a 578 ms gap; your music carries on
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 2.5 s into Custom's song
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[INFO] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[INFO] custom-radio: next track
+[INFO] level: Radiohead - Creep: ReplayGain track tag -10.4 dB, gain -4.4 dB
+[INFO] custom-radio: [Local Music] Radiohead - Creep
+[INFO] custom-radio: next track
+[INFO] level: Low Roar - I’ll Keep Coming: measured -7.2 LUFS, gain -4.8 dB
+[INFO] custom-radio: [Local Music] Low Roar - I’ll Keep Coming
+[INFO] custom-radio: next track
+[INFO] level: NF, James Arthur - SORRY: measured -7.8 LUFS, gain -4.2 dB
+[INFO] custom-radio: [Local Music] NF, James Arthur - SORRY
+[INFO] custom-radio: next track
+[INFO] level: Akira Yamaoka - Anam Cara: ReplayGain track tag -8.7 dB, gain -2.7 dB
+[INFO] custom-radio: [Local Music] Akira Yamaoka - Anam Cara
+[INFO] custom-radio: next track
+[INFO] level: NF - Leave Me Alone: measured -6.8 LUFS, gain -5.2 dB
+[INFO] custom-radio: [Local Music] NF - Leave Me Alone
+[INFO] radios: radio object 000201E36B245980: on (station 8AA15692)
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 000201516B245995: on (station A9A65866)
+[INFO] radios: radio object 0002018F6B2459BC: off (station 00000000)
+[INFO] radios: radio object 000201916B2459BC: off (station A9A65866)
+[INFO] radios: radio object 000201916B2459BC: off (station 00000000)
+[INFO] radios: radio object 0002019F6B2459BC: off (station 00000000)
+[INFO] radios: radio object 000201A56B2459BC: off (station A9A65866)
+[INFO] radios: radio object 000201A46B2459BC: off (station A9A65866)
+[INFO] radios: radio object 000201A56B2459BC: off (station 00000000)
+[INFO] radios: radio object 000201A46B2459BC: off (station 00000000)
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[INFO] radios: radio object 000200796B2450C1: off, on Custom (station F60CF1EA)
+[INFO] radios: a radio object is gone
+[INFO] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[INFO] custom-radio: music stops (car 0, left car 1, speaker 0, paused 0)
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 000200336B2459D4: off (station 00000000)
+[INFO] radios: radio object 000200366B2459D4: off (station 00000000)
+[INFO] radios: radio object 000200376B2459D4: off (station 00000000)
+[INFO] radios: radio object 0002003D6B2459D4: off (station 00000000)
+[INFO] radios: radio object 0002003F6B2459D4: on (station A9A65866)
+[INFO] radios: radio object 000200486B2459D4: off (station 00000000)
+[INFO] radios: radio object 0002004C6B2459D4: off (station 00000000)
+[INFO] radios: radio object 0002039E6B2459C7: on (station A9A65866)
+[INFO] game-sound: a stream plays Custom's song (A_COUNTRY_BOY_CAN_SURVIVE, 252.4 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 17 s away, on to 1:43
+[INFO] radios: a radio object is gone
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[INFO] custom-radio: car radio on
+[INFO] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[INFO] radios: radio object 000200796B2450C1: on, on Custom (station F60CF1EA)
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 295.0 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 314.0 s into Custom's song
+[INFO] game-sound: a stream plays Custom's song (GOLD_DUST_WOMAN, 225.3 s)
+[INFO] game-sound: the game switched Custom's song after a 796 ms gap; your music carries on
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[INFO] radios: radio object 000200796B2450C1: off, on Custom (station F60CF1EA)
+[INFO] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[INFO] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[INFO] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[INFO] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 4.1 s into Custom's song
+[INFO] game-sound: Custom's sound ran short (20 time(s) so far); a short gap while it buffers
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 4.4 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 4.5 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 4.6 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 4.8 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 4.9 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 5.0 s into Custom's song
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (GOLD_DUST_WOMAN, 225.3 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 81 s away, on to 4:48
+[INFO] level: Blackfield - Pain: measured -10.8 LUFS, gain -1.2 dB
+[INFO] custom-radio: [Local Music] Blackfield - Pain
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[INFO] custom-radio: car radio on
+[INFO] radios: radio object 000200796B2450C1: on, on Custom (station F60CF1EA)
+[INFO] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[INFO] game-sound: Custom's sound ran short (21 time(s) so far); a short gap while it buffers
+[INFO] custom-radio: radio clock: 3 s away, on to 0:22
+[INFO] radios: radio object 000202886B245B45: off (station 00000000)
+[INFO] radios: radio object 000202E86B245B46: off (station 00000000)
+[INFO] custom-radio: car radio off
+[INFO] radios: radio object 000200796B2450C1: off, on Custom (station F60CF1EA)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[INFO] custom-radio: music stops (car 0, left car 1, speaker 0, paused 0)
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] custom-radio: game radio station CBCA9AA8 (wheel current=clone: 0)
+[INFO] radios: radio object 000200796B2450C1: off (station 00000000)
+[INFO] radios: radio object 000200626B245B75: on (station A9A65866)
+[INFO] custom-radio: game radio station A9A65866 (wheel current=clone: 0)
+[INFO] custom-radio: car radio on
+[INFO] game-sound: a stream plays Custom's song (IS_THERE_ANY_WAY, 157.6 s)
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: car radio on
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: car radio on
+[INFO] game-sound: a stream plays Custom's song (TALKIN_TO_MYSELF_AGAIN, 199.6 s)
+[INFO] game-sound: a stream plays Custom's song (TALKIN_TO_MYSELF_AGAIN, 199.6 s)
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: car radio on
+[INFO] radios: radio object 000200626B245B75: off (station 00000000)
+[INFO] radios: radio object 000200626B245B75: on (station A9A65866)
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: car radio on
+[INFO] game-sound: a stream plays Custom's song (TALKIN_TO_MYSELF_AGAIN, 199.6 s)
+[INFO] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[INFO] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[INFO] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[INFO] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[INFO] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[INFO] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: car radio on
+[INFO] custom-radio: car radio off
+[INFO] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[INFO] custom-radio: car radio on
+[INFO] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[INFO] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: car radio on
+[INFO] game-sound: a stream plays Custom's song (DNT_CM_HM_A_DRNKN, 126.0 s)
+[INFO] game-sound: a stream plays Custom's song (NEED_A_LITTLE_TIME_OFF, 171.5 s)
+[INFO] radios: radio object 000200626B245B75: off (station 00000000)
+[INFO] custom-radio: car radio off
+[INFO] radios: radio object 000201726B245B41: off (station A9A65866)
+[INFO] radios: radio object 000200626B245B75: on (station A9A65866)
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[WARN] game ui phone: home registered home=0000001A83EE51B8
+[WARN] game ui phone: grid clear field=0000001A83EE51E0 home=0000001A83EE51B8
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x000000006285FBF1,0x0000001A83E6FF40
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x0000000000000000,0x0000000000000000
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x000000008AA9DD09,0x0000001A839C2880
+[WARN] game ui phone: fill end args=0x0000000000000000,0x00000000A7853678,0x0000001A839C4870
+[WARN] game ui phone: grid clear field=0000001A83EE51E0 home=0000001A83EE51B8
+[WARN] game ui phone: grid clear field=0000001A83EE51E8 home=0000001A83EE51B8 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83EE51E0 home=0000001A83EE51B8
+[INFO] radios: radio object 000203686B246307: off, on Custom (station F60CF1EA)
+[INFO] radios: radio object 000203686B246307: off (station 00000000)
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[INFO] radios: radio object 000201726B245B41: off (station 00000000)
+[INFO] radios: radio object 000203686B246307: off, on Custom (station F60CF1EA)
+[INFO] custom-radio: car radio on
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 4 song(s) went by, now 0:16 into the next
+[INFO] level: Campfire Stalker - S.T.A.L.K.E.R. He Was a Good Stalker: ReplayGain track tag -17.2 dB, gain -11.2 dB
+[INFO] custom-radio: [Local Music] Campfire Stalker - S.T.A.L.K.E.R. He Was a Good Stalker
+[INFO] radios: radio object 000203686B246307: on, on Custom (station F60CF1EA)
+[INFO] game-sound: a stream plays Custom's song (WALK_SOFTLY_ON_THIS_HEART, 215.3 s)
+[INFO] game-sound: the game switched Custom's song after a 214750 ms gap; your music had moved on
+[INFO] custom-radio: next track
+[INFO] level: Petri Alanko & Alan Wake & Martti Suosalo - Yötön Yö: ReplayGain track tag -12.4 dB, gain -6.4 dB
+[INFO] custom-radio: [Local Music] Petri Alanko & Alan Wake & Martti Suosalo - Yötön Yö
+[INFO] custom-radio: next track
+[INFO] level: Linkin Park - The Emptiness Machine: ReplayGain track tag -6.6 dB, gain -0.6 dB
+[INFO] custom-radio: [Local Music] Linkin Park - The Emptiness Machine
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 0002025E6B246344: off (station 00000000)
+[INFO] radios: radio object 0002026F6B246344: off (station 00000000)
+[INFO] radios: radio object 000202786B246345: off (station 00000000)
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 000202A56B24636E: off (station 00000000)
+[INFO] radios: radio object 000202AC6B24636E: off (station 00000000)
+[INFO] radios: radio object 000202AD6B24636E: off (station 00000000)
+[INFO] radios: radio object 000202AE6B24636E: off (station 00000000)
+[INFO] radios: radio object 000202AB6B24636E: off (station 00000000)
+[INFO] radios: radio object 000202AF6B24636E: off (station 00000000)
+[INFO] radios: radio object 000202B46B24636E: on (station A7E557A1)
+[INFO] radios: radio object 000202CD6B24636E: off (station 00000000)
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[INFO] radios: radio object 000203686B246307: off, on Custom (station F60CF1EA)
+[INFO] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[INFO] custom-radio: music stops (car 0, left car 1, speaker 0, paused 0)
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] game-sound: a stream plays Custom's song (WALK_SOFTLY_ON_THIS_HEART, 215.3 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (WALK_SOFTLY_ON_THIS_HEART, 215.3 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 17 s away, on to 1:50
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[INFO] game-sound: a stream plays Custom's song (THE_FIREMAN, 150.1 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 55 s away, on to 2:52
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 7.8 s into Custom's song
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (THE_FIREMAN, 150.1 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: on to 0:03
+[INFO] level: Anathema - The Gathering of the Clouds: measured -8.6 LUFS, gain -3.4 dB
+[INFO] custom-radio: [Local Music] Anathema - The Gathering of the Clouds
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[INFO] custom-radio: car radio on
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 85 s away, on to 1:42
+[INFO] radios: radio object 000203686B246307: on, on Custom (station F60CF1EA)
+[INFO] game-sound: recognized Custom's song by its station (the game's length for it lagged)
+[INFO] game-sound: a stream plays Custom's song (THE_FIREMAN, 150.1 s)
+[INFO] game-sound: the game switched Custom's song after a 95735 ms gap; your music had moved on
+[WARN] game ui phone: home registered home=0000001A83D0FC78
+[WARN] game ui phone: grid clear field=0000001A83D0FCA0 home=0000001A83D0FC78
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x000000006285FBF1,0x0000001A83E6FF40
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x0000000000000000,0x0000000000000000
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x000000008AA9DD09,0x0000001A839C28D8
+[WARN] game ui phone: fill end args=0x0000000000000000,0x00000000A7853678,0x0000001A839C48C8
+[WARN] game ui phone: grid clear field=0000001A83D0FD70 home=0000001A83D0FC78 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83D0FD68 home=0000001A83D0FC78 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83D0FD78 home=0000001A83D0FC78 (not home+0x28)
+[INFO] game-sound: a stream plays Custom's song (WHEN_YOURE_HOT, 132.2 s)
+[INFO] game-sound: the game switched Custom's song after a 656 ms gap; your music carries on
+[WARN] game ui phone: grid clear field=0000001A83D0FD70 home=0000001A83D0FC78 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83D0FD68 home=0000001A83D0FC78 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83D0FD78 home=0000001A83D0FC78 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83D0FD70 home=0000001A83D0FC78 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83D0FD68 home=0000001A83D0FC78 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83D0FD78 home=0000001A83D0FC78 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83D0FD68 home=0000001A83D0FC78 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83D0FD70 home=0000001A83D0FC78 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83D0FD78 home=0000001A83D0FC78 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83D0FCA0 home=0000001A83D0FC78
+[WARN] game ui phone: grid clear field=0000001A83D0FCA8 home=0000001A83D0FC78 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83D0FCA0 home=0000001A83D0FC78
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[INFO] radios: radio object 000203686B246307: off, on Custom (station F60CF1EA)
+[INFO] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[INFO] game-sound: Custom's sound ran short (25 time(s) so far); a short gap while it buffers
+[INFO] level: Tame Impala - Dracula: ReplayGain track tag -7.5 dB, gain -1.5 dB
+[INFO] custom-radio: [Local Music] Tame Impala - Dracula
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[WARN] game ui phone: home registered home=0000001A83EE4138
+[WARN] game ui phone: call screen registered screen=0000001A839C0098
+[WARN] game ui phone: grid clear field=0000001A83EE4168 home=0000001A83EE4138 (not home+0x28)
+[WARN] game ui phone: call screen registered screen=0000001A83D93CD8
+[WARN] game ui phone: grid clear field=0000001A83EE4160 home=0000001A83EE4138
+[WARN] game ui phone: call screen unregistered
+[INFO] game-sound: a stream plays Custom's song (SOMEONE_TO_GIVE_MY_LOVE_TO, 168.9 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 83 s away, on to 1:35
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[INFO] custom-radio: car radio on
+[INFO] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 24 s away, on to 2:21
+[INFO] radios: radio object 000203686B246307: on, on Custom (station F60CF1EA)
+[INFO] game-sound: a stream plays Custom's song (SOMEONE_TO_GIVE_MY_LOVE_TO, 168.9 s)
+[INFO] game-sound: the game switched Custom's song after a 25672 ms gap; your music had moved on
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[INFO] radios: radio object 000203686B246307: off, on Custom (station F60CF1EA)
+[INFO] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[INFO] game-sound: Custom's sound ran short (26 time(s) so far); a short gap while it buffers
+[INFO] custom-radio: radio clock: 3 s away, on to 2:57
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[WARN] game ui phone: home registered home=0000001A83EE51B8
+[WARN] game ui phone: call screen registered screen=0000001A839C0098
+[WARN] game ui phone: grid clear field=0000001A83EE51E8 home=0000001A83EE51B8 (not home+0x28)
+[WARN] game ui phone: call screen registered screen=0000001A83D91518
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[INFO] game-sound: a stream plays Custom's song (TENNESSEE_FLAT_TOP_BOX, 181.6 s)
+[WARN] game ui phone: grid clear field=0000001A83EE51E0 home=0000001A83EE51B8
+[WARN] game ui phone: call screen unregistered
+[WARN] game ui phone: home registered home=0000001A83EE4138
+[WARN] game ui phone: grid clear field=0000001A83EE4160 home=0000001A83EE4138
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x0000000000000000,0x0000000000000000
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x000000008AA9DD09,0x0000001A839C2A50
+[WARN] game ui phone: fill end args=0x0000000000000000,0x00000000A7853678,0x0000001A839C4A40
+[WARN] game ui phone: grid clear field=0000001A83EE4160 home=0000001A83EE4138
+[WARN] game ui phone: grid clear field=0000001A83EE4168 home=0000001A83EE4138 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83EE4160 home=0000001A83EE4138
+[INFO] radios: radio object 000203FE6B2466AE: off (station 00000000)
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] radios: a radio object is gone
+[INFO] game-sound: a stream plays Custom's song (THANKS_TO_THE_CATHOUSE, 160.3 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: on to 3:37
+[INFO] level: Soen - Monarch: ReplayGain track tag -8.4 dB, gain -2.4 dB
+[INFO] custom-radio: [Local Music] Soen - Monarch
+[INFO] level: Balmorhea - Remembrance: ReplayGain track tag -13.6 dB, gain -7.6 dB
+[INFO] custom-radio: [Local Music] Balmorhea - Remembrance
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 89.0 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 92.6 s into Custom's song
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (PICKUP_MAN, 204.4 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 20.3 s into Custom's song
+[WARN] game ui phone: home registered home=0000001A83EE5E78
+[WARN] game ui phone: grid clear field=0000001A83EE5EA0 home=0000001A83EE5E78
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x0000000000000000,0x0000000000000000
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x000000008AA9DD09,0x0000001A839C28A8
+[WARN] game ui phone: fill end args=0x0000000000000000,0x00000000A7853678,0x0000001A839C4898
+[WARN] game ui phone: grid clear field=0000001A83EE5EA0 home=0000001A83EE5E78
+[WARN] game ui phone: grid clear field=0000001A83EE5EA8 home=0000001A83EE5E78 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83EE5EA0 home=0000001A83EE5E78
+[INFO] radios: radio object 000203126B246744: off (station 8AA15692)
+[INFO] radios: radio object 000203126B246744: off (station 00000000)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] radios: radio object 0002026C6B246761: off (station 00000000)
+[INFO] radios: radio object 0002026C6B246761: off (station E3D4F136)
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 000202866B246785: on (station C93A6878)
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 0002007D6B2467A4: off (station 00000000)
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] game-sound: a stream plays Custom's song (LET_YOUR_LOVE_FLOW, 188.0 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 175 s away, on to 3:54
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (LET_YOUR_LOVE_FLOW, 188.0 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (LET_YOUR_LOVE_FLOW, 188.0 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 14 s away, on to 4:35
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (LET_YOUR_LOVE_FLOW, 188.0 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 5 s away, on to 5:02
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[INFO] radios: radio object 0002007D6B2467A4: off, on Custom (station F60CF1EA)
+[INFO] game-sound: a stream plays Custom's song (LET_YOUR_LOVE_FLOW, 188.0 s)
+[INFO] game-sound: a stream plays Custom's song (LET_YOUR_LOVE_FLOW, 188.0 s)
+[INFO] game-sound: a stream plays Custom's song (WAYMORES_BLUES, 155.7 s)
+[INFO] game-sound: a stream plays Custom's song (WAYMORES_BLUES, 155.7 s)
+[INFO] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[INFO] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[INFO] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[INFO] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[INFO] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[INFO] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[INFO] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[INFO] game-sound: a stream plays Custom's song (STOP_THE_WORLD_AND_LET_ME_OFF, 192.9 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: on to 4:16
+[INFO] level: Mick Gordon - Bfg Division: ReplayGain track tag -8.6 dB, gain -2.6 dB
+[INFO] custom-radio: [Local Music] Mick Gordon - Bfg Division
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (STOP_THE_WORLD_AND_LET_ME_OFF, 192.9 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 7 s away, on to 4:34
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (STOP_THE_WORLD_AND_LET_ME_OFF, 192.9 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 11 s away, on to 4:51
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (STOP_THE_WORLD_AND_LET_ME_OFF, 192.9 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 116.4 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 121.8 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 121.8 s into Custom's song
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (STOP_THE_WORLD_AND_LET_ME_OFF, 192.9 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 62 s away, on to 6:27
+[INFO] game-sound: a stream plays Custom's song (GOLD_DUST_WOMAN, 225.3 s)
+[INFO] game-sound: the game switched Custom's song after a 687 ms gap; your music carries on
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[WARN] game ui phone: home registered home=0000001A83D0FC78
+[WARN] game ui phone: call screen registered screen=0000001A839C00C8
+[WARN] game ui phone: grid clear field=0000001A83D0FCA8 home=0000001A83D0FC78 (not home+0x28)
+[WARN] game ui phone: call screen registered screen=0000001A83EB58D8
+[WARN] game ui phone: grid clear field=0000001A83D0FCA0 home=0000001A83D0FC78
+[WARN] game ui phone: call screen unregistered
+[INFO] game-sound: a stream plays Custom's song (GOLD_DUST_WOMAN, 225.3 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: Custom's sound ran short (29 time(s) so far); a short gap while it buffers
+[INFO] custom-radio: radio clock: on to 1:36
+[INFO] level: BT - The Carusu: ReplayGain track tag -17.5 dB, gain -11.5 dB
+[INFO] custom-radio: [Local Music] BT - The Carusu
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 218.3 s into Custom's song
+[INFO] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[INFO] game-sound: the game switched Custom's song after a 750 ms gap; your music carries on
+[INFO] game-sound: a stream plays Custom's song (JUST_TO_SATISFY_YOU, 161.5 s)
+[INFO] game-sound: the game switched Custom's song after a 204 ms gap; your music carries on
+[INFO] game-sound: a stream plays Custom's song (NEED_A_LITTLE_TIME_OFF, 171.5 s)
+[INFO] game-sound: the game switched Custom's song after a 188 ms gap; your music carries on
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] radios: radio object 0002007D6B2467A4: off (station 00000000)
+[INFO] custom-radio: game radio station CBC02B72 (wheel current=clone: 0)
+[INFO] custom-radio: car radio on
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: car radio on
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: game radio station CBC02B72 (wheel current=clone: 0)
+[INFO] custom-radio: car radio on
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: game radio station CBC02B72 (wheel current=clone: 0)
+[INFO] radios: radio object 000202886B246A77: off (station CBC02B72)
+[INFO] custom-radio: car radio on
+[INFO] radios: radio object 000202886B246A77: on (station CBC02B72)
+[INFO] custom-radio: car radio off
+[INFO] radios: radio object 000202886B246A77: off (station CBC02B72)
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] radios: radio object 000202886B246A77: off (station 00000000)
+[INFO] game-sound: a stream plays Custom's song (POLK_SALAD_ANNIE, 216.5 s)
+[INFO] game-sound: a stream plays Custom's song (POLK_SALAD_ANNIE, 216.5 s)
+[INFO] game-sound: a stream plays Custom's song (POLK_SALAD_ANNIE, 216.5 s)
+[INFO] game-sound: a stream plays Custom's song (POLK_SALAD_ANNIE, 216.5 s)
+[INFO] game-sound: a stream plays Custom's song (POLK_SALAD_ANNIE, 216.5 s)
+[INFO] game-sound: a stream plays Custom's song (POLK_SALAD_ANNIE, 216.5 s)
+[INFO] game-sound: a stream plays Custom's song (POLK_SALAD_ANNIE, 216.5 s)
+[INFO] game-sound: a stream plays Custom's song (POLK_SALAD_ANNIE, 216.5 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: on to 6:29
+[INFO] level: Anathema - Flying (Live): ReplayGain track tag -11.6 dB, gain -5.6 dB
+[INFO] custom-radio: [Local Music] Anathema - Flying (Live)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] radios: a radio object is gone
+[INFO] game-sound: a stream plays Custom's song (POLK_SALAD_ANNIE, 216.5 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 3 s away, on to 6:33
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (TALKIN_TO_MYSELF_AGAIN, 199.6 s)
+[INFO] game-sound: a stream plays Custom's song (TALKIN_TO_MYSELF_AGAIN, 199.6 s)
+[INFO] game-sound: a stream plays Custom's song (TALKIN_TO_MYSELF_AGAIN, 199.6 s)
+[INFO] game-sound: a stream plays Custom's song (TALKIN_TO_MYSELF_AGAIN, 199.6 s)
+[INFO] custom-radio: game radio station BD4F1E73 (wheel current=clone: 0)
+[INFO] game-sound: a stream plays Custom's song (TALKIN_TO_MYSELF_AGAIN, 199.6 s)
+[INFO] custom-radio: car radio on
+[INFO] game-sound: a stream plays Custom's song (TALKIN_TO_MYSELF_AGAIN, 199.6 s)
+[INFO] game-sound: a stream plays Custom's song (TALKIN_TO_MYSELF_AGAIN, 199.6 s)
+[WARN] game ui phone: home registered home=0000001A83D0FD38
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: Custom's sound ran short (30 time(s) so far); a short gap while it buffers
+[INFO] custom-radio: radio clock: on to 0:01
+[INFO] level: Blackfield - Miss U (Remastered): ReplayGain track tag -12.7 dB, gain -6.7 dB
+[INFO] custom-radio: [Local Music] Blackfield - Miss U (Remastered)
+[INFO] radios: radio object 000200976B246B3F: off (station BD4F1E73)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] radios: radio object 000200856B246D51: off (station 00000000)
+[INFO] radios: radio object 000200846B246D51: off (station 00000000)
+[INFO] radios: radio object 000200866B246D51: off (station 00000000)
+[INFO] game-sound: a stream plays Custom's song (TALKIN_TO_MYSELF_AGAIN, 199.6 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[WARN] game ui phone: grid clear field=0000001A83D0FD60 home=0000001A83D0FD38
+[WARN] game ui phone: grid clear field=0000001A83D0FD68 home=0000001A83D0FD38 (not home+0x28)
+[WARN] game ui phone: home registered home=0000001A83EE5F38
+[WARN] game ui phone: call screen registered screen=0000001A839C0098
+[WARN] game ui phone: grid clear field=0000001A83EE5F68 home=0000001A83EE5F38 (not home+0x28)
+[WARN] game ui phone: call screen registered screen=0000001A83F443D8
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 183.0 s into Custom's song
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[WARN] game ui phone: grid clear field=0000001A83EE5F60 home=0000001A83EE5F38
+[WARN] game ui phone: call screen unregistered
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 206.8 s into Custom's song
+[WARN] game ui phone: home registered home=0000001A83D0C2B8
+[WARN] game ui phone: grid clear field=0000001A83D0C2E0 home=0000001A83D0C2B8
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x0000000000000000,0x0000000000000000
+[WARN] game ui phone: text during fill args=0x0000000000000000,0x000000008AA9DD09,0x0000001A839C2A98
+[WARN] game ui phone: fill end args=0x0000000000000000,0x00000000A7853678,0x0000001A839C4A88
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 212.1 s into Custom's song
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[INFO] game-sound: a stream plays Custom's song (TALKIN_TO_MYSELF_AGAIN, 199.6 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 215.1 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 0.9 s into Custom's song
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[INFO] game-sound: a stream plays Custom's song (THE_FIREMAN, 150.1 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 4 s away, on to 1:50
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 5.5 s into Custom's song
+[WARN] game ui phone: grid clear field=0000001A83D0C2E0 home=0000001A83D0C2B8
+[WARN] game ui phone: grid clear field=0000001A83D0C2E8 home=0000001A83D0C2B8 (not home+0x28)
+[WARN] game ui phone: grid clear field=0000001A83D0C2E0 home=0000001A83D0C2B8
+[INFO] radios: radio object 0002016E6B246DD2: off (station 89290E4E)
+[INFO] radios: radio object 0002016E6B246DD2: off (station 00000000)
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: game radio station 89290E4E (wheel current=clone: 0)
+[INFO] radios: radio object 0002016E6B246DD2: off (station 89290E4E)
+[INFO] custom-radio: game radio station 6C585BEC (wheel current=clone: 0)
+[INFO] custom-radio: car radio on
+[INFO] radios: radio object 0002016E6B246DD2: on (station 6C585BEC)
+[INFO] custom-radio: game radio station CBC02B72 (wheel current=clone: 0)
+[INFO] radios: radio object 0002016E6B246DD2: on (station CBC02B72)
+[INFO] custom-radio: game radio station A9A65866 (wheel current=clone: 0)
+[INFO] radios: radio object 0002016E6B246DD2: on (station A9A65866)
+[INFO] custom-radio: game radio station E3D4F136 (wheel current=clone: 0)
+[INFO] radios: radio object 0002016E6B246DD2: on (station E3D4F136)
+[INFO] custom-radio: game radio station 5869FB39 (wheel current=clone: 0)
+[INFO] radios: radio object 0002016E6B246DD2: on (station 5869FB39)
+[INFO] custom-radio: game radio station F2082835 (wheel current=clone: 0)
+[INFO] radios: radio object 0002016E6B246DD2: on (station F2082835)
+[INFO] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[INFO] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[INFO] game-sound: Custom's sound ran short (31 time(s) so far); a short gap while it buffers
+[INFO] custom-radio: radio clock: 13 s away, on to 2:14
+[INFO] radios: radio object 0002016E6B246DD2: on, on Custom (station F60CF1EA)
+[INFO] custom-radio: next track
+[INFO] level: Five Finger Death Punch - Wrong Side of Heaven: ReplayGain track tag -6.7 dB, gain -0.7 dB
+[INFO] custom-radio: [Local Music] Five Finger Death Punch - Wrong Side of Heaven
+[INFO] custom-radio: next track
+[INFO] level: Daft Punk - Veridis Quo: ReplayGain track tag -14.3 dB, gain -8.3 dB
+[INFO] custom-radio: [Local Music] Daft Punk - Veridis Quo
+[INFO] custom-radio: next track
+[INFO] level: The Newton Brothers - Marvel's Daredevil: Born Again Main Theme (From "Marvel's Daredevil: Born Again"): ReplayGain track tag -18.0 dB, gain -12.0 dB
+[INFO] custom-radio: [Local Music] The Newton Brothers - Marvel's Daredevil: Born Again Main Theme (From "Marvel's Daredevil: Born Again")
+[INFO] custom-radio: next track
+[INFO] level: Radiohead - Jigsaw Falling Into Place: ReplayGain track tag -7.8 dB, gain -1.8 dB
+[INFO] custom-radio: [Local Music] Radiohead - Jigsaw Falling Into Place
+[INFO] custom-radio: next track
+[INFO] level: Empire Of The Sun - We Are The People: ReplayGain track tag -7.1 dB, gain -1.1 dB
+[INFO] custom-radio: [Local Music] Empire Of The Sun - We Are The People
+[INFO] custom-radio: next track
+[INFO] level: Rammstein - Ohne dich: ReplayGain track tag -7.8 dB, gain -1.8 dB
+[INFO] custom-radio: [Local Music] Rammstein - Ohne dich
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] custom-radio: next track
+[INFO] radios: a radio object is gone
+[INFO] level: Tame Impala - Obsolete: ReplayGain track tag -7.4 dB, gain -1.4 dB
+[INFO] custom-radio: [Local Music] Tame Impala - Obsolete
+[INFO] custom-radio: next track
+[INFO] level: Kongos - Repeat After Me: ReplayGain track tag -11.7 dB, gain -5.7 dB
+[INFO] custom-radio: [Local Music] Kongos - Repeat After Me
+[INFO] custom-radio: next track
+[INFO] level: Wardruna - Lyfjaberg: ReplayGain track tag -9.7 dB, gain -3.7 dB
+[INFO] custom-radio: [Local Music] Wardruna - Lyfjaberg
+[INFO] custom-radio: next track
+[INFO] level: Kärtsy Hatakka & Kimmo Kajasto - Max Payne 2 Theme: ReplayGain track tag -10.0 dB, gain -4.0 dB
+[INFO] custom-radio: [Local Music] Kärtsy Hatakka & Kimmo Kajasto - Max Payne 2 Theme
+[INFO] radios: radio object 0002032A6B246DF5: off (station 00000000)
+[INFO] custom-radio: next track
+[INFO] level: Anri - Remember Summer Days: ReplayGain track tag -9.5 dB, gain -3.5 dB
+[INFO] custom-radio: [Local Music] Anri - Remember Summer Days
+[INFO] custom-radio: next track
+[INFO] level: Metallica [BehMelody] - Nothing Else Matters: measured -14.5 LUFS, gain +2.5 dB
+[INFO] custom-radio: [Local Music] Metallica [BehMelody] - Nothing Else Matters
+[INFO] radios: radio object 000203616B246DF8: off (station 00000000)
+[INFO] radios: radio object 000203606B246DF8: off (station 00000000)
+[INFO] radios: radio object 000203606B246DF8: on (station A7E557A1)
+[INFO] radios: radio object 000203606B246DF8: on (station D1394ACD)
+[INFO] radios: radio object 000203616B246DF8: on (station A7E557A1)
+[INFO] radios: radio object 000201A76B246E19: off (station 00000000)
+[INFO] radios: radio object 000201A96B246E19: off (station 00000000)
+[INFO] radios: radio object 000201A86B246E19: off (station 00000000)
+[INFO] radios: radio object 000201AB6B246E19: off (station 00000000)
+[INFO] radios: radio object 000201B36B246E1A: off (station 00000000)
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: radio object 000200926B246E34: off (station 00000000)
+[INFO] radios: radio object 000200956B246E34: off (station A9A65866)
+[INFO] radios: radio object 000200956B246E34: off (station 00000000)
+[INFO] radios: radio object 0002009B6B246E35: off (station 00000000)
+[INFO] radios: radio object 0002009D6B246E35: off (station 00000000)
+[INFO] radios: radio object 000200AD6B246E35: off (station 00000000)
+[INFO] radios: radio object 000200AE6B246E35: off (station 00000000)
+[INFO] radios: radio object 000200AF6B246E35: on (station A9A65866)
+[INFO] radios: radio object 000202D46B246E55: on (station F2082835)
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 154.9 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 165.3 s into Custom's song
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[INFO] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[INFO] game-sound: a stream plays Custom's song (IVE_BEEN_DOWN, 217.8 s)
+[INFO] game-sound: the game switched Custom's song after a 391 ms gap; your music carries on
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 7.9 s into Custom's song
+[INFO] radios: radio object 0002001D6B246E7C: off (station 00000000)
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[INFO] radios: radio object 0002016E6B246DD2: off, on Custom (station F60CF1EA)
+[INFO] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[INFO] custom-radio: music stops (car 0, left car 1, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (THE_CONVERSATION, 224.7 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: on to 2:28
+[INFO] level: Opeth - Burden (Edit): ReplayGain track tag -8.6 dB, gain -2.6 dB
+[INFO] custom-radio: [Local Music] Opeth - Burden (Edit)
+[INFO] game-sound: a stream plays Custom's song (TENNESSEE_FLAT_TOP_BOX, 181.6 s)
+[INFO] game-sound: the game switched Custom's song after a 813 ms gap; your music carries on
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[INFO] custom-radio: car radio on
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 15 s away, on to 2:53
+[INFO] game-sound: a stream plays Custom's song (TENNESSEE_FLAT_TOP_BOX, 181.6 s)
+[INFO] game-sound: the game switched Custom's song after a 17094 ms gap; your music had moved on
+[INFO] radios: radio object 0002016E6B246DD2: on, on Custom (station F60CF1EA)
+[INFO] level: Einar selvik - When Horns Resound: ReplayGain track tag -13.7 dB, gain -7.7 dB
+[INFO] custom-radio: [Local Music] Einar selvik - When Horns Resound
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[INFO] radios: radio object 0002016E6B246DD2: off, on Custom (station F60CF1EA)
+[INFO] custom-radio: car radio on
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 3 s away, on to 0:20
+[INFO] radios: radio object 0002016E6B246DD2: on, on Custom (station F60CF1EA)
+[INFO] custom-radio: next track
+[INFO] level: Lorien Testard & Alice Duport-Percier - Alicia: ReplayGain track tag -14.0 dB, gain -8.0 dB
+[INFO] custom-radio: [Local Music] Lorien Testard & Alice Duport-Percier - Alicia
+[INFO] custom-radio: next track
+[INFO] level: Soen - Lucidity: ReplayGain track tag -10.3 dB, gain -4.3 dB
+[INFO] custom-radio: [Local Music] Soen - Lucidity
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 182.5 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 188.9 s into Custom's song
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[INFO] radios: radio object 0002016E6B246DD2: off, on Custom (station F60CF1EA)
+[INFO] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[INFO] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 193.1 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 193.3 s into Custom's song
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 195.5 s into Custom's song
+[INFO] radios: radio object 000200066B2450C0: on (station E3D4F136)
+[INFO] radios: radio object 000200066B2450C0: on (station 5869FB39)
+[INFO] radios: radio object 000200066B2450C0: on (station F2082835)
+[INFO] radio HUD: speaker enter, quick-select shown, last query 32 ms ago
+[INFO] radios: radio object 000200066B2450C0: on, on Custom (station F60CF1EA)
+[INFO] bar: shown
+[INFO] radio HUD fit: speaker wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[INFO] radio HUD: speaker exit, quick-select hidden, last query 235 ms ago
+[INFO] bar: hidden
+[INFO] game-sound: a stream plays Custom's song (LOVE_IS_ALIVE, 224.1 s)
+[INFO] game-sound: the game switched Custom's song after a 765 ms gap; your music carries on
+[INFO] radio HUD: speaker enter, quick-select shown, last query 31 ms ago
+[INFO] bar: shown
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 3.5 s into Custom's song
+[INFO] custom-radio: Custom volume 85
+[INFO] custom-radio: Custom volume 80
+[INFO] custom-radio: Custom volume 85
+[INFO] custom-radio: forward to 0:48 / 7:01
+[INFO] radio HUD: speaker exit, quick-select shown, last query 438 ms ago
+[INFO] bar: hidden
+[INFO] radio HUD: speaker enter, quick-select shown, last query 47 ms ago
+[INFO] bar: shown
+[INFO] custom-radio: back to 0:51 / 7:01
+[INFO] custom-radio: back to 0:52 / 7:01
+[INFO] radio HUD: speaker exit, quick-select hidden, last query 157 ms ago
+[INFO] bar: hidden
+[INFO] radios: radio object 000200066B2450C0: off, on Custom (station F60CF1EA)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (LOVE_IS_ALIVE, 224.1 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 13 s away, on to 1:53
+[INFO] radios: radio object 000200066B2450C0: on, on Custom (station F60CF1EA)
+[INFO] radios: radio object 000200066B2450C0: off, on Custom (station F60CF1EA)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] radios: radio object 000200066B2450C0: on, on Custom (station F60CF1EA)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 1, paused 0)
+[INFO] custom-radio: radio clock: 7 s away, on to 2:38
+[INFO] game-sound: a stream plays Custom's song (LOVE_IS_ALIVE, 224.1 s)
+[INFO] game-sound: the game switched Custom's song after a 8781 ms gap; your music carries on
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[INFO] radios: radio object 000200066B2450C0: off, on Custom (station F60CF1EA)
+[INFO] custom-radio: car radio on
+[INFO] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[INFO] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[INFO] game-sound: Custom's sound ran short (46 time(s) so far); a short gap while it buffers
+[INFO] radios: radio object 0002016E6B246DD2: on, on Custom (station F60CF1EA)
+[INFO] radios: radio object 000203586B2471C3: off (station 00000000)
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[INFO] radios: radio object 0002016E6B246DD2: off, on Custom (station F60CF1EA)
+[INFO] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[INFO] custom-radio: music stops (car 0, left car 1, speaker 0, paused 0)
+[WARN] game ui phone: home registered home=0000001A83EE5F38
+[INFO] game-sound: a stream plays Custom's song (LOUISIANA_SATURDAY_NIGHT, 130.8 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 40 s away, on to 4:23
+[INFO] game-sound: silenced Custom's DJ (end-of-song line), 48.8 s into Custom's song
+[INFO] game-sound: a stream plays Custom's song (GOLD_DUST_WOMAN, 225.3 s)
+[INFO] game-sound: the game switched Custom's song after a 735 ms gap; your music carries on
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] game-sound: a stream plays Custom's song (GOLD_DUST_WOMAN, 225.3 s)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[INFO] custom-radio: radio clock: 53 s away, on to 5:56
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[WARN] game ui phone: grid clear field=0000001A83EE5F60 home=0000001A83EE5F38
+[WARN] game ui phone: grid clear field=0000001A83EE5F68 home=0000001A83EE5F38 (not home+0x28)
+[INFO] game-sound: a stream plays Custom's song (GOLD_DUST_WOMAN, 225.3 s)
+[INFO] custom-radio: game radio station 1E46DD6F (wheel current=clone: 0)
+[INFO] radios: radio object 000203586B2471C3: off (station 1E46DD6F)
+[INFO] game-sound: a stream plays Custom's song (GOLD_DUST_WOMAN, 225.3 s)
