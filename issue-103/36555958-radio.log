@@ -1,0 +1,1104 @@
+[23:02:02] custom-radio: session started
+[23:02:02] game-sound: on (1623879 fingerprints, 2331 songs); Custom is heard through the game's own sound
+[23:02:02] game-sound: DJ silencer ready (39650 fingerprints of the DJ's own recordings)
+[23:02:02] game-sound: long show: Custom's hidden track is a 84-minute show; its next start is known by 31392 packet fingerprints
+[23:02:02] world mix: any genre: about 20% of the stations picked for cars and 20% for places become Custom (world_genre=any; fixed stations stay)
+[23:02:02] custom-radio: TIDAL is not installed; its source stays hidden
+[23:02:02] custom-radio: 25 music files, mode=wheel, data folder I:\VODKA\plugins\gta6-custom-radio
+[23:02:02] controller: reading the DualSense directly (product 0CE6)
+[23:02:02] custom-radio: Custom starts on its last source: Local Music
+[23:02:02] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[23:02:02] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[23:02:02] radios: watching the game's radio objects (hook at game+4BF73E0)
+[23:02:02] custom-radio: remembered: last choice Custom
+[23:02:02] logo: using bundled CUSTOM artwork as Custom's logo
+[23:02:02] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[23:02:02] logo: your picture is ready (65536 bytes); the game will get it when it loads the logo
+[23:02:02] native radio: deferring VISE pause entry until first script tick
+[23:02:02] native radio: registered Settings callbacks, 79 rows
+[23:02:02] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[23:02:06] logo: the game's DirectStorage reads now pass through the plugin
+[23:02:32] overlay: game picture 3840x2160, game window 2560x1440
+[23:02:32] controller: reading 1 controller(s) through the runner's SDL3
+[23:02:32] native radio: Custom Radio Settings registered via VISE pause_menu API on first script tick
+[23:02:32] song: entity station lookup found; song lines follow each radio's station exactly
+[23:02:32] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[23:02:32] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[23:02:32] text: template +00: 00007fff16001a20 000000172a561846
+[23:02:32] text: template +10: 00007fff16001a20 000000172a561862
+[23:02:32] text: template +20: 00007fff16001a20 000000172a56186c
+[23:02:32] text: template +30: 00007fff16001a20 000000172a561994
+[23:02:32] text: template text at +08 (UTF-8): "嗨土泥地俱乐部电台"
+[23:02:32] text: Custom label F60CF1EA now reads "STARRY"
+[23:02:32] custom-radio: Custom text label check: exists
+[23:02:32] wheel: obj 10ea96850 count 141 wheel 22
+[23:02:32] wheel: tpl +000: 008e4e2e01000000 0e00000000000000 2000000004000000 208e4e2e01000000
+[23:02:32] wheel: tpl +020: b003eb7a01000000 20c6ee7a01000000 d8c1b86401000000 20ecf27a01000000
+[23:02:32] wheel: tpl +040: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +060: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +080: 200e0000ff7f0000 0000000000000000 0100000000000000 0000000000000000
+[23:02:32] wheel: tpl +0A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +0C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +0E0: 800e0000ff7f0000 ff00000000000000 0100000000000000 0000000000000000
+[23:02:32] wheel: tpl +100: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +120: 0a0000000a000000 0000000000000000 a92c9c1d65adb47c 94e794a7aef5ba95
+[23:02:32] wheel: tpl +140: bb77ef9d6cadb47c 6eadb47cd86e11aa b35dee8c5db17bc9 00000000ffffffff
+[23:02:32] wheel: tpl +160: 7f00000000000000 0000000000000000 00000000e8030000 0000000000000000
+[23:02:32] wheel: tpl +180: 0000000000000000 0100000000000000 988f4e2e01000000 0000000000000000
+[23:02:32] wheel: tpl +1A0: 400f0000ff7f0000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +1C0: 2400000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +1E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +200: a00f0000ff7f0000 0000000000000000 0100000000000000 0000000000000000
+[23:02:32] wheel: tpl +220: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +240: 0000000000000000 0000000000000000 0000000000000000 ffffffff00000000
+[23:02:32] wheel: tpl +260: 0100000000000000 70904e2e01000000 0100000000000000 0000000000000000
+[23:02:32] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[23:02:32] wheel: tpl +2A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +2C0: 60100000ff7f0000 0000000000000000 0100000000000000 0000000000000000
+[23:02:32] wheel: tpl +2E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +300: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +320: c0100000ff7f0000 ff00000000000000 ffffffff00000000 0000000000000000
+[23:02:32] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +360: 8072360e01000000 0000000000000000 0000000000000000 f4ab360e01000000
+[23:02:32] wheel: tpl +380: 7823350e01000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 a0b6502e01000000
+[23:02:32] wheel: tpl +3C0: 0b00000000000000 0700000000000001 90f0b02e01000000 1d00000000000000
+[23:02:32] wheel: tpl +3E0: 13000000ff7f0001 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +400: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +440: 00000000ff7f0000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +480: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +4A0: 00000000ff7f0000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +600: 0000000007000000 0000000000000000 0700000000000000 65ed813cffffffff
+[23:02:32] wheel: tpl +620: 00000000f73d4d40 0000000000000000 0000000000000000 0000000000000000
+[23:02:32] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000100000000 0000000000000000
+[23:02:32] wheel: tpl +660: 60944e2e60060000 7006000000000104 70944e2e01000000 1100000000000000
+[23:02:32] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[23:02:32] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[23:02:32] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[23:02:32] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[23:02:32] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[23:02:32] wheel: clone 0000028159F10000 from template 12e4e8e00 (4 self-pointers rebased, asset 224 bytes)
+[23:02:32] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[23:02:32] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[23:02:32] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010117000000
+[23:02:32] wheel: obj +020: b0134e2e01000000 000000001317660a 00274e2e01000000 01000000bb1c430f
+[23:02:32] wheel: ui table 12ea33de0 count 24 capacity 24
+[23:02:32] wheel: ui table moved to 0000028159F20000 with a Custom record (label F60CF1EA) ok
+[23:02:32] custom-radio: on foot, no car radio to restore; the restore wait is over
+[23:02:32] game-sound: Custom set to songs only (no ads or talk segments)
+[23:02:32] radiovol: game volume sliders 10 10 10 10 10 0
+[23:02:32] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[23:02:32] radio HUD: renderer=VISE
+[23:02:32] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[23:02:32] logo: the game is loading the logo texture; it gets your picture
+[23:02:33] radios: radio object 000200396B254B09: off (station 00000000)
+[23:02:41] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[23:02:42] native radio: opening Custom Radio Settings
+[23:02:49] native radio: sidebar: Back kept native radio path
+[23:02:49] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[23:03:08] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[23:03:08] custom-radio: car radio off
+[23:03:08] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[23:03:08] radios: radio object 000200396B254B09: off, on Custom (station F60CF1EA)
+[23:03:10] custom-radio: car radio on
+[23:03:10] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[23:03:10] level: Beyond - 喜欢你: measured -13.9 LUFS, gain +1.9 dB
+[23:03:10] custom-radio: [Local Music] Beyond - 喜欢你
+[23:03:10] custom-radio: wheel label now shows songs, e.g. "STARRY"
+[23:03:10] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:03:10] bar: VISE overlay draws at 2560x1440 (game window 2560x1440)
+[23:03:10] custom-radio: radio clock: 28 s away, on to 0:28
+[23:03:11] cover: 192x192 for Beyond - 喜欢你
+[23:03:11] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[23:03:11] radios: radio object 000200396B254B09: on, on Custom (station F60CF1EA)
+[23:03:14] song: the radio wheel now gets Custom's song / artist lines
+[23:03:14] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:03:14] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:03:14] bar: shown
+[23:03:15] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[23:03:15] bar: hidden
+[23:03:16] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[23:03:16] bar: shown
+[23:03:16] custom-radio: next track
+[23:03:16] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:03:16] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:03:16] cover: 192x192 for MyGO!!!!! - 詩超絆
+[23:03:19] custom-radio: next track
+[23:03:19] level: 結束バンド - ラブソングが歌えない: measured -6.0 LUFS, gain -6.0 dB
+[23:03:19] custom-radio: [Local Music] 結束バンド - ラブソングが歌えない
+[23:03:19] cover: 192x192 for 結束バンド - ラブソングが歌えない
+[23:03:23] custom-radio: next track
+[23:03:23] level: 結束バンド - 転がる岩、君に朝が降る: measured -5.3 LUFS, gain -6.7 dB
+[23:03:23] custom-radio: [Local Music] 結束バンド - 転がる岩、君に朝が降る
+[23:03:23] cover: 192x192 for 結束バンド - 転がる岩、君に朝が降る
+[23:03:23] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[23:03:23] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[23:03:24] custom-radio: next track
+[23:03:24] level: Beyond - 海阔天空: measured -13.4 LUFS, gain +1.4 dB
+[23:03:24] custom-radio: [Local Music] Beyond - 海阔天空
+[23:03:24] cover: 192x192 for Beyond - 海阔天空
+[23:03:24] lyrics: 41 line(s) for 結束バンド - 転がる岩、君に朝が降る
+[23:03:25] custom-radio: previous track
+[23:03:25] level: 結束バンド - 転がる岩、君に朝が降る: measured -5.3 LUFS, gain -6.7 dB
+[23:03:25] custom-radio: [Local Music] 結束バンド - 転がる岩、君に朝が降る
+[23:03:25] lyrics: 35 line(s) for Beyond - 海阔天空
+[23:03:26] custom-radio: next track
+[23:03:26] level: Beyond - 海阔天空: measured -13.4 LUFS, gain +1.4 dB
+[23:03:26] custom-radio: [Local Music] Beyond - 海阔天空
+[23:03:27] custom-radio: next track
+[23:03:27] level: Beyond - 灰色轨迹: measured -14.9 LUFS, gain +2.9 dB
+[23:03:27] custom-radio: [Local Music] Beyond - 灰色轨迹
+[23:03:27] cover: 192x192 for Beyond - 灰色轨迹
+[23:03:27] radio HUD: car exit, quick-select unknown, last query 32 ms ago
+[23:03:27] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:03:29] custom-radio: next track
+[23:03:29] level: 結束バンド - 忘れてやらない: measured -5.1 LUFS, gain -6.9 dB
+[23:03:29] custom-radio: [Local Music] 結束バンド - 忘れてやらない
+[23:03:29] cover: 192x192 for 結束バンド - 忘れてやらない
+[23:03:30] custom-radio: next track
+[23:03:30] level: 結束バンド - ひみつ基地: measured -5.3 LUFS, gain -6.7 dB
+[23:03:30] custom-radio: [Local Music] 結束バンド - ひみつ基地
+[23:03:30] cover: 192x192 for 結束バンド - ひみつ基地
+[23:03:31] radio HUD: car exit, quick-select unknown, last query 46 ms ago
+[23:03:31] bar: hidden
+[23:03:31] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:03:32] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[23:03:32] bar: shown
+[23:03:32] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:03:32] custom-radio: next track
+[23:03:32] level: 結束バンド - フラッシュバッカー: measured -5.9 LUFS, gain -6.1 dB
+[23:03:32] custom-radio: [Local Music] 結束バンド - フラッシュバッカー
+[23:03:32] cover: 192x192 for 結束バンド - フラッシュバッカー
+[23:03:33] custom-radio: next track
+[23:03:33] level: 結束バンド - 星座になれたら: measured -7.1 LUFS, gain -4.9 dB
+[23:03:33] custom-radio: [Local Music] 結束バンド - 星座になれたら
+[23:03:33] cover: 192x192 for 結束バンド - 星座になれたら
+[23:03:34] custom-radio: next track
+[23:03:34] level: MyGO!!!!! - 猛独が襲う (Cover): measured -3.7 LUFS, gain -8.3 dB
+[23:03:34] custom-radio: [Local Music] MyGO!!!!! - 猛独が襲う (Cover)
+[23:03:34] cover: 192x192 for MyGO!!!!! - 猛独が襲う (Cover)
+[23:03:38] custom-radio: car radio off
+[23:03:38] radios: radio object 000200396B254B09: off, on Custom (station F60CF1EA)
+[23:03:38] bar: hidden
+[23:03:38] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[23:03:39] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[23:03:40] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[23:06:04] level: background measuring done: 25 songs in 8 s
+[23:06:29] native radio: opening Custom Radio Settings
+[23:06:33] native radio: radio context changed: 27 visible rows
+[23:06:41] native radio: radio context changed: 27 visible rows
+[23:06:41] native radio: radio context changed: 27 visible rows
+[23:06:42] native radio: radio context changed: 27 visible rows
+[23:06:43] native radio: radio context changed: 27 visible rows
+[23:06:44] native radio: radio context changed: 27 visible rows
+[23:06:53] native radio: radio context changed: 6 visible rows
+[23:06:53] native radio: sidebar: Back kept native radio path
+[23:06:53] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[23:06:54] native radio: opening Custom Radio Settings
+[23:07:12] world mix: Custom has no genre (world_genre=none)
+[23:07:12] world mix: never: a car or place whose pick lands on Custom picks again (world_genre=none)
+[23:07:12] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[23:07:12] world mix: any genre: about 20% of the stations picked for cars and 20% for places become Custom (world_genre=any; fixed stations stay)
+[23:07:13] world mix: Custom has the genre 'club_latin_dance': cars and world radios that like it may play Custom
+[23:07:13] world mix: the game changed Custom's genre (0); set back
+[23:07:16] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[23:07:16] world mix: the game changed Custom's genre (10e3526b0); set back
+[23:07:16] world mix: any genre: about 20% of the stations picked for cars and 20% for places become Custom (world_genre=any; fixed stations stay)
+[23:07:50] native radio: sidebar: Back kept native radio path
+[23:07:50] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[23:07:52] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:07:53] custom-radio: car radio on
+[23:07:53] bar: shown
+[23:07:53] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[23:07:53] game-sound: Custom's sound ran short (11 time(s) so far); a short gap while it buffers
+[23:07:53] custom-radio: music folder changed: 25 songs (25 new, 25 removed)
+[23:07:53] custom-radio: radio clock: 4 s away, on to 0:08
+[23:07:53] radios: radio object 000200396B254B09: on, on Custom (station F60CF1EA)
+[23:07:54] radio HUD: car exit, quick-select unknown, last query 46 ms ago
+[23:07:55] bar: hidden
+[23:07:55] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:08:26] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:08:26] bar: shown
+[23:08:26] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:08:26] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:08:26] bar: hidden
+[23:08:26] radio HUD: car enter, quick-select shown, last query 15 ms ago
+[23:08:26] bar: shown
+[23:08:27] custom-radio: next track
+[23:08:27] level: 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - Distortion!!: measured -5.1 LUFS, gain -6.9 dB
+[23:08:27] custom-radio: [Local Music] 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - Distortion!!
+[23:08:27] cover: 192x192 for 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - Distortion!!
+[23:08:28] lyrics: no synced lyrics for 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - Distortion!!
+[23:08:29] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:08:29] bar: hidden
+[23:08:29] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:08:30] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:08:30] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:08:30] bar: shown
+[23:08:32] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:08:33] bar: hidden
+[23:08:34] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[23:08:34] bar: shown
+[23:08:36] custom-radio: previous track
+[23:08:36] level: 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - Distortion!!: measured -5.1 LUFS, gain -6.9 dB
+[23:08:36] custom-radio: [Local Music] 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - Distortion!!
+[23:08:37] custom-radio: previous track
+[23:08:37] level: 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - Distortion!!: measured -5.1 LUFS, gain -6.9 dB
+[23:08:37] custom-radio: [Local Music] 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - Distortion!!
+[23:08:38] custom-radio: previous track
+[23:08:38] level: 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - Distortion!!: measured -5.1 LUFS, gain -6.9 dB
+[23:08:38] custom-radio: [Local Music] 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - Distortion!!
+[23:08:39] custom-radio: previous track
+[23:08:39] level: 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - Distortion!!: measured -5.1 LUFS, gain -6.9 dB
+[23:08:39] custom-radio: [Local Music] 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - Distortion!!
+[23:08:39] custom-radio: next track
+[23:08:39] level: 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - ひとりぼっち東京: measured -5.5 LUFS, gain -6.5 dB
+[23:08:39] custom-radio: [Local Music] 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - ひとりぼっち東京
+[23:08:39] cover: 192x192 for 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - ひとりぼっち東京
+[23:08:41] custom-radio: previous track
+[23:08:41] level: 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - Distortion!!: measured -5.1 LUFS, gain -6.9 dB
+[23:08:41] custom-radio: [Local Music] 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - Distortion!!
+[23:08:42] lyrics: no synced lyrics for 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - ひとりぼっち東京
+[23:08:42] custom-radio: next track
+[23:08:43] level: 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - ひとりぼっち東京: measured -5.5 LUFS, gain -6.5 dB
+[23:08:43] custom-radio: [Local Music] 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - ひとりぼっち東京
+[23:08:43] custom-radio: previous track
+[23:08:43] level: 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - Distortion!!: measured -5.1 LUFS, gain -6.9 dB
+[23:08:43] custom-radio: [Local Music] 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結束バンド / 結 - Distortion!!
+[23:08:47] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[23:08:47] bar: hidden
+[23:08:47] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:10:04] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:10:04] bar: shown
+[23:10:04] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:10:04] custom-radio: next track
+[23:10:04] level: 结束乐队 - ひとりぼっち東京: not measured yet (measuring it now)
+[23:10:04] custom-radio: [Local Music] 结束乐队 - ひとりぼっち東京
+[23:10:05] level: measured the playing song: -5.5 LUFS (0.4 s to measure)
+[23:10:05] level: 结束乐队 - ひとりぼっち東京: measured -5.5 LUFS, gain now -6.5 dB
+[23:10:06] custom-radio: previous track
+[23:10:06] level: 结束乐队 - Distortion!!: not measured yet (measuring it now)
+[23:10:06] custom-radio: [Local Music] 结束乐队 - Distortion!!
+[23:10:07] lyrics: no synced lyrics for 结束乐队 - ひとりぼっち東京
+[23:10:07] level: measured the playing song: -5.1 LUFS (0.4 s to measure)
+[23:10:07] level: 结束乐队 - Distortion!!: measured -5.1 LUFS, gain now -6.9 dB
+[23:10:07] lyrics: no synced lyrics for 结束乐队 - Distortion!!
+[23:10:09] custom-radio: Custom volume 75
+[23:10:09] custom-radio: Custom volume 70
+[23:10:09] custom-radio: Custom volume 65
+[23:10:09] custom-radio: Custom volume 60
+[23:10:11] custom-radio: next track
+[23:10:12] level: 结束乐队 - ひとりぼっち東京: measured -5.5 LUFS, gain -6.5 dB
+[23:10:12] custom-radio: [Local Music] 结束乐队 - ひとりぼっち東京
+[23:10:12] custom-radio: next track
+[23:10:12] level: Beyond - 海阔天空: measured -13.4 LUFS, gain +1.4 dB
+[23:10:12] custom-radio: [Local Music] Beyond - 海阔天空
+[23:10:12] cover: 192x192 for Beyond - 海阔天空
+[23:10:13] custom-radio: next track
+[23:10:13] level: 结束乐队 - ギターと孤独と蒼い惑星: not measured yet (measuring it now)
+[23:10:13] custom-radio: [Local Music] 结束乐队 - ギターと孤独と蒼い惑星
+[23:10:13] cover: 192x192 for 结束乐队 - ギターと孤独と蒼い惑星
+[23:10:13] lyrics: 35 line(s) for Beyond - 海阔天空
+[23:10:14] level: measured the playing song: -5.9 LUFS (0.4 s to measure)
+[23:10:14] level: 结束乐队 - ギターと孤独と蒼い惑星: measured -5.9 LUFS, gain now -6.1 dB
+[23:10:14] custom-radio: previous track
+[23:10:14] level: Beyond - 海阔天空: measured -13.4 LUFS, gain +1.4 dB
+[23:10:14] custom-radio: [Local Music] Beyond - 海阔天空
+[23:10:15] lyrics: no synced lyrics for 结束乐队 - ギターと孤独と蒼い惑星
+[23:10:15] custom-radio: previous track
+[23:10:15] level: 结束乐队 - ひとりぼっち東京: measured -5.5 LUFS, gain -6.5 dB
+[23:10:15] custom-radio: [Local Music] 结束乐队 - ひとりぼっち東京
+[23:10:16] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[23:10:16] bar: hidden
+[23:10:16] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:10:32] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:10:32] bar: shown
+[23:10:32] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:10:33] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:10:33] bar: hidden
+[23:10:34] radio HUD: car enter, quick-select shown, last query 46 ms ago
+[23:10:34] bar: shown
+[23:10:35] custom-radio: next track
+[23:10:35] level: Beyond - 海阔天空: measured -13.4 LUFS, gain +1.4 dB
+[23:10:35] custom-radio: [Local Music] Beyond - 海阔天空
+[23:10:36] custom-radio: next track
+[23:10:37] level: 结束乐队 - ギターと孤独と蒼い惑星: measured -5.9 LUFS, gain -6.1 dB
+[23:10:37] custom-radio: [Local Music] 结束乐队 - ギターと孤独と蒼い惑星
+[23:10:38] custom-radio: next track
+[23:10:38] level: MyGO!!!!! - 迷星叫: measured -5.1 LUFS, gain -6.9 dB
+[23:10:38] custom-radio: [Local Music] MyGO!!!!! - 迷星叫
+[23:10:38] cover: 192x192 for MyGO!!!!! - 迷星叫
+[23:10:42] lyrics: 41 line(s) for MyGO!!!!! - 迷星叫
+[23:10:45] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:10:45] bar: hidden
+[23:19:43] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:19:43] bar: shown
+[23:19:44] custom-radio: next track
+[23:19:44] level: 结束乐队 - カラカラ: not measured yet (measuring it now)
+[23:19:44] custom-radio: [Local Music] 结束乐队 - カラカラ
+[23:19:44] cover: 192x192 for 结束乐队 - カラカラ
+[23:19:44] level: measured the playing song: -5.9 LUFS (0.5 s to measure)
+[23:19:44] level: 结束乐队 - カラカラ: measured -5.9 LUFS, gain now -6.1 dB
+[23:19:45] custom-radio: next track
+[23:19:45] level: Beyond - 午夜怨曲: measured -6.9 LUFS, gain -5.1 dB
+[23:19:45] custom-radio: [Local Music] Beyond - 午夜怨曲
+[23:19:45] cover: 192x192 for Beyond - 午夜怨曲
+[23:19:46] lyrics: no synced lyrics for 结束乐队 - カラカラ
+[23:19:46] custom-radio: next track
+[23:19:46] level: Beyond - Amani (Live): measured -13.3 LUFS, gain +1.3 dB
+[23:19:46] custom-radio: [Local Music] Beyond - Amani (Live)
+[23:19:46] cover: 192x192 for Beyond - Amani (Live)
+[23:19:47] custom-radio: next track
+[23:19:47] level: MyGO!!!!! - 春日影 (MyGO!!!!! ver.): measured -5.8 LUFS, gain -6.2 dB
+[23:19:47] custom-radio: [Local Music] MyGO!!!!! - 春日影 (MyGO!!!!! ver.)
+[23:19:47] cover: 192x192 for MyGO!!!!! - 春日影 (MyGO!!!!! ver.)
+[23:19:47] lyrics: 36 line(s) for Beyond - 午夜怨曲
+[23:19:48] custom-radio: next track
+[23:19:48] level: 结束乐队 - なにが悪い: not measured yet (measuring it now)
+[23:19:48] custom-radio: [Local Music] 结束乐队 - なにが悪い
+[23:19:48] cover: 192x192 for 结束乐队 - なにが悪い
+[23:19:48] lyrics: 50 line(s) for MyGO!!!!! - 春日影 (MyGO!!!!! ver.)
+[23:19:49] level: measured the playing song: -5.6 LUFS (0.4 s to measure)
+[23:19:49] level: 结束乐队 - なにが悪い: measured -5.6 LUFS, gain now -6.4 dB
+[23:19:49] custom-radio: previous track
+[23:19:49] level: MyGO!!!!! - 春日影 (MyGO!!!!! ver.): measured -5.8 LUFS, gain -6.2 dB
+[23:19:49] custom-radio: [Local Music] MyGO!!!!! - 春日影 (MyGO!!!!! ver.)
+[23:19:52] lyrics: no synced lyrics for 结束乐队 - なにが悪い
+[23:19:53] custom-radio: next track
+[23:19:53] level: 结束乐队 - なにが悪い: measured -5.6 LUFS, gain -6.4 dB
+[23:19:53] custom-radio: [Local Music] 结束乐队 - なにが悪い
+[23:19:54] custom-radio: next track
+[23:19:54] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:19:54] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:19:54] cover: 192x192 for MyGO!!!!! - 詩超絆
+[23:19:56] custom-radio: next track
+[23:19:56] level: 结束乐队 - あのバンド: not measured yet (measuring it now)
+[23:19:56] custom-radio: [Local Music] 结束乐队 - あのバンド
+[23:19:56] cover: 192x192 for 结束乐队 - あのバンド
+[23:19:57] level: measured the playing song: -6.1 LUFS (0.3 s to measure)
+[23:19:57] level: 结束乐队 - あのバンド: measured -6.1 LUFS, gain now -5.9 dB
+[23:19:58] custom-radio: next track
+[23:19:58] level: Beyond - 喜欢你: measured -13.9 LUFS, gain +1.9 dB
+[23:19:58] custom-radio: [Local Music] Beyond - 喜欢你
+[23:19:58] cover: 192x192 for Beyond - 喜欢你
+[23:19:58] lyrics: 47 line(s) for MyGO!!!!! - 詩超絆
+[23:19:58] custom-radio: next track
+[23:19:59] level: Beyond - 光辉岁月: measured -11.4 LUFS, gain -0.6 dB
+[23:19:59] custom-radio: [Local Music] Beyond - 光辉岁月
+[23:19:59] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:19:59] cover: 192x192 for Beyond - 光辉岁月
+[23:19:59] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[23:19:59] radio HUD: car exit, quick-select hidden, last query 32 ms ago
+[23:19:59] bar: hidden
+[23:19:59] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:19:59] lyrics: 28 line(s) for Beyond - 喜欢你
+[23:20:00] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:20:00] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:20:00] bar: shown
+[23:20:01] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:20:01] bar: hidden
+[23:20:01] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:20:01] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:20:01] bar: shown
+[23:20:01] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:20:02] custom-radio: next track
+[23:20:02] level: 结束乐队 - ラブソングが歌えない: not measured yet (measuring it now)
+[23:20:02] custom-radio: [Local Music] 结束乐队 - ラブソングが歌えない
+[23:20:02] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:20:02] cover: 192x192 for 结束乐队 - ラブソングが歌えない
+[23:20:02] bar: hidden
+[23:20:02] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:20:02] level: measured the playing song: -6.0 LUFS (0.3 s to measure)
+[23:20:02] level: 结束乐队 - ラブソングが歌えない: measured -6.0 LUFS, gain now -6.0 dB
+[23:20:02] lyrics: 46 line(s) for Beyond - 光辉岁月
+[23:20:04] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:20:04] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:20:04] bar: shown
+[23:20:04] lyrics: no synced lyrics for 结束乐队 - ラブソングが歌えない
+[23:20:04] custom-radio: next track
+[23:20:04] level: 结束乐队 - 星座になれたら: not measured yet (measuring it now)
+[23:20:04] custom-radio: [Local Music] 结束乐队 - 星座になれたら
+[23:20:04] cover: 192x192 for 结束乐队 - 星座になれたら
+[23:20:04] level: measured the playing song: -7.1 LUFS (0.4 s to measure)
+[23:20:05] level: 结束乐队 - 星座になれたら: measured -7.1 LUFS, gain now -4.9 dB
+[23:20:05] custom-radio: next track
+[23:20:05] level: 结束乐队 - 青春コンプレックス: not measured yet (measuring it now)
+[23:20:05] custom-radio: [Local Music] 结束乐队 - 青春コンプレックス
+[23:20:05] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:20:05] cover: 192x192 for 结束乐队 - 青春コンプレックス
+[23:20:05] bar: hidden
+[23:20:05] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:20:05] level: measured the playing song: -5.4 LUFS (0.3 s to measure)
+[23:20:05] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:20:05] bar: shown
+[23:20:05] level: 结束乐队 - 青春コンプレックス: measured -5.4 LUFS, gain now -6.6 dB
+[23:20:06] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:20:06] lyrics: no synced lyrics for 结束乐队 - 星座になれたら
+[23:20:06] custom-radio: next track
+[23:20:06] level: MyGO!!!!! - 猛独が襲う (Cover): measured -3.7 LUFS, gain -8.3 dB
+[23:20:06] custom-radio: [Local Music] MyGO!!!!! - 猛独が襲う (Cover)
+[23:20:06] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:20:06] cover: 192x192 for MyGO!!!!! - 猛独が襲う (Cover)
+[23:20:06] bar: hidden
+[23:20:06] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:20:06] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:20:07] bar: shown
+[23:20:07] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:20:07] lyrics: no synced lyrics for 结束乐队 - 青春コンプレックス
+[23:20:07] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:20:07] bar: hidden
+[23:20:07] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:20:07] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:20:07] bar: shown
+[23:20:08] lyrics: 50 line(s) for MyGO!!!!! - 猛独が襲う (Cover)
+[23:20:08] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:20:08] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:20:08] bar: hidden
+[23:20:08] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:20:09] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:20:09] bar: shown
+[23:20:09] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:20:09] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:20:10] bar: hidden
+[23:20:10] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:20:11] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[23:20:13] native radio: opening Custom Radio Settings
+[23:20:51] native radio: sidebar: Back kept native radio path
+[23:20:51] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[23:20:53] radio HUD: car enter, quick-select shown, last query 46 ms ago
+[23:20:53] bar: shown
+[23:20:53] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:20:54] custom-radio: game radio station 5869FB39 (wheel current=clone: 1)
+[23:20:54] bar: hidden
+[23:20:54] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[23:20:54] radios: radio object 000200396B254B09: on (station 5869FB39)
+[23:20:55] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[23:20:55] radios: radio object 000200396B254B09: on, on Custom (station F60CF1EA)
+[23:20:55] bar: shown
+[23:20:55] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[23:20:55] game-sound: recognized Custom's song by its station (the game's length for it lagged)
+[23:20:55] game-sound: a stream plays Custom's song (TALKIN_TO_MYSELF_AGAIN, 199.6 s)
+[23:20:55] game-sound: the game switched Custom's song after a 750 ms gap; your music carries on
+[23:20:55] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[23:20:55] custom-radio: game radio station 5869FB39 (wheel current=clone: 1)
+[23:20:55] bar: hidden
+[23:20:55] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[23:20:55] radios: radio object 000200396B254B09: on (station 5869FB39)
+[23:20:56] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[23:20:56] bar: shown
+[23:20:56] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[23:20:56] radios: radio object 000200396B254B09: on, on Custom (station F60CF1EA)
+[23:20:56] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[23:20:57] custom-radio: Custom volume 55
+[23:20:58] custom-radio: Custom volume 60
+[23:20:59] custom-radio: car radio off
+[23:20:59] bar: hidden
+[23:20:59] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[23:20:59] radios: radio object 000200396B254B09: off, on Custom (station F60CF1EA)
+[23:20:59] custom-radio: car radio on
+[23:20:59] bar: shown
+[23:20:59] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[23:20:59] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[23:21:00] radios: radio object 000200396B254B09: on, on Custom (station F60CF1EA)
+[23:21:03] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:21:03] bar: hidden
+[23:21:03] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:21:03] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:21:03] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:21:04] bar: shown
+[23:21:09] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:21:09] bar: hidden
+[23:21:10] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:21:10] bar: shown
+[23:21:30] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:21:30] bar: hidden
+[23:21:32] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:21:32] bar: shown
+[23:21:33] custom-radio: game radio station 5869FB39 (wheel current=clone: 1)
+[23:21:33] bar: hidden
+[23:21:33] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[23:21:33] radios: radio object 000200396B254B09: on (station 5869FB39)
+[23:21:34] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[23:21:34] radios: radio object 000200396B254B09: on, on Custom (station F60CF1EA)
+[23:21:34] bar: shown
+[23:21:34] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[23:21:34] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[23:21:39] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:21:39] bar: hidden
+[23:21:40] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:21:40] bar: shown
+[23:21:42] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:21:42] bar: hidden
+[23:21:43] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:21:43] bar: shown
+[23:21:44] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:21:44] bar: hidden
+[23:21:45] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[23:21:47] native radio: opening Custom Radio Settings
+[23:21:52] native radio: radio context changed: 3 visible rows
+[23:21:53] native radio: radio context changed: 1 visible rows
+[23:22:10] native radio: radio context changed: 3 visible rows
+[23:22:14] native radio: radio context changed: 3 visible rows
+[23:22:16] native radio: radio context changed: 28 visible rows
+[23:22:18] native radio: radio context changed: 3 visible rows
+[23:22:20] native radio: radio context changed: 2 visible rows
+[23:22:22] native radio: radio context changed: 28 visible rows
+[23:22:24] native radio: radio context changed: 3 visible rows
+[23:22:25] native radio: radio context changed: 1 visible rows
+[23:22:31] native radio: radio context changed: 3 visible rows
+[23:22:37] native radio: radio context changed: 28 visible rows
+[23:22:44] native radio: sidebar: Back kept native radio path
+[23:22:44] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[23:22:46] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:22:46] bar: shown
+[23:22:46] custom-radio: forward to 0:59 / 4:14
+[23:22:47] custom-radio: forward to 1:06 / 4:14
+[23:22:47] custom-radio: forward to 1:08 / 4:14
+[23:22:48] custom-radio: back to 1:08 / 4:14
+[23:22:48] custom-radio: back to 1:09 / 4:14
+[23:22:49] custom-radio: back to 1:09 / 4:14
+[23:22:49] custom-radio: back to 1:05 / 4:14
+[23:22:50] custom-radio: back to 1:01 / 4:14
+[23:22:50] custom-radio: back to 0:57 / 4:14
+[23:22:51] custom-radio: forward to 0:59 / 4:14
+[23:22:51] custom-radio: forward to 1:05 / 4:14
+[23:22:52] custom-radio: forward to 1:08 / 4:14
+[23:22:53] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:22:53] bar: hidden
+[23:22:54] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:22:54] bar: shown
+[23:22:54] custom-radio: forward to 1:12 / 4:14
+[23:22:55] custom-radio: forward to 1:15 / 4:14
+[23:22:56] custom-radio: forward to 1:17 / 4:14
+[23:22:57] custom-radio: forward to 1:24 / 4:14
+[23:22:59] custom-radio: next track
+[23:22:59] level: 结束乐队 - 転がる岩、君に朝が降る: not measured yet (measuring it now)
+[23:22:59] custom-radio: [Local Music] 结束乐队 - 転がる岩、君に朝が降る
+[23:22:59] cover: 192x192 for 结束乐队 - 転がる岩、君に朝が降る
+[23:23:00] level: measured the playing song: -5.3 LUFS (0.5 s to measure)
+[23:23:00] level: 结束乐队 - 転がる岩、君に朝が降る: measured -5.3 LUFS, gain now -6.7 dB
+[23:23:01] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:23:01] lyrics: no synced lyrics for 结束乐队 - 転がる岩、君に朝が降る
+[23:23:01] bar: hidden
+[23:23:01] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:23:02] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:23:02] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:23:02] bar: shown
+[23:23:04] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:23:04] bar: hidden
+[23:23:06] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:23:06] bar: shown
+[23:23:11] custom-radio: next track
+[23:23:12] level: 结束乐队 - ひみつ基地: not measured yet (measuring it now)
+[23:23:12] custom-radio: [Local Music] 结束乐队 - ひみつ基地
+[23:23:12] cover: 192x192 for 结束乐队 - ひみつ基地
+[23:23:12] level: measured the playing song: -5.3 LUFS (0.4 s to measure)
+[23:23:12] level: 结束乐队 - ひみつ基地: measured -5.3 LUFS, gain now -6.7 dB
+[23:23:13] lyrics: no synced lyrics for 结束乐队 - ひみつ基地
+[23:23:13] custom-radio: next track
+[23:23:13] level: 结束乐队 - フラッシュバッカー: not measured yet (measuring it now)
+[23:23:13] custom-radio: [Local Music] 结束乐队 - フラッシュバッカー
+[23:23:13] cover: 192x192 for 结束乐队 - フラッシュバッカー
+[23:23:14] level: measured the playing song: -5.9 LUFS (0.5 s to measure)
+[23:23:14] level: 结束乐队 - フラッシュバッカー: measured -5.9 LUFS, gain now -6.1 dB
+[23:23:14] custom-radio: next track
+[23:23:14] level: MyGO!!!!! - 碧天伴走: measured -4.8 LUFS, gain -7.2 dB
+[23:23:14] custom-radio: [Local Music] MyGO!!!!! - 碧天伴走
+[23:23:14] cover: 192x192 for MyGO!!!!! - 碧天伴走
+[23:23:15] lyrics: no synced lyrics for 结束乐队 - フラッシュバッカー
+[23:23:15] lyrics: 49 line(s) for MyGO!!!!! - 碧天伴走
+[23:23:15] custom-radio: next track
+[23:23:15] level: Beyond - 灰色轨迹: measured -14.9 LUFS, gain +2.9 dB
+[23:23:15] custom-radio: [Local Music] Beyond - 灰色轨迹
+[23:23:15] cover: 192x192 for Beyond - 灰色轨迹
+[23:23:16] custom-radio: previous track
+[23:23:16] level: MyGO!!!!! - 碧天伴走: measured -4.8 LUFS, gain -7.2 dB
+[23:23:16] custom-radio: [Local Music] MyGO!!!!! - 碧天伴走
+[23:23:17] lyrics: 38 line(s) for Beyond - 灰色轨迹
+[23:23:17] custom-radio: next track
+[23:23:17] level: Beyond - 灰色轨迹: measured -14.9 LUFS, gain +2.9 dB
+[23:23:17] custom-radio: [Local Music] Beyond - 灰色轨迹
+[23:23:17] custom-radio: next track
+[23:23:17] level: 结束乐队 - Never Forget: not measured yet (measuring it now)
+[23:23:17] custom-radio: [Local Music] 结束乐队 - Never Forget
+[23:23:17] cover: 192x192 for 结束乐队 - Never Forget
+[23:23:18] level: measured the playing song: -5.1 LUFS (0.4 s to measure)
+[23:23:18] level: 结束乐队 - Never Forget: measured -5.1 LUFS, gain now -6.9 dB
+[23:23:18] lyrics: no synced lyrics for 结束乐队 - Never Forget
+[23:23:24] custom-radio: previous track
+[23:23:24] level: 结束乐队 - Never Forget: measured -5.1 LUFS, gain -6.9 dB
+[23:23:24] custom-radio: [Local Music] 结束乐队 - Never Forget
+[23:23:25] custom-radio: previous track
+[23:23:25] level: Beyond - 灰色轨迹: measured -14.9 LUFS, gain +2.9 dB
+[23:23:25] custom-radio: [Local Music] Beyond - 灰色轨迹
+[23:23:26] custom-radio: previous track
+[23:23:26] level: MyGO!!!!! - 碧天伴走: measured -4.8 LUFS, gain -7.2 dB
+[23:23:26] custom-radio: [Local Music] MyGO!!!!! - 碧天伴走
+[23:23:28] custom-radio: previous track
+[23:23:28] level: 结束乐队 - フラッシュバッカー: measured -5.9 LUFS, gain -6.1 dB
+[23:23:28] custom-radio: [Local Music] 结束乐队 - フラッシュバッカー
+[23:23:28] custom-radio: next track
+[23:23:28] level: MyGO!!!!! - 碧天伴走: measured -4.8 LUFS, gain -7.2 dB
+[23:23:28] custom-radio: [Local Music] MyGO!!!!! - 碧天伴走
+[23:23:29] custom-radio: next track
+[23:23:29] level: Beyond - 灰色轨迹: measured -14.9 LUFS, gain +2.9 dB
+[23:23:29] custom-radio: [Local Music] Beyond - 灰色轨迹
+[23:23:30] custom-radio: next track
+[23:23:30] level: 结束乐队 - Never Forget: measured -5.1 LUFS, gain -6.9 dB
+[23:23:30] custom-radio: [Local Music] 结束乐队 - Never Forget
+[23:23:32] custom-radio: next track
+[23:23:32] level: 结束乐队 - 小さな海: not measured yet (measuring it now)
+[23:23:32] custom-radio: [Local Music] 结束乐队 - 小さな海
+[23:23:32] cover: 192x192 for 结束乐队 - 小さな海
+[23:23:32] level: measured the playing song: -7.1 LUFS (0.4 s to measure)
+[23:23:32] level: 结束乐队 - 小さな海: measured -7.1 LUFS, gain now -4.9 dB
+[23:23:33] lyrics: no synced lyrics for 结束乐队 - 小さな海
+[23:23:34] custom-radio: next track
+[23:23:34] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:23:34] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:23:34] cover: 192x192 for MyGO!!!!! - 詩超絆
+[23:23:36] custom-radio: previous track
+[23:23:36] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:23:36] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:23:37] custom-radio: previous track
+[23:23:37] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:23:37] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:23:38] custom-radio: previous track
+[23:23:38] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:23:38] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:23:38] custom-radio: previous track
+[23:23:38] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:23:38] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:23:39] custom-radio: previous track
+[23:23:39] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:23:39] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:23:39] custom-radio: previous track
+[23:23:39] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:23:39] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:23:39] custom-radio: previous track
+[23:23:39] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:23:39] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:23:42] custom-radio: next track
+[23:23:42] level: 结束乐队 - カラカラ: measured -5.9 LUFS, gain -6.1 dB
+[23:23:42] custom-radio: [Local Music] 结束乐队 - カラカラ
+[23:23:42] cover: 192x192 for 结束乐队 - カラカラ
+[23:23:43] custom-radio: next track
+[23:23:43] level: 结束乐队 - なにが悪い: measured -5.6 LUFS, gain -6.4 dB
+[23:23:43] custom-radio: [Local Music] 结束乐队 - なにが悪い
+[23:23:44] cover: 192x192 for 结束乐队 - なにが悪い
+[23:23:45] custom-radio: next track
+[23:23:45] level: 结束乐队 - 星座になれたら: measured -7.1 LUFS, gain -4.9 dB
+[23:23:45] custom-radio: [Local Music] 结束乐队 - 星座になれたら
+[23:23:45] cover: 192x192 for 结束乐队 - 星座になれたら
+[23:23:45] custom-radio: next track
+[23:23:45] level: 结束乐队 - ひとりぼっち東京: not measured yet (measuring it now)
+[23:23:45] custom-radio: [Local Music] 结束乐队 - ひとりぼっち東京
+[23:23:45] cover: 192x192 for 结束乐队 - ひとりぼっち東京
+[23:23:46] level: measured the playing song: -5.5 LUFS (0.4 s to measure)
+[23:23:46] custom-radio: next track
+[23:23:46] level: 结束乐队 - Never Forget: measured -5.1 LUFS, gain -6.9 dB
+[23:23:46] custom-radio: [Local Music] 结束乐队 - Never Forget
+[23:23:46] cover: 192x192 for 结束乐队 - Never Forget
+[23:23:47] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:23:47] bar: hidden
+[23:23:47] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:23:48] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:23:48] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:23:49] bar: shown
+[23:23:49] custom-radio: forward to 0:09 / 3:43
+[23:23:49] custom-radio: forward to 0:11 / 3:43
+[23:23:50] custom-radio: forward to 0:17 / 3:43
+[23:23:51] custom-radio: forward to 0:20 / 3:43
+[23:23:53] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:23:53] bar: hidden
+[23:23:56] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:23:56] bar: shown
+[23:23:57] custom-radio: forward to 0:27 / 3:43
+[23:23:57] custom-radio: forward to 0:33 / 3:43
+[23:23:57] custom-radio: forward to 0:39 / 3:43
+[23:23:57] custom-radio: forward to 0:41 / 3:43
+[23:23:58] custom-radio: forward to 0:43 / 3:43
+[23:23:58] custom-radio: forward to 0:45 / 3:43
+[23:23:58] custom-radio: forward to 0:47 / 3:43
+[23:23:58] custom-radio: forward to 0:49 / 3:43
+[23:23:58] custom-radio: forward to 0:55 / 3:43
+[23:23:59] custom-radio: forward to 1:01 / 3:43
+[23:23:59] custom-radio: forward to 1:07 / 3:43
+[23:23:59] custom-radio: forward to 1:13 / 3:43
+[23:24:00] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[23:24:00] bar: hidden
+[23:24:04] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[23:24:16] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[23:24:16] bar: shown
+[23:24:17] custom-radio: back to 1:19 / 3:43
+[23:24:18] custom-radio: next track
+[23:24:18] level: 结束乐队 - 転がる岩、君に朝が降る: measured -5.3 LUFS, gain -6.7 dB
+[23:24:18] custom-radio: [Local Music] 结束乐队 - 転がる岩、君に朝が降る
+[23:24:18] cover: 192x192 for 结束乐队 - 転がる岩、君に朝が降る
+[23:24:19] custom-radio: previous track
+[23:24:19] level: 结束乐队 - 忘れてやらない: not measured yet (measuring it now)
+[23:24:19] custom-radio: [Local Music] 结束乐队 - 忘れてやらない
+[23:24:20] level: measured the playing song: -5.1 LUFS (0.3 s to measure)
+[23:24:20] level: 结束乐队 - 忘れてやらない: measured -5.1 LUFS, gain now -6.9 dB
+[23:24:20] lyrics: no synced lyrics for 结束乐队 - 忘れてやらない
+[23:24:21] custom-radio: forward to 0:03 / 3:43
+[23:24:21] custom-radio: forward to 0:05 / 3:43
+[23:24:22] custom-radio: forward to 0:11 / 3:43
+[23:24:22] custom-radio: forward to 0:13 / 3:43
+[23:24:22] custom-radio: forward to 0:15 / 3:43
+[23:24:22] custom-radio: forward to 0:17 / 3:43
+[23:24:22] custom-radio: forward to 0:22 / 3:43
+[23:24:23] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[23:24:23] bar: hidden
+[23:24:23] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:24:28] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[23:24:28] bar: shown
+[23:24:28] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:24:29] custom-radio: forward to 0:31 / 3:43
+[23:24:30] custom-radio: forward to 0:37 / 3:43
+[23:24:30] custom-radio: next track
+[23:24:30] level: 结束乐队 - 転がる岩、君に朝が降る: measured -5.3 LUFS, gain -6.7 dB
+[23:24:30] custom-radio: [Local Music] 结束乐队 - 転がる岩、君に朝が降る
+[23:24:31] custom-radio: next track
+[23:24:31] level: 结束乐队 - Distortion!!: not measured yet (measuring it now)
+[23:24:31] custom-radio: [Local Music] 结束乐队 - Distortion!!
+[23:24:32] cover: 192x192 for 结束乐队 - Distortion!!
+[23:24:32] level: measured the playing song: -5.1 LUFS (0.3 s to measure)
+[23:24:32] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:24:32] level: 结束乐队 - Distortion!!: measured -5.1 LUFS, gain now -6.9 dB
+[23:24:32] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:24:33] custom-radio: next track
+[23:24:33] level: Beyond - 午夜怨曲: measured -6.9 LUFS, gain -5.1 dB
+[23:24:33] custom-radio: [Local Music] Beyond - 午夜怨曲
+[23:24:33] cover: 192x192 for Beyond - 午夜怨曲
+[23:24:33] radio HUD: car exit, quick-select unknown, last query 46 ms ago
+[23:24:33] bar: hidden
+[23:24:33] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:24:34] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[23:24:36] native radio: opening Custom Radio Settings
+[23:24:40] native radio: radio context changed: 27 visible rows
+[23:24:41] native radio: radio context changed: 27 visible rows
+[23:24:42] native radio: radio context changed: 27 visible rows
+[23:24:43] native radio: radio context changed: 27 visible rows
+[23:24:45] native radio: radio context changed: 2 visible rows
+[23:24:49] native radio: radio context changed: 27 visible rows
+[23:24:49] native radio: radio context changed: 6 visible rows
+[23:24:50] native radio: sidebar: Back kept native radio path
+[23:24:50] native radio: sidebar: Back exit map_focused=false; selection by native navigation
+[23:24:51] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:24:51] bar: shown
+[23:24:51] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:24:53] custom-radio: forward to 0:04 / 4:34
+[23:24:53] custom-radio: forward to 0:10 / 4:34
+[23:24:53] custom-radio: forward to 0:16 / 4:34
+[23:24:54] custom-radio: forward to 0:22 / 4:34
+[23:24:54] custom-radio: forward to 0:28 / 4:34
+[23:24:54] custom-radio: forward to 0:34 / 4:34
+[23:24:55] custom-radio: next track
+[23:24:55] level: 结束乐队 - ギターと孤独と蒼い惑星: not measured yet (measuring it now)
+[23:24:55] custom-radio: [Local Music] 结束乐队 - ギターと孤独と蒼い惑星
+[23:24:55] radio HUD: car exit, quick-select unknown, last query 32 ms ago
+[23:24:55] cover: 192x192 for 结束乐队 - ギターと孤独と蒼い惑星
+[23:24:55] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[23:24:55] level: measured the playing song: -5.9 LUFS (0.3 s to measure)
+[23:24:56] level: 结束乐队 - ギターと孤独と蒼い惑星: measured -5.9 LUFS, gain now -6.1 dB
+[23:24:56] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:24:56] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:24:57] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:24:57] bar: hidden
+[23:24:57] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:24:57] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:24:57] bar: shown
+[23:24:58] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:24:58] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:24:58] bar: hidden
+[23:24:58] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:24:59] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:24:59] bar: shown
+[23:24:59] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:24:59] custom-radio: next track
+[23:24:59] level: Beyond - 灰色轨迹: measured -14.9 LUFS, gain +2.9 dB
+[23:24:59] custom-radio: [Local Music] Beyond - 灰色轨迹
+[23:24:59] cover: 192x192 for Beyond - 灰色轨迹
+[23:25:00] custom-radio: next track
+[23:25:00] level: 结束乐队 - 青春コンプレックス: measured -5.4 LUFS, gain -6.6 dB
+[23:25:00] custom-radio: [Local Music] 结束乐队 - 青春コンプレックス
+[23:25:00] cover: 192x192 for 结束乐队 - 青春コンプレックス
+[23:25:00] custom-radio: next track
+[23:25:00] level: 结束乐队 - ひみつ基地: measured -5.3 LUFS, gain -6.7 dB
+[23:25:00] custom-radio: [Local Music] 结束乐队 - ひみつ基地
+[23:25:00] cover: 192x192 for 结束乐队 - ひみつ基地
+[23:25:01] custom-radio: next track
+[23:25:01] level: 结束乐队 - 小さな海: measured -7.1 LUFS, gain -4.9 dB
+[23:25:01] custom-radio: [Local Music] 结束乐队 - 小さな海
+[23:25:01] cover: 192x192 for 结束乐队 - 小さな海
+[23:25:03] custom-radio: next track
+[23:25:03] level: MyGO!!!!! - 碧天伴走: measured -4.8 LUFS, gain -7.2 dB
+[23:25:03] custom-radio: [Local Music] MyGO!!!!! - 碧天伴走
+[23:25:03] cover: 192x192 for MyGO!!!!! - 碧天伴走
+[23:25:04] custom-radio: next track
+[23:25:04] level: MyGO!!!!! - 猛独が襲う (Cover): measured -3.7 LUFS, gain -8.3 dB
+[23:25:04] custom-radio: [Local Music] MyGO!!!!! - 猛独が襲う (Cover)
+[23:25:04] cover: 192x192 for MyGO!!!!! - 猛独が襲う (Cover)
+[23:25:05] custom-radio: next track
+[23:25:05] level: Beyond - 光辉岁月: measured -11.4 LUFS, gain -0.6 dB
+[23:25:05] custom-radio: [Local Music] Beyond - 光辉岁月
+[23:25:05] cover: 192x192 for Beyond - 光辉岁月
+[23:25:06] custom-radio: next track
+[23:25:06] level: 结束乐队 - あのバンド: measured -6.1 LUFS, gain -5.9 dB
+[23:25:06] custom-radio: [Local Music] 结束乐队 - あのバンド
+[23:25:06] cover: 192x192 for 结束乐队 - あのバンド
+[23:25:07] custom-radio: next track
+[23:25:07] level: 结束乐队 - ラブソングが歌えない: measured -6.0 LUFS, gain -6.0 dB
+[23:25:07] custom-radio: [Local Music] 结束乐队 - ラブソングが歌えない
+[23:25:07] cover: 192x192 for 结束乐队 - ラブソングが歌えない
+[23:25:07] lyrics: no synced lyrics for 结束乐队 - あのバンド
+[23:25:08] custom-radio: next track
+[23:25:08] level: MyGO!!!!! - 春日影 (MyGO!!!!! ver.): measured -5.8 LUFS, gain -6.2 dB
+[23:25:08] custom-radio: [Local Music] MyGO!!!!! - 春日影 (MyGO!!!!! ver.)
+[23:25:08] cover: 192x192 for MyGO!!!!! - 春日影 (MyGO!!!!! ver.)
+[23:25:09] custom-radio: next track
+[23:25:09] level: Beyond - Amani (Live): measured -13.3 LUFS, gain +1.3 dB
+[23:25:09] custom-radio: [Local Music] Beyond - Amani (Live)
+[23:25:09] cover: 192x192 for Beyond - Amani (Live)
+[23:25:09] lyrics: 47 line(s) for Beyond - Amani (Live)
+[23:25:10] custom-radio: next track
+[23:25:10] level: MyGO!!!!! - 迷星叫: measured -5.1 LUFS, gain -6.9 dB
+[23:25:10] custom-radio: [Local Music] MyGO!!!!! - 迷星叫
+[23:25:10] cover: 192x192 for MyGO!!!!! - 迷星叫
+[23:25:11] custom-radio: next track
+[23:25:11] level: Beyond - 海阔天空: measured -13.4 LUFS, gain +1.4 dB
+[23:25:11] custom-radio: [Local Music] Beyond - 海阔天空
+[23:25:11] cover: 192x192 for Beyond - 海阔天空
+[23:25:11] custom-radio: next track
+[23:25:11] level: 结束乐队 - フラッシュバッカー: measured -5.9 LUFS, gain -6.1 dB
+[23:25:11] custom-radio: [Local Music] 结束乐队 - フラッシュバッカー
+[23:25:11] cover: 192x192 for 结束乐队 - フラッシュバッカー
+[23:25:12] custom-radio: next track
+[23:25:12] level: Beyond - 喜欢你: measured -13.9 LUFS, gain +1.9 dB
+[23:25:12] custom-radio: [Local Music] Beyond - 喜欢你
+[23:25:12] cover: 192x192 for Beyond - 喜欢你
+[23:25:13] custom-radio: next track
+[23:25:13] level: Beyond - 喜欢你: measured -13.9 LUFS, gain +1.9 dB
+[23:25:13] custom-radio: [Local Music] Beyond - 喜欢你
+[23:25:14] custom-radio: next track
+[23:25:14] level: 结束乐队 - ラブソングが歌えない: measured -6.0 LUFS, gain -6.0 dB
+[23:25:14] custom-radio: [Local Music] 结束乐队 - ラブソングが歌えない
+[23:25:15] custom-radio: next track
+[23:25:15] level: Beyond - 海阔天空: measured -13.4 LUFS, gain +1.4 dB
+[23:25:15] custom-radio: [Local Music] Beyond - 海阔天空
+[23:25:16] custom-radio: next track
+[23:25:16] level: Beyond - 午夜怨曲: measured -6.9 LUFS, gain -5.1 dB
+[23:25:16] custom-radio: [Local Music] Beyond - 午夜怨曲
+[23:25:16] cover: 192x192 for Beyond - 午夜怨曲
+[23:25:17] custom-radio: next track
+[23:25:17] level: 结束乐队 - フラッシュバッカー: measured -5.9 LUFS, gain -6.1 dB
+[23:25:17] custom-radio: [Local Music] 结束乐队 - フラッシュバッカー
+[23:25:17] custom-radio: next track
+[23:25:17] level: 结束乐队 - 忘れてやらない: measured -5.1 LUFS, gain -6.9 dB
+[23:25:17] custom-radio: [Local Music] 结束乐队 - 忘れてやらない
+[23:25:17] cover: 192x192 for 结束乐队 - 忘れてやらない
+[23:25:19] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:25:19] bar: hidden
+[23:25:19] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:25:19] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[23:25:19] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:25:20] bar: shown
+[23:25:20] custom-radio: forward to 0:04 / 3:43
+[23:25:20] custom-radio: forward to 0:06 / 3:43
+[23:25:20] custom-radio: forward to 0:08 / 3:43
+[23:25:21] custom-radio: forward to 0:14 / 3:43
+[23:25:21] custom-radio: forward to 0:19 / 3:43
+[23:25:21] custom-radio: forward to 0:21 / 3:43
+[23:25:21] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[23:25:22] bar: hidden
+[23:25:22] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:25:24] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[23:25:24] bar: shown
+[23:25:24] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:25:25] custom-radio: next track
+[23:25:25] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:25:25] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:25:25] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[23:25:25] cover: 192x192 for MyGO!!!!! - 詩超絆
+[23:25:25] bar: hidden
+[23:25:25] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:25:25] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:25:25] bar: shown
+[23:25:25] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:25:26] custom-radio: next track
+[23:25:26] level: 结束乐队 - 青春コンプレックス: measured -5.4 LUFS, gain -6.6 dB
+[23:25:26] custom-radio: [Local Music] 结束乐队 - 青春コンプレックス
+[23:25:26] cover: 192x192 for 结束乐队 - 青春コンプレックス
+[23:25:27] custom-radio: previous track
+[23:25:27] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:25:27] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:25:27] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[23:25:28] bar: hidden
+[23:25:28] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:27:14] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[23:27:14] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[23:27:14] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[23:27:14] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[23:27:45] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[23:35:01] radios: radio object 000202A26B2550EE: on, on Custom (station F60CF1EA)
+[23:35:15] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[23:35:15] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[23:35:15] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[23:35:15] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[23:35:16] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:35:17] bar: shown
+[23:35:17] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:35:19] custom-radio: previous track
+[23:35:19] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:35:19] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:35:19] custom-radio: previous track
+[23:35:19] level: 结束乐队 - 忘れてやらない: measured -5.1 LUFS, gain -6.9 dB
+[23:35:19] custom-radio: [Local Music] 结束乐队 - 忘れてやらない
+[23:35:19] cover: 192x192 for 结束乐队 - 忘れてやらない
+[23:35:21] custom-radio: next track
+[23:35:21] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:35:21] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:35:27] custom-radio: next track
+[23:35:27] level: 结束乐队 - 青春コンプレックス: measured -5.4 LUFS, gain -6.6 dB
+[23:35:27] custom-radio: [Local Music] 结束乐队 - 青春コンプレックス
+[23:35:29] custom-radio: previous track
+[23:35:29] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:35:29] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:35:30] custom-radio: next track
+[23:35:30] level: 结束乐队 - 青春コンプレックス: measured -5.4 LUFS, gain -6.6 dB
+[23:35:30] custom-radio: [Local Music] 结束乐队 - 青春コンプレックス
+[23:35:33] bar: hidden
+[23:35:33] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:35:47] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[23:37:32] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[23:37:32] bar: shown
+[23:37:32] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:37:34] custom-radio: next track
+[23:37:34] level: MyGO!!!!! - 碧天伴走: measured -4.8 LUFS, gain -7.2 dB
+[23:37:34] custom-radio: [Local Music] MyGO!!!!! - 碧天伴走
+[23:37:34] cover: 192x192 for MyGO!!!!! - 碧天伴走
+[23:37:34] radios: a radio object is gone
+[23:37:35] custom-radio: previous track
+[23:37:35] level: 结束乐队 - 青春コンプレックス: measured -5.4 LUFS, gain -6.6 dB
+[23:37:35] custom-radio: [Local Music] 结束乐队 - 青春コンプレックス
+[23:37:36] custom-radio: next track
+[23:37:36] level: MyGO!!!!! - 碧天伴走: measured -4.8 LUFS, gain -7.2 dB
+[23:37:36] custom-radio: [Local Music] MyGO!!!!! - 碧天伴走
+[23:37:36] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[23:37:36] bar: hidden
+[23:37:36] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:37:37] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:37:37] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[23:37:37] bar: shown
+[23:37:37] custom-radio: previous track
+[23:37:37] level: 结束乐队 - 青春コンプレックス: measured -5.4 LUFS, gain -6.6 dB
+[23:37:37] custom-radio: [Local Music] 结束乐队 - 青春コンプレックス
+[23:37:41] custom-radio: next track
+[23:37:41] level: MyGO!!!!! - 碧天伴走: measured -4.8 LUFS, gain -7.2 dB
+[23:37:41] custom-radio: [Local Music] MyGO!!!!! - 碧天伴走
+[23:37:43] custom-radio: next track
+[23:37:43] level: 结束乐队 - なにが悪い: measured -5.6 LUFS, gain -6.4 dB
+[23:37:43] custom-radio: [Local Music] 结束乐队 - なにが悪い
+[23:37:43] cover: 192x192 for 结束乐队 - なにが悪い
+[23:37:45] custom-radio: next track
+[23:37:45] level: 结束乐队 - ギターと孤独と蒼い惑星: measured -5.9 LUFS, gain -6.1 dB
+[23:37:45] custom-radio: [Local Music] 结束乐队 - ギターと孤独と蒼い惑星
+[23:37:45] cover: 192x192 for 结束乐队 - ギターと孤独と蒼い惑星
+[23:37:47] custom-radio: next track
+[23:37:47] level: 结束乐队 - カラカラ: measured -5.9 LUFS, gain -6.1 dB
+[23:37:47] custom-radio: [Local Music] 结束乐队 - カラカラ
+[23:37:47] cover: 192x192 for 结束乐队 - カラカラ
+[23:37:48] custom-radio: next track
+[23:37:48] level: Beyond - 光辉岁月: measured -11.4 LUFS, gain -0.6 dB
+[23:37:48] custom-radio: [Local Music] Beyond - 光辉岁月
+[23:37:48] cover: 192x192 for Beyond - 光辉岁月
+[23:37:53] radio HUD: car exit, quick-select unknown, last query 32 ms ago
+[23:37:53] bar: hidden
+[23:37:53] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:37:53] bar: shown
+[23:37:54] custom-radio: previous track
+[23:37:54] level: Beyond - 光辉岁月: measured -11.4 LUFS, gain -0.6 dB
+[23:37:54] custom-radio: [Local Music] Beyond - 光辉岁月
+[23:37:55] custom-radio: previous track
+[23:37:55] level: 结束乐队 - カラカラ: measured -5.9 LUFS, gain -6.1 dB
+[23:37:55] custom-radio: [Local Music] 结束乐队 - カラカラ
+[23:37:56] custom-radio: previous track
+[23:37:56] level: 结束乐队 - ギターと孤独と蒼い惑星: measured -5.9 LUFS, gain -6.1 dB
+[23:37:56] custom-radio: [Local Music] 结束乐队 - ギターと孤独と蒼い惑星
+[23:37:57] custom-radio: previous track
+[23:37:57] level: 结束乐队 - なにが悪い: measured -5.6 LUFS, gain -6.4 dB
+[23:37:57] custom-radio: [Local Music] 结束乐队 - なにが悪い
+[23:37:58] custom-radio: previous track
+[23:37:58] level: MyGO!!!!! - 碧天伴走: measured -4.8 LUFS, gain -7.2 dB
+[23:37:58] custom-radio: [Local Music] MyGO!!!!! - 碧天伴走
+[23:38:03] custom-radio: next track
+[23:38:03] level: 结束乐队 - なにが悪い: measured -5.6 LUFS, gain -6.4 dB
+[23:38:03] custom-radio: [Local Music] 结束乐队 - なにが悪い
+[23:38:04] custom-radio: game radio station F2082835 (wheel current=clone: 1)
+[23:38:04] bar: hidden
+[23:38:04] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[23:38:04] radios: radio object 000200396B254B09: on (station F2082835)
+[23:38:05] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[23:38:05] radios: radio object 000200396B254B09: on, on Custom (station F60CF1EA)
+[23:38:05] bar: shown
+[23:38:05] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[23:38:05] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[23:38:05] game-sound: the game switched Custom's song after a 1094 ms gap; your music carries on
+[23:38:06] custom-radio: previous track
+[23:38:06] level: MyGO!!!!! - 碧天伴走: measured -4.8 LUFS, gain -7.2 dB
+[23:38:06] custom-radio: [Local Music] MyGO!!!!! - 碧天伴走
+[23:38:08] custom-radio: previous track
+[23:38:08] level: 结束乐队 - 青春コンプレックス: measured -5.4 LUFS, gain -6.6 dB
+[23:38:08] custom-radio: [Local Music] 结束乐队 - 青春コンプレックス
+[23:38:09] custom-radio: previous track
+[23:38:09] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:38:09] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:38:10] custom-radio: next track
+[23:38:10] level: 结束乐队 - 青春コンプレックス: measured -5.4 LUFS, gain -6.6 dB
+[23:38:10] custom-radio: [Local Music] 结束乐队 - 青春コンプレックス
+[23:38:13] custom-radio: next track
+[23:38:13] level: MyGO!!!!! - 碧天伴走: measured -4.8 LUFS, gain -7.2 dB
+[23:38:13] custom-radio: [Local Music] MyGO!!!!! - 碧天伴走
+[23:38:15] custom-radio: previous track
+[23:38:15] level: 结束乐队 - 青春コンプレックス: measured -5.4 LUFS, gain -6.6 dB
+[23:38:15] custom-radio: [Local Music] 结束乐队 - 青春コンプレックス
+[23:38:21] custom-radio: previous track
+[23:38:21] level: 结束乐队 - 青春コンプレックス: measured -5.4 LUFS, gain -6.6 dB
+[23:38:21] custom-radio: [Local Music] 结束乐队 - 青春コンプレックス
+[23:38:22] custom-radio: previous track
+[23:38:22] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:38:22] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:38:29] custom-radio: next track
+[23:38:29] level: 结束乐队 - 青春コンプレックス: measured -5.4 LUFS, gain -6.6 dB
+[23:38:29] custom-radio: [Local Music] 结束乐队 - 青春コンプレックス
+[23:38:30] custom-radio: previous track
+[23:38:30] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:38:30] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:38:36] bar: hidden
+[23:38:38] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[23:38:38] bar: shown
+[23:38:39] custom-radio: previous track
+[23:38:39] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:38:39] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:38:40] custom-radio: next track
+[23:38:40] level: 结束乐队 - 青春コンプレックス: measured -5.4 LUFS, gain -6.6 dB
+[23:38:40] custom-radio: [Local Music] 结束乐队 - 青春コンプレックス
+[23:38:41] custom-radio: previous track
+[23:38:41] level: MyGO!!!!! - 詩超絆: measured -5.6 LUFS, gain -6.4 dB
+[23:38:41] custom-radio: [Local Music] MyGO!!!!! - 詩超絆
+[23:38:43] bar: hidden
+[23:38:43] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[23:38:48] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
