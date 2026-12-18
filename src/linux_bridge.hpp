@@ -11,6 +11,7 @@
 
 #include <windows.h>
 
+#include <atomic>
 #include <cstddef>
 #include <cstdint>
 #include <string>
@@ -33,22 +34,27 @@ struct BridgeControl {
     volatile uint32_t cmd_w;         // commands written so far
     volatile uint32_t cmds[16];
     volatile uint32_t closing;       // the game is going away
-    uint32_t spare_game[7];
+    volatile uint32_t news_state;    // NewsState: how the bridge's wish for the news goes
+    uint32_t spare_game[6];
     // written by the bridge (offset 128)
     volatile uint32_t bridge_beat;   // counts up while the bridge runs
     volatile uint32_t state_seq;     // odd while the state below is being written
     uint32_t found, playing;
     uint32_t song_id;
-    uint32_t spare_song;
+    volatile uint32_t news_wish;     // 1: the song has faded out, put the game's news on
     double pos_s, len_s;
     char title[256], artist[256];
     volatile uint32_t repeating;     // the song playing is being repeated for Custom
-    uint32_t spare_bridge;
+    volatile uint32_t speaking;      // the bridge's host is talking over the music
 };
 static_assert(offsetof(BridgeControl, cmds) == 32 && offsetof(BridgeControl, closing) == 96);
-static_assert(offsetof(BridgeControl, song_id) == 144);
+static_assert(offsetof(BridgeControl, news_state) == 100 && offsetof(BridgeControl, news_wish) == 148);
 static_assert(offsetof(BridgeControl, bridge_beat) == 128 && offsetof(BridgeControl, pos_s) == 152);
 static_assert(offsetof(BridgeControl, title) == 168 && offsetof(BridgeControl, repeating) == 680 && sizeof(BridgeControl) == 688);
+
+// The wish and its answer, passed between the thread that talks to the bridge and the game's tick.
+enum NewsState : uint32_t { kNewsIdle, kNewsSearching, kNewsOnAir, kNewsDone, kNewsNone };
+inline std::atomic<uint32_t> g_news_wish{0}, g_news_state{kNewsIdle};
 
 struct BridgeSound {
     uint32_t magic, frames;

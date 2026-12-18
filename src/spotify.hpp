@@ -32,6 +32,7 @@ struct SpotifyState {
     unsigned song_id = 0;          // changes with every new song
     int target = 0;                // which app this state belongs to (1 Spotify, 2 Apple Music, 3 TIDAL)
     bool repeat = false;           // the player repeats the song playing for Custom (issue #57)
+    bool speaking = false;         // Linux: the bridge's host is talking over the music
     std::shared_ptr<const std::vector<uint8_t>> art;   // the song's cover picture from Windows' media controls, if any
 };
 

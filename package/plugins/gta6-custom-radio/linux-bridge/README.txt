@@ -25,3 +25,14 @@ If Custom has to open Spotify itself and yours starts in an unusual way, say how
   python3 bridge.py --spotify "/path/to/spotify"
 
 radio.log says "the Linux bridge answers" when the two sides have found each other.
+
+A RADIO HOST
+------------
+
+  python3 bridge.py --host
+
+The same, with a host who talks between the songs: 160 recorded lines, no AI and
+nothing to set up. From time to time the game's own news comes on as well. It also
+needs NumPy (python3-numpy, or python-numpy on Arch) and ffmpeg. host/README.md tells
+how he works, how to give him jokes about your own songs, and how to make a station
+with another name, host and voice.

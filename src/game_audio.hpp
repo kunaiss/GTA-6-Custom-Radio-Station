@@ -54,6 +54,8 @@ void game_feed_set_live(bool on);
 float game_feed_ahead();
 // Custom's hidden song was just made to jump: its new stream stays silent until it is recognized.
 void game_audio_song_sent();
+// What it jumped to is to be heard, though it won't be recognized: the game's news.
+void game_audio_let_through();
 // Custom is heard right now (your car on Custom, or a speaker near you): its DJ voice is silenced.
 void game_audio_set_custom_playing(bool on);
 // True if a Custom stream got your music within the last `ms` milliseconds.

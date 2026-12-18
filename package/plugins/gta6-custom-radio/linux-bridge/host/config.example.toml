@@ -1,0 +1,17 @@
+# Copied to ~/.config/custom-radio-host/config.toml by "host.py setup". Edit that copy, never this file.
+
+[host]
+pack = "mathgus"          # the name, voice and lines: "mathgus" or one of your own
+talk_every = 1            # he speaks every N song changes
+general_every = 4         # one in every N lines is a general one; 0 = only when the song has no line of its own
+station_id_minutes = 30   # minutes of listening between station IDs; 0 = only the one at the start
+news_minutes = 10         # minutes of music between searches for the game's own news; 0 = no news
+
+[jokes]
+when = "after"            # new songs: "after" the game closes, "live" (costs frame rate while it records) or "off"
+per_day = 60              # most requests made to the AI in one day
+
+[ai]
+provider = "none"         # "none" (recorded lines only), "anthropic", "openai", "claude-cli" or "codex-cli"
+model = ""                # empty = the default one
+api_key = ""              # for "anthropic" and "openai"; empty = ANTHROPIC_API_KEY / OPENAI_API_KEY

@@ -2,7 +2,7 @@
 """Spotify on Linux for Custom Radio, with the game running under Wine or Proton.
 
 Run it outside Wine, before or after the game starts, and leave it open while you play:
-  python3 bridge.py [FOLDER] [--spotify COMMAND]
+  python3 bridge.py [FOLDER] [--spotify COMMAND] [--host]
 FOLDER is plugins/gta6-custom-radio/linux-bridge. It is only needed when this file is kept somewhere else.
 
 The game and the bridge only talk through two files in that folder, mapped into memory by both sides:
@@ -10,6 +10,8 @@ The game and the bridge only talk through two files in that folder, mapped into 
   sound.bin    Spotify's sound, in a ring of 48 kHz stereo floats
 Commands reach Spotify over MPRIS (D-Bus) and the sound comes from PipeWire. While the station plays, Spotify goes
 out through a silent virtual sink, so that it is not heard twice; afterwards it returns to the normal output.
+With --host, the files in host/ lay a voice over the music on its way to the game, between two songs, and ask the mod
+for the game's own news from time to time.
 The offsets below are the ones of src/linux_bridge.hpp.
 """
 import argparse
@@ -91,8 +93,9 @@ class Repeat:
 class Sound:
     """The virtual sink, Spotify's detour to it and the recording into the ring."""
 
-    def __init__(self, page):
+    def __init__(self, page, mixer=None):
         self.m = page
+        self.mixer = mixer        # the host's, with --host
         self.written = 0
         self.diverted = False
         self.parec = None
@@ -165,6 +168,8 @@ class Sound:
             b = rest + b
             n = len(b) // 8
             rest = b[n * 8:]
+            if self.mixer and n:
+                b = self.mixer.apply(b[:n * 8])
             done = 0
             while done < n:
                 at = (self.written + done) % FRAMES
@@ -268,6 +273,7 @@ def main():
     p.add_argument('folder', nargs='?', type=Path, default=Path(__file__).resolve().parent,
                    help='plugins/gta6-custom-radio/linux-bridge, if this file is kept somewhere else')
     p.add_argument('--spotify', metavar='COMMAND', help='how to open Spotify, when the game asks for it')
+    p.add_argument('--host', action='store_true', help='a radio host talks between the songs: see host/README.md')
     a = p.parse_args()
     folder = a.folder.resolve()
     if folder.name != 'linux-bridge' or not folder.parent.is_dir():
@@ -281,10 +287,21 @@ def main():
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except BlockingIOError:
         raise SystemExit('the bridge is already running')
+    host = None
+    if a.host:
+        sys.path.insert(0, str(Path(__file__).resolve().parent / 'host'))
+        import settings
+        import talk
+        try:
+            host = talk.start(folder)
+        except settings.ConfigError as e:
+            raise SystemExit(f'no host: {e}')
     c = shared(folder / 'control.bin', CONTROL_SIZE)
-    sound = Sound(shared(folder / 'sound.bin', SOUND_SIZE))
+    struct.pack_into('<I', c, 148, 0)       # no wish for the news left over from another time
+    sound = Sound(shared(folder / 'sound.bin', SOUND_SIZE), host and host.mixer)
     sp = Spotify()
     repeat = Repeat()
+    news = host and talk.News(c, host, lambda: sp.call('Next'), lambda: sp.call('Seek', GLib.Variant('(x)', (-10_000_000,))))
     end = threading.Event()
     for s in (signal.SIGTERM, signal.SIGINT, signal.SIGHUP):
         signal.signal(s, lambda *_: end.set())
@@ -301,6 +318,7 @@ def main():
     tries = 0
     opened = False
     key, song = None, 0
+    held = False              # Spotify waits for the game's news, which only the host asks for
     asked_at = -1e9           # the last time the game wanted music
     say('bridge ready; waiting for the game')
     try:
@@ -318,6 +336,8 @@ def main():
             if alive and u32(4) != session:
                 session, commands, seek = u32(4), u32(28), i32(20)
                 say('the game opened')
+                if host:
+                    host.look_at_the_wheel(folder)
             act = u32(12) if alive else 0
             if act != activation:
                 if activation & 3 == 1 and wanted:
@@ -326,14 +346,18 @@ def main():
                 key = None
             if act & 3 != 1:
                 repeat.stop()
-                asked_at = -1e9
+                if host:
+                    host.hush()
+                    news.drop()
+                held, asked_at = False, -1e9
                 sound.divert(False)
                 commands, seek = u32(28), i32(20)
                 continue
             # A hiccup of the game (one frame of more than 0.3 s) makes the mod ask for a pause for an instant: not the radio stopping.
             if u32(16):
                 asked_at = now
-            want = now - asked_at < 0.8
+            on = now - asked_at < 0.8
+            want = on and not held
             found = sp.open()
             if not found:
                 if want and act & 16 and not opened:
@@ -396,15 +420,29 @@ def main():
                 sp.next = 0
             pos = min(max(sp.position(now), 0.0), length) if found else 0.0
             repeating = found and repeat.step(now, sp, key, pos, length, sp.playing())
+            shown = song
+            held = bool(host and found and news.step(now, on, sp.playing(), key, pos, length))
+            if held:
+                if news.on_air():                  # the song card shows the news in place of the song
+                    shown = song + 1_000_000
+                    title, artist, pos, length = 'News', host.station, now - news.asked, 0.0
+            elif host and found and want and sp.playing():
+                host.step(now, key, title, artist, pos, length, repeating)
+            elif host:
+                host.hush()
             seq += 1
             struct.pack_into('<I', c, 132, (seq * 2 - 1) & 0xffffffff)
-            struct.pack_into('<IIIIdd256s256sI', c, 136, int(found), int(found and sp.playing()), song,
-                             u32(148), pos, length, text(title, 256), text(artist, 256), int(repeating))
+            struct.pack_into('<IIIIdd256s256sII', c, 136, int(found), int(found and (held or sp.playing())), shown,
+                             u32(148), pos, length, text(title, 256), text(artist, 256), int(repeating),
+                             int(bool(host and host.speaking(now))))
             struct.pack_into('<I', c, 132, (seq * 2) & 0xffffffff)
     finally:
         if activation & 3 == 1 and wanted:
             sp.stop(ctx)
         sound.close()
+        struct.pack_into('<I', c, 148, 0)
+        if host:
+            host.close()
         say('bridge closed')
 
 

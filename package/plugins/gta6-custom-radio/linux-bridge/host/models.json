@@ -1,0 +1,64 @@
+[
+ {
+  "folder": "chatterbox",
+  "repository": "ResembleAI/chatterbox-turbo-ONNX",
+  "revision": "d21799bd0354adb85e348b8a0442a8405110a2cf",
+  "files": {
+   "tokenizer.json": [
+    3562272,
+    "3f04e34bea22f9144d1a19151154095bc9ce0430bf421304f5797e716288a906"
+   ],
+   "onnx/conditional_decoder.onnx": [
+    1889468,
+    "8c43f3a1d0ddb1a86e226a244d7cda5396c67f5c6412789c23900c646e3ffc50"
+   ],
+   "onnx/conditional_decoder.onnx_data": [
+    768593792,
+    "05f162a519f3e9abaf0b7337ae037f4af8b2b30c4455d39b2c61ed3a9b2b5476"
+   ],
+   "onnx/speech_encoder.onnx": [
+    1172072,
+    "4d66128037517dd51d370edc9b89ce36d42c75dcbd96e7216c7fb45dfae36045"
+   ],
+   "onnx/speech_encoder.onnx_data": [
+    1044712832,
+    "c9915ff6c529e7bb80983b525255e6744d6c39c7e35b12720925ba99ed0d0a2f"
+   ],
+   "onnx/embed_tokens.onnx": [
+    2058,
+    "27796e8252f36b463b0421cafdcc35b5f1e670ab0d96c9182f37ac6571c2f4bc"
+   ],
+   "onnx/embed_tokens.onnx_data": [
+    232812544,
+    "a1c37edc6ec6adb655351f02e958da297221b50211c2c01b69312cb6f008a293"
+   ],
+   "onnx/language_model.onnx": [
+    207266,
+    "c12e31df78c74f9589b165c8d51e65171f5028b77b7fedb41900f55f7f410dc8"
+   ],
+   "onnx/language_model.onnx_data": [
+    1269724812,
+    "67db106868f5354b2e425651f1791aef36ae3e6f00ac5e1d91e32c985cad6b39"
+   ]
+  }
+ },
+ {
+  "folder": "whisper",
+  "repository": "onnx-community/whisper-base.en",
+  "revision": "51eefc0af78b103839eda9e7e4f4186acc6517fe",
+  "files": {
+   "tokenizer.json": [
+    2405679,
+    "5eb60cec1e77aeeb6869a2bb5a8e01a84c3fe5d072d75369343021fe6f5310d0"
+   ],
+   "onnx/encoder_model.onnx": [
+    82468078,
+    "1cc86302d480b061452d348638064383ab41b6f3333ddd0e423532d14edaf535"
+   ],
+   "onnx/decoder_model.onnx": [
+    208287676,
+    "381195952316e01d2cd5f3e51611e56959e660909a1f636de151af13166d23cc"
+   ]
+  }
+ }
+]

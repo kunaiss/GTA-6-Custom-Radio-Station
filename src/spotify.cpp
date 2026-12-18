@@ -307,6 +307,8 @@ void run_linux_bridge()
         if (const int ms = g_seek_ms.exchange(0)) c->seek_total_ms += ms;
         if (c->bridge_beat != beat) { beat = c->bridge_beat; beat_at = now; }
         const bool here = beat_at && now - beat_at < kBridgeStaleMs;
+        g_news_wish = here ? c->news_wish : 0u;
+        c->news_state = g_news_state.load();
         if (here != (told == 1) && (here || now - beat_at > 5000)) {
             told = here ? 1 : 0;
             L(here ? "spotify: the Linux bridge answers" : "spotify: the Linux bridge isn't running, so Spotify can't be used");
@@ -336,6 +338,7 @@ void run_linux_bridge()
         st.desktop_app = true;
         st.song_id = c->song_id;
         st.repeat = c->repeating != 0;
+        st.speaking = c->speaking != 0;
         st.pos_s = c->pos_s;
         st.len_s = c->len_s;
         st.title.assign(c->title, strnlen(c->title, sizeof c->title - 1));

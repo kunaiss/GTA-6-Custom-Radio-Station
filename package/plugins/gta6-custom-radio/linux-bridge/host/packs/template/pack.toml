@@ -1,0 +1,13 @@
+name = "My Radio"             # on the radio wheel
+spoken = ""                   # the name the way it sounds, if it is written differently ("MathGus" sounds like "Math Gus")
+logo = ""                     # a 256 x 256 PNG with a transparent background, in this folder; empty = the game's own icon
+
+[voice]
+reference = "voice.wav"       # 24 kHz mono 16-bit WAV, 10 to 30 s of clean speech; changing it makes every recording obsolete
+temperature = 0.8
+top_p = 0.95
+repetition = 1.2
+filter = "highpass=f=70,acompressor=threshold=-18dB:ratio=2.2:attack=12:release=180,aresample=48000:resampler=soxr,loudnorm=I=-15:TP=-1.5:LRA=9"
+# Names that the transcriber never spells right: [pattern, plain form], applied to both sides of the check.
+# Example: alike = [['\bmy ?radyo\b', "my radio"]]
+alike = []

@@ -1,0 +1,11 @@
+{
+ "station_ids": [
+  "You're listening to {station}. [chuckle] You had other options. I respect that."
+ ],
+ "general": [
+  "That was a song. [sigh] I am legally required to say something after it."
+ ],
+ "news": [
+  "That was the news. [chuckle] If you recognized yourself in there, keep driving."
+ ]
+}

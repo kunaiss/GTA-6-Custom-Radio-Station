@@ -1,0 +1,12 @@
+name = "MathGus Radio"        # on the radio wheel
+spoken = "Math Gus Radio"     # the same name, written the way it sounds: what {station} becomes in persona.md and lines.json
+logo = "logo.png"             # 256 x 256 PNG with a transparent background
+
+[voice]
+reference = "voice.wav"       # 24 kHz mono 16-bit WAV that the voice imitates; changing it makes every recording obsolete
+temperature = 0.8
+top_p = 0.95
+repetition = 1.2
+filter = "highpass=f=70,acompressor=threshold=-18dB:ratio=2.2:attack=12:release=180,aresample=48000:resampler=soxr,loudnorm=I=-15:TP=-1.5:LRA=9"
+# Names that the transcriber never spells right: [pattern, plain form], applied to both sides of the check.
+alike = [['\bmath ?gus+\b', "mathgus"], ["\\b(i'm|i am|on|and) the fenn?[eio]c?k?\\b", "im the fennec"]]
