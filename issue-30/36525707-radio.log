@@ -1,0 +1,487 @@
+[19:14:50] custom-radio: session started
+[19:14:51] game-sound: on (1623879 fingerprints, 2331 songs); Custom is heard through the game's own sound
+[19:14:51] game-sound: DJ silencer ready (39650 fingerprints of the DJ's own recordings)
+[19:14:51] game-sound: long show: Custom's hidden track is a 84-minute show; its next start is known by 31392 packet fingerprints
+[19:14:51] world mix: any genre: about 25% of the stations picked for cars and 25% for places become Custom (world_genre=any; fixed stations stay)
+[19:14:51] custom-radio: 0 music files, mode=wheel, data folder D:\Games\Launchers\Nerr-5.3-cac79b9-Windows-x64-v3\runtime\bin\plugins\gta6-custom-radio
+[19:14:51] custom-radio: no music files or YouTube links yet; songs put in D:\Games\Launchers\Nerr-5.3-cac79b9-Windows-x64-v3\runtime\bin\plugins\gta6-custom-radio\music play a few seconds later, and links put in youtube.txt are added
+[19:14:51] custom-radio: Custom starts on its last source: Local Music
+[19:14:51] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[19:14:51] controller: no PlayStation controller found yet (keeps looking)
+[19:14:51] plex: server http://192.168.68.21:32400, 1 source(s) asked for in plex.txt
+[19:14:51] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[19:14:51] radios: watching the game's radio objects (hook at game+4BF73E0)
+[19:14:51] custom-radio: remembered: last choice Custom
+[19:14:51] logo: using bundled CUSTOM artwork as Custom's logo
+[19:14:51] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[19:14:51] plex: connected to http://192.168.68.21:32400
+[19:14:51] logo: your picture is ready (65536 bytes); the game will get it when it loads the logo
+[19:14:51] native radio: deferring VISE pause entry until first script tick
+[19:14:51] native radio: registered Settings callbacks, 79 rows
+[19:14:51] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[19:14:51] plex: 36 music playlist(s) on the server
+[19:14:51] plex: playlist '❤️ Tracks': 434 song(s)
+[19:14:57] plex: playlist 'All Music': 4106 song(s)
+[19:14:59] plex: playlist 'Fresh ❤️': 1434 song(s)
+[19:14:59] plex: playlist 'My Top Hits': 459 song(s)
+[19:14:59] plex: playlist 'Recently Added': 0 song(s)
+[19:14:59] plex: playlist 'Recently Played': 18 song(s)
+[19:14:59] plex: playlist '80's Synth Music': 16 song(s)
+[19:15:00] plex: playlist 'American Truck Simulator': 71 song(s)
+[19:15:00] logo: the game's DirectStorage reads now pass through the plugin
+[19:15:00] plex: playlist 'Awesome 80s': 542 song(s)
+[19:15:01] plex: playlist 'Awesome 90s': 226 song(s)
+[19:15:01] plex: playlist 'Beach House': 69 song(s)
+[19:15:01] plex: playlist 'Bike Ride': 13 song(s)
+[19:15:02] plex: playlist 'BMX Streets': 118 song(s)
+[19:15:02] plex: playlist 'Chillout 80's': 82 song(s)
+[19:15:03] plex: playlist 'Christmas': 40 song(s)
+[19:15:03] plex: playlist 'Deep House': 85 song(s)
+[19:15:03] plex: playlist 'Electronic Jamz': 21 song(s)
+[19:15:04] plex: playlist 'Eros': 68 song(s)
+[19:15:04] plex: playlist 'FH6': 21 song(s)
+[19:15:04] plex: playlist 'FOB Music': 7 song(s)
+[19:15:05] plex: playlist 'Freestyle': 56 song(s)
+[19:15:05] plex: playlist 'Get Hyped Up': 16 song(s)
+[19:15:05] plex: playlist 'Italo-Disco': 79 song(s)
+[19:15:06] plex: playlist 'K-Pop': 32 song(s)
+[19:15:06] plex: playlist 'Meo': 77 song(s)
+[19:15:06] plex: playlist 'Mom's Favorites': 38 song(s)
+[19:15:06] plex: playlist 'Old School Trance': 81 song(s)
+[19:15:07] plex: playlist 'Old Skool Hip-Hop': 269 song(s)
+[19:15:07] plex: playlist 'Old-School NYC': 85 song(s)
+[19:15:07] plex: playlist 'Progressive Trance': 12 song(s)
+[19:15:07] plex: playlist 'Relaxation': 30 song(s)
+[19:15:07] plex: playlist 'SkaterXL': 50 song(s)
+[19:15:07] plex: playlist 'Subwoofer Test': 29 song(s)
+[19:15:07] plex: playlist 'Uplifting 80': 12 song(s)
+[19:15:08] plex: playlist 'Work': 373 song(s)
+[19:15:08] plex: playlist 'Workout': 201 song(s)
+[19:16:01] overlay: game picture 3840x2160, game window 3840x2160
+[19:16:01] controller: reading 1 controller(s) through the runner's SDL3
+[19:16:01] native radio: Custom Radio Settings registered via VISE pause_menu API on first script tick
+[19:16:01] plex: '❤️ Tracks' is now a source on Custom (434 songs)
+[19:16:01] plex: 'All Music' is now a source on Custom (4106 songs)
+[19:16:01] plex: 'Fresh ❤️' is now a source on Custom (1434 songs)
+[19:16:01] plex: 'My Top Hits' is now a source on Custom (459 songs)
+[19:16:01] plex: 'Recently Played' is now a source on Custom (18 songs)
+[19:16:01] plex: '80's Synth Music' is now a source on Custom (16 songs)
+[19:16:01] plex: 'American Truck Simulator' is now a source on Custom (71 songs)
+[19:16:01] plex: 'Awesome 80s' is now a source on Custom (542 songs)
+[19:16:01] plex: 'Awesome 90s' is now a source on Custom (226 songs)
+[19:16:01] plex: 'Beach House' is now a source on Custom (69 songs)
+[19:16:01] plex: 'Bike Ride' is now a source on Custom (13 songs)
+[19:16:01] plex: 'BMX Streets' is now a source on Custom (118 songs)
+[19:16:01] plex: 'Chillout 80's' is now a source on Custom (82 songs)
+[19:16:01] plex: 'Christmas' is now a source on Custom (40 songs)
+[19:16:01] plex: 'Deep House' is now a source on Custom (85 songs)
+[19:16:01] plex: 'Electronic Jamz' is now a source on Custom (21 songs)
+[19:16:01] plex: 'Eros' is now a source on Custom (68 songs)
+[19:16:01] plex: 'FH6' is now a source on Custom (21 songs)
+[19:16:01] plex: 'FOB Music' is now a source on Custom (7 songs)
+[19:16:01] plex: 'Freestyle' is now a source on Custom (56 songs)
+[19:16:01] plex: 'Get Hyped Up' is now a source on Custom (16 songs)
+[19:16:01] plex: 'Italo-Disco' is now a source on Custom (79 songs)
+[19:16:01] plex: 'K-Pop' is now a source on Custom (32 songs)
+[19:16:01] plex: 'Meo' is now a source on Custom (77 songs)
+[19:16:01] plex: 'Mom's Favorites' is now a source on Custom (38 songs)
+[19:16:01] plex: 'Old School Trance' is now a source on Custom (81 songs)
+[19:16:01] plex: 'Old Skool Hip-Hop' is now a source on Custom (269 songs)
+[19:16:01] plex: 'Old-School NYC' is now a source on Custom (85 songs)
+[19:16:01] plex: 'Progressive Trance' is now a source on Custom (12 songs)
+[19:16:01] plex: 'Relaxation' is now a source on Custom (30 songs)
+[19:16:01] plex: 'SkaterXL' is now a source on Custom (50 songs)
+[19:16:01] plex: 'Subwoofer Test' is now a source on Custom (29 songs)
+[19:16:01] plex: 'Uplifting 80' is now a source on Custom (12 songs)
+[19:16:01] plex: 'Work' is now a source on Custom (373 songs)
+[19:16:01] plex: 'Workout' is now a source on Custom (201 songs)
+[19:16:01] song: entity station lookup found; song lines follow each radio's station exactly
+[19:16:01] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[19:16:01] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[19:16:01] text: template +00: 00007fff2db11a20 0000002800562c72
+[19:16:01] text: template +10: 00007fff2db11a20 0000002800562c8d
+[19:16:01] text: template +20: 00007fff2db11a20 0000002800562c97
+[19:16:01] text: template +30: 00007fff2db11a20 0000002800562dac
+[19:16:01] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[19:16:01] text: Custom label F60CF1EA now reads "Custom"
+[19:16:01] custom-radio: Custom text label check: exists
+[19:16:01] wheel: obj 1063d70b0 count 141 wheel 22
+[19:16:01] wheel: tpl +000: 8060dc2e01000000 0e00000000000000 2000000001000000 a060dc2e01000000
+[19:16:01] wheel: tpl +020: 30ec497f02000000 0100000000000000 dc1a5abc00000000 0000000000000000
+[19:16:01] wheel: tpl +040: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +060: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +080: 9020000001000000 0000000000000000 0000000000000000 0100000000000000
+[19:16:01] wheel: tpl +0A0: 01a1d38100000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +0C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +0E0: 0000000000000000 0000000000000000 3023000001000000 0000000000000000
+[19:16:01] wheel: tpl +100: 0000000000000000 0100000000000000 f2a33f0600000000 0000000000000000
+[19:16:01] wheel: tpl +120: 0a0000000a000000 0000000000000000 6190aa9675251442 76e87e2e21e3249d
+[19:16:01] wheel: tpl +140: d9d0f92620e3249d 6af87d32717b9bfc b92c9c1d68adb47c 00000000ffffffff
+[19:16:01] wheel: tpl +160: 7f00000000000000 0000000000000000 00000000e8030000 0000000000000000
+[19:16:01] wheel: tpl +180: 0000000000000000 0100000000000000 1862dc2e01000000 0000000000000000
+[19:16:01] wheel: tpl +1A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +1C0: 2400000000000000 0000000000000000 e021000001000000 0000000000000000
+[19:16:01] wheel: tpl +1E0: 0000000000000000 0100000000000000 9c04a17300000000 0000000000000000
+[19:16:01] wheel: tpl +200: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +220: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +240: 5022000001000000 0000000000000000 0000000000000000 ffffffff00000000
+[19:16:01] wheel: tpl +260: 0100000000000000 f062dc2e01000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[19:16:01] wheel: tpl +2A0: 0000000000000000 0000000000000000 c022000001000000 0000000000000000
+[19:16:01] wheel: tpl +2C0: 0000000000000000 0100000000000000 01a1d38100000000 0000000000000000
+[19:16:01] wheel: tpl +2E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +300: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +320: 6025000001000000 0000000000000000 ffffffff00000000 0000000000000000
+[19:16:01] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +360: 509d0e0c01000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +380: 484e0d0c01000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 00cd672e01000000
+[19:16:01] wheel: tpl +3C0: 0b00000000000000 0700000000000001 2003802e01000000 1d00000000000000
+[19:16:01] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +400: 0000000001000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +440: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +460: 0000000000000000 0000000000000000 0000000001000000 0000000000000000
+[19:16:01] wheel: tpl +480: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +4A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +4E0: 0000000001000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +600: 0000000007000000 0000000000000000 0700000000000000 a338e395ffffffff
+[19:16:01] wheel: tpl +620: 0000000017792943 0000000000000000 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000000000000 0000000000000000
+[19:16:01] wheel: tpl +660: e066dc2e60060000 7006000000000104 f066dc2e01000000 1100000000000000
+[19:16:01] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[19:16:01] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[19:16:01] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[19:16:01] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[19:16:01] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[19:16:01] wheel: clone 0000021781130000 from template 12edc6080 (4 self-pointers rebased, asset 224 bytes)
+[19:16:01] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[19:16:01] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[19:16:01] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010100000000
+[19:16:01] wheel: obj +020: 30e6db2e01000000 0000000000000000 80f9db2e01000000 010000002f766568
+[19:16:01] wheel: ui table 12dee7d40 count 24 capacity 24
+[19:16:01] wheel: ui table moved to 0000021781140000 with a Custom record (label F60CF1EA) ok
+[19:16:01] custom-radio: on foot, no car radio to restore; the restore wait is over
+[19:16:01] game-sound: Custom set to songs only (no ads or talk segments)
+[19:16:01] radiovol: game volume sliders 10 10 10 10 10 0
+[19:16:01] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[19:16:01] radio HUD: renderer=VISE
+[19:16:01] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[19:16:02] plex: got Nolan Thomas - Yo' Little Brother (m4a, 0.3 s)
+[19:16:02] logo: the game is loading the logo texture; it gets your picture
+[19:16:02] plex: got Kvinn - Your Love (m4a, 0.2 s)
+[19:16:04] radios: radio object 000200306B248953: off (station 00000000)
+[19:17:17] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[19:17:17] custom-radio: car radio off
+[19:17:17] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[19:17:17] radios: radio object 000200306B248953: off, on Custom (station F60CF1EA)
+[19:17:20] custom-radio: car radio on
+[19:17:20] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[19:17:20] level: DE GRAAL' - What You (Barbary Remix): measured -10.2 LUFS, gain -1.8 dB
+[19:17:20] custom-radio: [❤️ Tracks] DE GRAAL' - What You (Barbary Remix)
+[19:17:20] custom-radio: radio clock: 75 s away, on to 1:15
+[19:17:20] custom-radio: wheel label now shows songs, e.g. "Custom"
+[19:17:20] radios: radio object 000200306B248953: on, on Custom (station F60CF1EA)
+[19:17:20] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[19:17:20] bar: VISE overlay draws at 3840x2160 (game window 3840x2160)
+[19:17:20] cover: 192x192 for DE GRAAL' - What You (Barbary Remix)
+[19:17:20] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[19:17:20] plex: got Falco - Rock Me Amadeus (The Gold Mix) (m4a, 0.3 s)
+[19:17:29] song: the radio wheel now gets Custom's song / artist lines
+[19:17:29] radio HUD: car enter, quick-select shown, last query 63 ms ago
+[19:17:29] bar: shown
+[19:17:29] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[19:17:36] radio HUD: car exit, quick-select unknown, last query 78 ms ago
+[19:17:36] bar: hidden
+[19:18:03] radios: radio object 000200266B2489CA: off (station 00000000)
+[19:18:12] radios: radio object 0002018C6B2489D4: off (station 00000000)
+[19:18:13] radios: a radio object is gone
+[19:18:20] radios: a radio object is gone
+[19:19:25] game-sound: Custom's sound ran short (1 time(s) so far); a short gap while it buffers
+[19:19:26] radio HUD: renderer=waiting for game
+[19:19:27] radio HUD: renderer=VISE
+[19:19:27] game-sound: Custom's sound ran out for 2.4 s (the player fell behind)
+[19:19:42] radios: radio object 000203B76B248A2E: off (station 00000000)
+[19:19:43] radios: radio object 000200296B248A2F: off (station 00000000)
+[19:19:43] radios: radio object 000200346B248A2F: off (station A9A65866)
+[19:19:43] radios: radio object 000200356B248A2F: off (station A9A65866)
+[19:19:44] radios: radio object 000200346B248A2F: off (station 00000000)
+[19:19:44] radios: radio object 000200356B248A2F: off (station 00000000)
+[19:19:44] radios: radio object 000200306B248A2F: off (station 00000000)
+[19:19:44] radios: radio object 000200326B248A2F: off (station 00000000)
+[19:19:44] radios: radio object 000200646B248A30: off (station 00000000)
+[19:19:44] radios: radio object 000200656B248A30: off (station 00000000)
+[19:19:44] radios: radio object 000200676B248A30: off (station 00000000)
+[19:19:44] radios: radio object 000200666B248A30: off (station 00000000)
+[19:19:44] radios: radio object 000200686B248A30: off (station 00000000)
+[19:19:44] radios: radio object 0002008A6B248A30: off (station 00000000)
+[19:19:46] radios: radio object 000201156B248A32: on (station C842379E)
+[19:19:55] radios: a radio object is gone
+[19:19:55] radios: a radio object is gone
+[19:19:55] radios: a radio object is gone
+[19:19:55] radios: a radio object is gone
+[19:19:55] radios: a radio object is gone
+[19:19:55] radios: a radio object is gone
+[19:19:55] radios: a radio object is gone
+[19:19:56] radios: a radio object is gone
+[19:19:56] radios: a radio object is gone
+[19:19:56] radios: a radio object is gone
+[19:19:56] radios: a radio object is gone
+[19:19:56] radios: a radio object is gone
+[19:19:57] radios: a radio object is gone
+[19:20:24] radios: radio object 000203726B248A58: off (station 00000000)
+[19:20:24] radios: radio object 000203766B248A58: off (station A7E557A1)
+[19:20:24] radios: radio object 000203786B248A58: off (station 00000000)
+[19:20:24] radios: radio object 000203796B248A58: off (station 00000000)
+[19:20:24] radios: radio object 000203766B248A58: off (station 00000000)
+[19:20:25] radios: radio object 000203986B248A58: off (station 00000000)
+[19:20:25] radios: radio object 000203996B248A58: off (station 00000000)
+[19:20:25] radios: radio object 0002039C6B248A58: off (station 00000000)
+[19:20:25] radios: radio object 0002039F6B248A58: off (station 00000000)
+[19:20:25] radios: radio object 0002039D6B248A58: off (station 00000000)
+[19:20:25] radios: radio object 000203A16B248A58: off (station 00000000)
+[19:20:25] radios: radio object 0002039E6B248A58: off (station 00000000)
+[19:20:25] radios: radio object 000203A06B248A58: off (station 00000000)
+[19:20:25] radios: radio object 000203A26B248A58: off (station 00000000)
+[19:20:25] radios: radio object 0002039A6B248A58: off (station 00000000)
+[19:20:25] radios: radio object 000203A36B248A58: off (station A7E557A1)
+[19:20:25] radios: radio object 000203A36B248A58: off (station 00000000)
+[19:20:34] radios: radio object 000201BC6B248A61: off (station A7E557A1)
+[19:20:34] radios: radio object 000201BF6B248A61: off (station A7E557A1)
+[19:20:34] radios: radio object 000201C16B248A61: off (station A7E557A1)
+[19:20:34] radios: radio object 000201BD6B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201BE6B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201C56B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201C86B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201C96B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201CC6B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201CB6B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201CE6B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201CF6B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201D16B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201BC6B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201BF6B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201C16B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201C66B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201DA6B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201E16B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201DB6B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201DF6B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201E26B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201DC6B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201E06B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201E36B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201D96B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000201E76B248A62: off (station 00000000)
+[19:20:34] radios: radio object 000201B26B248A61: off (station A7E557A1)
+[19:20:34] radios: radio object 000201B26B248A61: off (station 00000000)
+[19:20:34] radios: radio object 000202006B248A62: off (station A7E557A1)
+[19:20:34] radios: radio object 000202066B248A62: off (station 00000000)
+[19:20:34] radios: a radio object is gone
+[19:20:34] radios: a radio object is gone
+[19:20:34] radios: radio object 000202006B248A62: off (station 00000000)
+[19:20:34] radios: radio object 000202146B248A62: off (station 00000000)
+[19:20:36] radios: a radio object is gone
+[19:20:37] radios: a radio object is gone
+[19:20:41] radios: a radio object is gone
+[19:20:42] radios: a radio object is gone
+[19:20:43] radios: a radio object is gone
+[19:20:44] radios: a radio object is gone
+[19:20:44] radios: a radio object is gone
+[19:20:44] radios: a radio object is gone
+[19:20:44] radios: a radio object is gone
+[19:20:44] radios: a radio object is gone
+[19:20:44] radios: a radio object is gone
+[19:20:45] radios: a radio object is gone
+[19:20:45] radios: a radio object is gone
+[19:20:45] radios: a radio object is gone
+[19:20:46] radios: a radio object is gone
+[19:20:46] radios: a radio object is gone
+[19:20:46] radios: a radio object is gone
+[19:20:46] radios: a radio object is gone
+[19:20:46] radios: a radio object is gone
+[19:20:46] radios: a radio object is gone
+[19:20:46] radios: a radio object is gone
+[19:20:46] radios: a radio object is gone
+[19:20:46] radios: a radio object is gone
+[19:20:46] radios: a radio object is gone
+[19:20:46] radios: a radio object is gone
+[19:20:46] radios: a radio object is gone
+[19:20:46] radios: a radio object is gone
+[19:20:47] radios: a radio object is gone
+[19:20:47] radios: a radio object is gone
+[19:20:47] radios: a radio object is gone
+[19:22:11] radios: radio object 000200016B248AC2: off (station 00000000)
+[19:22:20] radios: radio object 000202F06B248ACC: off (station 00000000)
+[19:22:20] radios: radio object 0002032D6B248ACC: off (station 00000000)
+[19:22:21] radios: radio object 000203366B248ACC: off (station 00000000)
+[19:22:21] radios: radio object 000203376B248ACC: off (station 00000000)
+[19:22:21] radios: radio object 0002035D6B248ACD: off (station 00000000)
+[19:22:21] radios: radio object 000202F76B248ACC: off (station 00000000)
+[19:22:28] radios: a radio object is gone
+[19:22:40] radios: a radio object is gone
+[19:22:41] radios: a radio object is gone
+[19:22:41] radios: a radio object is gone
+[19:22:41] radios: a radio object is gone
+[19:22:41] radios: a radio object is gone
+[19:22:42] radios: a radio object is gone
+[19:22:46] radios: radio object 000202826B248ADC: off (station 00000000)
+[19:22:46] radios: radio object 000202826B248ADC: on (station 89290E4E)
+[19:22:58] radios: a radio object is gone
+[19:23:17] level: Falco - Rock Me Amadeus (The Gold Mix): not measured yet (measuring it now)
+[19:23:17] custom-radio: [❤️ Tracks] Falco - Rock Me Amadeus (The Gold Mix)
+[19:23:17] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[19:23:17] cover: 192x192 for Falco - Rock Me Amadeus (The Gold Mix)
+[19:23:17] plex: got Housenick - Let You Go (m4a, 0.3 s)
+[19:23:18] level: measured the playing song: -11.9 LUFS (0.6 s to measure)
+[19:23:18] level: Falco - Rock Me Amadeus (The Gold Mix): measured -11.9 LUFS, gain now -0.1 dB
+[19:24:01] radios: radio object 000200AB6B248B16: on (station E3D4F136)
+[19:24:04] radios: a radio object is gone
+[19:24:21] custom-radio: next track
+[19:24:21] level: Housenick - Let You Go: not measured yet (measuring it now)
+[19:24:21] custom-radio: [❤️ Tracks] Housenick - Let You Go
+[19:24:21] cover: 192x192 for Housenick - Let You Go
+[19:24:22] plex: got Keljet - All I Want (feat. Paperwhite) (m4a, 0.4 s)
+[19:24:23] level: measured the playing song: -8.0 LUFS (1.2 s to measure)
+[19:24:23] level: Housenick - Let You Go: measured -8.0 LUFS, gain now -4.0 dB
+[19:24:58] custom-radio: next track
+[19:24:58] level: Keljet - All I Want (feat. Paperwhite): not measured yet (measuring it now)
+[19:24:58] custom-radio: [❤️ Tracks] Keljet - All I Want (feat. Paperwhite)
+[19:24:58] cover: 192x192 for Keljet - All I Want (feat. Paperwhite)
+[19:24:58] plex: got Imagination - Just an Illusion (m4a, 0.3 s)
+[19:24:59] level: measured the playing song: -8.4 LUFS (0.5 s to measure)
+[19:24:59] level: Keljet - All I Want (feat. Paperwhite): measured -8.4 LUFS, gain now -3.6 dB
+[19:25:19] radios: radio object 000202036B248B7E: off (station 00000000)
+[19:25:24] radios: radio object 000202FA6B248B84: off (station 00000000)
+[19:25:27] radios: a radio object is gone
+[19:25:31] radios: radio object 000201066B248B8B: off (station E3D4F136)
+[19:25:31] radios: radio object 000201066B248B8B: off (station 00000000)
+[19:25:39] radios: a radio object is gone
+[19:25:49] custom-radio: car radio off
+[19:25:49] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:25:50] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[19:25:59] radios: a radio object is gone
+[19:26:16] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:26:30] radios: radio object 000200F56B248BC5: off (station E3D4F136)
+[19:26:30] radios: radio object 000200F56B248BC5: off (station 00000000)
+[19:27:04] radios: a radio object is gone
+[19:27:13] radios: radio object 000203A86B248BF0: off (station 00000000)
+[19:27:25] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[19:27:31] radio HUD: opener held but no car HUD; quick-select=unknown, recent metadata=0
+[19:27:40] radio HUD: opener held but no car HUD; quick-select=unknown, recent metadata=0
+[19:28:12] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[19:28:23] custom-radio: game radio station 00000000 (wheel current=clone: 1)
+[19:28:31] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[19:28:33] radio HUD: car enter, quick-select shown, last query 62 ms ago
+[19:28:33] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[19:28:44] custom-radio: built-in volume 95
+[19:28:45] custom-radio: built-in volume 90
+[19:28:48] custom-radio: built-in volume 95
+[19:28:48] custom-radio: built-in volume 100
+[19:28:48] radio HUD: car exit, quick-select unknown, last query 141 ms ago
+[19:29:11] radios: a radio object is gone
+[19:29:48] radios: radio object 000201B86B248C8C: off (station 00000000)
+[19:29:59] radio HUD: renderer=waiting for game
+[19:30:16] radio HUD: renderer=window (VISE frames stopped)
+[19:30:17] radio HUD: renderer=VISE
+[19:30:37] radios: a radio object is gone
+[19:31:12] radios: radio object 000201656B248CC9: on (station 5869FB39)
+[19:31:21] radios: a radio object is gone
+[19:31:37] radio HUD: car enter, quick-select shown, last query 78 ms ago
+[19:31:39] radio HUD: car enter, quick-select shown, last query 78 ms ago
+[19:31:42] custom-radio: game radio station F2082835 (wheel current=clone: 0)
+[19:31:42] radios: radio object 000200036B248951: on (station F2082835)
+[19:31:43] radio HUD: car enter, quick-select shown, last query 78 ms ago
+[19:31:43] custom-radio: game radio station F3992334 (wheel current=clone: 0)
+[19:31:43] radios: radio object 000200036B248951: on (station F3992334)
+[19:31:43] custom-radio: game radio station ACBC6409 (wheel current=clone: 0)
+[19:31:43] radios: radio object 000200036B248951: on (station ACBC6409)
+[19:31:44] custom-radio: game radio station 8AA15692 (wheel current=clone: 0)
+[19:31:44] radios: radio object 000200036B248951: on (station 8AA15692)
+[19:31:44] custom-radio: game radio station C93A6878 (wheel current=clone: 0)
+[19:31:44] radios: radio object 000200036B248951: on (station C93A6878)
+[19:31:45] custom-radio: game radio station F7AA5DA0 (wheel current=clone: 0)
+[19:31:45] radios: radio object 000200036B248951: on (station F7AA5DA0)
+[19:31:48] custom-radio: game radio station A7E557A1 (wheel current=clone: 0)
+[19:31:48] radios: radio object 000200036B248951: on (station A7E557A1)
+[19:31:49] custom-radio: game radio station CBCA9AA8 (wheel current=clone: 0)
+[19:31:49] custom-radio: game radio station 52D5C2C4 (wheel current=clone: 0)
+[19:31:49] radios: radio object 000200036B248951: on (station 52D5C2C4)
+[19:31:49] custom-radio: game radio station CBECB4F9 (wheel current=clone: 0)
+[19:31:49] radios: radio object 000200036B248951: on (station CBECB4F9)
+[19:31:50] custom-radio: game radio station 2D31AB60 (wheel current=clone: 0)
+[19:31:50] radios: radio object 000200036B248951: on (station 2D31AB60)
+[19:31:50] custom-radio: game radio station 1E46DD6F (wheel current=clone: 0)
+[19:31:50] radios: radio object 000200036B248951: on (station 1E46DD6F)
+[19:31:50] custom-radio: game radio station 0D1D1DEF (wheel current=clone: 0)
+[19:31:50] radios: radio object 000200036B248951: on (station 0D1D1DEF)
+[19:31:51] custom-radio: game radio station EF31C3E4 (wheel current=clone: 0)
+[19:31:51] radios: radio object 000200036B248951: on (station EF31C3E4)
+[19:31:51] custom-radio: game radio station BD4F1E73 (wheel current=clone: 0)
+[19:31:51] radios: radio object 000200036B248951: on (station BD4F1E73)
+[19:31:52] radio HUD: car enter, quick-select shown, last query 78 ms ago
+[19:31:52] custom-radio: game radio station BD3EE99F (wheel current=clone: 0)
+[19:31:52] radios: radio object 000200036B248951: on (station BD3EE99F)
+[19:31:53] custom-radio: game radio station 89290E4E (wheel current=clone: 0)
+[19:31:53] radios: radio object 000200036B248951: on (station 89290E4E)
+[19:31:53] custom-radio: game radio station 6C585BEC (wheel current=clone: 0)
+[19:31:54] radios: radio object 000200036B248951: on (station 6C585BEC)
+[19:31:54] custom-radio: game radio station CBC02B72 (wheel current=clone: 0)
+[19:31:54] radios: radio object 000200036B248951: on (station CBC02B72)
+[19:31:54] radio HUD: car enter, quick-select shown, last query 78 ms ago
+[19:31:55] custom-radio: game radio station A9A65866 (wheel current=clone: 0)
+[19:31:55] radios: radio object 000200036B248951: on (station A9A65866)
+[19:31:55] custom-radio: game radio station E3D4F136 (wheel current=clone: 0)
+[19:31:55] radios: radio object 000200036B248951: on (station E3D4F136)
+[19:31:56] custom-radio: game radio station 5869FB39 (wheel current=clone: 0)
+[19:31:56] radios: radio object 000200036B248951: on (station 5869FB39)
+[19:31:56] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[19:31:56] radios: radio object 000200036B248951: on, on Custom (station F60CF1EA)
+[19:31:57] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[19:31:57] game-sound: the game switched Custom's song after a 341797 ms gap; your music had moved on
+[19:31:57] game-sound: Custom's sound ran short (4 time(s) so far); a short gap while it buffers
+[19:31:57] radio HUD: car enter, quick-select shown, last query 78 ms ago
+[19:31:57] radio HUD: car exit, quick-select unknown, last query 156 ms ago
+[19:32:05] radio HUD: car enter, quick-select shown, last query 0 ms ago
+[19:32:09] custom-radio: next track
+[19:32:09] radio HUD: car exit, quick-select unknown, last query 79 ms ago
+[19:32:10] custom-radio: next track
+[19:33:08] radios: radio object 0002007B6B248D54: off (station 00000000)
+[19:33:56] radios: a radio object is gone
+[19:33:58] radios: radio object 0002016C6B248D86: off (station 00000000)
+[19:34:00] custom-radio: music runs (car 0, left car 0, speaker 1, paused 0)
+[19:34:00] level: Imagination - Just an Illusion: not measured yet (measuring it now)
+[19:34:00] custom-radio: [❤️ Tracks] Imagination - Just an Illusion
+[19:34:00] plex: got Ken Laszlo - Tonight (mp3, 0.3 s)
+[19:34:01] level: measured the playing song: -15.0 LUFS (1.2 s to measure)
+[19:34:01] level: Imagination - Just an Illusion: measured -15.0 LUFS, gain now +3.0 dB
+[19:34:08] radio HUD: speaker enter, quick-select shown, last query 78 ms ago
+[19:34:08] bar: shown
+[19:34:08] radio HUD fit: speaker wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[19:34:10] radio HUD: speaker enter, quick-select shown, last query 78 ms ago
+[19:34:13] bar: hidden
+[19:34:13] radio HUD: speaker enter, quick-select shown, last query 78 ms ago
+[19:34:13] bar: shown
+[19:34:13] radio HUD: speaker exit, quick-select hidden, last query 250 ms ago
+[19:34:14] bar: hidden
+[19:34:18] radios: a radio object is gone
+[19:34:19] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[19:34:20] game-sound: Custom's sound ran short (5 time(s) so far); a short gap while it buffers
+[19:34:20] custom-radio: game radio station 00000000 (wheel current=clone: 1)
+[19:34:20] radios: radio object 000200036B248951: off, on Custom (station F60CF1EA)
+[19:34:37] radios: radio object 000200036B248951: on, on Custom (station F60CF1EA)
+[19:34:37] custom-radio: music runs (car 0, left car 0, speaker 1, paused 0)
+[19:34:37] custom-radio: radio clock: 18 s away, on to 0:37
+[19:34:37] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[19:34:37] game-sound: the game switched Custom's song after a 17422 ms gap; your music had moved on
+[19:34:43] radios: radio object 0002011D6B248DB3: on, on Custom (station F60CF1EA)
+[19:34:44] radios: radio object 0002011D6B248DB3: off (station 00000000)
