@@ -2,3 +2,5 @@
 36566875-Spotify-Direct-1.9.1-Windows-x64.zip	posted by jon2281	2026-12-18T18:21:54Z	https://github.com/kunaiss/GTA-6-Custom-Radio-Station/issues/105
 36574624-Spotify-Direct-1.9.2-Windows-x64.zip	posted by jon2281	2026-12-18T18:21:54Z	https://github.com/kunaiss/GTA-6-Custom-Radio-Station/issues/105
 36574623-Spotify-Direct-v1.9.2.patch.txt	posted by jon2281	2026-12-18T18:21:54Z	https://github.com/kunaiss/GTA-6-Custom-Radio-Station/issues/105
+36575863-Spotify-Preview3-r2-1.9.2-Windows-x64.zip	posted by jon2281	2026-12-18T18:21:54Z	https://github.com/kunaiss/GTA-6-Custom-Radio-Station/issues/105
+36575862-Spotify-Preview3-r2-v1.9.2.patch.txt	posted by jon2281	2026-12-18T18:21:54Z	https://github.com/kunaiss/GTA-6-Custom-Radio-Station/issues/105
