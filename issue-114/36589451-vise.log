@@ -1,0 +1,326 @@
+[INFO] vise_core bootstrap started; version=0.9.0; root=C:\Users\georg\AppData\Local\AmericasLauncher\sources\vodka\target\release
+[INFO] loaded config from 'vise.ini': tick_hz=60 game_tick=frame enable_plugin_watch=false poll_interval_ms=25 log_level=INFO enable_luau_watch=true enable_overlay=true overlay_defer_until_ready=true overlay_init_delay_ms=2000 frame_gen_compat=auto profiles_dir='profiles' plugins_dir='plugins' scripts_dir='scripts'
+[INFO] loaded native map build='1.0.2.1' entries=6829 from 'natives.1.0.2.1.json'
+[INFO] loaded profile build='1.0.2.1' executable='game_scarlett_master.exe' image_size=184995840 coff_timestamp=0x6AF783D4 from '1.0.2.1.json'
+[INFO] native map catalog load complete: files=1, entries=6829
+[INFO] matched target image: build='1.0.2.1' executable='game_scarlett_master.exe' base=0x00007FFF8F510000 image_size=184995840 coff_timestamp=0x6AF783D4
+[INFO] game ui: archive factory hooks installed
+[INFO] live native handler verification: verified=6829, skipped=0
+[INFO] profile code patterns searched 95 MiB of code (1 readable runs) in 594 ms
+[INFO] save blob installed (story saves carry the scripts' blobs)
+[INFO] VISE::_SHOW_HINT ready (the game's hint box; found by the profile's code patterns)
+[INFO] VISE::_SET_INTERACTION_PROMPT_TEXT ready (found by the profile's code patterns)
+[INFO] VISE::_SET_TEXT_LABEL and VISE::_CLEAR_TEXT_LABEL ready (found by the profile's code patterns), 256 overrides, 256 KiB word store
+[INFO] VISE::_ADD_TEXT_MESSAGE ready (found by the profile's code patterns)
+[INFO] VISE::_LOAD_OUTFIT_COLLECTION ready (found by the profile's code patterns)
+[INFO] VISE::_REQUEST_MODEL_OUTFIT ready (found by the profile's code patterns)
+[INFO] VISE::_GET_OUTFIT_COLLECTION_ITEM ready (found by the profile's code patterns)
+[INFO] VISE::_CREATE_VEHICLE ready (found by the profile's code patterns)
+[INFO] VISE::_SET_TIMECYCLE_VAR_OVERRIDE, VISE::_CLEAR_TIMECYCLE_VAR_OVERRIDE and VISE::_GET_TIMECYCLE_VAR ready (found by the profile's code patterns)
+[INFO] the host redirects the title's TLS loads: its thread block is TLS slot 14
+[INFO] VISE::_CREATE_PED ready (PED::_CREATE_PED_OUTFIT)
+[INFO] VISE::_CREATE_OBJECT ready (OBJECT::CREATE_OBJECT_NO_OFFSET)
+[INFO] VISE::_GIVE_ITEM_TO_PED ready (WEAPON::_GIVE_WEAPON_TO_PED_WITH_OPTIONS)
+[INFO] shop catalog: 1.0.2.1 prologues verified
+[INFO] item catalog: watching 1.0.2.1 wheel singletons
+[INFO] VISE::_SHOW_OBJECTIVE and VISE::_CLEAR_OBJECTIVE ready (found by the profile's code patterns)
+[INFO] VISE::_START_GPS_ROUTE ready
+[INFO] VISE::_SET_ENTITY_CAN_BREAK ready
+[INFO] VISE::_ADD_CASH ready
+[INFO] VISE::_GET_BANK_BALANCE ready
+[INFO] VISE::_LX_BANK ready
+[INFO] VISE::_SHOW_SUBTITLE and VISE::_CLEAR_SUBTITLE ready (1.0.2.1 SubtitleData verified)
+[INFO] VISE::_WARDROBE_ITEM_COUNT / _GET_ITEM / _HAS_ITEM / _ADD_ITEM ready
+[INFO] live native discovery complete: named=6829, pdata_total=6820, total_registered=6858
+[INFO] game ui: text lookup hook installed
+[INFO] game ui: alert button hook installed
+[INFO] game ui pages: ready (text and button hooks installed)
+[INFO] game ui pause rows: ready (four detours installed)
+[INFO] game ui pause rows: ready
+[INFO] game ui settings rows: ready (two detours installed)
+[INFO] game ui settings rows: ready
+[INFO] game ui: picture asset override and image gates installed
+[INFO] game ui picture override: ready
+[INFO] game ui: radio station parser hook installed
+[INFO] game ui radio: ready
+[INFO] game ui: phone home and grid hooks installed
+[INFO] game ui: phone item source hook installed
+[INFO] game ui phone: ready
+[INFO] game ui: map style search and style set test hooks installed
+[INFO] game ui map styles: ready
+[INFO] game ui: map sprite hooks installed (lookup=1 list=1 sizing=1)
+[INFO] game ui map sprites: ready
+[INFO] game ui: map filter row hooks installed (colour=1)
+[INFO] game ui address table: hud verified=15 missing=0; pause verified=7 of 7; settings verified=7 of 7 (no game call is made until every required byte matches); ready=yes
+[INFO] native registry attached to core (count=6858)
+[INFO] script ticks wait for a game script with a resource container (check at 0x00007FFF8FF64D90, rva=0x00A54D90, found by the profile's code pattern)
+[INFO] script-thread inline hook installed at 0x00007FFF932F2550 (rva=0x03DE2550, patch_len=19)
+[INFO] VISE::_IS_MISSION_ACTIVE ready
+[INFO] VISE::_FLOW_RUN ready
+[INFO] VISE::_FLOW_STATUS ready
+[INFO] VISE::_STORY_SAVE_WRITE_COUNT ready
+[INFO] VISE::_FLOW_IS_RUNNING ready
+[INFO] VISE::_FLOW_ACTIVE_COUNT ready
+[INFO] VISE::_FLOW_ACTIVE_NODE ready
+[INFO] VISE::_FLOW_REFRESH ready
+[INFO] VISE::_FLOW_PASS_NODE ready
+[INFO] game ui map rows: ready
+[INFO] game ui surfaces: hud=ready (types 0,1,3,4,6,7,8,11,12; verified 15 of 15); prompt=ready (verified 2 of 2); groups=prompts; pictures=ready (verified 10 of 10, override=ready); text=ready; pages=ready (verified 6 of 6); radio=ready (verified 2 of 2); phone=ready (verified 14 of 14); phone_app_events=ready; phone_contacts=ready; phone_call_screen=ready; phone_grid_v1=ready; map=ready (verified 24 of 24); map_sprites=ready (verified 17 of 17); map_rows=ready (verified 24 of 24); pause/settings=ready
+[INFO] [ViceHook] blocking polled keyboard input from the runner
+[INFO] attached ViceHook compatibility bridge from 'C:\Users\georg\AppData\Local\AmericasLauncher\sources\vodka\target\release\ViceHook.dll'
+[INFO] custom-radio: session started
+[INFO] game-sound: on (1623879 fingerprints, 2331 songs); Custom is heard through the game's own sound
+[INFO] game-sound: DJ silencer ready (39650 fingerprints of the DJ's own recordings)
+[INFO] game-sound: long show: Custom's hidden track is a 84-minute show; its next start is known by 31392 packet fingerprints
+[INFO] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any; fixed stations stay)
+[INFO] custom-radio: TIDAL is not installed; its source stays hidden
+[INFO] custom-radio: 0 music files, mode=wheel, data folder C:\Users\georg\AppData\Local\AmericasLauncher\sources\vodka\target\release\plugins\gta6-custom-radio
+[INFO] custom-radio: Custom starts on its last source: Spotify
+[INFO] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[INFO] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[INFO] radios: watching the game's radio objects (hook at game+4BF73E0)
+[INFO] custom-radio: remembered: last choice another station
+[INFO] logo: using bundled CUSTOM artwork as Custom's logo
+[INFO] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[INFO] controller: no PlayStation controller found yet (keeps looking)
+[INFO] native radio: deferring VISE pause entry until first script tick
+[INFO] native radio: registered Settings callbacks, 84 rows
+[INFO] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[INFO] vise-menu loaded (live D3D11 overlay active; press Insert or F4)
+[INFO] [vise-mnk] standby: vodka.exe provides native mouse and keyboard (vodka). Set enabled=1 or force_enable=1 in vise-mnk.ini to opt in.
+[INFO] [vise-mnk] registered submenu inside vise-menu Extensions
+[INFO] [vise-vfs] initial scan: 0 loose override(s) across 0 mount(s) [none] (0 KB)
+[INFO] [vise-vfs] initial stream scan: 0 stream asset(s) (0 KB, ignored=1)
+[INFO] [vise-vfs] standby: 0 loose overrides (fiDevice hook stays unpatched for zero I/O overhead until Rescan)
+[INFO] [vise-vfs] standby: 0 stream assets (RawStreamer hook stays unpatched until Rescan)
+[INFO] [vise-vfs] registered submenu inside vise-menu Extensions
+[INFO] loaded plugin 'gta6-custom-radio.asi'
+[INFO] loaded plugin 'vise-luau.asi'
+[INFO] loaded plugin 'vise-menu.asi'
+[INFO] loaded plugin 'vise-mnk.asi'
+[INFO] loaded plugin 'vise-textures.asi'
+[INFO] loaded plugin 'vise-vfs.asi'
+[INFO] plugin directory load complete: loaded=6, failed=0, plain=0
+[INFO] Luau game UI bridge bound (available=yes)
+[INFO] Luau spawn interception bridge bound
+[INFO] Luau anim pose FK bridge bound (ready=yes)
+[INFO] Luau shop catalog bridge bound (ready=yes)
+[INFO] Luau item catalog bridge bound (ready=no)
+[INFO] luau directory watch active: 'C:\Users\georg\AppData\Local\AmericasLauncher\sources\vodka\target\release\scripts'
+[INFO] Frame generation stack detected while in-process overlay consumers are active; keeping DX12 overlay enabled (set frame_gen_compat = safe in vise.ini to prioritize DLSS/FSR Frame Generation over in-process ViceHook overlays)
+[INFO] Luau custom UI/HUD bridge bound to DX12 ImGui overlay
+[INFO] DX12 overlay probe deferred until the first script tick plus 2000 ms (avoids the NVIDIA boot shader-compile deadlock)
+[INFO] [vise-mnk] SDL3 bridge attached (SDL 3.4.20)
+[WARN] game ui atlas: read gfxfontlib_efigs.gfx by its place in scaleform_fontlib.rpf (0: 5377451 GFX, 1: 5376191 GFX, 2: 926563 GFX, 3: 5391677 GFX, 4: 6605786 GFX, 5: 1867821 GFX)
+[WARN] game ui atlas: read input_icons.gfx by its place in scaleform_platform_xbsx.rpf (0: refused, 1: refused, 2: refused, 3: 28148 GFX, 4: 777092 GFX, 5: 824949 GFX, 6: 314641 GFX)
+[INFO] save blob: SARC0015 read by the title (read_async, caller +0x55DF989): 0 of ours, new generation
+[INFO] save blob: SARC0015 read by the title (read_async, caller +0x55DF989): 0 of ours, same load
+[WARN] game ui picture: loaded 'C:\Users\georg\AppData\Local\AmericasLauncher\sources\vodka\target\release\scripts\gta6-custom-radio-logo\logo.jpg' as 'gta6cr_logo' 256x256 key=0x42AC288AB66BC91B
+[WARN] game ui picture: decoded first=#43145CFF checksum=0x6D498ACE (262144 bytes)
+[INFO] [vise-menu] live tick active: ped=(0x432B342910C977D3,0x200016B2683DB) pos=(-2352.2,-2455.9,3.8) clock=13:52 base=0x7FFF8F510000 weathers=168
+[INFO] [vise-textures] vise-textures 0.1.0 loaded (GTA VI 1.0.2.1 / VISE)
+[INFO] [vise-textures] game folder was not found beside the executable or the runner; standby (nothing hooked)
+[WARN] perf hitch: severe 84242us top vise-menu 66632us
+[INFO] overlay: game picture 3840x2160, game window 2560x1440
+[INFO] controller: reading 1 controller(s) through the runner's SDL3
+[INFO] native radio: Custom Radio Settings registered via VISE pause_menu API on first script tick
+[INFO] logo: Custom's logo comes from VISE's pictures
+[INFO] song: entity station lookup found; song lines follow each radio's station exactly
+[INFO] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[INFO] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[INFO] text: template +00: 00007fff95a11a20 0000001c409a6f5d
+[INFO] text: template +10: 00007fff95a11a20 0000001c409a6f78
+[INFO] text: template +20: 00007fff95a11a20 0000001c409a6f82
+[INFO] text: template +30: 00007fff95a11a20 0000001c409a7191
+[INFO] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[INFO] text: Custom label F60CF1EA now reads "Custom"
+[INFO] custom-radio: Custom text label check: exists
+[INFO] wheel: obj 10e6c6a70 count 141 wheel 22
+[INFO] wheel: tpl +000: 2034692e01000000 0e00012e01000000 2000000001000000 4034692e01000000
+[INFO] wheel: tpl +020: f0eb697f02000000 0000000000000000 0000000000000000 0100000000000000
+[INFO] wheel: tpl +040: dc1a5abc00000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +060: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +080: 0000000000000000 0000000000000000 4034000001000000 0000000000000000
+[INFO] wheel: tpl +0A0: 0000000000000000 0100000000000000 01a1d38100000000 0000000000000000
+[INFO] wheel: tpl +0C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +0E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +100: e036000001000000 0000000000000000 0000000000000000 0100000000000000
+[INFO] wheel: tpl +120: 0a0000000a000000 0000000000000000 6dadb47ca49a4505 a93699a6ffac7524
+[INFO] wheel: tpl +140: 7eadb47c9e3591ba a22c9c1dcec96998 ecc836b976e87e2e 00000000ffffffff
+[INFO] wheel: tpl +160: 7f00000000000000 0000000000000000 f0320000e8030000 0000000000000000
+[INFO] wheel: tpl +180: 0000000000000000 0100000000000000 b835692e01000000 0000000000000000
+[INFO] wheel: tpl +1A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +1C0: 2400000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +1E0: 9035000001000000 0000000000000000 0000000000000000 0100000000000000
+[INFO] wheel: tpl +200: 9c04a17300000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +220: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +240: 0000000000000000 0000000000000000 0036000001000000 ffffffff00000000
+[INFO] wheel: tpl +260: 0100000000000000 9036692e01000000 dc1a5abc00000000 0000000000000000
+[INFO] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[INFO] wheel: tpl +2A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +2C0: 7036000001000000 0000000000000000 0000000000000000 0100000000000000
+[INFO] wheel: tpl +2E0: 01a1d38100000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +300: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +320: 0000000000000000 0000000000000000 ffffffff00000000 0000000000000000
+[INFO] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +360: 7072f60d01000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +380: 6823f50d01000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 20a67a2e01000000
+[INFO] wheel: tpl +3C0: 0b00000000000000 0700000000000001 40aae52e01000000 1d00000000000000
+[INFO] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +400: 0000000000000000 0000000000000000 0000000001000000 0000000000000000
+[INFO] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +440: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +480: 0000000001000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +4A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +600: 0000000007000000 0000000000000000 0700000000000000 a122505cffffffff
+[INFO] wheel: tpl +620: 0000000074dc1944 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000000000000 0000000000000000
+[INFO] wheel: tpl +660: 803a692e60060000 7006000000000104 903a692e01000000 1100012e01000000
+[INFO] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[INFO] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[INFO] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[INFO] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[INFO] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[INFO] wheel: clone 000001CA2F130000 from template 12e693420 (4 self-pointers rebased, asset 224 bytes)
+[INFO] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[INFO] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[INFO] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 010001019192bbba
+[INFO] wheel: obj +020: d0b9682e01000000 000000003b747dac 20cd682e01000000 01000000210401df
+[INFO] wheel: ui table 12e7475d0 count 24 capacity 24
+[INFO] wheel: ui table moved to 000001CA2F140000 with a Custom record (label F60CF1EA) ok
+[INFO] custom-radio: on foot, no car radio to restore; the restore wait is over
+[INFO] game-sound: Custom set to songs only (no ads or talk segments)
+[INFO] radiovol: game volume sliders 10 10 10 10 10 0
+[INFO] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[INFO] radio HUD: renderer=window
+[INFO] script-thread bridge locked onto rich scrProgram=0x0000001C23600000 (script_hash=0x5B5EEFFE, ped_task=true, obj_task=true, veh_task=true, ranges=2)
+[INFO] radios: radio object 0002000D6B2683DE: off (station 00000000)
+[INFO] radios: radio object 0002001E6B2683DE: off (station 00000000)
+[INFO] DX12 ImGui overlay installed (Insert toggle yielded to vise-menu.asi)
+[INFO] radio HUD: VISE overlay bound (HUD callback)
+[INFO] radio HUD: renderer=VISE
+[INFO] bar: watching the swap chain's size (VISE's overlay draws in it)
+[INFO] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[INFO] script ticks: 363 in the last 10 s (36.3 Hz, every game frame); 529 game script contexts passed over (no resource container)
+[INFO] radios: a radio object is gone
+[INFO] script ticks: 385 in the last 10 s (38.5 Hz, every game frame); 278 game script contexts passed over (no resource container)
+[INFO] script ticks: 276 in the last 10 s (27.6 Hz, every game frame); 47 game script contexts passed over (no resource container)
+[INFO] radio HUD: speaker enter, quick-select shown, last query 31 ms ago
+[INFO] bar: shown
+[INFO] radio HUD fit: speaker wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[INFO] bar: VISE overlay draws at 2560x1440 (game window 2560x1440)
+[INFO] radios: radio object 000200036B2683DD: on, on Custom (station F60CF1EA)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 1, paused 0)
+[INFO] media: Spotify: using the player 'Spotify.exe'
+[INFO] media: Spotify reports paused, song 'Forgotten', artist 'Andy Stott', length 347 s
+[INFO] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[INFO] custom-radio: wheel label now shows songs, e.g. "Custom"
+[INFO] custom-radio: [Spotify] Andy Stott - Forgotten
+[INFO] spotify: Spotify's sound goes through the game (recorded from the app)
+[INFO] song: the radio wheel now gets Custom's song / artist lines
+[INFO] media: Spotify reports playing, song 'Forgotten', artist 'Andy Stott', length 347 s
+[INFO] game-sound: Custom's sound ran out for 0.5 s (the player fell behind)
+[INFO] radios: radio object 000200036B2683DD: on (station 5869FB39)
+[INFO] radio HUD: speaker exit, quick-select shown, last query 438 ms ago
+[INFO] radios: radio object 000200036B2683DD: on (station E3D4F136)
+[INFO] bar: hidden
+[INFO] radios: radio object 000200036B2683DD: on (station 5869FB39)
+[INFO] radios: radio object 000200036B2683DD: on, on Custom (station F60CF1EA)
+[INFO] radio HUD: speaker enter, quick-select shown, last query 46 ms ago
+[INFO] bar: shown
+[INFO] script ticks: 272 in the last 10 s (27.2 Hz, every game frame); 46 game script contexts passed over (no resource container)
+[INFO] script ticks: 274 in the last 10 s (27.4 Hz, every game frame); 0 game script contexts passed over (no resource container)
+[INFO] custom-radio: previous track
+[INFO] script ticks: 275 in the last 10 s (27.5 Hz, every game frame); 0 game script contexts passed over (no resource container)
+[INFO] radios: radio object 000200036B2683DD: off, on Custom (station F60CF1EA)
+[INFO] radio HUD: speaker exit, quick-select shown, last query 422 ms ago
+[INFO] bar: hidden
+[INFO] radio HUD: speaker enter, quick-select shown, last query 46 ms ago
+[INFO] bar: shown
+[INFO] radios: radio object 000200036B2683DD: on, on Custom (station F60CF1EA)
+[INFO] radio HUD: speaker exit, quick-select hidden, last query 110 ms ago
+[INFO] bar: hidden
+[INFO] radio HUD: speaker enter, quick-select shown, last query 31 ms ago
+[INFO] bar: shown
+[INFO] radio HUD: speaker exit, quick-select shown, last query 422 ms ago
+[INFO] bar: hidden
+[INFO] radio HUD: speaker enter, quick-select shown, last query 31 ms ago
+[INFO] bar: shown
+[INFO] radio HUD: speaker exit, quick-select hidden, last query 62 ms ago
+[INFO] bar: hidden
+[INFO] radio HUD: speaker enter, quick-select shown, last query 15 ms ago
+[INFO] bar: shown
+[INFO] bar: hidden
+[INFO] radio HUD: speaker enter, quick-select shown, last query 31 ms ago
+[INFO] bar: shown
+[INFO] radios: radio object 000200036B2683DD: on (station F2082835)
+[INFO] radio HUD: speaker exit, quick-select shown, last query 406 ms ago
+[INFO] bar: hidden
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] media: Spotify reports paused, song 'Forgotten', artist 'Andy Stott', length 347 s
+[INFO] vise-menu: using a native DirectComposition surface for the D3D11 overlay
+[INFO] radio HUD: speaker enter, quick-select shown, last query 31 ms ago
+[INFO] bar: shown
+[INFO] radios: radio object 000200036B2683DD: on, on Custom (station F60CF1EA)
+[INFO] custom-radio: music runs (car 0, left car 0, speaker 1, paused 0)
+[INFO] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[INFO] game-sound: the game switched Custom's song after a 35922 ms gap; your music had moved on
+[INFO] media: Spotify reports playing, song 'Forgotten', artist 'Andy Stott', length 347 s
+[INFO] bar: hidden
+[INFO] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[INFO] media: Spotify reports paused, song 'Forgotten', artist 'Andy Stott', length 347 s
+[INFO] game-sound: the game switched Custom's song after a 79218 ms gap; your music had moved on
+[INFO] media: Spotify reports playing, song 'Forgotten', artist 'Andy Stott', length 347 s
+[INFO] radio HUD: speaker enter, quick-select shown, last query 15 ms ago
+[INFO] bar: shown
+[INFO] radio HUD: speaker exit, quick-select hidden, last query 172 ms ago
+[INFO] bar: hidden
+[INFO] radio HUD: speaker enter, quick-select shown, last query 16 ms ago
+[INFO] bar: shown
+[INFO] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[INFO] game-sound: the game switched Custom's song after a 157 ms gap; your music carries on
+[INFO] custom-radio: next track
+[INFO] media: Spotify reports playing, song 'Selfish', artist 'Andy Stott', length 274 s
+[INFO] custom-radio: [Spotify] Andy Stott - Selfish
+[INFO] custom-radio: previous track
+[INFO] custom-radio: previous track
+[INFO] media: Spotify reports playing, song 'Forgotten', artist 'Andy Stott', length 347 s
+[INFO] custom-radio: [Spotify] Andy Stott - Forgotten
+[INFO] custom-radio: previous track
+[INFO] custom-radio: next track
+[INFO] media: Spotify reports playing, song 'Selfish', artist 'Andy Stott', length 274 s
+[INFO] custom-radio: [Spotify] Andy Stott - Selfish
+[INFO] bar: hidden
+[INFO] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[INFO] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[INFO] media: Spotify reports paused, song 'Selfish', artist 'Andy Stott', length 274 s
+[INFO] game-sound: the game switched Custom's song after a 83547 ms gap; your music had moved on
+[INFO] media: Spotify reports playing, song 'Selfish', artist 'Andy Stott', length 274 s
+[INFO] save blob: SARC0015 read by the title (read_async, caller +0x55DF989): 0 of ours, new generation
+[INFO] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[INFO] media: Spotify reports paused, song 'Selfish', artist 'Andy Stott', length 274 s
+[INFO] radios: a radio object is gone
+[INFO] radios: a radio object is gone
+[INFO] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[INFO] radios: radio object 0002025F6B268635: off (station 00000000)
+[INFO] radios: radio object 000202766B268636: off (station 00000000)
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: game radio station E3D4F136 (wheel current=clone: 0)
+[INFO] radios: radio object 0002025F6B268635: off (station E3D4F136)
+[INFO] radios: a radio object is gone
+[INFO] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[INFO] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[INFO] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
