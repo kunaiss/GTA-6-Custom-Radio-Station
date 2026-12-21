@@ -1,0 +1,264 @@
+[12:41:36] custom-radio: session started
+[12:41:37] game-sound: on (1623879 fingerprints, 2331 songs); Custom is heard through the game's own sound
+[12:41:37] game-sound: DJ silencer ready (39650 fingerprints of the DJ's own recordings)
+[12:41:37] game-sound: long show: Custom's hidden track is a 84-minute show; its next start is known by 31392 packet fingerprints
+[12:41:37] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any; fixed stations stay)
+[12:41:37] custom-radio: TIDAL is not installed; its source stays hidden
+[12:41:37] custom-radio: 0 music files, mode=wheel, data folder C:\Users\dhruv\AppData\Local\AmericasLauncher\sources\vodka\target\release\plugins\gta6-custom-radio
+[12:41:37] custom-radio: Custom starts on its last source: Spotify
+[12:41:37] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[12:41:37] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[12:41:37] radios: watching the game's radio objects (hook at game+4BF73E0)
+[12:41:37] custom-radio: remembered: last choice Custom
+[12:41:37] logo: using bundled CUSTOM artwork as Custom's logo
+[12:41:37] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[12:41:37] native radio: deferring VISE pause entry until first script tick
+[12:41:37] native radio: registered Settings callbacks, 84 rows
+[12:41:37] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[12:41:37] controller: no PlayStation controller found yet (keeps looking)
+[12:42:30] overlay: game picture 3840x2160, game window 1920x1080
+[12:42:30] native radio: Custom Radio Settings registered via VISE pause_menu API on first script tick
+[12:42:30] logo: Custom's logo comes from VISE's pictures
+[12:42:30] song: entity station lookup found; song lines follow each radio's station exactly
+[12:42:30] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[12:42:30] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[12:42:30] text: template +00: 00007ffc16361a20 0000001340562c72
+[12:42:30] text: template +10: 00007ffc16361a20 0000001340562c8d
+[12:42:30] text: template +20: 00007ffc16361a20 0000001340562c97
+[12:42:30] text: template +30: 00007ffc16361a20 0000001340562dac
+[12:42:30] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[12:42:30] text: Custom label F60CF1EA now reads "Custom"
+[12:42:30] custom-radio: Custom text label check: exists
+[12:42:30] wheel: obj 109aa4000 count 141 wheel 22
+[12:42:30] wheel: tpl +000: 50e0f42d01000000 0e00000000000000 2000000005000000 70e0f42d01000000
+[12:42:30] wheel: tpl +020: b003ebd002000000 70eaecd002000000 90afb85402000000 c8b0b85402000000
+[12:42:30] wheel: tpl +040: 0000f1d002000000 00000000cdcccc3d ec51783f0000003f 9a99193e00000000
+[12:42:30] wheel: tpl +060: 0000000000000000 000000000000803f 0000803f00000000 0000000000000000
+[12:42:30] wheel: tpl +080: 0000003f00000000 0000803f00000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +0A0: 0000000000000000 0000000000000000 7900787f00000000 0000000000000000
+[12:42:30] wheel: tpl +0C0: f545ef4b5ca571eb 0000000000000000 0000000000000000 0303000000000000
+[12:42:30] wheel: tpl +0E0: 000000007d3ff53e 00000000cdcccc3d ec51783f3333333f cdcccc3d00000000
+[12:42:30] wheel: tpl +100: 0000000000000000 000000000000803f 0000803f00000101 0100000000000000
+[12:42:30] wheel: tpl +120: 0a0000000a000000 0000000000000000 6090aa96bd77ef9d 6fadb47ca49a4505
+[12:42:30] wheel: tpl +140: 7fadb47c6aadb47c 50d341e2ad2c9c1d 54bb688db977ef9d 00000000ffffffff
+[12:42:30] wheel: tpl +160: 7f00000000000000 0000000000000000 00000000e8030000 0000000000000000
+[12:42:30] wheel: tpl +180: 0000000000000000 0100000000000000 e8e1f42d01000000 0000803f00000000
+[12:42:30] wheel: tpl +1A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +1C0: 2400000000000000 0000803f00000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +1E0: 0000000000000000 0000000000000000 8ce84f8100000000 0000000000000000
+[12:42:30] wheel: tpl +200: 3348144300000000 0000000000000000 0000000000000000 030300000000803f
+[12:42:30] wheel: tpl +220: 0000803f0000803f 0000803f00000000 ec51783f00000000 0000803f00000000
+[12:42:30] wheel: tpl +240: 0000000000000000 000000000000803f 0000803f00010100 ffffffff00000000
+[12:42:30] wheel: tpl +260: 0100000000000000 c0e2f42d01000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[12:42:30] wheel: tpl +2A0: 4022947e8d78eff8 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +2C0: 0000803f0000003f 0000803f00000000 0000003f00000000 0000803f00000000
+[12:42:30] wheel: tpl +2E0: 0000000000000000 000000000000803f 0000803f00000000 0000000000000000
+[12:42:30] wheel: tpl +300: 0000003f00000000 0000803f00000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +320: 0000000000000000 0000000000000000 ffffffff00000000 0000000000000000
+[12:42:30] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +360: 901f890601000000 0000000000000000 0000000000000000 0459890601000000
+[12:42:30] wheel: tpl +380: 88d0870601000000 0000000000000000 0000000000000000 a5e2ecc367d8753f
+[12:42:30] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 607d222e01000000
+[12:42:30] wheel: tpl +3C0: 0b00000000000000 0700000000000001 d0e7082f01000000 1d00000000000000
+[12:42:30] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +400: 000000000000003f 0000000000000000 00000000cdcccc3d 0000000000000000
+[12:42:30] wheel: tpl +420: 0000000000000000 0000000000000000 00000000fd010100 0000000000000000
+[12:42:30] wheel: tpl +440: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +480: 00000000552e9481 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +4A0: 00000000a69b043f 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000101 0000000000000000
+[12:42:30] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +600: 0000000007000000 0000000000000000 0700000000000100 8d4ce947ffffffff
+[12:42:30] wheel: tpl +620: 00000000fd626941 0000000000000000 0000000000000000 0000000000000000
+[12:42:30] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000100000000 0000000000000000
+[12:42:30] wheel: tpl +660: b0e6f42d60060000 7006000000000104 c0e6f42d01000000 1100000000000000
+[12:42:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[12:42:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[12:42:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[12:42:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[12:42:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[12:42:30] wheel: clone 0000019E4EE50000 from template 12df4e050 (4 self-pointers rebased, asset 224 bytes)
+[12:42:30] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[12:42:30] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[12:42:30] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010101000000
+[12:42:30] wheel: obj +020: 0066f42d01000000 0000000001000000 5079f42d01000000 0100000001000000
+[12:42:30] wheel: ui table 12df7fd70 count 24 capacity 24
+[12:42:30] wheel: ui table moved to 0000019E4EE60000 with a Custom record (label F60CF1EA) ok
+[12:42:30] custom-radio: on foot, no car radio to restore; the restore wait is over
+[12:42:30] game-sound: Custom set to songs only (no ads or talk segments)
+[12:42:30] radiovol: game volume sliders 10 10 10 10 10 0
+[12:42:30] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[12:42:30] radio HUD: renderer=window
+[12:42:33] radio HUD: VISE overlay bound (HUD callback)
+[12:42:33] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[12:42:33] radio HUD: renderer=VISE
+[12:42:33] bar: watching the swap chain's size (VISE's overlay draws in it)
+[12:42:43] radios: radio object 000200746B28D16B: off (station 00000000)
+[12:43:33] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[12:43:33] custom-radio: car radio off
+[12:43:33] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[12:43:33] radios: radio object 000200746B28D16B: off, on Custom (station F60CF1EA)
+[12:43:36] radio HUD: car enter, quick-select shown, last query 15 ms ago
+[12:43:36] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[12:43:36] bar: VISE overlay draws at 1920x1080 (game window 1920x1080)
+[12:43:38] custom-radio: car radio on
+[12:43:38] bar: shown
+[12:43:38] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[12:43:38] radios: radio object 000200746B28D16B: on, on Custom (station F60CF1EA)
+[12:43:38] media: no Spotify player is open (start the Spotify app, or play something in the web player)
+[12:43:38] custom-radio: wheel label now shows songs, e.g. "Custom"
+[12:43:38] cover: no picture for Open Spotify to play - Spotify
+[12:43:38] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[12:43:38] song: the radio wheel now gets Custom's song / artist lines
+[12:43:38] media: starting the Spotify app
+[12:43:43] bar: hidden
+[12:43:45] media: Spotify: using the player 'Spotify.exe'
+[12:43:45] media: Spotify reports paused, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[12:43:45] custom-radio: [Spotify] Don Toliver - Lose My Mind (feat. Doja Cat) [From F1® The Movie]
+[12:43:45] spotify: Spotify's sound goes through the game (recorded from the app)
+[12:43:45] cover: 192x192 for Don Toliver - Lose My Mind (feat. Doja Cat) [From F1® The Movie]
+[12:43:45] media: Spotify reports playing, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[12:43:45] media: Spotify opened a new sound stream; it's turned to Custom's volume too
+[12:43:46] game-sound: Custom's sound ran out for 8.1 s (the player fell behind)
+[12:43:49] radio HUD: car enter, quick-select shown, last query 62 ms ago
+[12:43:49] bar: shown
+[12:43:52] custom-radio: game radio station F2082835 (wheel current=clone: 1)
+[12:43:52] bar: hidden
+[12:43:52] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[12:43:52] radios: radio object 000200746B28D16B: on (station F2082835)
+[12:43:52] media: Spotify reports paused, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[12:43:53] radio HUD: car exit, quick-select unknown, last query 63 ms ago
+[12:43:58] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[12:44:04] custom-radio: phone call connected: Custom pauses
+[12:44:09] game-sound: the DJ's recording plays but Custom isn't near you; left alone
+[12:44:44] custom-radio: phone call over: Custom carries on
+[12:44:47] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[12:44:47] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[12:44:47] radios: radio object 000200746B28D16B: on, on Custom (station F60CF1EA)
+[12:44:47] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[12:44:47] bar: shown
+[12:44:47] custom-radio: game radio station F2082835 (wheel current=clone: 1)
+[12:44:47] bar: hidden
+[12:44:47] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[12:44:47] media: Spotify reports playing, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[12:44:47] radios: radio object 000200746B28D16B: on (station F2082835)
+[12:44:47] media: Spotify reports paused, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[12:44:49] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[12:44:49] radios: radio object 000200746B28D16B: on, on Custom (station F60CF1EA)
+[12:44:49] bar: shown
+[12:44:49] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[12:44:49] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[12:44:49] game-sound: the game switched Custom's song after a 57375 ms gap; your music had moved on
+[12:44:49] media: Spotify reports playing, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[12:44:49] radio HUD: car exit, quick-select unknown, last query 141 ms ago
+[12:44:50] bar: hidden
+[12:44:50] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[12:44:54] custom-radio: game radio station 5869FB39 (wheel current=clone: 1)
+[12:44:54] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[12:44:54] radios: radio object 000200746B28D16B: on (station 5869FB39)
+[12:44:54] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[12:44:54] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[12:44:54] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[12:44:54] bar: shown
+[12:44:54] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[12:44:54] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[12:44:54] game-sound: the game switched Custom's song after a 110 ms gap; your music carries on
+[12:44:54] radios: radio object 000200746B28D16B: on, on Custom (station F60CF1EA)
+[12:44:54] media: Spotify reports paused, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[12:45:01] radio HUD: car exit, quick-select unknown, last query 78 ms ago
+[12:45:01] bar: hidden
+[12:45:06] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[12:45:06] bar: shown
+[12:45:10] radio HUD: car exit, quick-select unknown, last query 94 ms ago
+[12:45:10] bar: hidden
+[12:45:11] custom-radio: car radio off
+[12:45:11] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[12:45:11] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[12:45:11] radios: radio object 000200746B28D16B: off, on Custom (station F60CF1EA)
+[12:45:13] custom-radio: car radio on
+[12:45:13] bar: shown
+[12:45:13] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[12:45:14] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[12:45:14] game-sound: the game switched Custom's song after a 2438 ms gap; your music carries on
+[12:45:14] radios: radio object 000200746B28D16B: on, on Custom (station F60CF1EA)
+[12:45:14] media: Spotify reports playing, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[12:45:16] radio HUD: car exit, quick-select unknown, last query 94 ms ago
+[12:45:16] bar: hidden
+[12:45:16] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[12:46:53] custom-radio: phone call connected: Custom pauses
+[12:46:53] custom-radio: music stops (car 1, left car 0, speaker 1, paused 0)
+[12:46:54] game-sound: Custom's sound ran short (1 time(s) so far); a short gap while it buffers
+[12:46:54] media: Spotify reports paused, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[12:47:09] custom-radio: phone call over: Custom carries on
+[12:47:09] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[12:47:09] game-sound: the game switched Custom's song after a 14985 ms gap; your music had moved on
+[12:47:09] game-sound: Custom's sound ran out for 15.0 s (the player fell behind)
+[12:47:09] media: Spotify reports playing, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[12:47:09] custom-radio: phone call connected: Custom pauses
+[12:47:09] custom-radio: music stops (car 1, left car 0, speaker 1, paused 0)
+[12:47:10] media: Spotify reports paused, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[12:47:16] custom-radio: phone call over: Custom carries on
+[12:47:16] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[12:47:16] game-sound: the game switched Custom's song after a 6109 ms gap; your music carries on
+[12:47:16] game-sound: Custom's sound ran out for 6.1 s (the player fell behind)
+[12:47:16] media: Spotify reports playing, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[12:48:03] game-sound: Custom's sound ran short (3 time(s) so far) on a live source; a short gap while it buffers
+[12:48:07] game-sound: Custom's sound ran out for 3.6 s (the player fell behind)
+[12:56:39] custom-radio: car radio off
+[12:56:39] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[12:56:39] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[12:56:39] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[12:56:40] radios: radio object 000200746B28D16B: off, on Custom (station F60CF1EA)
+[12:56:40] media: Spotify reports paused, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[12:56:40] radio HUD: car exit, quick-select hidden, last query 31 ms ago
+[12:56:44] custom-radio: car radio on
+[12:56:44] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[12:56:44] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[12:56:44] radios: radio object 000200746B28D16B: on, on Custom (station F60CF1EA)
+[12:56:44] bar: shown
+[12:56:44] game-sound: a stream plays Custom's song (non-song, 5014.1 s)
+[12:56:44] game-sound: the game switched Custom's song after a 4859 ms gap; your music carries on
+[12:56:45] media: Spotify reports playing, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[12:56:47] radio HUD: car exit, quick-select unknown, last query 109 ms ago
+[12:56:47] bar: hidden
+[12:56:47] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[13:00:58] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[13:00:58] bar: shown
+[13:00:58] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[13:01:01] radio HUD: car exit, quick-select unknown, last query 109 ms ago
+[13:01:01] bar: hidden
+[13:01:35] game-sound: Custom's sound ran short (4 time(s) so far) on a live source; a short gap while it buffers
+[13:01:36] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:01:44] media: Spotify reports paused, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[13:01:46] game-sound: the game switched Custom's song after a 3437 ms gap; your music carries on
+[13:01:46] media: Spotify reports playing, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[13:02:08] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[13:02:08] bar: shown
+[13:02:09] radio HUD: car exit, quick-select unknown, last query 109 ms ago
+[13:02:09] bar: hidden
+[13:02:36] game-sound: Custom's sound ran short (5 time(s) so far) on a live source; a short gap while it buffers
+[13:02:36] game-sound: Custom's sound ran out for 0.4 s (the player fell behind)
+[13:02:56] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[13:02:56] bar: shown
+[13:02:57] radio HUD: car exit, quick-select unknown, last query 110 ms ago
+[13:02:58] bar: hidden
+[13:03:02] custom-radio: car radio off
+[13:03:02] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[13:03:02] radios: radio object 000200746B28D16B: off, on Custom (station F60CF1EA)
+[13:03:03] media: Spotify reports paused, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[13:03:03] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[13:03:03] media: Spotify reports playing, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[13:03:04] custom-radio: music stops (car 0, left car 1, speaker 0, paused 0)
+[13:03:04] media: Spotify reports paused, song 'Lose My Mind (feat. Doja Cat) [From F1® The Movie]', artist 'Don Toliver', length 209 s
+[13:03:08] native radio: sidebar: preserved host-assigned row identity
+[13:03:11] native radio: sidebar: preserved host-assigned row identity
