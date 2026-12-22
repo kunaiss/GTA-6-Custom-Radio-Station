@@ -1,0 +1,288 @@
+[01:03:56] custom-radio: session started
+[01:03:56] custom-radio: Spotify levels (call 15, dialogue 25, cutscene 20)
+[01:03:56] custom-radio: parked Spotify early fade, range 35.0 m, outside 70%
+[01:03:56] native radio: on (Custom is a station of its own: own track, song and decoder); 90 native stations
+[01:03:56] custom-radio: game audio requested 1, attached 1, auto car 0, tap count 2
+[01:03:56] world mix: any genre: about 52% of the stations picked for cars and 52% for places become Custom (world_genre=any; fixed stations stay)
+[01:03:56] world mix: Custom: about 52.00% of the picks for cars and 52.00% for places
+[01:03:56] custom-radio: TIDAL is not installed; its source stays hidden
+[01:03:56] custom-radio: 0 music files, mode=wheel, data folder C:\2games\GTA.6.Recomp-InsaneRamZes\Launchers\vodka-win64\plugins\gta6-custom-radio
+[01:03:56] custom-radio: Custom starts on its last source: SoundCloud
+[01:03:56] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[01:03:56] stations: separate_stations=0: Custom holds all your sources (as always); stations\ folders are not on the wheel
+[01:03:56] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[01:03:56] radios: watching the game's radio objects (hook at game+4BF73E0)
+[01:03:56] custom-radio: remembered: last choice Custom
+[01:03:56] logo: using bundled CUSTOM artwork as Custom's logo
+[01:03:56] native radio: deferring VISE pause entry until first script tick
+[01:03:56] native radio: registered Settings callbacks, 107 rows
+[01:03:56] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[01:03:56] controller: no PlayStation controller found yet (keeps looking)
+[01:03:57] youtube: reading https://soundcloud.com/redacted
+[01:03:59] youtube: SoundCloud only gave track numbers for https://soundcloud.com/redacted; reading each song's name (takes a while for a big set)
+[01:04:05] youtube: 6 song(s) in https://soundcloud.com/redacted
+[01:04:05] youtube: reading https://music.youtube.com/redacted
+[01:04:06] youtube: 21 song(s) in https://music.youtube.com/redacted
+[01:04:48] overlay: game picture 3840x2160, game window 1920x1080
+[01:04:48] controller: reading 1 controller(s) through the runner's SDL3
+[01:04:48] native radio: Custom Radio Settings registered via VISE pause_menu API on first script tick
+[01:04:48] logo: Custom's logo comes from VISE's pictures
+[01:04:48] song: entity station lookup found; song lines follow each radio's station exactly
+[01:04:48] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[01:04:48] custom-radio: custom_text=0, Custom uses a borrowed name
+[01:04:48] wheel: obj 11748cda0 count 141 wheel 22
+[01:04:48] wheel: tpl +000: 60933c2f01000000 0e00000000000000 2000000003000000 80933c2f01000000
+[01:04:48] wheel: tpl +020: 70ec099302000000 30d30b9302000000 c0af0f9302000000 0000000000000000
+[01:04:48] wheel: tpl +040: 8723c5b70001d321 4300000001230042 0121000000800080 4021001201020808
+[01:04:48] wheel: tpl +060: 0000000000000000 0000000000000000 1aad9b072001db23 600007cc01230042
+[01:04:48] wheel: tpl +080: 01610400488008a0 44210c9201c20808 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +0A0: c3138c850001d321 4000000001230042 0129000000800080 4021001201020808
+[01:04:48] wheel: tpl +0C0: 0000000000000000 0000000000000000 5b3d37570001d321 4000000001230042
+[01:04:48] wheel: tpl +0E0: 0121000000800080 4021001201020808 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +100: 8ee917092081db23 602027c00923005a 01710780498038a0 74290c92210e0848
+[01:04:48] wheel: tpl +120: 0a0000000a000000 0000000000000000 9e3591baeac836b9 7cadb47c1ef3f7ce
+[01:04:48] wheel: tpl +140: a93699a6ecc836b9 a12c9c1db977ef9d 69f4bf56b92c9c1d 00000000ffffffff
+[01:04:48] wheel: tpl +160: 7f00000000000000 0000000001230042 01610400e8030000 0000000000000000
+[01:04:48] wheel: tpl +180: 0000000000000000 0100000000000000 f8943c2f01000000 0000060000218000
+[01:04:48] wheel: tpl +1A0: 0160000000000020 0000000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +1C0: 2400000000000000 0000060000218000 0160000000000020 0000001081010000
+[01:04:48] wheel: tpl +1E0: 0000000000000000 0000000000000000 7f3bd4a300008801 0000060000218000
+[01:04:48] wheel: tpl +200: 0160000000000020 0000001081010000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +220: e5faaf2300008801 0000060000218000 0160000000000020 0000001081010000
+[01:04:48] wheel: tpl +240: 0000000000000000 0000000000000000 9d33e85700008801 ffffffff00000000
+[01:04:48] wheel: tpl +260: 0100000000000000 d0953c2f01000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[01:04:48] wheel: tpl +2A0: 0000000000000000 0000000000000000 f5ac737800000000 0000000000000000
+[01:04:48] wheel: tpl +2C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +2E0: 8456de4700000000 0000000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +300: 0000000000000000 0000000000000000 965e07d200000000 0000000000000000
+[01:04:48] wheel: tpl +320: 0000000000000000 0000000000000000 ffffffff00000000 0000000000000000
+[01:04:48] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +360: a0309b1801000000 0000000000000000 0000000000000000 146a9b1801000000
+[01:04:48] wheel: tpl +380: 98e1991801000000 0000000000000000 0000000000000000 68ad8e091eccd33f
+[01:04:48] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 c00a762e01000000
+[01:04:48] wheel: tpl +3C0: 0b00000000000000 0700000000000001 00ff7d2f01000000 1d00000000000000
+[01:04:48] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +400: 000000002005db2b 0000000000000000 0000000008c008b2 0000000000000000
+[01:04:48] wheel: tpl +420: 0000000000000000 0000000000000000 000000002001db23 0000000000000000
+[01:04:48] wheel: tpl +440: 0000000048c008a0 0000000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +460: 0000000000008801 0000000000000000 0000000000000020 0000000000000000
+[01:04:48] wheel: tpl +480: 0000000000000000 0000000000000000 000000000001d321 0000000000000000
+[01:04:48] wheel: tpl +4A0: 0000000000800080 0000000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +4C0: 000000000001db23 0000000000000000 00000000088038a0 0000000000000000
+[01:04:48] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +600: 0000000007000000 0000000000000000 070000000000db2b 86071398ffffffff
+[01:04:48] wheel: tpl +620: 00000000cca9a143 0000000000000000 0000000000000000 0000000000000000
+[01:04:48] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000100000000 00000c9207c20808
+[01:04:48] wheel: tpl +660: c0993c2f60060000 7006000000000104 d0993c2f01000000 1100000000000000
+[01:04:48] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[01:04:48] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[01:04:48] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[01:04:48] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[01:04:48] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[01:04:48] wheel: clone 000001C0DAA30000 (F60CF1EA) from template 12f3c9360 (4 self-pointers rebased, asset 224 bytes)
+[01:04:48] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[01:04:48] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[01:04:48] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010100083800
+[01:04:48] wheel: obj +020: 5093142f01000000 0000000000079000 a0a6142f01000000 0100000000081800
+[01:04:48] wheel: ui table 12f23c900 count 24 capacity 24
+[01:04:48] wheel: ui table moved to 000001C0DABD0000 with a F60CF1EA record (label FD094486) ok
+[01:04:48] spotify: follow car radio power OFF (parked fade)
+[01:04:48] custom-radio: on foot, no car radio to restore; the restore wait is over
+[01:04:48] radio HUD: for VISE's overlay: body font ready, heading font ready, 41 button pictures
+[01:04:48] game-sound: Custom set to songs only (no ads or talk segments)
+[01:04:48] radiovol: game volume sliders 10 10 10 10 10 0
+[01:04:48] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[01:04:48] radio HUD: renderer=VISE
+[01:04:48] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[01:04:49] native radio: Custom gets its own track table
+[01:04:49] custom-radio: game paused (timer 9225, frame time 0.0333)
+[01:04:49] native radio: Custom gets its own shuffle bag (18 slots)
+[01:04:49] custom-radio: game resumed (timer 9358, frame time 0.0333)
+[01:04:49] custom-radio: game paused (timer 9492, frame time 0.0333)
+[01:04:49] custom-radio: game resumed (timer 9525, frame time 0.0333)
+[01:04:50] radios: radio object 000200246B2A1302: off (station 00000000)
+[01:04:51] radios: radio object 000200666B2A1303: off (station 00000000)
+[01:04:52] radios: radio object 000201396B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 0002013C6B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 0002013D6B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201486B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201496B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201476B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 0002014B6B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 0002014A6B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201576B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201556B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201566B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201546B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201586B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 0002015F6B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201606B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 0002015E6B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 0002015D6B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201616B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201626B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201646B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201666B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201656B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201636B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201686B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 0002016B6B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201696B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 0002016A6B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 0002016F6B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 0002016C6B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201746B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 0002016D6B2A1304: off (station 00000000)
+[01:04:52] radios: radio object 000201786B2A1304: off (station 00000000)
+[01:04:53] native radio: Custom's track starts (sound 002FFE96)
+[01:04:54] radios: radio object 0002016A6B2A1304: on, on Custom (station F60CF1EA)
+[01:04:54] radios: radio object 0002016C6B2A1304: on, on Custom (station F60CF1EA)
+[01:04:54] radios: radio object 0002016D6B2A1304: on, on Custom (station F60CF1EA)
+[01:04:54] native radio: Custom's track starts (sound 002FFE96)
+[01:04:54] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[01:04:54] native radio: Custom's voice playing
+[01:04:54] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[01:04:54] level: MORGUL [GATORS] - DARK TONGUE 003 w/ CRITTER & LOAF: measured -8.6 LUFS, gain -3.4 dB
+[01:04:54] custom-radio: [SoundCloud] MORGUL [GATORS] - DARK TONGUE 003 w/ CRITTER & LOAF
+[01:04:55] custom-radio: radio clock: 5 s away, on to 0:05
+[01:04:56] native radio: 2 s of music played; music in 1919.5/s, taken 1345.8/s (-29.889%); cushion 0.72 s, rebuilt 0, waiting pumps 180; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[01:05:23] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[01:05:23] custom-radio: car radio off
+[01:05:23] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[01:05:23] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[01:05:23] radios: radio object 000200666B2A1303: off, on Custom (station F60CF1EA)
+[01:05:25] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[01:05:26] custom-radio: car radio on
+[01:05:26] card: [Custom] DARK TONGUE 003 w/ CRITTER & LOAF - MORGUL [GATORS] (station)
+[01:05:26] cover: no picture for MORGUL [GATORS] - DARK TONGUE 003 w/ CRITTER & LOAF
+[01:05:26] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[01:05:26] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[01:05:26] custom-radio: radio clock: 3 s away, on to 0:36
+[01:05:26] bar: VISE overlay draws at 1920x1080 (game window 1920x1080)
+[01:05:26] radio HUD: VISE loaded the body font (27 px letters, 34.2 px line)
+[01:05:26] radio HUD: VISE loaded the heading font (25 px letters, 32.7 px line)
+[01:05:26] song: the game had no song text for vehicle cf5ea3a4af5589b6:000200666b2a1303 (Custom's vehicle cf5ea3a4af5589b6:000200666b2a1303)
+[01:05:26] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[01:05:26] bar: shown
+[01:05:26] radios: radio object 000200666B2A1303: on, on Custom (station F60CF1EA)
+[01:05:26] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[01:05:31] custom-radio: car radio off
+[01:05:31] bar: hidden
+[01:05:31] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[01:05:31] radios: radio object 000200666B2A1303: off, on Custom (station F60CF1EA)
+[01:05:32] radio HUD: car exit, quick-select shown, last query 422 ms ago
+[01:05:32] custom-radio: car radio on
+[01:05:32] card: [Custom] DARK TONGUE 003 w/ CRITTER & LOAF - MORGUL [GATORS] (station)
+[01:05:32] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[01:05:32] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[01:05:32] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[01:05:32] bar: shown
+[01:05:33] radios: radio object 000200666B2A1303: on, on Custom (station F60CF1EA)
+[01:05:33] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[01:05:38] custom-radio: car radio off
+[01:05:38] bar: hidden
+[01:05:38] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[01:05:38] radios: radio object 000200666B2A1303: off, on Custom (station F60CF1EA)
+[01:05:38] radio HUD: car exit, quick-select shown, last query 437 ms ago
+[01:05:40] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[01:05:40] custom-radio: car radio on
+[01:05:40] card: [Custom] DARK TONGUE 003 w/ CRITTER & LOAF - MORGUL [GATORS] (station)
+[01:05:40] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[01:05:40] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[01:05:41] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[01:05:41] radios: radio object 000200666B2A1303: on, on Custom (station F60CF1EA)
+[01:05:41] bar: shown
+[01:05:41] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[01:05:43] radio HUD: car exit, quick-select unknown, last query 63 ms ago
+[01:05:43] bar: hidden
+[01:05:43] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[01:05:56] native radio: 57 s of music played; music in 44268.9/s, taken 44247.1/s (-0.049%); cushion 0.69 s, rebuilt 3, waiting pumps 898; lowest game buffer 384 bytes, short pumps 173, cushion used 15
+[01:06:03] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[01:06:03] bar: shown
+[01:06:03] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[01:06:04] bar: hidden
+[01:06:09] custom-radio: car radio off
+[01:06:09] radios: radio object 000200666B2A1303: off, on Custom (station F60CF1EA)
+[01:06:09] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[01:06:12] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[01:06:12] custom-radio: car radio on
+[01:06:12] card: [Custom] DARK TONGUE 003 w/ CRITTER & LOAF - MORGUL [GATORS] (station)
+[01:06:12] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[01:06:12] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[01:06:12] radios: radio object 000200666B2A1303: on, on Custom (station F60CF1EA)
+[01:06:17] custom-radio: car radio off
+[01:06:17] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[01:06:17] radios: radio object 000200666B2A1303: off, on Custom (station F60CF1EA)
+[01:06:17] custom-radio: car radio on
+[01:06:17] radios: radio object 000200666B2A1303: on, on Custom (station F60CF1EA)
+[01:06:17] card: [Custom] DARK TONGUE 003 w/ CRITTER & LOAF - MORGUL [GATORS] (station)
+[01:06:17] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[01:06:19] custom-radio: car radio off
+[01:06:19] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[01:06:19] radios: radio object 000200666B2A1303: off, on Custom (station F60CF1EA)
+[01:06:21] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[01:06:24] custom-radio: car radio on
+[01:06:24] radios: radio object 000200666B2A1303: on, on Custom (station F60CF1EA)
+[01:06:24] card: [Custom] DARK TONGUE 003 w/ CRITTER & LOAF - MORGUL [GATORS] (station)
+[01:06:24] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[01:06:24] custom-radio: radio clock: 5 s away, on to 1:31
+[01:06:24] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[01:06:24] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[01:06:24] bar: shown
+[01:06:27] bar: hidden
+[01:06:27] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[01:06:56] native radio: 111 s of music played; music in 42948.5/s, taken 42898.4/s (-0.117%); cushion 0.71 s, rebuilt 2, waiting pumps 1206; lowest game buffer 256 bytes, short pumps 117, cushion used 10
+[01:07:00] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[01:07:00] bar: shown
+[01:07:00] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[01:07:07] custom-radio: car radio off
+[01:07:07] bar: hidden
+[01:07:07] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[01:07:07] radios: radio object 000200666B2A1303: off, on Custom (station F60CF1EA)
+[01:07:08] radio HUD: car exit, quick-select shown, last query 421 ms ago
+[01:07:08] custom-radio: car radio on
+[01:07:08] bar: shown
+[01:07:08] card: [Custom] DARK TONGUE 003 w/ CRITTER & LOAF - MORGUL [GATORS] (station)
+[01:07:08] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[01:07:08] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[01:07:08] radios: radio object 000200666B2A1303: on, on Custom (station F60CF1EA)
+[01:07:09] radio HUD: car exit, quick-select unknown, last query 156 ms ago
+[01:07:09] bar: hidden
+[01:07:09] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[01:07:10] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[01:07:10] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[01:07:10] bar: shown
+[01:07:11] radio HUD: car exit, quick-select unknown, last query 78 ms ago
+[01:07:11] bar: hidden
+[01:07:11] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[01:07:16] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[01:07:16] bar: shown
+[01:07:16] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[01:07:17] custom-radio: car radio off
+[01:07:17] bar: hidden
+[01:07:17] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[01:07:17] radios: radio object 000200666B2A1303: off, on Custom (station F60CF1EA)
+[01:07:17] radio HUD: car exit, quick-select shown, last query 421 ms ago
+[01:07:17] custom-radio: car radio on
+[01:07:17] bar: shown
+[01:07:17] card: [Custom] DARK TONGUE 003 w/ CRITTER & LOAF - MORGUL [GATORS] (station)
+[01:07:17] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[01:07:18] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[01:07:18] radios: radio object 000200666B2A1303: on, on Custom (station F60CF1EA)
+[01:07:21] radio HUD: car exit, quick-select unknown, last query 94 ms ago
+[01:07:21] bar: hidden
+[01:07:21] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[01:07:36] custom-radio: game paused (timer 138111, frame time 0.0333)
+[01:07:36] custom-radio: music stops (car 1, left car 0, speaker 1, paused 1)
+[01:07:36] custom-radio: playback held by game menu
+[01:07:37] native radio: sidebar: native navigation key Settings=B662FC4E770F1A11 Radio=8240E3BA770F1A11
+[01:07:38] native radio: Custom's voice stopped
