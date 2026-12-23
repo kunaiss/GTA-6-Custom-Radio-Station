@@ -1,0 +1,620 @@
+[INFO] vise_core bootstrap started; version=0.9.8; root=C:\Users\Owner\Desktop\vodka-win64
+[INFO] loaded config from 'vise.ini': tick_hz=60 game_tick=frame enable_plugin_watch=false poll_interval_ms=25 log_level=INFO enable_luau_watch=true enable_overlay=true overlay_defer_until_ready=true overlay_init_delay_ms=2000 frame_gen_compat=auto game_input_fallback=auto update_reminder=false profiles_dir='profiles' plugins_dir='plugins' scripts_dir='scripts'
+[INFO] loaded native map build='1.0.2.1' entries=6829 from 'natives.1.0.2.1.json'
+[INFO] loaded profile build='1.0.2.1' executable='game_scarlett_master.exe' image_size=184995840 coff_timestamp=0x6AF783D4 from '1.0.2.1.json'
+[INFO] native map catalog load complete: files=1, entries=6829
+[INFO] matched target image: build='1.0.2.1' executable='game_scarlett_master.exe' base=0x00007FF9A15C0000 image_size=184995840 coff_timestamp=0x6AF783D4
+[INFO] game ui: archive factory hooks installed
+[INFO] VISE::_SET_UPDATE_REMINDER ready
+[INFO] phone comms: notifications, sms, and calls registered
+[INFO] live native handler verification: verified=6829, skipped=0
+[INFO] profile code patterns searched 95 MiB of code (1 readable runs) in 752 ms
+[INFO] save blob installed (story saves carry the scripts' blobs)
+[INFO] VISE::_SHOW_HINT ready (the game's hint box; found by the profile's code patterns)
+[INFO] VISE::_SET_INTERACTION_PROMPT_TEXT ready (found by the profile's code patterns)
+[INFO] VISE::_SET_TEXT_LABEL and VISE::_CLEAR_TEXT_LABEL ready (found by the profile's code patterns), 1024 overrides, 256 KiB word store
+[INFO] VISE::_ADD_TEXT_MESSAGE ready (found by the profile's code patterns)
+[INFO] VISE::_LOAD_OUTFIT_COLLECTION ready (found by the profile's code patterns)
+[INFO] VISE::_REQUEST_MODEL_OUTFIT ready (found by the profile's code patterns)
+[INFO] VISE::_GET_OUTFIT_COLLECTION_ITEM ready (found by the profile's code patterns)
+[INFO] VISE::_CREATE_VEHICLE ready (found by the profile's code patterns)
+[INFO] VISE::_SET_TIMECYCLE_VAR_OVERRIDE, VISE::_CLEAR_TIMECYCLE_VAR_OVERRIDE and VISE::_GET_TIMECYCLE_VAR ready (found by the profile's code patterns)
+[INFO] the host redirects the title's TLS loads: its thread block is TLS slot 18
+[INFO] VISE::_CREATE_PED ready (PED::_CREATE_PED_OUTFIT)
+[INFO] VISE::_CREATE_OBJECT ready (OBJECT::CREATE_OBJECT_NO_OFFSET)
+[INFO] VISE::_GIVE_ITEM_TO_PED ready (WEAPON::_GIVE_WEAPON_TO_PED_WITH_OPTIONS)
+[INFO] shop catalog: 1.0.2.1 prologues verified
+[INFO] item catalog: watching 1.0.2.1 wheel singletons
+[INFO] weapon catalog: watching 1.0.2.1 weapon and weaponspec singletons
+[INFO] VISE::_SHOW_OBJECTIVE and VISE::_CLEAR_OBJECTIVE ready (found by the profile's code patterns)
+[INFO] VISE::_START_GPS_ROUTE ready
+[INFO] VISE::_START_GPS_ROUTE_TO_BLIP ready
+[INFO] VISE::_SET_ENTITY_CAN_BREAK ready
+[INFO] VISE::_ADD_CASH ready
+[INFO] VISE::_GET_BANK_BALANCE ready
+[INFO] VISE::_LX_BANK ready
+[INFO] VISE::_BANK_CREDIT ready
+[INFO] VISE::_BANK_ROOM ready
+[INFO] VISE::_BANK_DEBIT ready
+[INFO] VISE::_SHOW_SUBTITLE and VISE::_CLEAR_SUBTITLE ready (1.0.2.1 SubtitleData verified)
+[INFO] VISE::_SOCIAL_* ready (catalog matched, feed writer unverified)
+[INFO] VISE::_WARDROBE_ITEM_COUNT / _GET_ITEM / _HAS_ITEM / _ADD_ITEM ready
+[INFO] VISE::_ITEM_INFO_ADD / _WARDROBE_GRANT / _WARDROBE_SLOT_OF / _ITEM_SET_ADD_LIKE / _ITEM_SET_ADD_SECTION / _TEXT_SET / _ITEM_SET_NAME ready
+[INFO] VISE::_STORE_ITEM_ADD / _ITEM_SET_ADD_TO_NODE / _STORE_ITEM_INFO ready
+[INFO] VISE::_STORE_RACKS_WATCH / _STORE_COUNTER_OPEN ready
+[INFO] live native discovery complete: named=6829, pdata_total=6820, total_registered=6902
+[INFO] game ui: text lookup hook installed
+[INFO] game ui: alert button hook installed
+[INFO] game ui pages: ready (text and button hooks installed)
+[INFO] game ui pause rows: ready (four detours installed)
+[INFO] game ui pause rows: ready
+[INFO] game ui settings rows: ready (two detours installed)
+[INFO] game ui settings rows: ready
+[WARN] game ui: picture asset override not installed: inline hook target prologue does not match expected bytes
+[INFO] game ui picture override: unavailable
+[INFO] game ui: radio station parser hook installed
+[INFO] game ui radio: ready
+[INFO] game ui: phone home and grid hooks installed
+[INFO] game ui: phone flow hook installed
+[INFO] game ui: phone item source hook installed
+[INFO] game ui phone: ready
+[INFO] game ui phone: page turns keep the column (focus pick hook installed)
+[INFO] game ui: map style search and style set test hooks installed
+[INFO] game ui map styles: ready
+[INFO] game ui: map sprite hooks installed (lookup=1 list=1 sizing=1)
+[INFO] game ui map sprites: ready
+[INFO] game ui: map filter row hooks installed (colour=0)
+[INFO] game ui address table: hud verified=15 missing=0; pause verified=7 of 7; settings verified=7 of 7 (no game call is made until every required byte matches); ready=yes
+[INFO] native registry attached to core (count=6902)
+[INFO] script ticks wait for a game script with a resource container (check at 0x00007FF9A2014D90, rva=0x00A54D90, found by the profile's code pattern)
+[INFO] script-thread inline hook installed at 0x00007FF9A53A2550 (rva=0x03DE2550, patch_len=19)
+[INFO] VISE::_IS_MISSION_ACTIVE ready
+[INFO] VISE::_FLOW_RUN ready
+[INFO] VISE::_FLOW_STATUS ready
+[INFO] VISE::_STORY_SAVE_WRITE_COUNT ready
+[INFO] VISE::_FLOW_IS_RUNNING ready
+[INFO] VISE::_FLOW_ACTIVE_COUNT ready
+[INFO] VISE::_FLOW_ACTIVE_NODE ready
+[INFO] VISE::_FLOW_REFRESH ready
+[INFO] VISE::_FLOW_PASS_NODE ready
+[INFO] game ui map rows: ready
+[INFO] game ui surfaces: hud=ready (types 0,1,3,4,6,7,8,11,12; verified 15 of 15); prompt=ready (verified 2 of 2); groups=prompts; pictures=ready (verified 10 of 10, override=symbols_ok); text=ready; pages=ready (verified 6 of 6); radio=ready (verified 2 of 2); phone=ready (verified 14 of 14); phone_app_events=ready; phone_contacts=ready; phone_call_screen=ready; phone_grid_v1=ready; map=ready (verified 24 of 24); map_sprites=ready (verified 17 of 17); map_rows=ready (verified 24 of 24); pause/settings=ready
+[INFO] [ViceHook] blocking polled keyboard input from the runner
+[INFO] attached ViceHook compatibility bridge from 'C:\Users\Owner\Desktop\vodka-win64\ViceHook.dll'
+[INFO] AutoIndicators: settings: warn 3.45 s (29..138 m), junction 25, fork 8, exit 3.0 deg, straight 15 deg, hold below 5 km/h
+[INFO] AutoIndicators 1.0.2 loaded (Ctrl+Shift+I toggles); using the game's junctions
+[INFO] ImmersiveLights 1.0.1 loaded (Ctrl+Shift+L toggles)
+[INFO] NativeFirstPerson: vise_plugin_init OK
+[INFO] NativeQuit: init OK
+[INFO] custom-radio: session started
+[INFO] custom-radio: Spotify levels (call 15, dialogue 25, cutscene 20)
+[INFO] custom-radio: parked Spotify early fade, range 35.0 m, outside 70%
+[INFO] native radio: on (Custom is a station of its own: own track, song and decoder); 90 native stations
+[INFO] custom-radio: game audio requested 1, attached 1, auto car 0, tap count 2
+[INFO] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any; fixed stations stay)
+[INFO] world mix: Custom: about 10.00% of the picks for cars and 10.00% for places
+[INFO] custom-radio: no songs in C:\Users\Owner\Desktop\vodka-win64\plugins\gta6-custom-radio\music yet: Custom plays them as you add them (Multiple stations)
+[INFO] custom-radio: 0 music files, mode=wheel, data folder C:\Users\Owner\Desktop\vodka-win64\plugins\gta6-custom-radio
+[INFO] controller: no PlayStation controller found yet (keeps looking)
+[INFO] custom-radio: Custom starts on its last source: Local Music
+[INFO] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[INFO] stations: group "Plex Stations": 10 station(s) in one (89.0 GenX, Stand Up Comedy, Rap Caviar, Hot 2027 releases, Rockk, Actual classics, That dope vibey shit thats good yeah, Off the HEAZ, Good EDM, GTA Rock Radio); the source button switches between them
+[INFO] stations: "Fuck yes" is number 1 of your stations on the wheel (position = 1)
+[INFO] stations: "in the vibe feels" is number 2 of your stations on the wheel (position = 1)
+[INFO] stations: "Dubstep" is number 4 of your stations on the wheel (position = 4)
+[INFO] stations: "Trapaholics" is number 5 of your stations on the wheel (position = 5)
+[INFO] wheel: the wheel can show up to 112 entries (list window raised from 30 when needed); room for 89 stations of your own
+[INFO] stations: your station 1: "Fuck yes" (id 6, CB0A5A32): plays a Plex playlist, its own logo
+[INFO] stations: your station 2: "in the vibe feels" (id 7, 7AB43987): plays a Plex playlist, its own logo
+[INFO] stations: your station 3: "Plex Stations" (id 17, 754F2614): a group of 89.0 GenX, Stand Up Comedy, Rap Caviar, Hot 2027 releases, Rockk, Actual classics, That dope vibey shit thats good yeah, Off the HEAZ, Good EDM, GTA Rock Radio (0 local song(s)), its own logo
+[INFO] stations: your station 4: "Dubstep" (id 13, BAAF30D3): plays a Plex playlist, its own logo
+[INFO] stations: your station 5: "Trapaholics" (id 11, E22BFFCC): plays a Plex playlist, its own logo
+[INFO] stations: 14 source(s) moved from Custom to stations of their own; Custom plays your music folder
+[INFO] world mix: Custom: about 1.66% of the picks for cars and 1.66% for places
+[INFO] world mix: Fuck yes: about 1.66% of the picks for cars and 1.66% for places
+[INFO] world mix: in the vibe feels: about 1.66% of the picks for cars and 1.66% for places
+[INFO] world mix: Plex Stations: about 1.66% of the picks for cars and 1.66% for places
+[INFO] world mix: Dubstep: about 1.66% of the picks for cars and 1.66% for places
+[INFO] world mix: Trapaholics: about 1.66% of the picks for cars and 1.66% for places
+[INFO] stations: 12 station number(s) not on the wheel now (hidden or removed); a car or save tuned to one plays Custom
+[INFO] plex: server http://192.168.0.194:32400, 10 source(s) asked for in plex.txt
+[INFO] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[INFO] radios: watching the game's radio objects (hook at game+4BF73E0)
+[INFO] custom-radio: remembered: last choice another station
+[INFO] logo: using logo.png as Custom's logo
+[INFO] logo: 5 station(s) of yours get their own logo from VISE's pictures
+[INFO] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[INFO] native radio: VISE 0.9 or newer; using the radio's own pause row
+[INFO] plex: connected to http://192.168.0.194:32400
+[INFO] native radio: sharing pause commands with VISE (verified UI handler)
+[INFO] native radio: registered Settings callbacks, 109 rows
+[INFO] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[INFO] DNR: Show Me The Logos v0.1.1-dev loaded; waiting for matched target and safe thread rendezvous; diagnostics every 5 seconds.
+[INFO] vise-menu: loaded profile settings & 0 bookmark(s)
+[INFO] vise-menu loaded (live D3D11 overlay active; press Insert)
+[INFO] [vise-vfs] initial scan: 140 loose override(s) across 4 mount(s) [digamma:/, drivehud:/, plexify:/, plexvideo:/] (164002 KB)
+[INFO] [vise-vfs] initial stream scan: 0 stream asset(s) (0 KB, ignored=1)
+[INFO] [vise-vfs] startup_ms=52 tick=0 device check local_device_not_ready: fiDeviceLocal::sm_Instance vtable not initialized yet
+[INFO] [vise-vfs] deferring fiDevice hook (local_device_not_ready); waiting for fiDeviceLocal
+[INFO] [vise-vfs] standby: 0 stream assets (RawStreamer hook stays unpatched until Rescan)
+[INFO] [vise-vfs] registered submenu inside vise-menu Extensions
+[INFO] [vise-vfs] early-attach watcher started (polls every 1 ms for fiDeviceLocal / RawStreamer)
+[INFO] loaded plugin 'AutoIndicators.asi'
+[INFO] loaded plugin 'ImmersiveLights.asi'
+[INFO] loaded plugin 'NativeFirstPerson.asi'
+[INFO] loaded plugin 'NativeQuit.asi'
+[INFO] loaded plugin 'gta6-custom-radio.asi'
+[INFO] loaded plugin 'show-me-the-logos.asi'
+[INFO] loaded plugin 'vise-luau.asi'
+[INFO] loaded plugin 'vise-menu.asi'
+[INFO] loaded plugin 'vise-textures.asi'
+[INFO] loaded plugin 'vise-vfs.asi'
+[INFO] loaded plain ASI 'Kerosene.asi' (no vise_plugin_init, so VISE keeps it loaded but does not call it)
+[INFO] loaded plain ASI 'VIAutoDrive.asi' (no vise_plugin_init, so VISE keeps it loaded but does not call it)
+[INFO] plugin directory load complete: loaded=10, failed=0, plain=2
+[INFO] Luau game UI bridge bound (available=yes)
+[INFO] Luau spawn interception bridge bound
+[INFO] Luau anim pose FK bridge bound (ready=yes)
+[INFO] Luau shop catalog bridge bound (ready=yes)
+[INFO] Luau item catalog bridge bound (ready=no)
+[INFO] Luau weapon catalog bridge bound (ready=no)
+[INFO] luau directory watch active: 'C:\Users\Owner\Desktop\vodka-win64\scripts'
+[INFO] Frame generation stack detected while in-process overlay consumers are active; keeping DX12 overlay enabled (set frame_gen_compat = safe in vise.ini to prioritize DLSS/FSR Frame Generation over in-process ViceHook overlays)
+[INFO] Luau custom UI/HUD bridge bound to DX12 ImGui overlay
+[INFO] DX12 overlay probe deferred until the first script tick plus 2000 ms (avoids the NVIDIA boot shader-compile deadlock)
+[INFO] [vise-vfs] startup_ms=5364 tick=0 device check installed: hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
+[INFO] [vise-vfs] hooked rage::fiDevice::GetDevice (RVA 0x00968480 -> body 0x00968490)
+[INFO] [vise-vfs] early-attach watcher: fiDevice hook attached 5309 ms after plugin load
+[WARN] game ui atlas: read gfxfontlib_efigs.gfx by its place in scaleform_fontlib.rpf (0: 5377451 GFX, 1: 5376191 GFX, 2: 926563 GFX, 3: 5391677 GFX, 4: 6605786 GFX, 5: 1867821 GFX)
+[WARN] game ui atlas: read input_icons.gfx by its place in scaleform_platform_xbsx.rpf (0: refused, 1: refused, 2: refused, 3: 28148 GFX, 4: 777092 GFX, 5: 824949 GFX, 6: 314641 GFX)
+[INFO] save blob: SARC0005 read by the title (read_async, caller +0x55DF989): 0 of ours, new generation
+[INFO] save blob: SARC0005 read by the title (read_async, caller +0x55DF989): 0 of ours, same load
+[INFO] NativeFirstPerson: installing view_state hooks at base=0x7ff9a15c0000
+[INFO] NativeFirstPerson: first-person FOV hook installed (call title+0xc6cb20)
+[INFO] NativeFirstPerson: install_view_state OK (camera menu on gamepad; Y on first-person prompt)
+[INFO] plex: 95 music playlist(s) on the server
+[INFO] plex: playlist 'Fuck yes': 55 song(s)
+[INFO] youtube: reading https://youtu.be/DB2QjrLUw-A?si=yYdEjy3YXicZRIHP
+[INFO] plex: playlist 'in the vibe feels': 227 song(s)
+[INFO] youtube: 1 song(s) in https://youtu.be/DB2QjrLUw-A?si=yYdEjy3YXicZRIHP
+[INFO] youtube: reading https://youtube.com/playlist?list=PLoXkGkpREHNBerh-2Ql6R5GqRk-Hz20O_&si=9mZG76_xwjM3WZa9
+[INFO] plex: playlist 'Rockk': 293 song(s)
+[INFO] plex: playlist 'Actual classics.': 310 song(s)
+[INFO] youtube: 343 song(s) in https://youtube.com/playlist?list=PLoXkGkpREHNBerh-2Ql6R5GqRk-Hz20O_&si=9mZG76_xwjM3WZa9
+[INFO] youtube: reading https://youtube.com/playlist?list=PLThns-cU5fQSGjeGYASed9CGIHXcsISKK&si=DkdxgbSbZhW4CcIo
+[INFO] level: background measuring done: 0 songs in 0 s
+[INFO] youtube: 51 song(s) in https://youtube.com/playlist?list=PLThns-cU5fQSGjeGYASed9CGIHXcsISKK&si=DkdxgbSbZhW4CcIo
+[INFO] youtube: reading https://youtube.com/playlist?list=PLRXkxxi5lXuVpVQlSsVxXTQitKXrM0B2E&si=V3NxBe5pu44lMOqy
+[INFO] level: background measuring done: 0 songs in 0 s
+[INFO] youtube: 80 song(s) in https://youtube.com/playlist?list=PLRXkxxi5lXuVpVQlSsVxXTQitKXrM0B2E&si=V3NxBe5pu44lMOqy
+[INFO] level: background measuring done: 0 songs in 0 s
+[INFO] plex: playlist 'That dope vibey shit thats good yeah': 4360 song(s)
+[INFO] plex: playlist 'Trapaholics': 68 song(s)
+[INFO] plex: playlist 'Off the HEAZ': 29 song(s)
+[INFO] plex: playlist 'Dubstep': 31 song(s)
+[INFO] youtube: saved sbwOK2jOiSw in 10.2 s (11.4 MiB)
+[INFO] plex: playlist 'Good EDM': 21 song(s)
+[INFO] plex: playlist 'GTA Rock Radio': 8 song(s)
+[INFO] level: background measuring done: 1 songs in 2 s
+[INFO] youtube: saved Bt-brUAx3Uo in 9.0 s (3.9 MiB)
+[INFO] level: background measuring done: 1 songs in 1 s
+[WARN] game ui picture: loaded 'C:\Users\Owner\Desktop\vodka-win64\scripts\gta6-custom-radio-logo\logo.jpg' as 'gta6cr_logo' 256x256 key=0x42AC288AB66BC91B
+[WARN] game ui picture: decoded first=#80FEFDFF checksum=0x609A08AF (262144 bytes)
+[WARN] game ui picture: loaded 'C:\Users\Owner\Desktop\vodka-win64\scripts\gta6-custom-radio-logo\station-1.jpg' as 'gta6cr_station_1' 256x256 key=0x24D0FBC86ED513EC
+[WARN] game ui picture: decoded first=#FF7F00FF checksum=0x66AD85DD (262144 bytes)
+[WARN] game ui picture: loaded 'C:\Users\Owner\Desktop\vodka-win64\scripts\gta6-custom-radio-logo\station-2.jpg' as 'gta6cr_station_2' 256x256 key=0x836E9932EBBC2B30
+[WARN] game ui picture: decoded first=#807FFEFF checksum=0x726197F9 (262144 bytes)
+[WARN] game ui picture: loaded 'C:\Users\Owner\Desktop\vodka-win64\scripts\gta6-custom-radio-logo\station-3.jpg' as 'gta6cr_station_3' 256x256 key=0x15B1E452DCA00FA5
+[WARN] game ui picture: decoded first=#80FEFDFF checksum=0x609A08AF (262144 bytes)
+[WARN] game ui picture: loaded 'C:\Users\Owner\Desktop\vodka-win64\scripts\gta6-custom-radio-logo\station-4.jpg' as 'gta6cr_station_4' 256x256 key=0x47FDD2318B186722
+[WARN] game ui picture: decoded first=#010141FF checksum=0x93ACBDF1 (262144 bytes)
+[WARN] game ui picture: loaded 'C:\Users\Owner\Desktop\vodka-win64\scripts\gta6-custom-radio-logo\station-5.jpg' as 'gta6cr_station_5' 256x256 key=0xFD7761C7000CD55C
+[WARN] game ui picture: decoded first=#5B5B5BFF checksum=0xE7F59DBB (262144 bytes)
+[INFO] DNR: installed v0.1.1-dev A/B/C/D/E; game=00007FF9A15C0000 arena=00007FF925290000; 48 districts; restart required to remove.
+[INFO] DNR: A reads=0 already=0 overrides=0 last=00000000 matched=00000000; B attempts=0 skips=0 original=0 last=00000000 skipped=00000000; C rejects=0 last=00000000; D defers=0 last=00000000; E fallback=0 last=00000000
+[INFO] [vise-menu] live tick active: ped=(0x79D8C6BC2C94BC3D,0x200016B2C38D4) pos=(-1211.3,84.0,1.1) clock=07:02 base=0x7FF9A15C0000 weathers=168
+[INFO] [vise-textures] vise-textures 0.1.0 loaded (GTA VI 1.0.2.1 / VISE)
+[INFO] [vise-textures] textures folder: C:\Users\Owner\Desktop\vodka-win64\mods\textures (0 .dgtex file(s))
+[INFO] [vise-textures] standby: no .dgtex texture files in mods/textures (nothing hooked)
+[INFO] NativeQuit: game language is en
+[INFO] [ViceHook] [Kerosene] remember: on, 0 option(s) in settings.ini
+[INFO] [ViceHook] [Kerosene] drivetrain: ready, enabled=0 automatic=1 fast=0 hold=1 launch=0
+[INFO] [ViceHook] [Kerosene] C:\Users\Owner\Desktop\vodka-win64\plugins\Kerosene\vehicles.txt: 361 models in 17 categories
+[INFO] [ViceHook] [Kerosene] C:\Users\Owner\Desktop\vodka-win64\plugins\Kerosene\peds.txt: 2540 models in 39 categories
+[INFO] [ViceHook] [Kerosene] bookmarks: 0 loaded
+[INFO] [ViceHook] [Kerosene] locations: 1414 loaded, 5 regions, 12 categories, 0 checked in game, 7 at surveyed doors
+[INFO] [ViceHook] [Kerosene] firstperson: bound (image 7FF9A15C0000)
+[INFO] [ViceHook] [Kerosene] wallet: bound (image 7FF9A15C0000)
+[INFO] [ViceHook] [Kerosene] favorites: 0 rows and pages, 0 things
+[INFO] [ViceHook] [Kerosene] v0.14.5-alpha ready (game 1794606036, ViceHook 001E00, Vodka): F4 opens the menu
+[INFO] [ViceHook] [Kerosene] addon brunex.viautodrive: VI Auto Drive: mission route found
+[INFO] [ViceHook] [Kerosene] addon brunex.viautodrive 1.1.0 (VIAutoDrive.asi): loaded, 1 page(s)
+[INFO] [ViceHook] [Kerosene] pads: Xbox pads (and Steam Input / DS4Windows) through ViceHook, and the layer's SDL3 pads through ViceHook; PlayStation (DualShock 4, DualSense, Edge) and Switch Pro pads read by Kerosene itself (HID, USB and Bluetooth, read only)
+[INFO] [ViceHook] [Kerosene] keyboard: the game's own keyboard input (GameInput) leaves out the keys Kerosene keeps from it
+[INFO] [ViceHook] [Kerosene] pads: the game's own pad input (GameInput): 1 reading table(s) hooked; keeps the d-pad, A and B from the game while the menu is open, for every pad and every way the layer reads it; W and S as the throttle and brake in the driver's seat when the layer leaves them out
+[INFO] [ViceHook] [Kerosene] keyboard: with the menu open only its keys (arrows, numpad, Enter, Backspace, F4) are kept from the game, WASD and the rest still reach it: 13 keyboard import(s) of vodka.exe
+[INFO] [ViceHook] [Kerosene] pads: the layer's XInput (4 import(s)) passes through, ready to show a pad it doesn't read as an Xbox pad
+[INFO] [ViceHook] [Kerosene] pads: the layer loaded SDL3.dll, which reads DualShock 4, DualSense and Switch Pro pads. It reads these itself, so Kerosene never shows them to it as an Xbox pad: DualShock 4, DualSense, Switch Pro controller
+[INFO] [ViceHook] [Kerosene] input: key messages of window 00000000002905AE seen by Kerosene (the menu's quick taps; kept from the game and other mods only while typing)
+[INFO] [ViceHook] [Kerosene] model check calibrated for vehicles
+[INFO] [ViceHook] [Kerosene] bodyshape: bound (image 7FF9A15C0000)
+[INFO] [ViceHook] [Kerosene] addons: the game's events from Kerosene's own watch; ViceHook's event bus: events out, and in (missions, plugins and Lua mods) while an addon asks
+[WARN] perf hitch: severe 347617us top Show Me The Logos 153219us
+[INFO] overlay: game picture 3840x2160, game window 1920x1080
+[INFO] controller: reading 1 controller(s) through the runner's SDL3
+[INFO] plex: 'Fuck yes' plays on your station Fuck yes (55 songs)
+[INFO] plex: 'in the vibe feels' plays on your station in the vibe feels (227 songs)
+[INFO] plex: 'Rockk' plays on your station Plex Stations (293 songs)
+[INFO] plex: 'Trapaholics' plays on your station Trapaholics (68 songs)
+[INFO] plex: 'Dubstep' plays on your station Dubstep (31 songs)
+[INFO] logo: Custom's logo comes from VISE's pictures
+[INFO] logo: gta6cr_station_1's logo comes from VISE's pictures
+[INFO] logo: gta6cr_station_2's logo comes from VISE's pictures
+[INFO] logo: gta6cr_station_3's logo comes from VISE's pictures
+[INFO] logo: gta6cr_station_4's logo comes from VISE's pictures
+[INFO] logo: gta6cr_station_5's logo comes from VISE's pictures
+[INFO] song: entity station lookup found; song lines follow each radio's station exactly
+[INFO] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[INFO] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[INFO] world mix: the game's station list picker answers the mod's own station lists (tuning by name)
+[INFO] text: template +00: 00007ff9a7ac1a20 0000001740562c72
+[INFO] text: template +10: 00007ff9a7ac1a20 0000001740562c8d
+[INFO] text: template +20: 00007ff9a7ac1a20 0000001740562c97
+[INFO] text: template +30: 00007ff9a7ac1a20 0000001740562dac
+[INFO] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[INFO] text: station label CB0A5A32 reads "Fuck yes"
+[INFO] text: station label 7AB43987 reads "in the vibe feels"
+[INFO] text: station label 754F2614 reads "Plex Stations"
+[INFO] text: station label BAAF30D3 reads "Dubstep"
+[INFO] text: station label E22BFFCC reads "Trapaholics"
+[INFO] text: Custom label F60CF1EA now reads "Plex"
+[INFO] custom-radio: Custom text label check: exists
+[INFO] wheel: obj 10f3f31e0 count 141 wheel 22
+[INFO] wheel: tpl +000: 8033ae2e01000000 0e00d42d01000000 2000000003000000 a033ae2e01000000
+[INFO] wheel: tpl +020: b003fbd402000000 d0c9fed402000000 e0f302d502000000 0000000000000000
+[INFO] wheel: tpl +040: 75ccc7fa2001db23 600007c001230042 0161040008c008a0 44610c9201020808
+[INFO] wheel: tpl +060: 0000000000000000 0000000000000000 b63a39c92001db23 600007c001230042
+[INFO] wheel: tpl +080: 0161040008c008a0 44610c9201020808 0000000000000000 0000000000000000
+[INFO] wheel: tpl +0A0: e21e2dcc2001db23 600007c001230042 0161040008c008a0 44610c9201020808
+[INFO] wheel: tpl +0C0: 0000000000000000 0000000000000000 f5a61e822001db23 600007c001230042
+[INFO] wheel: tpl +0E0: 01610400488008a0 44600c9201020808 0000000000000000 0000000000000000
+[INFO] wheel: tpl +100: 9c5fe2982001db23 600027c001230042 01711c00488008a0 44690c9201020848
+[INFO] wheel: tpl +120: 0a0000000a000000 0000000000000000 a59a4505ee3e8eb0 1ef3f7ce6dadb47c
+[INFO] wheel: tpl +140: bf2c9c1d94e794a7 efc836b966adb47c f0398b93a8fecd76 00000000ffffffff
+[INFO] wheel: tpl +160: 7f00000000000000 0000000001230042 01610400e8030000 0000000000000000
+[INFO] wheel: tpl +180: 0000000000000000 0100000000000000 1835ae2e01000000 600007c001230042
+[INFO] wheel: tpl +1A0: 0161040008c008a0 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +1C0: 2400000000000000 600007c001230042 0161040008c008a0 44610c9201020808
+[INFO] wheel: tpl +1E0: 0000000000000000 0000000000000000 b06f50682001db23 600007c001230042
+[INFO] wheel: tpl +200: 0161040008c008a0 44610c9201020808 0000000000000000 0000000000000000
+[INFO] wheel: tpl +220: fb76fea92001db23 600007c001230042 0161040008c008a0 44610c9201020808
+[INFO] wheel: tpl +240: 0000000000000000 0000000000000000 885ebdd22001db23 ffffffff00000000
+[INFO] wheel: tpl +260: 0100000000000000 f035ae2e01000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[INFO] wheel: tpl +2A0: 0000000000000000 0000000000000000 342d92dd2001db23 600007c001230042
+[INFO] wheel: tpl +2C0: 0161040008c008a0 44610c9207020808 0000000000000000 0000000000000000
+[INFO] wheel: tpl +2E0: 79b5979a2001db23 600007cc01030042 9961040008c008a0 44610c9201c20808
+[INFO] wheel: tpl +300: 0000000000000000 0000000000000000 210232fb2001db23 600007c001230042
+[INFO] wheel: tpl +320: 01611c0048c008a0 44210c9201020808 ffffffff00000000 0000000000000000
+[INFO] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +360: 50f9870e01000000 0000000000000000 0000000000000000 c432880e01000000
+[INFO] wheel: tpl +380: 48aa860e01000000 0000000000000000 0000000000000000 4bfd1ba18cded63f
+[INFO] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 20e3532e01000000
+[INFO] wheel: tpl +3C0: 0b00000000000000 0700000000000001 b0f8f72e01000000 1d00000000000000
+[INFO] wheel: tpl +3E0: 1300000008c00801 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +400: 000000002001db23 0000000000000000 0000000008c008a0 0000000000000000
+[INFO] wheel: tpl +420: 0000000000000000 0000000000000000 000000002001db23 0000000000000000
+[INFO] wheel: tpl +440: 0000000008c008a0 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +460: 000000002001db23 0000000000000000 0000000008c008a0 0000000000000000
+[INFO] wheel: tpl +480: 0000000000000000 0000000000000000 000000002001db23 0000000000000000
+[INFO] wheel: tpl +4A0: 0000000008c008a0 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +4C0: 000000003041db23 0000000000000000 0000000008c008a0 0000000000000000
+[INFO] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +600: 0000000007000000 0000000000000000 070000000000db23 24b74bd6ffffffff
+[INFO] wheel: tpl +620: 0000000032ee9245 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000000000000 00000c9201020848
+[INFO] wheel: tpl +660: e039ae2e60060000 7006000000000104 f039ae2e01000000 1100d42d01000000
+[INFO] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[INFO] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[INFO] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[INFO] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[INFO] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[INFO] wheel: clone 0000021249240000 (F60CF1EA) from template 12eae3380 (4 self-pointers rebased, asset 224 bytes)
+[INFO] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[INFO] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[INFO] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 01000101d400b800
+[INFO] wheel: obj +020: d086e82e01000000 00000000f5003001 209ae82e01000000 0100000000000000
+[INFO] wheel: F60CF1EA's logo is the new texture 55930B4670EDF6AB
+[INFO] wheel: ui table 12ea3fc90 count 24 capacity 24
+[INFO] wheel: ui table moved to 0000021249250000 with a F60CF1EA record (label F60CF1EA) ok
+[INFO] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[INFO] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[INFO] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[INFO] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[INFO] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[INFO] wheel: clone 0000021249260000 (CB0A5A32) from template 12eae3380 (4 self-pointers rebased, asset 224 bytes)
+[INFO] wheel: station 1 (CB0A5A32) added to the wheel at slot 23 (wheel now 24, total 143)
+[INFO] wheel: CB0A5A32's logo is the new texture 24D0FBC86ED513EC
+[INFO] wheel: ui table 21249250000 count 25 capacity 25
+[INFO] wheel: ui table moved to 0000021249250000 with a CB0A5A32 record (label CB0A5A32) ok
+[INFO] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[INFO] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[INFO] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[INFO] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[INFO] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[INFO] wheel: clone 0000021249270000 (7AB43987) from template 12eae3380 (4 self-pointers rebased, asset 224 bytes)
+[INFO] wheel: station 2 (7AB43987) added to the wheel at slot 24 (wheel now 25, total 144)
+[INFO] wheel: 7AB43987's logo is the new texture 836E9932EBBC2B30
+[INFO] wheel: ui table 21249250000 count 26 capacity 26
+[INFO] wheel: ui table moved to 0000021249250000 with a 7AB43987 record (label 7AB43987) ok
+[INFO] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[INFO] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[INFO] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[INFO] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[INFO] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[INFO] wheel: clone 0000021249280000 (754F2614) from template 12eae3380 (4 self-pointers rebased, asset 224 bytes)
+[INFO] wheel: station 3 (754F2614) added to the wheel at slot 25 (wheel now 26, total 145)
+[INFO] wheel: 754F2614's logo is the new texture 15B1E452DCA00FA5
+[INFO] wheel: ui table 21249250000 count 27 capacity 27
+[INFO] wheel: ui table moved to 0000021249250000 with a 754F2614 record (label 754F2614) ok
+[INFO] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[INFO] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[INFO] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[INFO] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[INFO] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[INFO] wheel: clone 0000021249290000 (BAAF30D3) from template 12eae3380 (4 self-pointers rebased, asset 224 bytes)
+[INFO] wheel: station 4 (BAAF30D3) added to the wheel at slot 26 (wheel now 27, total 146)
+[INFO] wheel: BAAF30D3's logo is the new texture 47FDD2318B186722
+[INFO] wheel: ui table 21249250000 count 28 capacity 28
+[INFO] wheel: ui table moved to 0000021249250000 with a BAAF30D3 record (label BAAF30D3) ok
+[INFO] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[INFO] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[INFO] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[INFO] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[INFO] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[INFO] wheel: clone 00000212492A0000 (E22BFFCC) from template 12eae3380 (4 self-pointers rebased, asset 224 bytes)
+[INFO] wheel: station 5 (E22BFFCC) added to the wheel at slot 27 (wheel now 28, total 147)
+[INFO] wheel: E22BFFCC's logo is the new texture FD7761C7000CD55C
+[INFO] wheel: ui table 21249250000 count 29 capacity 29
+[INFO] wheel: ui table moved to 0000021249250000 with a E22BFFCC record (label E22BFFCC) ok
+[INFO] spotify: follow car radio power OFF (parked fade)
+[INFO] custom-radio: on foot, no car radio to restore; the restore wait is over
+[INFO] radio HUD: for VISE's overlay: body font ready, heading font ready, 41 button pictures
+[INFO] game-sound: Custom set to songs only (no ads or talk segments)
+[INFO] radiovol: game volume sliders 10 10 10 10 10 0
+[INFO] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[INFO] radio HUD: renderer=window
+[INFO] native radio: Custom gets its own shuffle bag (18 slots)
+[INFO] native radio: station 1 gets its own shuffle bag (18 slots)
+[INFO] native radio: station 2 gets its own shuffle bag (18 slots)
+[INFO] native radio: station 3 gets its own shuffle bag (18 slots)
+[INFO] native radio: station 4 gets its own shuffle bag (18 slots)
+[INFO] native radio: station 5 gets its own shuffle bag (18 slots)
+[INFO] AutoIndicators: submenu added to VISE Menu (Extensions & Custom Menus)
+[INFO] ImmersiveLights: submenu added to VISE Menu (Extensions & Custom Menus)
+[INFO] native radio: Custom gets its own track table
+[INFO] native radio: station 1 gets its own track table
+[INFO] native radio: station 2 gets its own track table
+[INFO] native radio: station 3 gets its own track table
+[INFO] native radio: station 4 gets its own track table
+[INFO] native radio: station 5 gets its own track table
+[INFO] world mix: Custom is off the radio wheel: cars and places don't pick it
+[INFO] stations: Custom taken off the radio wheel (Custom on the radio wheel: off)
+[INFO] script-thread bridge locked onto rich scrProgram=0x000000175DE00000 (script_hash=0x5B5EEFFE, ped_task=true, obj_task=true, veh_task=true, ranges=2)
+[INFO] plex: got 2 Chainz, Wiz Khalifa - We Own It (Fast & Furious) (flac, 1.1 s)
+[INFO] [ViceHook] [Kerosene] model check calibrated for peds
+[INFO] radios: radio object 0002004D6B2C38D9: off (station 00000000)
+[INFO] NativeQuit: registered Pause Menu entry ("Quit Game") in en
+[INFO] DX12 ImGui overlay installed (Insert toggle yielded to vise-menu.asi)
+[INFO] radio HUD: VISE overlay bound (HUD callback)
+[INFO] radio HUD: renderer=VISE
+[INFO] bar: watching the swap chain's size (VISE's overlay draws in it)
+[INFO] radios: radio object 000200B06B2C38DA: off (station 00000000)
+[INFO] youtube: saved bB3-CUMERIU in 9.9 s (2.2 MiB)
+[INFO] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[INFO] [ViceHook] [Kerosene] remember: 0 option(s) restored
+[INFO] [ViceHook] [Kerosene] weapons: 130 of 130 catalog weapons are weapons in this build, 130 unique variants
+[INFO] radios: radio object 000201946B2C38DC: off (station 00000000)
+[INFO] radios: radio object 000201966B2C38DC: off (station 00000000)
+[INFO] radios: radio object 000201976B2C38DC: off (station 00000000)
+[INFO] radios: radio object 000201956B2C38DC: off (station 00000000)
+[INFO] radios: radio object 000201986B2C38DC: off (station 00000000)
+[INFO] radios: radio object 0002019C6B2C38DC: off (station 00000000)
+[INFO] DNR: A reads=1 already=0 overrides=0 last=9FED6CDE matched=00000000; B attempts=0 skips=0 original=0 last=00000000 skipped=00000000; C rejects=1 last=9FED6CDE; D defers=0 last=00000000; E fallback=0 last=00000000
+[INFO] radios: radio object 000201E16B2C38DD: off (station 00000000)
+[INFO] level: background measuring done: 1 songs in 0 s
+[INFO] script ticks: 175 in the last 10 s (17.5 Hz, every game frame); 6935 game script contexts passed over (no resource container)
+[INFO] DNR: A reads=1 already=0 overrides=0 last=9FED6CDE matched=00000000; B attempts=0 skips=0 original=0 last=00000000 skipped=00000000; C rejects=1 last=9FED6CDE; D defers=0 last=00000000; E fallback=0 last=00000000
+[INFO] native radio: station 5's track starts (sound 002FFEAA)
+[INFO] native radio: station 3's track starts (sound 002FFEA2)
+[INFO] native radio: station 5's track starts (sound 002FFEAA)
+[INFO] native radio: station 3's track starts (sound 002FFEA2)
+[INFO] native radio: station 3's voice plays your music (song FF81, buffer 3)
+[INFO] native radio: station 5's voice plays your music (song FF83, buffer 5)
+[INFO] native radio: Custom's voice playing
+[INFO] custom-radio: your station Plex Stations: music runs
+[INFO] custom-radio: your station Trapaholics: music runs
+[INFO] level: DJ Xedy V - GenX 89 [Saints Row: The Third]: measured -5.9 LUFS, gain -6.1 dB
+[INFO] custom-radio: [89.0 GenX] DJ Xedy V - GenX 89 [Saints Row: The Third]
+[INFO] level: OJ Da Juiceman - Be The Man: measured -10.9 LUFS, gain -1.1 dB
+[INFO] custom-radio: [Trapaholics] OJ Da Juiceman - Be The Man
+[INFO] custom-radio: radio clock: 12 s away, on to 0:11
+[INFO] custom-radio: radio clock: 12 s away, on to 0:11
+[INFO] plex: got Juicy J, Lex Luger - So Much Money (flac, 0.6 s)
+[INFO] native radio: a voice of station buffer 5 ended after 3.7 s (playing; position 334021374 of 481352000; 0.71 s of music ready)
+[INFO] DNR: A reads=1 already=0 overrides=0 last=9FED6CDE matched=00000000; B attempts=0 skips=0 original=0 last=00000000 skipped=00000000; C rejects=1 last=9FED6CDE; D defers=0 last=00000000; E fallback=0 last=00000000
+[INFO] custom-radio: your station Trapaholics: music stops
+[INFO] [ViceHook] [Kerosene] pads: menu buttons come through ViceHook (XInput, and the layer's SDL3 pads)
+[INFO] [ViceHook] [Kerosene] failsafe: Jason's restore point saved: 42 pieces (head, body ok)
+[INFO] script ticks: 213 in the last 10 s (21.3 Hz, every game frame); 6035 game script contexts passed over (no resource container)
+[INFO] native radio: a voice of station buffer 3 ended after 8.5 s (playing; position 334471422 of 481352000; 0.73 s of music ready)
+[INFO] DNR: A reads=1 already=0 overrides=0 last=9FED6CDE matched=00000000; B attempts=0 skips=0 original=0 last=00000000 skipped=00000000; C rejects=1 last=9FED6CDE; D defers=0 last=00000000; E fallback=0 last=00000000
+[INFO] native radio: 11 s of music played; music in 0.0/s, taken 8684.6/s (+0.000%); cushion -0.00 s, rebuilt 0, waiting pumps 304; lowest game buffer 0 bytes, short pumps 0, cushion used 2
+[INFO] custom-radio: your station Plex Stations: music stops
+[INFO] native radio: Custom's voice stopped
+[INFO] radios: a radio object is gone
+[INFO] [ViceHook] [Kerosene] camera rotations are radians
+[INFO] DNR: A reads=1 already=0 overrides=0 last=9FED6CDE matched=00000000; B attempts=0 skips=0 original=0 last=00000000 skipped=00000000; C rejects=1 last=9FED6CDE; D defers=0 last=00000000; E fallback=0 last=00000000
+[INFO] native radio: station 1's track starts (sound 002FFE9A)
+[INFO] native radio: station 1's track starts (sound 002FFE9A)
+[INFO] native radio: station 1's voice plays your music (song FF7F, buffer 1)
+[INFO] native radio: Custom's voice playing
+[INFO] custom-radio: your station Fuck yes: music runs
+[INFO] level: Halflives - Vibe: not measured yet (measuring it now)
+[INFO] custom-radio: [Fuck yes] Halflives - Vibe
+[INFO] custom-radio: radio clock: 28 s away, on to 0:28
+[INFO] script ticks: 214 in the last 10 s (21.4 Hz, every game frame); 23231 game script contexts passed over (no resource container)
+[INFO] level: measured the playing song: -8.5 LUFS (0.2 s to measure)
+[INFO] level: Halflives - Vibe: measured -8.5 LUFS, gain now -3.5 dB
+[INFO] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[INFO] custom-radio: car radio off
+[INFO] custom-radio: game radio station 754F2614 = your station Plex Stations (wheel current=clone: 0)
+[INFO] radios: radio object 000200B06B2C38DA: off (station 754F2614)
+[INFO] DNR: A reads=1 already=0 overrides=0 last=9FED6CDE matched=00000000; B attempts=0 skips=0 original=0 last=00000000 skipped=00000000; C rejects=1 last=9FED6CDE; D defers=0 last=00000000; E fallback=0 last=00000000
+[INFO] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[INFO] DNR: A reads=1 already=0 overrides=0 last=9FED6CDE matched=00000000; B attempts=0 skips=0 original=0 last=00000000 skipped=00000000; C rejects=1 last=9FED6CDE; D defers=0 last=00000000; E fallback=0 last=00000000
+[INFO] custom-radio: car radio on
+[INFO] custom-radio: the controls follow your station Plex Stations
+[INFO] song: the radio wheel now gets Custom's song / artist lines
+[INFO] native radio: station 3's track starts (sound 002FFEA2)
+[INFO] native radio: station 3's track starts (sound 002FFEA2)
+[INFO] radios: radio object 000200B06B2C38DA: on (station 754F2614)
+[INFO] native radio: station 3's voice plays your music (song FF81, buffer 3)
+[INFO] custom-radio: your station Plex Stations: music runs
+[INFO] custom-radio: radio clock: 15 s away, on to 0:37
+[INFO] custom-radio: car radio off
+[INFO] radios: radio object 000200B06B2C38DA: off (station 754F2614)
+[INFO] native radio: a voice of station buffer 3 ended after 1.3 s (playing; position 336327934 of 481352000; 0.73 s of music ready)
+[INFO] script ticks: 255 in the last 10 s (25.5 Hz, every game frame); 3368 game script contexts passed over (no resource container)
+[INFO] custom-radio: your station Plex Stations: music stops
+[INFO] DNR: A reads=1 already=0 overrides=0 last=9FED6CDE matched=00000000; B attempts=0 skips=0 original=0 last=00000000 skipped=00000000; C rejects=1 last=9FED6CDE; D defers=0 last=00000000; E fallback=0 last=00000000
+[INFO] radio HUD: car exit, quick-select unknown, last query 32 ms ago
+[INFO] radios: radio object 000201966B2C38DC: on (station A9A65866)
+[INFO] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[INFO] custom-radio: game radio station E22BFFCC = your station Trapaholics (wheel current=clone: 0)
+[INFO] custom-radio: car radio on
+[INFO] custom-radio: the controls follow your station Trapaholics
+[INFO] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[INFO] radios: radio object 000200B06B2C38DA: on (station E22BFFCC)
+[INFO] native radio: station 5's track starts (sound 002FFEAA)
+[INFO] native radio: station 5's track starts (sound 002FFEAA)
+[INFO] native radio: station 5's voice plays your music (song FF83, buffer 5)
+[INFO] custom-radio: your station Trapaholics: music runs
+[INFO] custom-radio: radio clock: 29 s away, on to 0:46
+[INFO] DNR: A reads=1 already=0 overrides=0 last=9FED6CDE matched=00000000; B attempts=0 skips=0 original=0 last=00000000 skipped=00000000; C rejects=1 last=9FED6CDE; D defers=0 last=00000000; E fallback=0 last=00000000
+[INFO] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[INFO] script ticks: 258 in the last 10 s (25.8 Hz, every game frame); 3056 game script contexts passed over (no resource container)
+[INFO] custom-radio: game radio station BAAF30D3 = your station Dubstep (wheel current=clone: 0)
+[INFO] custom-radio: the controls follow your station Dubstep
+[INFO] native radio: a voice of station buffer 5 ended after 3.7 s (playing; position 337369342 of 481352000; 0.71 s of music ready)
+[INFO] native radio: station 4's track starts (sound 002FFEA6)
+[INFO] native radio: station 2's track starts (sound 002FFE9E)
+[INFO] radios: radio object 000200B06B2C38DA: on (station BAAF30D3)
+[INFO] native radio: station 4's track starts (sound 002FFEA6)
+[INFO] native radio: station 2's track starts (sound 002FFE9E)
+[INFO] native radio: station 4's track starts (sound 002FFEA6)
+[INFO] native radio: station 2's track starts (sound 002FFE9E)
+[INFO] native radio: station 4's voice plays your music (song FF82, buffer 4)
+[INFO] native radio: station 2's voice plays your music (song FF80, buffer 2)
+[INFO] custom-radio: your station in the vibe feels: music runs
+[INFO] custom-radio: your station Dubstep: music runs
+[INFO] level: A Boogie Wit da Hoodie - Secrets: measured -7.9 LUFS, gain -4.1 dB
+[INFO] custom-radio: [in the vibe feels] A Boogie Wit da Hoodie - Secrets
+[INFO] level: Knife Party - Centipede: not measured yet (measuring it now)
+[INFO] custom-radio: [Dubstep] Knife Party - Centipede
+[INFO] custom-radio: radio clock: 49 s away, on to 0:48
+[INFO] custom-radio: radio clock: 49 s away, on to 0:48
+[INFO] level: measured the playing song: -5.1 LUFS (0.4 s to measure)
+[INFO] plex: got Bryce Vine - Motel California (ogg, 0.5 s)
+[INFO] level: Knife Party - Centipede: measured -5.1 LUFS, gain now -6.9 dB
+[INFO] custom-radio: game radio station 754F2614 = your station Plex Stations (wheel current=clone: 0)
+[INFO] custom-radio: the controls follow your station Plex Stations
+[INFO] custom-radio: your station Plex Stations: music runs
+[INFO] custom-radio: radio clock: 10 s away, on to 0:51
+[INFO] native radio: a voice of station buffer 2 ended after 1.0 s (playing; position 337469182 of 481352000; 0.74 s of music ready)
+[INFO] native radio: a voice of station buffer 4 ended after 1.0 s (playing; position 337468670 of 481352000; 0.69 s of music ready)
+[INFO] radios: radio object 000200B06B2C38DA: on (station 754F2614)
+[INFO] native radio: station 3's track starts (sound 002FFEA2)
+[INFO] native radio: station 2's track starts (sound 002FFE9E)
+[INFO] native radio: station 3's track starts (sound 002FFEA2)
+[INFO] native radio: station 2's track starts (sound 002FFE9E)
+[INFO] native radio: station 3's voice plays your music (song FF81, buffer 3)
+[INFO] native radio: station 2's voice plays your music (song FF80, buffer 2)
+[INFO] custom-radio: your station Trapaholics: music stops
+[INFO] DNR: A reads=1 already=0 overrides=0 last=9FED6CDE matched=00000000; B attempts=0 skips=0 original=0 last=00000000 skipped=00000000; C rejects=1 last=9FED6CDE; D defers=0 last=00000000; E fallback=0 last=00000000
+[INFO] custom-radio: game radio station 7AB43987 = your station in the vibe feels (wheel current=clone: 0)
+[INFO] custom-radio: the controls follow your station in the vibe feels
+[INFO] native radio: a voice of station buffer 3 ended after 0.9 s (playing; position 337568510 of 481352000; 0.73 s of music ready)
+[INFO] radios: radio object 000200B06B2C38DA: on (station 7AB43987)
+[INFO] custom-radio: your station Dubstep: music stops
+[INFO] custom-radio: game radio station CB0A5A32 = your station Fuck yes (wheel current=clone: 0)
+[INFO] custom-radio: the controls follow your station Fuck yes
+[INFO] radios: radio object 000200B06B2C38DA: on (station CB0A5A32)
+[INFO] custom-radio: your station Plex Stations: music stops
+[INFO] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[INFO] native radio: station 4's track starts (sound 002FFEA6)
+[INFO] native radio: station 4's track starts (sound 002FFEA6)
+[INFO] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[INFO] native radio: station 4's track starts (sound 002FFEA6)
+[INFO] native radio: station 4's voice plays your music (song FF82, buffer 4)
+[INFO] custom-radio: your station Dubstep: music runs
+[INFO] custom-radio: game radio station 7AB43987 = your station in the vibe feels (wheel current=clone: 0)
+[INFO] custom-radio: the controls follow your station in the vibe feels
+[INFO] radios: radio object 000200B06B2C38DA: on (station 7AB43987)
+[INFO] custom-radio: game radio station 754F2614 = your station Plex Stations (wheel current=clone: 0)
+[INFO] custom-radio: the controls follow your station Plex Stations
+[INFO] radios: radio object 000200B06B2C38DA: on (station 754F2614)
+[INFO] custom-radio: your station Plex Stations: music runs
+[INFO] DNR: A reads=1 already=0 overrides=0 last=9FED6CDE matched=00000000; B attempts=0 skips=0 original=0 last=00000000 skipped=00000000; C rejects=1 last=9FED6CDE; D defers=0 last=00000000; E fallback=0 last=00000000
+[INFO] native radio: a voice of station buffer 4 ended after 1.4 s (playing; position 338011902 of 481352000; 0.74 s of music ready)
+[INFO] native radio: a voice of station buffer 1 ended after 27.4 s (playing; position 338007806 of 481352000; 0.74 s of music ready)
+[INFO] custom-radio: radio clock: 3 s away, on to 0:58
+[INFO] native radio: station 4's voice plays your music (song FF82, buffer 4)
+[INFO] native radio: station 3's voice plays your music (song FF81, buffer 3)
+[INFO] custom-radio: game radio station BAAF30D3 = your station Dubstep (wheel current=clone: 0)
+[INFO] custom-radio: the controls follow your station Dubstep
+[INFO] native radio: a voice of station buffer 3 ended after 0.5 s (playing; position 338068222 of 481352000; 0.73 s of music ready)
+[INFO] native radio: station 1's track starts (sound 002FFE9A)
+[INFO] native radio: station 1's track starts (sound 002FFE9A)
+[INFO] radios: radio object 000200B06B2C38DA: on (station BAAF30D3)
+[INFO] custom-radio: game radio station E22BFFCC = your station Trapaholics (wheel current=clone: 0)
+[INFO] custom-radio: the controls follow your station Trapaholics
+[INFO] custom-radio: your station Trapaholics: music runs
+[INFO] custom-radio: radio clock: 6 s away, on to 0:58
+[INFO] native radio: a voice of station buffer 1 ended after 0.4 s (playing; position 338115838 of 481352000; 0.71 s of music ready)
+[INFO] radios: radio object 000200B06B2C38DA: on (station E22BFFCC)
+[INFO] native radio: station 5's track starts (sound 002FFEAA)
+[INFO] native radio: station 5's track starts (sound 002FFEAA)
+[INFO] custom-radio: game radio station BAAF30D3 = your station Dubstep (wheel current=clone: 0)
+[INFO] custom-radio: the controls follow your station Dubstep
+[INFO] radios: radio object 000200B06B2C38DA: on (station BAAF30D3)
+[INFO] native radio: a voice of station buffer 5 ended after 0.8 s (playing; position 338196222 of 481352000; 0.73 s of music ready)
+[INFO] native radio: station 1's track starts (sound 002FFE9A)
+[INFO] native radio: station 1's track starts (sound 002FFE9A)
+[INFO] custom-radio: game radio station 754F2614 = your station Plex Stations (wheel current=clone: 0)
+[INFO] custom-radio: the controls follow your station Plex Stations
+[INFO] radios: radio object 000200B06B2C38DA: on (station 754F2614)
+[INFO] native radio: a voice of station buffer 1 ended after 0.1 s (playing; position 338217214 of 481352000; 0.73 s of music ready)
+[INFO] custom-radio: game radio station 7AB43987 = your station in the vibe feels (wheel current=clone: 0)
+[INFO] custom-radio: the controls follow your station in the vibe feels
+[INFO] radios: radio object 000200B06B2C38DA: on (station 7AB43987)
+[INFO] native radio: a voice of station buffer 3 ended after 0.1 s (playing; position 338244350 of 481352000; 0.71 s of music ready)
+[INFO] custom-radio: game radio station CB0A5A32 = your station Fuck yes (wheel current=clone: 0)
+[INFO] custom-radio: the controls follow your station Fuck yes
+[INFO] script ticks: 263 in the last 10 s (26.3 Hz, every game frame); 1205 game script contexts passed over (no resource container)
+[INFO] radios: radio object 000200B06B2C38DA: on (station CB0A5A32)
+[INFO] custom-radio: your station Trapaholics: music stops
+[INFO] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[INFO] custom-radio: your station Plex Stations: music stops
+[INFO] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[INFO] DNR: A reads=1 already=0 overrides=0 last=9FED6CDE matched=00000000; B attempts=0 skips=0 original=0 last=00000000 skipped=00000000; C rejects=1 last=9FED6CDE; D defers=0 last=00000000; E fallback=0 last=00000000
+[INFO] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[INFO] native radio: a voice of station buffer 2 ended after 12.0 s (playing; position 338636542 of 481352000; 0.70 s of music ready)
