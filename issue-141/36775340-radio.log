@@ -1,0 +1,447 @@
+[12:32:10] custom-radio: session started
+[12:32:10] custom-radio: Spotify levels (call 15, dialogue 25, cutscene 20)
+[12:32:10] custom-radio: parked Spotify early fade, range 35.0 m, outside 70%
+[12:32:11] native radio: on (Custom is a station of its own: own track, song and decoder); 90 native stations
+[12:32:11] custom-radio: game audio requested 1, attached 1, auto car 0, tap count 2
+[12:32:11] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any; fixed stations stay)
+[12:32:11] world mix: Custom: about 10.00% of the picks for cars and 10.00% for places
+[12:32:11] custom-radio: no songs in C:\Users\Owner\Desktop\vodka-win64\plugins\gta6-custom-radio\music yet: Custom plays them as you add them (Multiple stations)
+[12:32:11] custom-radio: 0 music files, mode=wheel, data folder C:\Users\Owner\Desktop\vodka-win64\plugins\gta6-custom-radio
+[12:32:11] custom-radio: Custom starts on its last source: Local Music
+[12:32:11] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[12:32:11] controller: no PlayStation controller found yet (keeps looking)
+[12:32:11] stations: "89.0 GenX" is hidden (on_wheel = 0 in its station.ini)
+[12:32:11] stations: group "Plex Stations": 9 station(s) in one (Stand Up Comedy, Rap Caviar, Hot 2027 releases, Rockk, Actual classics, That dope vibey shit thats good yeah, Off the HEAZ, Good EDM, GTA Rock Radio); the source button switches between them
+[12:32:11] stations: "Fuck yes" is number 1 of your stations on the wheel (position = 1)
+[12:32:11] stations: "in the vibe feels" is number 2 of your stations on the wheel (position = 1)
+[12:32:11] stations: "Dubstep" is number 4 of your stations on the wheel (position = 4)
+[12:32:11] stations: "Trapaholics" is number 5 of your stations on the wheel (position = 5)
+[12:32:11] wheel: the wheel can show up to 112 entries (list window raised from 30 when needed); room for 89 stations of your own
+[12:32:11] stations: your station 1: "Fuck yes" (id 6, CB0A5A32): plays a Plex playlist, its own logo
+[12:32:11] stations: your station 2: "in the vibe feels" (id 7, 7AB43987): plays a Plex playlist, its own logo
+[12:32:11] stations: your station 3: "Plex Stations" (id 17, 754F2614): a group of Stand Up Comedy, Rap Caviar, Hot 2027 releases, Rockk, Actual classics, That dope vibey shit thats good yeah, Off the HEAZ, Good EDM, GTA Rock Radio (0 local song(s)), its own logo
+[12:32:11] stations: your station 4: "Dubstep" (id 13, BAAF30D3): plays a Plex playlist, its own logo
+[12:32:11] stations: your station 5: "Trapaholics" (id 11, E22BFFCC): plays a Plex playlist, its own logo
+[12:32:11] stations: 13 source(s) moved from Custom to stations of their own; Custom plays your music folder
+[12:32:11] world mix: Custom: about 1.66% of the picks for cars and 1.66% for places
+[12:32:11] world mix: Fuck yes: about 1.66% of the picks for cars and 1.66% for places
+[12:32:11] world mix: in the vibe feels: about 1.66% of the picks for cars and 1.66% for places
+[12:32:11] world mix: Plex Stations: about 1.66% of the picks for cars and 1.66% for places
+[12:32:11] world mix: Dubstep: about 1.66% of the picks for cars and 1.66% for places
+[12:32:11] world mix: Trapaholics: about 1.66% of the picks for cars and 1.66% for places
+[12:32:11] stations: 12 station number(s) not on the wheel now (hidden or removed); a car or save tuned to one plays Custom
+[12:32:11] plex: server http://192.168.0.194:32400, 10 source(s) asked for in plex.txt
+[12:32:11] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[12:32:11] radios: watching the game's radio objects (hook at game+4BF73E0)
+[12:32:11] custom-radio: remembered: last choice another station
+[12:32:11] logo: using logo.png as Custom's logo
+[12:32:11] logo: 5 station(s) of yours get their own logo from VISE's pictures
+[12:32:11] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[12:32:11] native radio: VISE 0.9 or newer; using the radio's own pause row
+[12:32:11] plex: connected to http://192.168.0.194:32400
+[12:32:11] native radio: sharing pause commands with VISE (verified UI handler)
+[12:32:11] native radio: registered Settings callbacks, 109 rows
+[12:32:11] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[12:32:11] plex: 95 music playlist(s) on the server
+[12:32:11] plex: playlist 'Fuck yes': 55 song(s)
+[12:32:11] plex: playlist 'in the vibe feels': 227 song(s)
+[12:32:11] plex: playlist 'Rockk': 293 song(s)
+[12:32:11] plex: playlist 'Actual classics.': 310 song(s)
+[12:32:12] youtube: reading https://youtu.be/DB2QjrLUw-A?si=yYdEjy3YXicZRIHP
+[12:32:13] plex: playlist 'That dope vibey shit thats good yeah': 4360 song(s)
+[12:32:13] plex: playlist 'Trapaholics': 68 song(s)
+[12:32:13] plex: playlist 'Off the HEAZ': 29 song(s)
+[12:32:13] plex: playlist 'Dubstep': 31 song(s)
+[12:32:13] plex: playlist 'Good EDM': 21 song(s)
+[12:32:13] plex: playlist 'GTA Rock Radio': 8 song(s)
+[12:32:16] youtube: 1 song(s) in https://youtu.be/DB2QjrLUw-A?si=yYdEjy3YXicZRIHP
+[12:32:16] youtube: reading https://youtube.com/playlist?list=PLoXkGkpREHNBerh-2Ql6R5GqRk-Hz20O_&si=9mZG76_xwjM3WZa9
+[12:32:21] youtube: 343 song(s) in https://youtube.com/playlist?list=PLoXkGkpREHNBerh-2Ql6R5GqRk-Hz20O_&si=9mZG76_xwjM3WZa9
+[12:32:21] youtube: reading https://youtube.com/playlist?list=PLThns-cU5fQSGjeGYASed9CGIHXcsISKK&si=DkdxgbSbZhW4CcIo
+[12:32:21] level: background measuring done: 0 songs in 0 s
+[12:32:24] youtube: 51 song(s) in https://youtube.com/playlist?list=PLThns-cU5fQSGjeGYASed9CGIHXcsISKK&si=DkdxgbSbZhW4CcIo
+[12:32:24] youtube: reading https://youtube.com/playlist?list=PLRXkxxi5lXuVpVQlSsVxXTQitKXrM0B2E&si=V3NxBe5pu44lMOqy
+[12:32:24] level: background measuring done: 0 songs in 0 s
+[12:32:28] youtube: 80 song(s) in https://youtube.com/playlist?list=PLRXkxxi5lXuVpVQlSsVxXTQitKXrM0B2E&si=V3NxBe5pu44lMOqy
+[12:32:28] level: background measuring done: 0 songs in 0 s
+[12:32:32] youtube: saved Klb5GHsjw8s in 11.0 s (7.3 MiB)
+[12:32:34] level: background measuring done: 1 songs in 1 s
+[12:32:42] youtube: saved ToRiflECtU8 in 10.7 s (3.8 MiB)
+[12:32:44] level: background measuring done: 1 songs in 0 s
+[12:33:22] overlay: game picture 3840x2160, game window 1920x1080
+[12:33:22] controller: reading 1 controller(s) through the runner's SDL3
+[12:33:22] plex: 'Fuck yes' plays on your station Fuck yes (55 songs)
+[12:33:22] plex: 'in the vibe feels' plays on your station in the vibe feels (227 songs)
+[12:33:22] plex: 'Rockk' plays on your station Plex Stations (293 songs)
+[12:33:22] plex: 'Trapaholics' plays on your station Trapaholics (68 songs)
+[12:33:22] plex: 'Dubstep' plays on your station Dubstep (31 songs)
+[12:33:22] logo: Custom's logo comes from VISE's pictures
+[12:33:22] logo: gta6cr_station_1's logo comes from VISE's pictures
+[12:33:22] logo: gta6cr_station_2's logo comes from VISE's pictures
+[12:33:22] logo: gta6cr_station_3's logo comes from VISE's pictures
+[12:33:22] logo: gta6cr_station_4's logo comes from VISE's pictures
+[12:33:22] logo: gta6cr_station_5's logo comes from VISE's pictures
+[12:33:22] song: entity station lookup found; song lines follow each radio's station exactly
+[12:33:22] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[12:33:22] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[12:33:22] world mix: the game's station list picker answers the mod's own station lists (tuning by name)
+[12:33:22] text: template +00: 00007ff9a7ac1a20 0000001740562c72
+[12:33:22] text: template +10: 00007ff9a7ac1a20 0000001740562c8d
+[12:33:22] text: template +20: 00007ff9a7ac1a20 0000001740562c97
+[12:33:22] text: template +30: 00007ff9a7ac1a20 0000001740562dac
+[12:33:22] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[12:33:22] text: station label CB0A5A32 reads "Fuck yes"
+[12:33:22] text: station label 7AB43987 reads "in the vibe feels"
+[12:33:22] text: station label 754F2614 reads "Plex Stations"
+[12:33:22] text: station label BAAF30D3 reads "Dubstep"
+[12:33:22] text: station label E22BFFCC reads "Trapaholics"
+[12:33:22] text: Custom label F60CF1EA now reads "Plex"
+[12:33:22] custom-radio: Custom text label check: exists
+[12:33:22] wheel: obj 10e437a00 count 141 wheel 22
+[12:33:22] wheel: tpl +000: 1041ac2e01000000 0e00000000000000 2000000004000000 3041ac2e01000000
+[12:33:22] wheel: tpl +020: b003dcda02000000 d0c9dfda02000000 48c4b85402000000 00f0e3da02000000
+[12:33:22] wheel: tpl +040: 0000000000000000 0000000000000000 00010000f97f0000 0000000000000000
+[12:33:22] wheel: tpl +060: 0100000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +080: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +0A0: 0000000000000000 0000000000000000 60010000f97f0000 ff00000000000000
+[12:33:22] wheel: tpl +0C0: 0100000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +0E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +100: 0000000000000000 0000000000000000 c0010000f97f0000 0000000000000000
+[12:33:22] wheel: tpl +120: 0a0000000a000000 0000000000000000 bf77ef9db92c9c1d 69f4bf56a82c9c1d
+[12:33:22] wheel: tpl +140: be77ef9dae2c9c1d 6dadb47cbc2c9c1d bb77ef9daef5ba95 00000000ffffffff
+[12:33:22] wheel: tpl +160: 7f00000000000000 0000000000000000 20020000e8030000 0000000000000000
+[12:33:22] wheel: tpl +180: 0000000000000000 0100000000000000 a842ac2e01000000 0000000000000000
+[12:33:22] wheel: tpl +1A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +1C0: 2400000000000000 0000000000000000 80020000f97f0000 0000000000000000
+[12:33:22] wheel: tpl +1E0: 0100000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +200: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +220: 0000000000000000 0000000000000000 e0020000f97f0000 ff00000000000000
+[12:33:22] wheel: tpl +240: 0100000000000000 0000000000000000 0000000000000000 ffffffff00000000
+[12:33:22] wheel: tpl +260: 0100000000000000 8043ac2e01000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[12:33:22] wheel: tpl +2A0: 0100000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +2C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +2E0: 0000000000000000 0000000000000000 a0030000f97f0000 ff00000000000000
+[12:33:22] wheel: tpl +300: 0100000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +320: 0000000000000000 0000000000000000 ffffffff00000000 0000000000000000
+[12:33:22] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +360: a0d2e00d01000000 0000000000000000 0000000000000000 140ce10d01000000
+[12:33:22] wheel: tpl +380: 9883df0d01000000 0000000000000000 0000000000000000 b12b40ee3517d23f
+[12:33:22] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 a079482e01000000
+[12:33:22] wheel: tpl +3C0: 0b00000000000000 0700000000000001 e0e3b12e01000000 1d00000000000000
+[12:33:22] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +400: 0000000000000000 0000000000000000 00000000f97f0000 0000000000000000
+[12:33:22] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +440: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +460: 0000000000000000 0000000000000000 00000000f97f0000 0000000000000000
+[12:33:22] wheel: tpl +480: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +4A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +4C0: 0000000000000000 0000000000000000 00000000f97f0000 0000000000000000
+[12:33:22] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +600: 0000000007000000 0000000000000000 0700000000000000 6682eba6ffffffff
+[12:33:22] wheel: tpl +620: 00000000a8e59145 0000000000000000 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000000000000 0000000000000000
+[12:33:22] wheel: tpl +660: 7047ac2e60060000 7006000000000104 8047ac2e01000000 1100000000000000
+[12:33:22] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[12:33:22] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[12:33:22] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[12:33:22] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[12:33:22] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[12:33:22] wheel: clone 000001E695DE0000 (F60CF1EA) from template 12eac4110 (4 self-pointers rebased, asset 224 bytes)
+[12:33:22] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[12:33:22] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[12:33:22] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010104000000
+[12:33:22] wheel: obj +020: c0c6ab2e01000000 0000000004000000 10daab2e01000000 0100000004000000
+[12:33:22] wheel: F60CF1EA's logo is the new texture 55930B4670EDF6AB
+[12:33:22] wheel: ui table 12f043a80 count 24 capacity 24
+[12:33:22] wheel: ui table moved to 000001E695DF0000 with a F60CF1EA record (label F60CF1EA) ok
+[12:33:22] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[12:33:22] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[12:33:22] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[12:33:22] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[12:33:22] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[12:33:22] wheel: clone 000001E695E00000 (CB0A5A32) from template 12eac4110 (4 self-pointers rebased, asset 224 bytes)
+[12:33:22] wheel: station 1 (CB0A5A32) added to the wheel at slot 23 (wheel now 24, total 143)
+[12:33:22] wheel: CB0A5A32's logo is the new texture 24D0FBC86ED513EC
+[12:33:22] wheel: ui table 1e695df0000 count 25 capacity 25
+[12:33:22] wheel: ui table moved to 000001E695DF0000 with a CB0A5A32 record (label CB0A5A32) ok
+[12:33:22] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[12:33:22] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[12:33:22] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[12:33:22] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[12:33:22] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[12:33:22] wheel: clone 000001E695E10000 (7AB43987) from template 12eac4110 (4 self-pointers rebased, asset 224 bytes)
+[12:33:22] wheel: station 2 (7AB43987) added to the wheel at slot 24 (wheel now 25, total 144)
+[12:33:22] wheel: 7AB43987's logo is the new texture 836E9932EBBC2B30
+[12:33:22] wheel: ui table 1e695df0000 count 26 capacity 26
+[12:33:22] wheel: ui table moved to 000001E695DF0000 with a 7AB43987 record (label 7AB43987) ok
+[12:33:22] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[12:33:22] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[12:33:22] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[12:33:22] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[12:33:22] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[12:33:22] wheel: clone 000001E695E20000 (754F2614) from template 12eac4110 (4 self-pointers rebased, asset 224 bytes)
+[12:33:22] wheel: station 3 (754F2614) added to the wheel at slot 25 (wheel now 26, total 145)
+[12:33:22] wheel: 754F2614's logo is the new texture 15B1E452DCA00FA5
+[12:33:22] wheel: ui table 1e695df0000 count 27 capacity 27
+[12:33:22] wheel: ui table moved to 000001E695DF0000 with a 754F2614 record (label 754F2614) ok
+[12:33:22] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[12:33:22] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[12:33:22] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[12:33:22] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[12:33:22] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[12:33:22] wheel: clone 000001E6B17F0000 (BAAF30D3) from template 12eac4110 (4 self-pointers rebased, asset 224 bytes)
+[12:33:22] wheel: station 4 (BAAF30D3) added to the wheel at slot 26 (wheel now 27, total 146)
+[12:33:22] wheel: BAAF30D3's logo is the new texture 47FDD2318B186722
+[12:33:22] wheel: ui table 1e695df0000 count 28 capacity 28
+[12:33:22] wheel: ui table moved to 000001E695DF0000 with a BAAF30D3 record (label BAAF30D3) ok
+[12:33:22] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[12:33:22] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[12:33:22] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[12:33:22] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[12:33:22] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[12:33:22] wheel: clone 000001E6B1800000 (E22BFFCC) from template 12eac4110 (4 self-pointers rebased, asset 224 bytes)
+[12:33:22] wheel: station 5 (E22BFFCC) added to the wheel at slot 27 (wheel now 28, total 147)
+[12:33:22] wheel: E22BFFCC's logo is the new texture FD7761C7000CD55C
+[12:33:22] wheel: ui table 1e695df0000 count 29 capacity 29
+[12:33:22] wheel: ui table moved to 000001E695DF0000 with a E22BFFCC record (label E22BFFCC) ok
+[12:33:22] spotify: follow car radio power OFF (parked fade)
+[12:33:22] custom-radio: on foot, no car radio to restore; the restore wait is over
+[12:33:22] radio HUD: for VISE's overlay: body font ready, heading font ready, 41 button pictures
+[12:33:22] game-sound: Custom set to songs only (no ads or talk segments)
+[12:33:22] radiovol: game volume sliders 10 10 10 10 10 0
+[12:33:22] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[12:33:22] radio HUD: renderer=window
+[12:33:22] native radio: Custom gets its own shuffle bag (18 slots)
+[12:33:22] native radio: station 1 gets its own shuffle bag (18 slots)
+[12:33:22] native radio: station 2 gets its own shuffle bag (18 slots)
+[12:33:22] native radio: station 3 gets its own shuffle bag (18 slots)
+[12:33:22] native radio: station 4 gets its own shuffle bag (18 slots)
+[12:33:22] native radio: station 5 gets its own shuffle bag (18 slots)
+[12:33:22] native radio: Custom gets its own track table
+[12:33:22] native radio: station 1 gets its own track table
+[12:33:22] native radio: station 2 gets its own track table
+[12:33:22] native radio: station 3 gets its own track table
+[12:33:22] native radio: station 4 gets its own track table
+[12:33:22] native radio: station 5 gets its own track table
+[12:33:22] world mix: Custom is off the radio wheel: cars and places don't pick it
+[12:33:22] stations: Custom taken off the radio wheel (Custom on the radio wheel: off)
+[12:33:23] plex: got Rivals - This Water Seems Shallow (mp3, 0.6 s)
+[12:33:25] radio HUD: VISE overlay bound (HUD callback)
+[12:33:25] radio HUD: renderer=VISE
+[12:33:25] radios: radio object 0002005F6B2C13F4: off (station 00000000)
+[12:33:25] bar: watching the swap chain's size (VISE's overlay draws in it)
+[12:33:25] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[12:33:34] radios: radio object 000202BF6B2C13FE: off (station 00000000)
+[12:33:39] native radio: station 3's track starts (sound 002FFEA2)
+[12:33:39] native radio: station 3's track starts (sound 002FFEA2)
+[12:33:39] native radio: station 3's voice plays your music (song FF81, buffer 3)
+[12:33:39] native radio: Custom's voice playing
+[12:33:39] native radio: 0 s of music played; music in 0.0/s, taken 0.0/s (+0.000%); cushion 0.00 s, rebuilt 0, waiting pumps 1; lowest game buffer 0 bytes, short pumps 0, cushion used 0
+[12:33:39] custom-radio: your station Plex Stations: music runs
+[12:33:39] level: Just For Laughs - that's right, wrap that skin back around that chicken 🙂‍↕️ @MarshaWarfieldComedian: measured -20.1 LUFS, gain +8.1 dB
+[12:33:39] custom-radio: [Stand Up Comedy] Just For Laughs - that's right, wrap that skin back around that chicken 🙂‍↕️ @MarshaWarfieldComedian
+[12:33:39] custom-radio: radio clock: 16 s away, on to 0:15
+[12:33:48] youtube: saved kHC91DUzk54 in 8.5 s (0.6 MiB)
+[12:33:48] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[12:33:48] custom-radio: car radio off
+[12:33:48] custom-radio: game radio station F2082835 (wheel current=clone: 0)
+[12:33:48] radios: radio object 0002005F6B2C13F4: off (station F2082835)
+[12:33:50] level: background measuring done: 1 songs in 0 s
+[12:33:50] radios: a radio object is gone
+[12:33:53] radio HUD: opener held but no car HUD; quick-select=unknown, recent metadata=0
+[12:33:53] custom-radio: game radio station BAAF30D3 = your station Dubstep (wheel current=clone: 0)
+[12:33:53] custom-radio: car radio on
+[12:33:53] custom-radio: the controls follow your station Dubstep
+[12:33:53] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[12:33:53] native radio: station 4's track starts (sound 002FFEA6)
+[12:33:53] native radio: station 4's track starts (sound 002FFEA6)
+[12:33:53] native radio: station 4's track starts (sound 002FFEA6)
+[12:33:53] native radio: station 4's voice plays your music (song FF82, buffer 4)
+[12:33:53] custom-radio: your station Dubstep: music runs
+[12:33:53] level: Flux Pavilion & Skism, Foreign Beggars - Jump Back: not measured yet (measuring it now)
+[12:33:53] custom-radio: [Dubstep] Flux Pavilion & Skism, Foreign Beggars - Jump Back
+[12:33:54] custom-radio: radio clock: 30 s away, on to 0:29
+[12:33:54] song: the radio wheel now gets Custom's song / artist lines
+[12:33:54] radios: radio object 0002005F6B2C13F4: on (station BAAF30D3)
+[12:33:54] level: measured the playing song: -7.2 LUFS (0.4 s to measure)
+[12:33:54] level: Flux Pavilion & Skism, Foreign Beggars - Jump Back: measured -7.2 LUFS, gain now -4.8 dB
+[12:33:55] plex: got Knife Party - Centipede (flac, 1.1 s)
+[12:33:56] custom-radio: car radio off
+[12:33:56] native radio: a voice of station buffer 4 ended after 2.5 s (playing; position 3130366 of 481352000; 0.71 s of music ready)
+[12:33:56] radios: radio object 0002005F6B2C13F4: off (station BAAF30D3)
+[12:33:56] radio HUD: car exit, quick-select shown, last query 422 ms ago
+[12:33:57] custom-radio: your station Dubstep: music stops
+[12:33:58] custom-radio: game radio station CB0A5A32 = your station Fuck yes (wheel current=clone: 0)
+[12:33:58] custom-radio: car radio on
+[12:33:58] custom-radio: the controls follow your station Fuck yes
+[12:33:58] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[12:33:58] native radio: station 1's track starts (sound 002FFE9A)
+[12:33:58] radio HUD: opener held but no car HUD; quick-select=shown, recent metadata=1
+[12:33:58] native radio: station 1's track starts (sound 002FFE9A)
+[12:33:58] native radio: station 1's track starts (sound 002FFE9A)
+[12:33:58] native radio: station 1's voice plays your music (song FF7F, buffer 1)
+[12:33:58] custom-radio: your station Fuck yes: music runs
+[12:33:58] level: Rivals - This Water Seems Shallow: not measured yet (measuring it now)
+[12:33:58] custom-radio: [Fuck yes] Rivals - This Water Seems Shallow
+[12:33:58] radios: radio object 0002005F6B2C13F4: on (station CB0A5A32)
+[12:33:58] custom-radio: radio clock: 35 s away, on to 0:34
+[12:33:59] level: measured the playing song: -8.6 LUFS (0.3 s to measure)
+[12:33:59] level: Rivals - This Water Seems Shallow: measured -8.6 LUFS, gain now -3.4 dB
+[12:33:59] custom-radio: game radio station 7AB43987 = your station in the vibe feels (wheel current=clone: 0)
+[12:33:59] custom-radio: the controls follow your station in the vibe feels
+[12:33:59] native radio: a voice of station buffer 1 ended after 1.0 s (playing; position 3454974 of 481352000; 0.70 s of music ready)
+[12:33:59] native radio: station 2's track starts (sound 002FFE9E)
+[12:33:59] native radio: station 2's track starts (sound 002FFE9E)
+[12:33:59] native radio: station 2's track starts (sound 002FFE9E)
+[12:33:59] native radio: station 2's voice plays your music (song FF80, buffer 2)
+[12:33:59] custom-radio: your station in the vibe feels: music runs
+[12:33:59] level: Wifisfuneral, Coi Leray - Lost In Time (feat. Coi Leray): not measured yet (measuring it now)
+[12:33:59] custom-radio: [in the vibe feels] Wifisfuneral, Coi Leray - Lost In Time (feat. Coi Leray)
+[12:34:00] custom-radio: radio clock: 36 s away, on to 0:35
+[12:34:00] plex: got Novelists - Ravage (flac, 1.1 s)
+[12:34:00] radios: radio object 0002005F6B2C13F4: on (station 7AB43987)
+[12:34:00] level: measured the playing song: -9.2 LUFS (0.2 s to measure)
+[12:34:00] plex: got Avery Anna - Breakup Over Breakfast (mp3, 0.4 s)
+[12:34:00] level: Wifisfuneral, Coi Leray - Lost In Time (feat. Coi Leray): measured -9.2 LUFS, gain now -2.8 dB
+[12:34:01] custom-radio: game radio station 754F2614 = your station Plex Stations (wheel current=clone: 0)
+[12:34:01] custom-radio: the controls follow your station Plex Stations
+[12:34:01] native radio: a voice of station buffer 2 ended after 1.4 s (playing; position 3600382 of 481352000; 0.72 s of music ready)
+[12:34:01] custom-radio: your station Fuck yes: music stops
+[12:34:01] radios: radio object 0002005F6B2C13F4: on (station 754F2614)
+[12:34:02] custom-radio: game radio station BAAF30D3 = your station Dubstep (wheel current=clone: 0)
+[12:34:02] custom-radio: the controls follow your station Dubstep
+[12:34:02] custom-radio: your station Dubstep: music runs
+[12:34:02] custom-radio: radio clock: 4 s away, on to 0:39
+[12:34:02] native radio: station 4's track starts (sound 002FFEA6)
+[12:34:02] native radio: station 4's track starts (sound 002FFEA6)
+[12:34:02] radios: radio object 0002005F6B2C13F4: on (station BAAF30D3)
+[12:34:02] native radio: station 4's track starts (sound 002FFEA6)
+[12:34:02] native radio: station 4's voice plays your music (song FF82, buffer 4)
+[12:34:02] custom-radio: your station in the vibe feels: music stops
+[12:34:03] custom-radio: game radio station E22BFFCC = your station Trapaholics (wheel current=clone: 0)
+[12:34:03] custom-radio: the controls follow your station Trapaholics
+[12:34:03] native radio: a voice of station buffer 4 ended after 1.3 s (playing; position 3838974 of 481352000; 0.72 s of music ready)
+[12:34:03] native radio: station 5's track starts (sound 002FFEAA)
+[12:34:03] radios: radio object 0002005F6B2C13F4: on (station E22BFFCC)
+[12:34:03] native radio: station 5's track starts (sound 002FFEAA)
+[12:34:03] native radio: station 5's voice plays your music (song FF83, buffer 5)
+[12:34:03] custom-radio: your station Trapaholics: music runs
+[12:34:03] level: Gucci Mane - Feel Like Cookin: measured -8.8 LUFS, gain -3.2 dB
+[12:34:03] custom-radio: [Trapaholics] Gucci Mane - Feel Like Cookin
+[12:34:03] custom-radio: radio clock: 40 s away, on to 0:39
+[12:34:04] plex: got Waka Flocka Flame, Eldorado Red & Mitchy Slick - Gold And Platinum [Prod. By Southside On The Track] (mp3, 0.5 s)
+[12:34:05] custom-radio: game radio station BAAF30D3 = your station Dubstep (wheel current=clone: 0)
+[12:34:05] custom-radio: the controls follow your station Dubstep
+[12:34:05] native radio: a voice of station buffer 5 ended after 1.4 s (playing; position 3981310 of 481352000; 0.72 s of music ready)
+[12:34:05] native radio: station 4's voice plays your music (song FF82, buffer 4)
+[12:34:05] radios: radio object 0002005F6B2C13F4: on (station BAAF30D3)
+[12:34:05] custom-radio: game radio station 754F2614 = your station Plex Stations (wheel current=clone: 0)
+[12:34:05] custom-radio: the controls follow your station Plex Stations
+[12:34:05] native radio: a voice of station buffer 4 ended after 0.1 s (playing; position 4007934 of 481352000; 0.72 s of music ready)
+[12:34:05] radios: radio object 0002005F6B2C13F4: on (station 754F2614)
+[12:34:06] custom-radio: Plex Stations: source 2/9: Rap Caviar
+[12:34:06] bar: VISE overlay draws at 1920x1080 (game window 1920x1080)
+[12:34:06] radio HUD: VISE loaded the body font (27 px letters, 34.2 px line)
+[12:34:06] radio HUD: VISE loaded the heading font (25 px letters, 32.7 px line)
+[12:34:06] level: DaBaby - Find My Way (Official Music Video): measured -12.3 LUFS, gain +0.3 dB
+[12:34:06] custom-radio: [Rap Caviar] DaBaby - Find My Way (Official Music Video)
+[12:34:06] custom-radio: your station Trapaholics: music stops
+[12:34:07] custom-radio: your station Dubstep: music stops
+[12:34:08] radios: radio object 000200A76B2C140A: on (station 52D5C2C4)
+[12:34:10] youtube: saved rTVjstuyuJU in 4.3 s (2.0 MiB)
+[12:34:10] level: background measuring done: 1 songs in 0 s
+[12:34:16] custom-radio: Plex Stations: source 3/9: Hot 2027 releases
+[12:34:16] level: Lady Gaga, Bruno Mars - Die With A Smile (Official Music Video): measured -10.9 LUFS, gain -1.1 dB
+[12:34:16] custom-radio: [Hot 2027 releases] Lady Gaga, Bruno Mars - Die With A Smile (Official Music Video)
+[12:34:19] custom-radio: Plex Stations: source 4/9: Rockk
+[12:34:19] level: Novelists - Ravage: not measured yet (measuring it now)
+[12:34:19] custom-radio: [Rockk] Novelists - Ravage
+[12:34:19] level: measured the playing song: -8.1 LUFS (0.4 s to measure)
+[12:34:19] plex: got Deftones - Be Quiet and Drive (Far Away) (mp3, 0.5 s)
+[12:34:19] level: Novelists - Ravage: measured -8.1 LUFS, gain now -3.9 dB
+[12:34:20] custom-radio: Plex Stations: source 5/9: Actual classics
+[12:34:20] level: Frank Ocean - Forrest Gump: not measured yet (measuring it now)
+[12:34:20] custom-radio: [Actual classics] Frank Ocean - Forrest Gump
+[12:34:20] level: measured the playing song: -11.7 LUFS (0.3 s to measure)
+[12:34:20] level: Frank Ocean - Forrest Gump: measured -11.7 LUFS, gain now -0.3 dB
+[12:34:21] plex: got Black Eyed Peas - Rock That Body (flac, 1.0 s)
+[12:34:23] custom-radio: Plex Stations: source 6/9: That dope vibey shit thats good yeah
+[12:34:23] level: Avery Anna - Breakup Over Breakfast: not measured yet (measuring it now)
+[12:34:23] custom-radio: [That dope vibey shit thats good yeah] Avery Anna - Breakup Over Breakfast
+[12:34:23] level: measured the playing song: -7.4 LUFS (0.2 s to measure)
+[12:34:23] plex: got Belly, The Weeknd, Young Thug - Better Believe (mp3, 0.4 s)
+[12:34:23] level: Avery Anna - Breakup Over Breakfast: measured -7.4 LUFS, gain now -4.6 dB
+[12:34:25] custom-radio: Plex Stations: source 7/9: Off the HEAZ
+[12:34:25] level: $uicideboy$ & Travis Barker feat. Munky - DON'T TRUST ANYONE!: measured -6.8 LUFS, gain -5.2 dB
+[12:34:25] custom-radio: [Off the HEAZ] $uicideboy$ & Travis Barker feat. Munky - DON'T TRUST ANYONE!
+[12:34:26] plex: got $NOT feat. A$AP Rocky - Doja (flac, 0.7 s)
+[12:34:26] youtube: saved 850IP1bKV2g in 10.3 s (2.7 MiB)
+[12:34:28] level: background measuring done: 1 songs in 1 s
+[12:34:30] custom-radio: Off the HEAZ volume 65
+[12:34:30] custom-radio: Off the HEAZ volume 70
+[12:34:30] custom-radio: Off the HEAZ volume 75
+[12:34:30] custom-radio: Off the HEAZ volume 80
+[12:34:31] custom-radio: Off the HEAZ volume 85
+[12:34:31] custom-radio: Off the HEAZ volume 90
+[12:34:31] custom-radio: Off the HEAZ volume 95
+[12:34:32] stations: Off the HEAZ in Plex Stations: volume 95
+[12:34:33] custom-radio: Off the HEAZ volume 90
+[12:34:34] custom-radio: Off the HEAZ volume 85
+[12:34:34] custom-radio: Off the HEAZ volume 80
+[12:34:34] custom-radio: Off the HEAZ volume 75
+[12:34:35] stations: Off the HEAZ in Plex Stations: volume 75
+[12:34:35] custom-radio: Off the HEAZ volume 70
+[12:34:36] stations: Off the HEAZ in Plex Stations: volume 70
+[12:34:36] custom-radio: Plex Stations: source 8/9: Good EDM
+[12:34:37] plex: got Skrillex, Nai Barghouti - XENA (flac, 1.0 s)
+[12:34:38] plex: got Dombresky, Jaded - Sound Of The Drums (flac, 0.9 s)
+[12:34:38] level: Dombresky, Jaded - Sound Of The Drums: not measured yet (measuring it now)
+[12:34:38] custom-radio: [Good EDM] Dombresky, Jaded - Sound Of The Drums
+[12:34:38] level: measured the playing song: -7.5 LUFS (0.3 s to measure)
+[12:34:39] level: Dombresky, Jaded - Sound Of The Drums: measured -7.5 LUFS, gain now -4.5 dB
+[12:34:39] native radio: 66 s of music played; music in 0.0/s, taken 52814.5/s (+0.000%); cushion 0.73 s, rebuilt 3, waiting pumps 459; lowest game buffer 0 bytes, short pumps 54, cushion used 10
+[12:34:41] custom-radio: Plex Stations: source 9/9: GTA Rock Radio
+[12:34:41] level: Saints Row 2006 - 89.0 Generation X | Saints Row 2006: not measured yet (measuring it now)
+[12:34:41] custom-radio: [GTA Rock Radio] Saints Row 2006 - 89.0 Generation X | Saints Row 2006
+[12:34:42] custom-radio: GTA Rock Radio volume 75
+[12:34:43] stations: GTA Rock Radio in Plex Stations: volume 75
+[12:34:44] custom-radio: Plex Stations: source 1/9: Stand Up Comedy
+[12:34:44] custom-radio: radio clock: back on Stand Up Comedy after 36 s
+[12:34:44] custom-radio: radio clock: 1 song(s) went by, now 0:06 into the next
+[12:34:44] level: Just For Laughs - To "furbaby" or not to "furbaby"? Rhys Nicholson has thoughts.: measured -24.1 LUFS, gain +12.0 dB
+[12:34:44] custom-radio: [Stand Up Comedy] Just For Laughs - To "furbaby" or not to "furbaby"? Rhys Nicholson has thoughts.
+[12:34:45] radio HUD: car exit, quick-select unknown, last query 157 ms ago
+[12:34:46] level: measured the playing song: -7.8 LUFS (4.7 s to measure)
+[12:34:46] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[12:34:47] native radio: Custom's voice stopped
+[12:34:55] youtube: saved PWoMPMgTezw in 11.6 s (6.3 MiB)
+[12:34:56] native radio: sidebar: radio action accepted
+[12:34:56] native radio: sidebar: launching radio tabs
+[12:34:57] level: background measuring done: 1 songs in 1 s
+[12:34:57] native radio: opening Custom Radio Settings
+[12:35:00] native radio: radio context changed: 10 visible rows
+[12:35:07] native radio: radio context changed: 5 visible rows
+[12:35:10] native radio: radio context changed: 10 visible rows
+[12:35:12] native radio: radio context changed: 10 visible rows
+[12:35:14] native radio: radio context changed: 6 visible rows
+[12:35:26] native radio: radio context changed: 10 visible rows
+[12:35:31] native radio: radio context changed: 5 visible rows
+[12:35:34] stations: 89.0 GenX: back on the wheel from the next game start
+[12:35:34] native radio: radio context changed: 10 visible rows
+[12:35:36] native radio: radio context changed: 5 visible rows
+[12:35:37] stations: 89.0 GenX: off the wheel from the next game start
+[12:35:38] native radio: radio context changed: 10 visible rows
+[12:35:39] native radio: radio context changed: 9 visible rows
+[12:35:40] native radio: radio context changed: 10 visible rows
+[12:35:47] native radio: radio context changed: 5 visible rows
+[12:35:48] stations: 89.0 GenX: back on the wheel from the next game start
+[12:35:49] native radio: radio context changed: 10 visible rows
