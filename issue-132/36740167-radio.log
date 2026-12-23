@@ -1,0 +1,1863 @@
+[17:44:26] custom-radio: session started
+[17:44:26] custom-radio: Spotify levels (call 15, dialogue 25, cutscene 20)
+[17:44:26] custom-radio: parked Spotify early fade, range 35.0 m, outside 70%
+[17:44:26] native radio: on (Custom is a station of its own: own track, song and decoder); 90 native stations
+[17:44:26] custom-radio: game audio requested 1, attached 1, auto car 0, tap count 2
+[17:44:26] world mix: any genre: about 25% of the stations picked for cars and 25% for places become Custom (world_genre=any; fixed stations stay)
+[17:44:26] world mix: Custom: about 25.00% of the picks for cars and 25.00% for places
+[17:44:26] custom-radio: 0 music files, mode=wheel, data folder D:\Games\Launchers\Nerr-5.4-d25d5bf-Windows-x64-v3\runtime\bin\plugins\gta6-custom-radio
+[17:44:26] custom-radio: no music files or YouTube links yet; songs put in D:\Games\Launchers\Nerr-5.4-d25d5bf-Windows-x64-v3\runtime\bin\plugins\gta6-custom-radio\music play a few seconds later, and links put in youtube.txt are added
+[17:44:26] custom-radio: Custom starts on its last source: Local Music
+[17:44:26] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[17:44:26] stations: separate_stations=0: Custom holds all your sources (as always); stations\ folders are not on the wheel
+[17:44:26] plex: server http://192.168.68.21:32400, 1 source(s) asked for in plex.txt
+[17:44:26] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[17:44:26] radios: watching the game's radio objects (hook at game+4BF73E0)
+[17:44:26] custom-radio: remembered: last choice Custom
+[17:44:26] logo: using bundled CUSTOM artwork as Custom's logo
+[17:44:26] controller: no PlayStation controller found yet (keeps looking)
+[17:44:26] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[17:44:26] native radio: VISE 0.9 or newer; using the radio's own pause row
+[17:44:26] plex: connected to http://192.168.68.21:32400
+[17:44:26] native radio: sharing pause commands with VISE (verified UI handler)
+[17:44:26] native radio: registered Settings callbacks, 107 rows
+[17:44:26] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[17:44:27] plex: 36 music playlist(s) on the server
+[17:44:28] plex: playlist '❤️ Tracks': 434 song(s)
+[17:44:34] plex: playlist 'All Music': 4106 song(s)
+[17:44:37] plex: playlist 'Fresh ❤️': 1428 song(s)
+[17:44:38] plex: playlist 'My Top Hits': 459 song(s)
+[17:44:38] plex: playlist 'Recently Added': 0 song(s)
+[17:44:38] plex: playlist 'Recently Played': 15 song(s)
+[17:44:38] plex: playlist '80's Synth Music': 16 song(s)
+[17:44:39] plex: playlist 'American Truck Simulator': 71 song(s)
+[17:44:39] plex: playlist 'Awesome 80s': 542 song(s)
+[17:44:40] plex: playlist 'Awesome 90s': 226 song(s)
+[17:44:40] plex: playlist 'Beach House': 69 song(s)
+[17:44:40] plex: playlist 'Bike Ride': 13 song(s)
+[17:44:40] plex: playlist 'BMX Streets': 118 song(s)
+[17:44:40] plex: playlist 'Chillout 80's': 82 song(s)
+[17:44:40] plex: playlist 'Christmas': 40 song(s)
+[17:44:41] plex: playlist 'Deep House': 85 song(s)
+[17:44:41] plex: playlist 'Electronic Jamz': 21 song(s)
+[17:44:41] plex: playlist 'Eros': 68 song(s)
+[17:44:41] plex: playlist 'FH6': 21 song(s)
+[17:44:41] plex: playlist 'FOB Music': 7 song(s)
+[17:44:41] plex: playlist 'Freestyle': 56 song(s)
+[17:44:41] plex: playlist 'Get Hyped Up': 16 song(s)
+[17:44:41] plex: playlist 'Italo-Disco': 79 song(s)
+[17:44:41] plex: playlist 'K-Pop': 32 song(s)
+[17:44:41] plex: playlist 'Meo': 77 song(s)
+[17:44:41] plex: playlist 'Mom's Favorites': 38 song(s)
+[17:44:41] plex: playlist 'Old School Trance': 81 song(s)
+[17:44:42] plex: playlist 'Old Skool Hip-Hop': 269 song(s)
+[17:44:42] plex: playlist 'Old-School NYC': 85 song(s)
+[17:44:42] plex: playlist 'Progressive Trance': 12 song(s)
+[17:44:42] plex: playlist 'Relaxation': 30 song(s)
+[17:44:42] plex: playlist 'SkaterXL': 50 song(s)
+[17:44:42] plex: playlist 'Subwoofer Test': 29 song(s)
+[17:44:42] plex: playlist 'Uplifting 80': 12 song(s)
+[17:44:43] plex: playlist 'Work': 373 song(s)
+[17:44:43] plex: playlist 'Workout': 201 song(s)
+[17:45:33] overlay: game picture 3840x2160, game window 3840x2160
+[17:45:33] controller: reading 1 controller(s) through the runner's SDL3
+[17:45:33] plex: '❤️ Tracks' is now a source on Custom (434 songs)
+[17:45:33] plex: 'All Music' is now a source on Custom (4106 songs)
+[17:45:33] plex: 'Fresh ❤️' is now a source on Custom (1428 songs)
+[17:45:33] plex: 'My Top Hits' is now a source on Custom (459 songs)
+[17:45:33] plex: 'Recently Played' is now a source on Custom (15 songs)
+[17:45:33] plex: '80's Synth Music' is now a source on Custom (16 songs)
+[17:45:33] plex: 'American Truck Simulator' is now a source on Custom (71 songs)
+[17:45:33] plex: 'Awesome 80s' is now a source on Custom (542 songs)
+[17:45:33] plex: 'Awesome 90s' is now a source on Custom (226 songs)
+[17:45:33] plex: 'Beach House' is now a source on Custom (69 songs)
+[17:45:33] plex: 'Bike Ride' is now a source on Custom (13 songs)
+[17:45:33] plex: 'BMX Streets' is now a source on Custom (118 songs)
+[17:45:33] plex: 'Chillout 80's' is now a source on Custom (82 songs)
+[17:45:33] plex: 'Christmas' is now a source on Custom (40 songs)
+[17:45:33] plex: 'Deep House' is now a source on Custom (85 songs)
+[17:45:33] plex: 'Electronic Jamz' is now a source on Custom (21 songs)
+[17:45:33] plex: 'Eros' is now a source on Custom (68 songs)
+[17:45:33] plex: 'FH6' is now a source on Custom (21 songs)
+[17:45:33] plex: 'FOB Music' is now a source on Custom (7 songs)
+[17:45:33] plex: 'Freestyle' is now a source on Custom (56 songs)
+[17:45:33] plex: 'Get Hyped Up' is now a source on Custom (16 songs)
+[17:45:33] plex: 'Italo-Disco' is now a source on Custom (79 songs)
+[17:45:33] plex: 'K-Pop' is now a source on Custom (32 songs)
+[17:45:33] plex: 'Meo' is now a source on Custom (77 songs)
+[17:45:33] plex: 'Mom's Favorites' is now a source on Custom (38 songs)
+[17:45:33] plex: 'Old School Trance' is now a source on Custom (81 songs)
+[17:45:33] plex: 'Old Skool Hip-Hop' is now a source on Custom (269 songs)
+[17:45:33] plex: 'Old-School NYC' is now a source on Custom (85 songs)
+[17:45:33] plex: 'Progressive Trance' is now a source on Custom (12 songs)
+[17:45:33] plex: 'Relaxation' is now a source on Custom (30 songs)
+[17:45:33] plex: 'SkaterXL' is now a source on Custom (50 songs)
+[17:45:33] plex: 'Subwoofer Test' is now a source on Custom (29 songs)
+[17:45:33] plex: 'Uplifting 80' is now a source on Custom (12 songs)
+[17:45:33] plex: 'Work' is now a source on Custom (373 songs)
+[17:45:33] plex: 'Workout' is now a source on Custom (201 songs)
+[17:45:33] logo: Custom's logo comes from VISE's pictures
+[17:45:33] song: entity station lookup found; song lines follow each radio's station exactly
+[17:45:33] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[17:45:33] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[17:45:33] world mix: the game's station list picker answers the mod's own station lists (tuning by name)
+[17:45:33] text: template +00: 00007fff1c511a20 0000002800562c72
+[17:45:33] text: template +10: 00007fff1c511a20 0000002800562c8d
+[17:45:33] text: template +20: 00007fff1c511a20 0000002800562c97
+[17:45:33] text: template +30: 00007fff1c511a20 0000002800562dac
+[17:45:33] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[17:45:33] text: Custom label F60CF1EA now reads "Custom"
+[17:45:33] custom-radio: Custom text label check: exists
+[17:45:33] wheel: obj 10f21e700 count 141 wheel 22
+[17:45:33] wheel: tpl +000: 00279c2e01000000 0e00000000000000 2000000004000000 20279c2e01000000
+[17:45:33] wheel: tpl +020: 70ec497f02000000 e0d64b7f02000000 d0874f7f02000000 a0b34f7f02000000
+[17:45:33] wheel: tpl +040: 9c00deb700000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +060: 0000000000000000 0000000000000000 c875ac7d00008001 0000000000010000
+[17:45:33] wheel: tpl +080: 0000000000000000 0000001001000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +0A0: c771ac7d00008001 0000000000010000 0000000000000000 0000001001000000
+[17:45:33] wheel: tpl +0C0: 0000000000000000 0000000000000000 4d4149d800000000 0000000000000000
+[17:45:33] wheel: tpl +0E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +100: b955ce270009d721 40008710032300e6 0525040000248880 402130920902080b
+[17:45:33] wheel: tpl +120: 0a0000000a000000 0000000000000000 963e8f47a12c9c1d 5c25b354aef5ba95
+[17:45:33] wheel: tpl +140: aff5ba95b977ef9d adf5ba9565adb47c bd77ef9da8fecd76 00000000ffffffff
+[17:45:33] wheel: tpl +160: 7f00000000000000 0000000000000000 00000000e8030000 0000000000000000
+[17:45:33] wheel: tpl +180: 0000000000000000 0100000000000000 98289c2e01000000 0000000000000000
+[17:45:33] wheel: tpl +1A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +1C0: 2400000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +1E0: 0000000000000000 0000000000000000 82d20c5a00008000 0000000000000000
+[17:45:33] wheel: tpl +200: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +220: b42ab66600000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +240: 0000000000000000 0000000000000000 00f9142500000000 ffffffff00000000
+[17:45:33] wheel: tpl +260: 0100000000000000 70299c2e01000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[17:45:33] wheel: tpl +2A0: 0000000000000000 0000000000000000 572fa81e00000000 0000000000000000
+[17:45:33] wheel: tpl +2C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +2E0: 71f9755000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +300: 0000000000000000 0000000000000000 8e84755000000000 0000000000000000
+[17:45:33] wheel: tpl +320: 0000000000000000 0000000000000000 ffffffff00000000 0000000000000000
+[17:45:33] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +360: f0eb860e01000000 0000000000000000 0000000000000000 6425870e01000000
+[17:45:33] wheel: tpl +380: e89c850e01000000 0000000000000000 0000000000000000 6acb5a1d133ce83f
+[17:45:33] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 40a4ee2e01000000
+[17:45:33] wheel: tpl +3C0: 0b00000000000000 0700000000000001 702e042f01000000 1d00000000000000
+[17:45:33] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +400: 0000000000015321 0000000000000000 0000000000804480 0000000000000000
+[17:45:33] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +440: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +480: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +4A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +600: 0000000007000000 0000000000000000 0700000000000000 2507f0bcffffffff
+[17:45:33] wheel: tpl +620: 00000000cdede042 0000000000000000 0000000000000000 0000000000000000
+[17:45:33] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000100000000 0000000000000000
+[17:45:33] wheel: tpl +660: 602d9c2e60060000 7006000000000104 702d9c2e01000000 1100000000000000
+[17:45:33] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[17:45:33] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[17:45:33] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[17:45:33] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[17:45:33] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[17:45:33] wheel: clone 000002A219BD0000 (F60CF1EA) from template 12e9c2700 (4 self-pointers rebased, asset 224 bytes)
+[17:45:33] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[17:45:33] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[17:45:33] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 01000101bc8d2100
+[17:45:33] wheel: obj +020: b0ac9b2e01000000 00000000d48d2100 00c09b2e01000000 01000000fc8d2100
+[17:45:33] wheel: ui table 109de61e0 count 24 capacity 24
+[17:45:33] wheel: ui table moved to 000002A219BE0000 with a F60CF1EA record (label F60CF1EA) ok
+[17:45:33] spotify: follow car radio power OFF (parked fade)
+[17:45:33] custom-radio: on foot, no car radio to restore; the restore wait is over
+[17:45:33] radio HUD: for VISE's overlay: body font ready, heading font ready, 41 button pictures
+[17:45:33] game-sound: Custom set to songs only (no ads or talk segments)
+[17:45:33] radiovol: game volume sliders 10 10 10 10 10 0
+[17:45:33] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[17:45:33] radio HUD: renderer=window
+[17:45:33] native radio: Custom gets its own shuffle bag (18 slots)
+[17:45:33] native radio: Custom gets its own track table
+[17:45:33] plex: got The Cover Girls - Because of You (m4a, 0.7 s)
+[17:45:34] plex: got Naughty By Nature - Written On Ya Kitten (mp3, 0.3 s)
+[17:45:34] radios: radio object 000200726B2B0B9E: off (station 00000000)
+[17:45:35] radio HUD: VISE overlay bound (HUD callback)
+[17:45:35] radio HUD: renderer=VISE
+[17:45:35] bar: watching the swap chain's size (VISE's overlay draws in it)
+[17:45:36] radios: radio object 0002017E6B2B0BA0: off (station 00000000)
+[17:45:49] radios: a radio object is gone
+[17:45:52] native radio: Custom's track starts (sound 002FFE96)
+[17:45:52] native radio: Custom's track starts (sound 002FFE96)
+[17:45:52] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[17:45:52] native radio: Custom's voice playing
+[17:45:52] native radio: 0 s of music played; music in 0.0/s, taken 0.0/s (+0.000%); cushion 0.00 s, rebuilt 0, waiting pumps 1; lowest game buffer 0 bytes, short pumps 0, cushion used 0
+[17:45:52] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[17:45:52] level: Cypress Hill - How I Could Just Kill a Man: not measured yet (measuring it now)
+[17:45:52] custom-radio: [❤️ Tracks] Cypress Hill - How I Could Just Kill a Man
+[17:45:52] custom-radio: wheel label now shows songs, e.g. "Custom"
+[17:45:53] custom-radio: radio clock: 19 s away, on to 0:19
+[17:45:53] plex: got E.G. Daily - Say It, Say It (m4a, 0.3 s)
+[17:45:53] level: measured the playing song: -15.8 LUFS (1.0 s to measure)
+[17:45:54] level: Cypress Hill - How I Could Just Kill a Man: measured -15.8 LUFS, gain now +3.8 dB
+[17:46:01] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[17:46:02] native radio: Custom's voice stopped
+[17:46:44] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[17:46:44] native radio: Custom's voice playing
+[17:46:44] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[17:46:48] native radio: Custom's voice plays your music (song F8D, The Vault's, buffer 0)
+[17:46:48] radios: radio object 000201E76B2B0BB4: on (station 914C61B6)
+[17:46:52] native radio: 21 s of music played; music in 13836.5/s, taken 16849.1/s (+21.773%); cushion 0.33 s, rebuilt 0, waiting pumps 18; lowest game buffer 0 bytes, short pumps 0, cushion used 2
+[17:46:59] native radio: a voice of station buffer 0 ended after 66.8 s (playing; position 4061182 of 481352000; 0.69 s of music ready)
+[17:47:11] native radio: Custom's track starts (sound 002FFE96)
+[17:47:11] native radio: Custom's track starts (sound 002FFE96)
+[17:47:11] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[17:47:39] native radio: a voice of station buffer 0 ended after 28.1 s (playing; position 7918590 of 481352000; 0.34 s of music ready)
+[17:47:52] native radio: 116 s of music played; music in 48307.1/s, taken 75971.2/s (+57.267%); cushion 0.71 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[17:48:24] native radio: a voice of station buffer 0 ended after 95.8 s (playing; position 69158304 of 481352000; 0.71 s of music ready)
+[17:48:24] radios: a radio object is gone
+[17:48:25] native radio: Custom's voice stopped
+[17:48:25] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[17:49:04] native radio: Custom's track starts (sound 002FFE96)
+[17:49:04] native radio: Custom's track starts (sound 002FFE96)
+[17:49:04] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[17:49:04] native radio: Custom's voice playing
+[17:49:04] native radio: 148 s of music played; music in 22297.4/s, taken 21131.9/s (-5.227%); cushion 0.34 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[17:49:04] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[17:49:04] custom-radio: radio clock: 39 s away, on to 2:48
+[17:49:05] native radio: a voice of station buffer 0 ended after 1.0 s (playing; position 16149504 of 481352000; 0.70 s of music ready)
+[17:49:07] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[17:49:07] native radio: Custom's voice stopped
+[17:49:14] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[17:49:14] native radio: Custom's voice playing
+[17:49:14] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[17:49:14] custom-radio: radio clock: 8 s away, on to 2:59
+[17:49:21] native radio: a voice of station buffer 0 ended after 7.2 s (playing; position 17705472 of 481352000; 0.73 s of music ready)
+[17:49:21] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[17:49:36] native radio: a voice of station buffer 0 ended after 14.3 s (playing; position 19085824 of 481352000; 0.68 s of music ready)
+[17:49:37] native radio: Custom's voice stopped
+[17:49:37] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[17:49:44] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[17:49:44] native radio: Custom's voice playing
+[17:49:44] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[17:49:44] custom-radio: radio clock: 7 s away, on to 3:31
+[17:50:04] native radio: 191 s of music played; music in 39389.5/s, taken 34433.5/s (-12.582%); cushion 0.71 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 5, cushion used 3
+[17:50:19] radios: radio object 000200F06B2B0CB4: on (station A7E557A1)
+[17:50:19] radios: radio object 000200F56B2B0CB4: on, on Custom (station F60CF1EA)
+[17:50:22] radios: a radio object is gone
+[17:50:24] level: E.G. Daily - Say It, Say It: not measured yet (measuring it now)
+[17:50:24] custom-radio: [❤️ Tracks] E.G. Daily - Say It, Say It
+[17:50:24] plex: got Calvin Harris - Slow Acid (m4a, 0.3 s)
+[17:50:25] level: measured the playing song: -9.5 LUFS (0.8 s to measure)
+[17:50:25] level: E.G. Daily - Say It, Say It: measured -9.5 LUFS, gain now -2.5 dB
+[17:50:27] native radio: Custom's voice stopped
+[17:50:36] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[17:50:36] native radio: Custom's voice playing
+[17:50:36] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[17:50:39] native radio: Custom's voice stopped
+[17:57:30] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[17:57:30] native radio: Custom's voice playing
+[17:57:30] native radio: 213 s of music played; music in 2427.4/s, taken 2426.5/s (-0.037%); cushion 0.72 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[17:57:30] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[17:57:30] radios: a radio object is gone
+[17:57:32] native radio: a voice of station buffer 0 ended after 467.8 s (playing; position 24162816 of 481352000; 0.73 s of music ready)
+[17:57:32] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[17:57:38] native radio: a voice of station buffer 0 ended after 6.5 s (playing; position 24792064 of 481352000; 0.74 s of music ready)
+[17:57:40] native radio: Custom's voice stopped
+[17:57:40] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[17:57:52] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[17:57:52] native radio: Custom's voice playing
+[17:57:52] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[17:57:52] custom-radio: radio clock: 12 s away, on to 0:25
+[17:57:53] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[17:57:53] custom-radio: car radio off
+[17:57:53] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[17:57:55] native radio: a voice of station buffer 0 ended after 2.7 s (waiting for music; position 26317824 of 481352000; 0.05 s of music ready)
+[17:57:55] native radio: ... it had waited 0.7 s for music
+[17:57:56] native radio: Custom's voice stopped
+[17:58:00] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[17:58:00] native radio: Custom's voice playing
+[17:58:01] radios: a radio object is gone
+[17:58:02] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[17:58:08] native radio: a voice of station buffer 0 ended after 8.3 s (waiting for music; position 26890240 of 481352000; 0.05 s of music ready)
+[17:58:08] native radio: ... it had waited 7.9 s for music
+[17:58:09] native radio: Custom's voice stopped
+[17:58:11] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[17:58:11] native radio: Custom's voice playing
+[17:58:11] native radio: a voice of station buffer 0 ended after 0.2 s (playing; position 27952640 of 481352000; 0.22 s of music ready)
+[17:58:13] native radio: Custom's voice stopped
+[17:58:15] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[17:58:15] native radio: Custom's voice playing
+[17:58:15] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[17:58:15] custom-radio: radio clock: 22 s away, on to 0:49
+[17:58:16] native radio: a voice of station buffer 0 ended after 0.8 s (playing; position 28402176 of 481352000; 0.70 s of music ready)
+[17:58:17] native radio: Custom's voice stopped
+[17:58:17] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[17:58:23] radios: radio object 0002012A6B2B0E9F: off (station A7E557A1)
+[17:58:23] radios: radio object 0002012A6B2B0E9F: off (station 00000000)
+[17:58:27] radios: radio object 0002010F6B2B0E9D: on (station 914C61B6)
+[17:58:27] native radio: Custom's voice playing
+[17:58:27] custom-radio: car radio on
+[17:58:30] native radio: 226 s of music played; music in 13156.7/s, taken 9991.1/s (-24.061%); cushion 0.05 s, rebuilt 3, waiting pumps 1986; lowest game buffer 0 bytes, short pumps 198, cushion used 19
+[17:58:30] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[17:58:38] native radio: a voice of station buffer 0 ended after 10.4 s (waiting for music; position 86514080 of 481352000; 0.05 s of music ready)
+[17:58:38] native radio: ... it had waited 10.0 s for music
+[17:58:38] native radio: a voice of station buffer 0 ended after 0.5 s (waiting for music; position 43008 of 481352000; 0.05 s of music ready)
+[17:58:38] native radio: ... it had waited 0.1 s for music
+[17:58:38] radios: a radio object is gone
+[17:58:40] native radio: Custom's voice stopped
+[17:58:50] native radio: Custom's voice playing
+[17:58:52] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[17:58:54] radios: a radio object is gone
+[17:58:54] radios: radio object 0002037B6B2B0EBE: off (station 00000000)
+[17:59:00] native radio: a voice of station buffer 0 ended after 10.4 s (waiting for music; position 31714304 of 481352000; 0.05 s of music ready)
+[17:59:00] native radio: ... it had waited 10.0 s for music
+[17:59:03] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[17:59:03] radios: a radio object is gone
+[17:59:11] native radio: a voice of station buffer 0 ended after 10.4 s (waiting for music; position 43520 of 481352000; 0.05 s of music ready)
+[17:59:11] native radio: ... it had waited 10.0 s for music
+[17:59:14] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[17:59:22] native radio: a voice of station buffer 0 ended after 10.4 s (waiting for music; position 43008 of 481352000; 0.05 s of music ready)
+[17:59:22] native radio: ... it had waited 10.0 s for music
+[17:59:24] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[17:59:30] native radio: 228 s of music played; music in 0.0/s, taken 1599.6/s (+0.000%); cushion 0.05 s, rebuilt 5, waiting pumps 8574; lowest game buffer 0 bytes, short pumps 290, cushion used 25
+[17:59:32] native radio: a voice of station buffer 0 ended after 10.4 s (waiting for music; position 43520 of 481352000; 0.05 s of music ready)
+[17:59:32] native radio: ... it had waited 10.0 s for music
+[17:59:35] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[17:59:43] native radio: a voice of station buffer 0 ended after 10.4 s (waiting for music; position 45056 of 481352000; 0.05 s of music ready)
+[17:59:43] native radio: ... it had waited 10.0 s for music
+[17:59:45] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[17:59:53] native radio: a voice of station buffer 0 ended after 10.4 s (waiting for music; position 44032 of 481352000; 0.05 s of music ready)
+[17:59:53] native radio: ... it had waited 10.0 s for music
+[17:59:55] native radio: a voice of station buffer 0 ended after 1.4 s (waiting for music; position 43520 of 481352000; 0.05 s of music ready)
+[17:59:55] native radio: ... it had waited 1.0 s for music
+[17:59:57] native radio: Custom's voice stopped
+[17:59:57] native radio: Custom's voice playing
+[17:59:59] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:00:03] native radio: a voice of station buffer 0 ended after 6.3 s (waiting for music; position 334848 of 481352000; 0.05 s of music ready)
+[18:00:03] native radio: ... it had waited 5.9 s for music
+[18:00:04] native radio: Custom's voice stopped
+[18:00:11] native radio: Custom's voice playing
+[18:00:12] native radio: a voice of station buffer 0 ended after 0.2 s (playing; position 1720832 of 481352000; 0.22 s of music ready)
+[18:00:15] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:00:20] native radio: a voice of station buffer 0 ended after 7.4 s (waiting for music; position 1821184 of 481352000; 0.05 s of music ready)
+[18:00:20] native radio: ... it had waited 7.0 s for music
+[18:00:21] native radio: Custom's voice stopped
+[18:00:22] native radio: Custom's voice playing
+[18:00:24] native radio: a voice of station buffer 0 ended after 2.2 s (waiting for music; position 2767360 of 481352000; 0.05 s of music ready)
+[18:00:24] native radio: ... it had waited 1.8 s for music
+[18:00:26] native radio: Custom's voice stopped
+[18:00:28] native radio: Custom's voice playing
+[18:00:30] native radio: 231 s of music played; music in 0.0/s, taken 2420.7/s (+0.000%); cushion 0.05 s, rebuilt 7, waiting pumps 7502; lowest game buffer 0 bytes, short pumps 433, cushion used 37
+[18:00:30] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:00:37] native radio: a voice of station buffer 0 ended after 9.5 s (waiting for music; position 3308032 of 481352000; 0.05 s of music ready)
+[18:00:37] native radio: ... it had waited 9.1 s for music
+[18:00:39] native radio: Custom's voice stopped
+[18:00:39] native radio: Custom's voice playing
+[18:00:39] radios: radio object 000202376B2B0F27: off (station 00000000)
+[18:00:39] radios: radio object 0002023A6B2B0F27: off (station 00000000)
+[18:00:39] radios: radio object 0002023E6B2B0F27: off (station 00000000)
+[18:00:40] radios: radio object 0002025A6B2B0F27: off, on Custom (station F60CF1EA)
+[18:00:40] radios: radio object 0002025A6B2B0F27: off (station 00000000)
+[18:00:41] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:00:48] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[18:00:49] native radio: Custom's voice stopped
+[18:02:06] native radio: Custom's voice playing
+[18:02:06] native radio: 231 s of music played; music in 0.0/s, taken 198.3/s (+0.000%); cushion 0.05 s, rebuilt 1, waiting pumps 2948; lowest game buffer 0 bytes, short pumps 58, cushion used 5
+[18:02:16] native radio: a voice of station buffer 0 ended after 97.5 s (waiting for music; position 4394496 of 481352000; 0.05 s of music ready)
+[18:02:16] native radio: ... it had waited 97.1 s for music
+[18:02:18] radios: a radio object is gone
+[18:02:18] radios: a radio object is gone
+[18:02:18] radios: a radio object is gone
+[18:02:19] radios: a radio object is gone
+[18:02:19] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:02:27] native radio: a voice of station buffer 0 ended after 10.4 s (waiting for music; position 43520 of 481352000; 0.05 s of music ready)
+[18:02:27] native radio: ... it had waited 10.0 s for music
+[18:02:30] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:02:38] native radio: a voice of station buffer 0 ended after 10.4 s (waiting for music; position 43520 of 481352000; 0.05 s of music ready)
+[18:02:38] native radio: ... it had waited 10.0 s for music
+[18:02:40] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:02:44] native radio: a voice of station buffer 0 ended after 6.1 s (waiting for music; position 44032 of 481352000; 0.05 s of music ready)
+[18:02:44] native radio: ... it had waited 5.7 s for music
+[18:02:47] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:02:51] native radio: a voice of station buffer 0 ended after 6.8 s (waiting for music; position 696320 of 481352000; 0.05 s of music ready)
+[18:02:51] native radio: ... it had waited 6.4 s for music
+[18:02:54] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:02:58] native radio: a voice of station buffer 0 ended after 6.4 s (waiting for music; position 1385472 of 481352000; 0.05 s of music ready)
+[18:02:58] native radio: ... it had waited 6.0 s for music
+[18:03:02] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:03:04] native radio: a voice of station buffer 0 ended after 4.5 s (waiting for music; position 2126336 of 481352000; 0.05 s of music ready)
+[18:03:04] native radio: ... it had waited 4.1 s for music
+[18:03:05] native radio: a voice of station buffer 0 ended after 1.0 s (waiting for music; position 2577408 of 481352000; 0.05 s of music ready)
+[18:03:05] native radio: ... it had waited 0.6 s for music
+[18:03:06] native radio: 234 s of music played; music in 0.0/s, taken 2559.4/s (+0.000%); cushion 0.05 s, rebuilt 8, waiting pumps 10008; lowest game buffer 0 bytes, short pumps 464, cushion used 40
+[18:03:07] native radio: a voice of station buffer 0 ended after 1.4 s (waiting for music; position 2700800 of 481352000; 0.05 s of music ready)
+[18:03:07] native radio: ... it had waited 1.0 s for music
+[18:03:08] radios: radio object 000201F36B2B0FBC: off (station A7E557A1)
+[18:03:08] radios: radio object 000201F66B2B0FBC: off (station A7E557A1)
+[18:03:08] native radio: Custom's voice stopped
+[18:03:09] radios: radio object 000201F36B2B0FBC: off (station 00000000)
+[18:03:09] radios: radio object 000201F66B2B0FBC: off (station 00000000)
+[18:03:09] radios: radio object 000201F86B2B0FBC: off (station 00000000)
+[18:03:09] radios: radio object 000201FA6B2B0FBC: off (station 00000000)
+[18:03:09] radios: radio object 000201F76B2B0FBC: off (station 00000000)
+[18:03:09] radios: radio object 000201FB6B2B0FBC: off (station A7E557A1)
+[18:03:09] radios: radio object 000201FE6B2B0FBC: off (station A7E557A1)
+[18:03:09] radios: radio object 000201FB6B2B0FBC: off (station 00000000)
+[18:03:09] radios: radio object 000201FE6B2B0FBC: off (station 00000000)
+[18:03:09] radios: radio object 000202176B2B0FBD: off (station 00000000)
+[18:03:09] radios: radio object 000202186B2B0FBD: off (station 00000000)
+[18:03:09] radios: radio object 000202196B2B0FBD: off (station 00000000)
+[18:03:09] radios: radio object 0002021A6B2B0FBD: off (station 00000000)
+[18:03:09] radios: radio object 0002021C6B2B0FBD: off (station 00000000)
+[18:03:09] radios: radio object 0002021D6B2B0FBD: off (station 00000000)
+[18:03:09] radios: radio object 0002022D6B2B0FBD: off (station 00000000)
+[18:03:10] native radio: Custom's voice playing
+[18:03:13] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:03:13] native radio: a voice of station buffer 0 ended after 2.7 s (waiting for music; position 3145728 of 481352000; 0.05 s of music ready)
+[18:03:13] native radio: ... it had waited 2.4 s for music
+[18:03:13] radios: radio object 000202A86B2B0FC1: off (station 00000000)
+[18:03:13] radios: radio object 000202A36B2B0FC1: off (station 00000000)
+[18:03:13] radios: radio object 000202A56B2B0FC1: off (station 00000000)
+[18:03:13] radios: radio object 000202AD6B2B0FC1: off (station A7E557A1)
+[18:03:13] radios: radio object 000202AF6B2B0FC1: off (station A7E557A1)
+[18:03:13] radios: radio object 000202AE6B2B0FC1: off (station A7E557A1)
+[18:03:13] radios: radio object 000202B06B2B0FC1: off (station A7E557A1)
+[18:03:13] radios: radio object 000202B46B2B0FC1: off (station A7E557A1)
+[18:03:13] radios: radio object 000202B26B2B0FC1: off (station A7E557A1)
+[18:03:13] radios: radio object 000202B36B2B0FC1: off (station A7E557A1)
+[18:03:13] radios: radio object 000202AD6B2B0FC1: off (station 00000000)
+[18:03:13] radios: radio object 000202AF6B2B0FC1: off (station 00000000)
+[18:03:13] radios: radio object 000202AE6B2B0FC1: off (station 00000000)
+[18:03:13] radios: radio object 000202B06B2B0FC1: off (station 00000000)
+[18:03:13] radios: radio object 000202B46B2B0FC1: off (station 00000000)
+[18:03:13] radios: radio object 000202B26B2B0FC1: off (station 00000000)
+[18:03:13] radios: radio object 000202B36B2B0FC1: off (station 00000000)
+[18:03:13] radios: radio object 000202B66B2B0FC1: off (station 00000000)
+[18:03:14] radios: radio object 000202C16B2B0FC1: off (station 00000000)
+[18:03:14] radios: radio object 000202C06B2B0FC1: off (station 00000000)
+[18:03:14] radios: radio object 000202C36B2B0FC1: off (station 00000000)
+[18:03:16] radios: radio object 000203316B2B0FC3: off (station 00000000)
+[18:03:16] radios: radio object 000203376B2B0FC3: off (station A7E557A1)
+[18:03:16] radios: radio object 0002033B6B2B0FC3: off (station A7E557A1)
+[18:03:16] radios: radio object 000203386B2B0FC3: off (station A7E557A1)
+[18:03:16] radios: radio object 0002033A6B2B0FC3: off (station A7E557A1)
+[18:03:16] radios: radio object 000203396B2B0FC3: off (station A7E557A1)
+[18:03:16] radios: radio object 0002033C6B2B0FC3: off (station A7E557A1)
+[18:03:16] radios: radio object 000203366B2B0FC3: off (station A7E557A1)
+[18:03:16] radios: radio object 0002033D6B2B0FC3: off (station A7E557A1)
+[18:03:16] radios: radio object 000203376B2B0FC3: off (station 00000000)
+[18:03:16] radios: radio object 0002033B6B2B0FC3: off (station 00000000)
+[18:03:16] radios: radio object 000203386B2B0FC3: off (station 00000000)
+[18:03:16] radios: radio object 0002033A6B2B0FC3: off (station 00000000)
+[18:03:16] radios: radio object 000203396B2B0FC3: off (station 00000000)
+[18:03:16] radios: radio object 0002033C6B2B0FC3: off (station 00000000)
+[18:03:16] radios: radio object 000203366B2B0FC3: off (station 00000000)
+[18:03:16] radios: radio object 0002033D6B2B0FC3: off (station 00000000)
+[18:03:16] radios: radio object 0002033E6B2B0FC3: off (station 00000000)
+[18:03:16] radios: radio object 000203436B2B0FC4: off (station 00000000)
+[18:03:16] radios: radio object 000203446B2B0FC4: off (station 00000000)
+[18:03:16] radios: radio object 000203406B2B0FC4: off (station 00000000)
+[18:03:16] radios: radio object 000203476B2B0FC4: off (station 00000000)
+[18:03:16] radios: radio object 000203516B2B0FC4: off (station 00000000)
+[18:03:17] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:03:18] native radio: a voice of station buffer 0 ended after 3.6 s (waiting for music; position 3531262 of 481352000; 0.05 s of music ready)
+[18:03:18] native radio: ... it had waited 3.2 s for music
+[18:03:18] radios: a radio object is gone
+[18:03:18] radios: a radio object is gone
+[18:03:19] radios: a radio object is gone
+[18:03:19] native radio: Custom's voice stopped
+[18:03:21] radios: a radio object is gone
+[18:03:21] radios: a radio object is gone
+[18:03:21] native radio: Custom's voice playing
+[18:03:21] radios: a radio object is gone
+[18:03:22] radios: a radio object is gone
+[18:03:23] radios: a radio object is gone
+[18:03:23] radios: a radio object is gone
+[18:03:23] radios: a radio object is gone
+[18:03:23] radios: a radio object is gone
+[18:03:23] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:03:24] radios: a radio object is gone
+[18:03:24] radios: a radio object is gone
+[18:03:24] radios: a radio object is gone
+[18:03:25] radios: a radio object is gone
+[18:03:25] radios: a radio object is gone
+[18:03:25] radios: a radio object is gone
+[18:03:28] radios: a radio object is gone
+[18:03:28] radios: a radio object is gone
+[18:03:28] radios: a radio object is gone
+[18:03:28] radios: a radio object is gone
+[18:03:28] radios: a radio object is gone
+[18:03:28] radios: a radio object is gone
+[18:03:28] radios: a radio object is gone
+[18:03:28] radios: a radio object is gone
+[18:03:28] radios: a radio object is gone
+[18:03:28] radios: a radio object is gone
+[18:03:28] radios: a radio object is gone
+[18:03:28] radios: a radio object is gone
+[18:03:28] radios: a radio object is gone
+[18:03:28] radios: a radio object is gone
+[18:03:28] radios: a radio object is gone
+[18:03:32] native radio: a voice of station buffer 0 ended after 10.4 s (waiting for music; position 4189694 of 481352000; 0.05 s of music ready)
+[18:03:32] native radio: ... it had waited 10.0 s for music
+[18:03:34] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:03:42] native radio: a voice of station buffer 0 ended after 10.4 s (waiting for music; position 43516 of 481352000; 0.05 s of music ready)
+[18:03:42] native radio: ... it had waited 10.0 s for music
+[18:03:45] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:03:53] native radio: a voice of station buffer 0 ended after 10.4 s (waiting for music; position 43516 of 481352000; 0.05 s of music ready)
+[18:03:53] native radio: ... it had waited 10.0 s for music
+[18:03:55] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:03:58] radios: radio object 000203DA6B2B0FEE: off (station CBC02B72)
+[18:03:58] radios: radio object 000203DA6B2B0FEE: off (station 00000000)
+[18:04:06] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:04:06] native radio: 237 s of music played; music in 0.0/s, taken 2239.4/s (+0.000%); cushion 0.05 s, rebuilt 7, waiting pumps 9129; lowest game buffer 0 bytes, short pumps 406, cushion used 35
+[18:04:07] radios: radio object 000200A66B2B0FF6: off (station 00000000)
+[18:04:07] radios: radio object 000200A76B2B0FF6: off (station 00000000)
+[18:04:07] radios: radio object 000200A86B2B0FF6: off (station 00000000)
+[18:04:07] radios: radio object 000200AD6B2B0FF7: off (station 00000000)
+[18:04:07] radios: radio object 000200B56B2B0FF7: off (station 00000000)
+[18:04:07] radios: radio object 000200C76B2B0FF7: off (station 00000000)
+[18:04:07] radios: radio object 000200C96B2B0FF7: off (station 00000000)
+[18:04:07] radios: radio object 000200CA6B2B0FF7: off (station 00000000)
+[18:04:07] radios: radio object 000200C86B2B0FF7: off (station 00000000)
+[18:04:07] radios: radio object 000200CC6B2B0FF7: off (station A9A65866)
+[18:04:07] radios: radio object 000200CC6B2B0FF7: off (station 00000000)
+[18:04:11] native radio: Custom's voice stopped
+[18:04:13] native radio: Custom's voice playing
+[18:04:15] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:04:17] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[18:04:18] native radio: Custom's voice stopped
+[18:05:14] native radio: Custom's voice playing
+[18:05:14] native radio: 237 s of music played; music in 0.0/s, taken 286.2/s (+0.000%); cushion 0.05 s, rebuilt 1, waiting pumps 1077; lowest game buffer 0 bytes, short pumps 58, cushion used 5
+[18:05:16] native radio: Custom's voice stopped
+[18:05:30] native radio: Custom's voice playing
+[18:05:35] radios: a radio object is gone
+[18:05:35] radios: radio object 000200C76B2B0FF7: on, on Custom (station F60CF1EA)
+[18:05:35] radios: radio object 000200C96B2B0FF7: on, on Custom (station F60CF1EA)
+[18:05:35] radios: radio object 000200CA6B2B0FF7: on, on Custom (station F60CF1EA)
+[18:05:35] radios: radio object 000200C86B2B0FF7: on, on Custom (station F60CF1EA)
+[18:05:37] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:05:41] radios: radio object 000200C86B2B0FF7: off (station 00000000)
+[18:05:43] radios: radio object 000200C76B2B0FF7: off, on Custom (station F60CF1EA)
+[18:05:44] radios: radio object 000200C76B2B0FF7: off (station 00000000)
+[18:05:48] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:05:51] radios: a radio object is gone
+[18:05:51] radios: a radio object is gone
+[18:05:51] radios: a radio object is gone
+[18:05:51] radios: a radio object is gone
+[18:05:51] radios: a radio object is gone
+[18:05:51] radios: a radio object is gone
+[18:05:51] radios: a radio object is gone
+[18:05:51] radios: a radio object is gone
+[18:05:52] radios: a radio object is gone
+[18:05:52] radios: a radio object is gone
+[18:05:53] native radio: Custom's voice stopped
+[18:06:01] native radio: Custom's voice playing
+[18:06:03] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:06:11] native radio: Custom's voice stopped
+[18:06:20] native radio: Custom's voice playing
+[18:06:20] native radio: 239 s of music played; music in 0.0/s, taken 1236.5/s (+0.000%); cushion 0.34 s, rebuilt 4, waiting pumps 5319; lowest game buffer 0 bytes, short pumps 232, cushion used 21
+[18:06:23] native radio: a voice of station buffer 0 has waited 2 s for music (0.05 s ready)
+[18:06:36] native radio: Custom's voice stopped
+[18:06:51] native radio: Custom's voice playing
+[18:07:02] radios: radio object 000201A26B2B10A6: off (station 00000000)
+[18:07:02] radios: radio object 000201A26B2B10A6: off (station F7AA5DA0)
+[18:07:02] radios: radio object 000201A26B2B10A6: off (station 00000000)
+[18:07:03] radios: radio object 000201BB6B2B10A7: off (station 00000000)
+[18:07:03] radios: radio object 000201BE6B2B10A7: off (station 00000000)
+[18:07:03] radios: radio object 000201BF6B2B10A7: off (station 00000000)
+[18:07:03] radios: radio object 000201C06B2B10A7: off (station 00000000)
+[18:07:04] radios: radio object 000201D16B2B10A7: off (station 00000000)
+[18:07:04] radios: radio object 000201D36B2B10A7: off (station 00000000)
+[18:07:04] radios: radio object 000201D46B2B10A7: off (station 00000000)
+[18:07:04] radios: radio object 000201D06B2B10A7: off (station 00000000)
+[18:07:04] radios: radio object 000201D26B2B10A7: off (station 00000000)
+[18:07:04] radios: radio object 000201D76B2B10A8: off (station 00000000)
+[18:07:20] native radio: 241 s of music played; music in 0.0/s, taken 1188.0/s (+0.000%); cushion 0.05 s, rebuilt 4, waiting pumps 7759; lowest game buffer 0 bytes, short pumps 232, cushion used 19
+[18:07:21] custom-radio: car radio off
+[18:07:22] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[18:07:22] custom-radio: radio clock: on to 2:36
+[18:07:22] level: Calvin Harris - Slow Acid: not measured yet (measuring it now)
+[18:07:22] custom-radio: [❤️ Tracks] Calvin Harris - Slow Acid
+[18:07:23] plex: got Papa Tin & Sharliz - Gone (m4a, 0.3 s)
+[18:07:23] level: measured the playing song: -8.1 LUFS (0.7 s to measure)
+[18:07:24] level: Calvin Harris - Slow Acid: measured -8.1 LUFS, gain now -3.9 dB
+[18:07:35] native radio: Custom's voice stopped
+[18:07:35] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:07:56] radios: radio object 000202CD6B2B10DC: off (station CBC02B72)
+[18:07:56] radios: radio object 000202CD6B2B10DC: off (station 00000000)
+[18:07:57] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[18:08:23] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[18:09:01] radios: radio object 000203816B2B111D: on (station C842379E)
+[18:11:37] radios: a radio object is gone
+[18:11:37] radios: a radio object is gone
+[18:11:37] radios: a radio object is gone
+[18:11:37] radios: a radio object is gone
+[18:11:37] radios: a radio object is gone
+[18:11:37] radios: a radio object is gone
+[18:11:37] radios: a radio object is gone
+[18:11:38] radios: a radio object is gone
+[18:11:38] radios: a radio object is gone
+[18:11:38] radios: a radio object is gone
+[18:11:39] radios: a radio object is gone
+[18:11:40] radios: a radio object is gone
+[18:11:44] native radio: Custom's voice playing
+[18:11:44] native radio: 252 s of music played; music in 2542.2/s, taken 2149.0/s (-15.470%); cushion 0.34 s, rebuilt 0, waiting pumps 352; lowest game buffer 0 bytes, short pumps 35, cushion used 4
+[18:11:47] radios: radio object 000200CD6B2B11C2: off (station 00000000)
+[18:11:47] radios: radio object 000200CB6B2B11C2: off (station 00000000)
+[18:11:47] radios: radio object 000200CC6B2B11C2: off (station 00000000)
+[18:11:47] radios: radio object 000200CE6B2B11C2: off (station 00000000)
+[18:11:47] radios: radio object 000200D26B2B11C2: off (station 00000000)
+[18:11:47] radios: radio object 000200D36B2B11C2: off, on Custom (station F60CF1EA)
+[18:11:47] radios: radio object 000200D06B2B11C2: off, on Custom (station F60CF1EA)
+[18:11:47] radios: radio object 000200D76B2B11C3: off, on Custom (station F60CF1EA)
+[18:11:47] radios: radio object 000200D36B2B11C2: off (station 00000000)
+[18:11:47] radios: radio object 000200D06B2B11C2: off (station 00000000)
+[18:11:47] radios: radio object 000200D76B2B11C3: off (station 00000000)
+[18:11:47] radios: radio object 000200D46B2B11C2: off (station 00000000)
+[18:11:47] radios: radio object 000200EF6B2B11C3: off (station 00000000)
+[18:11:51] radios: a radio object is gone
+[18:11:51] radios: a radio object is gone
+[18:11:51] radios: a radio object is gone
+[18:11:51] radios: a radio object is gone
+[18:11:53] radios: a radio object is gone
+[18:11:55] radios: a radio object is gone
+[18:11:57] radios: a radio object is gone
+[18:11:57] radios: a radio object is gone
+[18:11:57] radios: a radio object is gone
+[18:11:58] radios: a radio object is gone
+[18:11:59] radios: a radio object is gone
+[18:12:17] native radio: Custom's voice stopped
+[18:12:17] native radio: Custom's voice playing
+[18:12:32] native radio: Custom's voice stopped
+[18:12:39] native radio: Custom's voice playing
+[18:12:44] native radio: 255 s of music played; music in 0.0/s, taken 1827.8/s (+0.000%); cushion 0.05 s, rebuilt 6, waiting pumps 8606; lowest game buffer 0 bytes, short pumps 348, cushion used 29
+[18:12:51] native radio: Custom's voice stopped
+[18:13:10] radios: radio object 000200096B2B120F: on, on Custom (station F60CF1EA)
+[18:13:10] native radio: Custom's voice playing
+[18:13:19] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[18:13:19] custom-radio: radio clock: on to 1:54
+[18:13:19] level: Papa Tin & Sharliz - Gone: not measured yet (measuring it now)
+[18:13:19] custom-radio: [❤️ Tracks] Papa Tin & Sharliz - Gone
+[18:13:19] level: measured the playing song: -8.8 LUFS (0.8 s to measure)
+[18:13:20] level: Papa Tin & Sharliz - Gone: measured -8.8 LUFS, gain now -3.2 dB
+[18:13:31] native radio: Custom's voice stopped
+[18:14:40] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:14:40] native radio: Custom's voice playing
+[18:14:40] native radio: 266 s of music played; music in 4715.7/s, taken 4596.3/s (-2.533%); cushion 0.69 s, rebuilt 1, waiting pumps 2698; lowest game buffer 0 bytes, short pumps 58, cushion used 6
+[18:14:40] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[18:14:52] radios: a radio object is gone
+[18:14:53] radios: radio object 000203336B2B127D: off (station F7AA5DA0)
+[18:14:53] radios: radio object 000203336B2B127D: off (station 00000000)
+[18:15:00] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:15:00] native radio: Custom's voice stopped
+[18:16:06] custom-radio: game radio station F7AA5DA0 (wheel current=clone: 0)
+[18:16:07] radios: radio object 000203336B2B127D: off (station F7AA5DA0)
+[18:16:23] custom-radio: car radio on
+[18:16:23] radios: radio object 000203336B2B127D: on (station F7AA5DA0)
+[18:16:58] native radio: Custom's voice playing
+[18:16:58] native radio: 285 s of music played; music in 7060.9/s, taken 6471.4/s (-8.348%); cushion 0.34 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[18:17:11] native radio: Custom's voice stopped
+[18:17:14] native radio: Custom's voice playing
+[18:17:27] native radio: Custom's voice stopped
+[18:17:29] native radio: Custom's voice playing
+[18:17:50] radios: radio object 000203076B2B132E: off (station 00000000)
+[18:17:50] radios: radio object 000203066B2B132E: off (station 00000000)
+[18:17:50] radios: radio object 0002030B6B2B132E: off (station 00000000)
+[18:17:50] radios: radio object 0002030C6B2B132E: off (station 00000000)
+[18:17:51] radios: radio object 000203196B2B132E: off (station 00000000)
+[18:17:51] radios: radio object 000203096B2B132E: off (station 00000000)
+[18:17:51] radios: radio object 0002031F6B2B132F: off (station 00000000)
+[18:17:51] radios: radio object 000203236B2B132F: off (station A7E557A1)
+[18:17:51] radios: radio object 000203226B2B132F: off (station A7E557A1)
+[18:17:51] radios: radio object 000203236B2B132F: off (station 00000000)
+[18:17:51] radios: radio object 000203226B2B132F: off (station 00000000)
+[18:17:51] radios: radio object 000203246B2B132F: off (station 00000000)
+[18:17:51] radios: radio object 000203266B2B132F: off (station 00000000)
+[18:17:51] radios: radio object 000203276B2B132F: off (station 00000000)
+[18:17:51] radios: radio object 000203286B2B132F: off (station 00000000)
+[18:17:51] radios: radio object 000203316B2B132F: off (station 00000000)
+[18:17:54] radios: radio object 000203B76B2B1331: off (station 00000000)
+[18:17:54] radios: radio object 000203BA6B2B1331: off (station 00000000)
+[18:17:54] radios: radio object 000203BB6B2B1331: off (station 00000000)
+[18:17:54] radios: radio object 000203B66B2B1331: off (station 00000000)
+[18:17:54] radios: radio object 000203B86B2B1331: off (station 00000000)
+[18:17:54] radios: radio object 000203BC6B2B1331: off (station 00000000)
+[18:17:54] radios: radio object 000203BE6B2B1331: off (station 00000000)
+[18:17:54] radios: radio object 000203B06B2B1331: off (station 00000000)
+[18:17:54] radios: radio object 000203B16B2B1331: off (station 00000000)
+[18:17:54] radios: radio object 000203B26B2B1331: off (station 00000000)
+[18:17:54] radios: radio object 000203B36B2B1331: off (station 00000000)
+[18:17:54] radios: radio object 000203F36B2B1332: off (station 00000000)
+[18:17:54] radios: radio object 000203F46B2B1332: off (station 00000000)
+[18:17:54] radios: radio object 000203F26B2B1332: off (station 00000000)
+[18:17:55] radios: radio object 000200346B2B1333: off (station 00000000)
+[18:17:55] radios: radio object 0002003C6B2B1333: off (station 00000000)
+[18:17:55] radios: radio object 0002003D6B2B1333: off (station 00000000)
+[18:17:55] radios: radio object 0002003E6B2B1333: off (station 00000000)
+[18:17:55] radios: radio object 0002003B6B2B1333: off (station 00000000)
+[18:17:55] radios: radio object 0002003F6B2B1333: off (station 00000000)
+[18:17:55] radios: radio object 000200406B2B1333: off (station A7E557A1)
+[18:17:55] radios: radio object 000200426B2B1333: off (station A7E557A1)
+[18:17:55] radios: radio object 000200456B2B1333: off (station A7E557A1)
+[18:17:55] radios: radio object 000200466B2B1333: off (station A7E557A1)
+[18:17:55] radios: radio object 000200406B2B1333: off (station 00000000)
+[18:17:55] radios: radio object 000200426B2B1333: off (station 00000000)
+[18:17:55] radios: radio object 000200456B2B1333: off (station 00000000)
+[18:17:55] radios: radio object 000200466B2B1333: off (station 00000000)
+[18:17:55] radios: radio object 0002004A6B2B1333: off (station 00000000)
+[18:17:55] radios: radio object 0002004B6B2B1333: off (station 00000000)
+[18:17:55] radios: radio object 0002004C6B2B1333: off (station 00000000)
+[18:17:55] radios: radio object 0002004F6B2B1333: off (station 00000000)
+[18:17:55] radios: radio object 000200566B2B1333: off (station A7E557A1)
+[18:17:56] radios: radio object 000200566B2B1333: off (station 00000000)
+[18:17:57] radios: a radio object is gone
+[18:17:57] radios: a radio object is gone
+[18:17:58] radios: a radio object is gone
+[18:17:58] native radio: 288 s of music played; music in 0.0/s, taken 3022.1/s (+0.000%); cushion 0.05 s, rebuilt 8, waiting pumps 8426; lowest game buffer 0 bytes, short pumps 556, cushion used 46
+[18:17:59] radios: a radio object is gone
+[18:17:59] radios: a radio object is gone
+[18:17:59] radios: a radio object is gone
+[18:18:00] radios: a radio object is gone
+[18:18:00] radios: a radio object is gone
+[18:18:00] radios: a radio object is gone
+[18:18:00] radios: a radio object is gone
+[18:18:02] radios: a radio object is gone
+[18:18:02] radios: a radio object is gone
+[18:18:03] radios: a radio object is gone
+[18:18:03] radios: a radio object is gone
+[18:18:03] radios: a radio object is gone
+[18:18:03] radios: a radio object is gone
+[18:18:03] radios: a radio object is gone
+[18:18:05] radios: a radio object is gone
+[18:18:05] radios: a radio object is gone
+[18:18:05] radios: a radio object is gone
+[18:18:05] radios: a radio object is gone
+[18:18:06] radios: a radio object is gone
+[18:18:06] radios: a radio object is gone
+[18:18:06] radios: a radio object is gone
+[18:18:06] radios: a radio object is gone
+[18:18:06] radios: a radio object is gone
+[18:18:06] radios: a radio object is gone
+[18:18:07] radios: a radio object is gone
+[18:18:07] radios: a radio object is gone
+[18:18:08] radios: a radio object is gone
+[18:18:08] radios: a radio object is gone
+[18:18:08] radios: a radio object is gone
+[18:18:18] native radio: Custom's voice stopped
+[18:18:30] radios: radio object 000200466B2B1356: off (station 00000000)
+[18:18:34] native radio: Custom's voice playing
+[18:18:36] radios: radio object 000201386B2B135C: off (station 00000000)
+[18:18:36] radios: radio object 000201356B2B135C: off (station A9A65866)
+[18:18:36] radios: radio object 000201356B2B135C: off (station 00000000)
+[18:18:36] radios: radio object 000201366B2B135C: off (station 00000000)
+[18:18:36] radios: radio object 000201376B2B135C: off (station 00000000)
+[18:18:37] radios: radio object 000201596B2B135C: off (station 00000000)
+[18:18:37] radios: radio object 0002015A6B2B135C: off (station 00000000)
+[18:18:37] radios: radio object 0002015C6B2B135C: off (station 00000000)
+[18:18:37] radios: radio object 0002015B6B2B135C: off (station 00000000)
+[18:18:37] radios: radio object 0002015D6B2B135C: off (station 00000000)
+[18:18:37] radios: radio object 000201586B2B135C: off (station 00000000)
+[18:18:39] radios: a radio object is gone
+[18:18:42] radios: a radio object is gone
+[18:18:42] radios: a radio object is gone
+[18:18:42] radios: a radio object is gone
+[18:18:42] radios: a radio object is gone
+[18:18:43] radios: a radio object is gone
+[18:18:43] radios: a radio object is gone
+[18:18:43] radios: a radio object is gone
+[18:18:43] radios: a radio object is gone
+[18:18:43] radios: a radio object is gone
+[18:18:43] radios: a radio object is gone
+[18:18:49] native radio: Custom's voice stopped
+[18:19:05] native radio: Custom's voice playing
+[18:19:05] native radio: 290 s of music played; music in 0.0/s, taken 1233.6/s (+0.000%); cushion 0.34 s, rebuilt 4, waiting pumps 5478; lowest game buffer 0 bytes, short pumps 232, cushion used 21
+[18:19:14] native radio: Custom's voice stopped
+[18:19:19] native radio: Custom's voice playing
+[18:19:24] native radio: Custom's voice stopped
+[18:19:32] native radio: Custom's voice playing
+[18:19:56] custom-radio: car radio off
+[18:19:57] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[18:19:57] custom-radio: radio clock: on to 2:51
+[18:19:57] level: Hans Zimmer - Day One (Interstellar Theme): measured -21.2 LUFS, gain +9.2 dB
+[18:19:57] custom-radio: [❤️ Tracks] Hans Zimmer - Day One (Interstellar Theme)
+[18:20:05] native radio: 300 s of music played; music in 6718.3/s, taken 7644.0/s (+13.778%); cushion 0.73 s, rebuilt 5, waiting pumps 6325; lowest game buffer 0 bytes, short pumps 290, cushion used 25
+[18:20:09] native radio: Custom's voice stopped
+[18:20:30] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:20:30] native radio: Custom's voice playing
+[18:20:30] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[18:20:36] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[18:20:36] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:20:38] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[18:20:38] custom-radio: car radio on
+[18:20:38] card: [Custom] Day One (Interstellar Theme) - Hans Zimmer (station)
+[18:20:38] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[18:20:38] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[18:20:38] bar: VISE overlay draws at 3840x2160 (game window 3840x2160)
+[18:20:38] radio HUD: VISE loaded the body font (54 px letters, 68.4 px line)
+[18:20:38] radio HUD: VISE loaded the heading font (49 px letters, 64.1 px line)
+[18:20:38] cover: 192x192 for Hans Zimmer - Day One (Interstellar Theme)
+[18:20:48] level: Housenick - These Feelings: measured -9.0 LUFS, gain -3.0 dB
+[18:20:48] custom-radio: [❤️ Tracks] Housenick - These Feelings
+[18:20:48] cover: 192x192 for Housenick - These Feelings
+[18:20:48] plex: got John Farnham - Thunder in Your Heart (m4a, 0.3 s)
+[18:21:05] native radio: 336 s of music played; music in 28773.9/s, taken 28766.7/s (-0.025%); cushion 0.74 s, rebuilt 1, waiting pumps 193; lowest game buffer 512 bytes, short pumps 58, cushion used 5
+[18:21:11] custom-radio: car radio off
+[18:21:11] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:21:12] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[18:22:05] native radio: 395 s of music played; music in 47587.3/s, taken 47616.1/s (+0.061%); cushion 0.70 s, rebuilt 1, waiting pumps 97; lowest game buffer 192 bytes, short pumps 58, cushion used 5
+[18:22:15] native radio: Custom's voice stopped
+[18:23:10] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:23:10] native radio: Custom's voice playing
+[18:23:10] native radio: 403 s of music played; music in 6041.5/s, taken 6038.0/s (-0.057%); cushion 0.71 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[18:23:10] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[18:24:06] custom-radio: phone call connected (Custom pause)
+[18:24:06] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:24:10] native radio: 458 s of music played; music in 44069.0/s, taken 44046.6/s (-0.051%); cushion 0.00 s, rebuilt 1, waiting pumps 913; lowest game buffer 512 bytes, short pumps 14, cushion used 0
+[18:24:42] custom-radio: phone call ended
+[18:24:42] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[18:25:10] native radio: 487 s of music played; music in 23353.8/s, taken 23134.1/s (-0.941%); cushion 0.72 s, rebuilt 0, waiting pumps 5736; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[18:25:19] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[18:25:19] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:25:19] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[18:25:19] radios: radio object 000201A46B2B138A: off, on Custom (station F60CF1EA)
+[18:25:28] native radio: Custom's voice stopped
+[18:26:02] native radio: Custom's voice playing
+[18:26:10] native radio: 496 s of music played; music in 6798.3/s, taken 7337.9/s (+7.937%); cushion 0.05 s, rebuilt 1, waiting pumps 2996; lowest game buffer 768 bytes, short pumps 58, cushion used 4
+[18:26:23] native radio: Custom's voice stopped
+[18:26:54] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[18:26:54] radios: radio object 000201A46B2B138A: off (station 00000000)
+[18:26:56] custom-radio: car radio on
+[18:27:44] radios: a radio object is gone
+[18:28:09] radios: radio object 000200D76B2B1599: off (station 00000000)
+[18:29:12] radios: a radio object is gone
+[18:30:38] custom-radio: car radio off
+[18:33:37] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[18:35:06] custom-radio: car radio on
+[18:36:05] radios: radio object 000200226B2B1775: off (station 00000000)
+[18:36:16] radios: a radio object is gone
+[18:37:08] radios: radio object 000202436B2B17B4: off (station 00000000)
+[18:37:19] radios: a radio object is gone
+[18:37:19] radios: radio object 000200776B2B17BF: off (station 00000000)
+[18:37:29] radios: a radio object is gone
+[18:39:14] custom-radio: car radio off
+[18:43:21] radios: radio object 000200726B2B1928: off (station 00000000)
+[18:43:46] radios: radio object 000202166B2B1942: off (station 00000000)
+[18:48:46] radios: radio object 0002006B6B2B1A6E: off (station A7E557A1)
+[18:48:47] radios: radio object 0002006B6B2B1A6E: off (station 00000000)
+[18:49:37] radios: a radio object is gone
+[18:49:41] custom-radio: car radio on
+[18:50:22] radios: a radio object is gone
+[18:50:25] radios: a radio object is gone
+[18:51:15] custom-radio: car radio off
+[18:51:17] custom-radio: car radio on
+[18:51:31] custom-radio: car radio off
+[18:51:39] custom-radio: car radio on
+[18:51:44] custom-radio: car radio off
+[18:51:45] custom-radio: car radio on
+[18:51:46] custom-radio: car radio off
+[18:51:48] custom-radio: car radio on
+[18:51:48] custom-radio: car radio off
+[18:57:12] native radio: Custom's voice playing
+[18:57:12] native radio: 497 s of music played; music in 0.0/s, taken 13.3/s (+0.000%); cushion 0.34 s, rebuilt 1, waiting pumps 2001; lowest game buffer 0 bytes, short pumps 58, cushion used 6
+[18:57:12] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[18:57:12] custom-radio: radio clock: 5 song(s) went by, now 5:30 into the next
+[18:57:12] level: Watergate - Heart of Asia (Original): not measured yet (measuring it now)
+[18:57:12] custom-radio: [❤️ Tracks] Watergate - Heart of Asia (Original)
+[18:57:12] plex: got Falco - Rock Me Amadeus (The Gold Mix) (m4a, 0.3 s)
+[18:57:13] level: measured the playing song: -19.2 LUFS (0.6 s to measure)
+[18:57:13] level: Watergate - Heart of Asia (Original): measured -19.2 LUFS, gain now +7.2 dB
+[18:57:54] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:58:02] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[18:58:02] custom-radio: radio clock: 9 s away, on to 6:21
+[18:58:06] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:58:12] native radio: 544 s of music played; music in 37630.0/s, taken 37578.2/s (-0.137%); cushion 0.05 s, rebuilt 3, waiting pumps 2436; lowest game buffer 128 bytes, short pumps 130, cushion used 10
+[18:58:15] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[18:58:15] custom-radio: radio clock: 9 s away, on to 6:34
+[18:58:38] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:58:46] custom-radio: car radio on
+[18:58:52] native radio: Custom's voice stopped
+[18:59:01] native radio: Custom's voice playing
+[18:59:11] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[18:59:11] custom-radio: radio clock: 22 s away, on to 7:21
+[18:59:12] native radio: 570 s of music played; music in 21314.7/s, taken 21011.3/s (-1.423%); cushion 0.73 s, rebuilt 2, waiting pumps 4271; lowest game buffer 0 bytes, short pumps 116, cushion used 11
+[18:59:17] native radio: Custom's voice stopped
+[18:59:17] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:59:40] radios: radio object 000203286B2B1CFC: off (station F7AA5DA0)
+[18:59:40] radios: radio object 000203286B2B1CFC: off (station 00000000)
+[18:59:41] native radio: Custom's voice playing
+[18:59:41] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[18:59:41] custom-radio: radio clock: 24 s away, on to 7:53
+[18:59:43] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[18:59:43] native radio: Custom's voice stopped
+[18:59:52] native radio: Custom's voice playing
+[18:59:52] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[18:59:52] custom-radio: radio clock: 9 s away, on to 8:05
+[18:59:53] radios: a radio object is gone
+[19:00:09] native radio: Custom's voice stopped
+[19:00:26] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:00:26] native radio: Custom's voice playing
+[19:00:26] native radio: 590 s of music played; music in 16255.5/s, taken 13103.0/s (-19.393%); cushion 0.73 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 2, cushion used 2
+[19:00:26] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:00:27] native radio: Custom's voice stopped
+[19:00:27] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:01:49] custom-radio: car radio off
+[19:01:56] custom-radio: car radio on
+[19:02:39] custom-radio: car radio off
+[19:04:57] custom-radio: car radio on
+[19:05:35] song: the game had no song text for vehicle 448375a0e04471f7:000200606b2b1d7d (Custom's vehicle 0000000000000000:0000000000000000)
+[19:05:35] custom-radio: game radio station F3992334 (wheel current=clone: 0)
+[19:05:35] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[19:05:35] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[19:05:35] radios: radio object 000200606B2B1D7D: on (station F3992334)
+[19:05:36] custom-radio: game radio station ACBC6409 (wheel current=clone: 0)
+[19:05:36] radios: radio object 000200606B2B1D7D: on (station ACBC6409)
+[19:05:36] custom-radio: game radio station 8AA15692 (wheel current=clone: 0)
+[19:05:36] radios: radio object 000200606B2B1D7D: on (station 8AA15692)
+[19:05:36] custom-radio: game radio station C93A6878 (wheel current=clone: 0)
+[19:05:36] radios: radio object 000200606B2B1D7D: on (station C93A6878)
+[19:05:37] custom-radio: game radio station F7AA5DA0 (wheel current=clone: 0)
+[19:05:37] radios: radio object 000200606B2B1D7D: on (station F7AA5DA0)
+[19:05:38] custom-radio: game radio station A7E557A1 (wheel current=clone: 0)
+[19:05:38] radios: radio object 000200606B2B1D7D: on (station A7E557A1)
+[19:05:38] custom-radio: game radio station CBCA9AA8 (wheel current=clone: 0)
+[19:05:38] radios: radio object 000200606B2B1D7D: on (station CBCA9AA8)
+[19:05:39] custom-radio: game radio station 914C61B6 (wheel current=clone: 0)
+[19:05:39] radios: radio object 000200606B2B1D7D: on (station 914C61B6)
+[19:05:39] native radio: Custom's voice playing
+[19:05:39] native radio: 591 s of music played; music in 299.0/s, taken 38.0/s (-87.282%); cushion 0.34 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[19:05:39] custom-radio: game radio station 52D5C2C4 (wheel current=clone: 0)
+[19:05:39] radios: radio object 000200606B2B1D7D: on (station 52D5C2C4)
+[19:05:39] custom-radio: game radio station CBECB4F9 (wheel current=clone: 0)
+[19:05:39] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[19:05:40] radios: radio object 000200606B2B1D7D: on (station CBECB4F9)
+[19:05:40] radio HUD: car enter, quick-select shown, last query 32 ms ago
+[19:05:40] native radio: Custom's voice stopped
+[19:05:41] custom-radio: game radio station 2D31AB60 (wheel current=clone: 0)
+[19:05:41] radios: radio object 000200606B2B1D7D: on (station 2D31AB60)
+[19:05:41] custom-radio: game radio station 1E46DD6F (wheel current=clone: 0)
+[19:05:41] radios: radio object 000200606B2B1D7D: on (station 1E46DD6F)
+[19:05:41] custom-radio: game radio station 0D1D1DEF (wheel current=clone: 0)
+[19:05:41] radios: radio object 000200606B2B1D7D: on (station 0D1D1DEF)
+[19:05:41] custom-radio: game radio station EF31C3E4 (wheel current=clone: 0)
+[19:05:41] radios: radio object 000200606B2B1D7D: on (station EF31C3E4)
+[19:05:42] custom-radio: game radio station BD4F1E73 (wheel current=clone: 0)
+[19:05:42] custom-radio: game radio station BD3EE99F (wheel current=clone: 0)
+[19:05:42] radios: radio object 000200606B2B1D7D: on (station BD3EE99F)
+[19:05:42] custom-radio: game radio station 89290E4E (wheel current=clone: 0)
+[19:05:42] radios: radio object 000200606B2B1D7D: on (station 89290E4E)
+[19:05:42] custom-radio: game radio station 6C585BEC (wheel current=clone: 0)
+[19:05:43] radios: radio object 000200606B2B1D7D: on (station 6C585BEC)
+[19:05:43] custom-radio: game radio station CBC02B72 (wheel current=clone: 0)
+[19:05:43] radios: radio object 000200606B2B1D7D: on (station CBC02B72)
+[19:05:43] custom-radio: game radio station A9A65866 (wheel current=clone: 0)
+[19:05:43] radios: radio object 000200606B2B1D7D: on (station A9A65866)
+[19:05:43] custom-radio: game radio station E3D4F136 (wheel current=clone: 0)
+[19:05:43] radios: radio object 000200606B2B1D7D: on (station E3D4F136)
+[19:05:44] custom-radio: game radio station 5869FB39 (wheel current=clone: 0)
+[19:05:44] radios: radio object 000200606B2B1D7D: on (station 5869FB39)
+[19:05:44] custom-radio: game radio station F2082835 (wheel current=clone: 0)
+[19:05:44] radios: radio object 000200606B2B1D7D: on (station F2082835)
+[19:05:45] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[19:05:45] bar: shown
+[19:05:45] card: [Custom] Heart of Asia (Original) - Watergate (station)
+[19:05:45] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[19:05:45] cover: no picture for Watergate - Heart of Asia (Original)
+[19:05:45] song: the radio wheel now gets Custom's song / artist lines
+[19:05:45] native radio: Custom's voice playing
+[19:05:45] radios: radio object 000200606B2B1D7D: on, on Custom (station F60CF1EA)
+[19:05:45] plex: got The Pharcyde - Passin' Me By (m4a, 0.2 s)
+[19:05:45] plex: got Lost Boyz - Lifestyles Of The Rich And Shameless (m4a, 0.2 s)
+[19:05:45] custom-radio: radio clock: 1 song(s) went by, now 0:57 into the next
+[19:05:45] level: Lost Boyz - Lifestyles Of The Rich And Shameless: not measured yet (measuring it now)
+[19:05:45] custom-radio: [❤️ Tracks] Lost Boyz - Lifestyles Of The Rich And Shameless
+[19:05:45] card: [Custom] Lifestyles Of The Rich And Shameless - Lost Boyz (update)
+[19:05:45] cover: 192x189 for Lost Boyz - Lifestyles Of The Rich And Shameless
+[19:05:45] radio HUD: car exit, quick-select unknown, last query 125 ms ago
+[19:05:46] bar: hidden
+[19:05:46] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[19:05:46] level: measured the playing song: -12.5 LUFS (0.7 s to measure)
+[19:05:46] level: Lost Boyz - Lifestyles Of The Rich And Shameless: measured -12.5 LUFS, gain now +0.5 dB
+[19:05:55] radios: radio object 000203DE6B2B1E73: off (station 00000000)
+[19:06:34] radios: a radio object is gone
+[19:06:39] native radio: 645 s of music played; music in 43589.1/s, taken 43066.0/s (-1.200%); cushion 0.69 s, rebuilt 0, waiting pumps 87; lowest game buffer 0 bytes, short pumps 9, cushion used 1
+[19:06:41] radios: radio object 0002006B6B2B1EA0: off (station 00000000)
+[19:06:58] custom-radio: car radio off
+[19:06:58] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[19:06:58] radios: radio object 000200606B2B1D7D: off, on Custom (station F60CF1EA)
+[19:06:59] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[19:07:14] native radio: Custom's voice stopped
+[19:07:14] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:07:37] custom-radio: phone call connected (Custom pause)
+[19:08:04] custom-radio: phone call: VISE still says a call is on, but the phone isn't in use: treated as over
+[19:08:04] custom-radio: phone call ended
+[19:08:07] radios: a radio object is gone
+[19:08:08] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[19:08:12] custom-radio: car radio on
+[19:08:33] native radio: Custom's voice playing
+[19:08:33] native radio: 678 s of music played; music in 14931.0/s, taken 14182.3/s (-5.014%); cushion 0.34 s, rebuilt 1, waiting pumps 87; lowest game buffer 0 bytes, short pumps 57, cushion used 6
+[19:08:42] radios: radio object 000202CE6B2B1F1A: off (station 00000000)
+[19:08:54] custom-radio: car radio off
+[19:08:56] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:08:56] custom-radio: radio clock: 68 s away, on to 3:36
+[19:09:04] custom-radio: phone call connected (Custom pause)
+[19:09:04] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:09:33] native radio: 687 s of music played; music in 6958.1/s, taken 7268.5/s (+4.460%); cushion -0.00 s, rebuilt 4, waiting pumps 9261; lowest game buffer 0 bytes, short pumps 188, cushion used 15
+[19:09:34] native radio: Custom's voice stopped
+[19:09:53] custom-radio: phone call ended
+[19:09:54] custom-radio: phone call connected (Custom pause)
+[19:10:37] custom-radio: phone call ended
+[19:11:15] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[19:15:58] radios: a radio object is gone
+[19:15:58] radios: a radio object is gone
+[19:16:24] native radio: Custom's voice playing
+[19:16:24] native radio: 687 s of music played; music in 0.0/s, taken 13.4/s (+0.000%); cushion 0.34 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[19:16:24] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:16:24] custom-radio: radio clock: on to 2:17
+[19:16:24] level: The Pharcyde - Passin' Me By: not measured yet (measuring it now)
+[19:16:24] custom-radio: [❤️ Tracks] The Pharcyde - Passin' Me By
+[19:16:24] plex: got Gus One - Without You (m4a, 0.3 s)
+[19:16:25] level: measured the playing song: -11.2 LUFS (0.9 s to measure)
+[19:16:25] level: The Pharcyde - Passin' Me By: measured -11.2 LUFS, gain now -0.8 dB
+[19:16:36] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:16:36] native radio: Custom's voice stopped
+[19:16:52] native radio: Custom's voice playing
+[19:16:52] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:16:52] custom-radio: radio clock: 16 s away, on to 2:47
+[19:17:17] radios: radio object 000201CC6B2B211D: off (station 00000000)
+[19:17:18] radios: radio object 000201CC6B2B211D: off (station 89290E4E)
+[19:17:18] radios: radio object 000201CC6B2B211D: off (station 00000000)
+[19:17:24] native radio: 730 s of music played; music in 36270.9/s, taken 33798.5/s (-6.817%); cushion 0.73 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 9, cushion used 1
+[19:17:28] native radio: Custom's voice stopped
+[19:17:28] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:19:12] native radio: Custom's voice playing
+[19:19:12] native radio: 733 s of music played; music in 2191.8/s, taken 1420.4/s (-35.192%); cushion 0.34 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[19:19:12] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:19:12] custom-radio: radio clock: on to 0:04
+[19:19:12] level: Gus One - Without You: not measured yet (measuring it now)
+[19:19:12] custom-radio: [❤️ Tracks] Gus One - Without You
+[19:19:12] plex: got Nozzy-E -  (m4a, 0.2 s)
+[19:19:13] level: measured the playing song: -9.4 LUFS (0.8 s to measure)
+[19:19:13] level: Gus One - Without You: measured -9.4 LUFS, gain now -2.6 dB
+[19:19:59] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:19:59] native radio: Custom's voice stopped
+[19:20:05] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:20:05] native radio: Custom's voice playing
+[19:20:05] custom-radio: radio clock: 6 s away, on to 0:59
+[19:20:12] native radio: 800 s of music played; music in 44988.0/s, taken 53585.7/s (+19.111%); cushion 0.74 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 2, cushion used 3
+[19:20:46] radios: radio object 0002035D6B2B21EE: off (station 00000000)
+[19:20:52] native radio: Custom's voice stopped
+[19:20:52] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:20:59] native radio: Custom's voice playing
+[19:20:59] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:20:59] custom-radio: radio clock: 7 s away, on to 1:54
+[19:21:12] native radio: 852 s of music played; music in 43348.4/s, taken 41433.2/s (-4.418%); cushion 0.73 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[19:21:14] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:21:20] native radio: Custom's voice stopped
+[19:21:21] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[19:24:20] radios: a radio object is gone
+[19:24:32] native radio: Custom's voice playing
+[19:24:32] native radio: 855 s of music played; music in 575.5/s, taken 765.1/s (+32.944%); cushion 0.34 s, rebuilt 1, waiting pumps 694; lowest game buffer 0 bytes, short pumps 58, cushion used 5
+[19:25:04] radios: a radio object is gone
+[19:25:09] native radio: Custom's voice stopped
+[19:25:09] native radio: Custom's voice playing
+[19:25:23] native radio: Custom's voice stopped
+[19:25:24] native radio: Custom's voice playing
+[19:25:30] native radio: Custom's voice stopped
+[19:25:57] radios: radio object 000200E26B2B2324: off (station 00000000)
+[19:26:11] native radio: Custom's voice playing
+[19:26:11] native radio: 858 s of music played; music in 0.0/s, taken 1362.7/s (+0.000%); cushion 0.34 s, rebuilt 7, waiting pumps 9232; lowest game buffer 0 bytes, short pumps 406, cushion used 35
+[19:26:11] radios: a radio object is gone
+[19:26:12] radios: radio object 000202C86B2B2334: off (station 00000000)
+[19:26:17] native radio: Custom's voice stopped
+[19:26:20] native radio: Custom's voice playing
+[19:26:55] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:26:55] custom-radio: radio clock: on to 0:39
+[19:26:55] level: 105075: not measured yet (measuring it now)
+[19:26:55] custom-radio: [❤️ Tracks] 105075
+[19:26:56] plex: got Taylor Dayne - Tell It to My Heart (m4a, 0.2 s)
+[19:26:56] radios: a radio object is gone
+[19:26:56] level: measured the playing song: -11.9 LUFS (0.9 s to measure)
+[19:26:56] level: 105075: measured -11.9 LUFS, gain now -0.1 dB
+[19:26:58] native radio: Custom's voice stopped
+[19:26:58] native radio: Custom's voice playing
+[19:27:02] native radio: Custom's voice stopped
+[19:27:02] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:27:03] native radio: Custom's voice playing
+[19:27:03] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:27:11] native radio: 872 s of music played; music in 13516.6/s, taken 11099.1/s (-17.886%); cushion 0.69 s, rebuilt 5, waiting pumps 6954; lowest game buffer 0 bytes, short pumps 290, cushion used 27
+[19:27:14] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:27:14] native radio: Custom's voice stopped
+[19:27:35] native radio: Custom's voice playing
+[19:27:45] native radio: Custom's voice stopped
+[19:27:49] native radio: Custom's voice playing
+[19:28:11] native radio: 875 s of music played; music in 2559.3/s, taken 2333.2/s (-8.833%); cushion 0.05 s, rebuilt 4, waiting pumps 5331; lowest game buffer 0 bytes, short pumps 232, cushion used 20
+[19:28:16] radios: radio object 000203056B2B23AF: off (station 00000000)
+[19:28:28] radios: a radio object is gone
+[19:28:47] radios: radio object 000202496B2B23CF: on (station A7E557A1)
+[19:28:47] radios: radio object 000202496B2B23CF: off (station 00000000)
+[19:28:48] radios: radio object 000202496B2B23CF: off (station CBECB4F9)
+[19:28:48] radios: radio object 000202496B2B23CF: off (station 00000000)
+[19:28:52] native radio: Custom's voice stopped
+[19:30:36] native radio: Custom's voice playing
+[19:30:36] native radio: 876 s of music played; music in 0.0/s, taken 397.3/s (+0.000%); cushion 0.05 s, rebuilt 3, waiting pumps 7091; lowest game buffer 0 bytes, short pumps 174, cushion used 15
+[19:30:43] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:30:43] custom-radio: radio clock: 103 s away, on to 2:42
+[19:30:44] native radio: Custom's voice stopped
+[19:30:44] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:30:45] native radio: Custom's voice playing
+[19:30:45] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:31:36] native radio: 927 s of music played; music in 42269.4/s, taken 40700.2/s (-3.712%); cushion 0.71 s, rebuilt 0, waiting pumps 969; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[19:31:55] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:31:57] custom-radio: game radio station 5869FB39 (wheel current=clone: 0)
+[19:31:57] custom-radio: car radio on
+[19:32:07] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[19:32:07] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[19:32:08] custom-radio: game radio station F2082835 (wheel current=clone: 0)
+[19:32:08] radios: radio object 000200566B2B2445: on (station F2082835)
+[19:32:09] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[19:32:09] bar: shown
+[19:32:09] card: [Custom] 105075 (station)
+[19:32:09] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[19:32:09] cover: 192x108 for 105075
+[19:32:09] custom-radio: radio clock: 14 s away, on to 4:07
+[19:32:09] song: the game had no song text for vehicle 448375a0e04471f7:000200566b2b2445 (Custom's vehicle 448375a0e04471f7:000200566b2b2445)
+[19:32:09] radios: radio object 000200566B2B2445: on, on Custom (station F60CF1EA)
+[19:32:09] custom-radio: game radio station F3992334 (wheel current=clone: 1)
+[19:32:09] bar: hidden
+[19:32:09] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[19:32:10] radios: radio object 000200566B2B2445: on (station F3992334)
+[19:32:11] custom-radio: game radio station ACBC6409 (wheel current=clone: 0)
+[19:32:11] radios: radio object 000200566B2B2445: on (station ACBC6409)
+[19:32:11] custom-radio: game radio station 8AA15692 (wheel current=clone: 0)
+[19:32:11] radios: radio object 000200566B2B2445: on (station 8AA15692)
+[19:32:11] custom-radio: game radio station C93A6878 (wheel current=clone: 0)
+[19:32:11] radios: radio object 000200566B2B2445: on (station C93A6878)
+[19:32:12] custom-radio: game radio station F7AA5DA0 (wheel current=clone: 0)
+[19:32:12] radios: radio object 000200566B2B2445: on (station F7AA5DA0)
+[19:32:12] custom-radio: game radio station A7E557A1 (wheel current=clone: 0)
+[19:32:12] custom-radio: game radio station CBCA9AA8 (wheel current=clone: 0)
+[19:32:12] radios: radio object 000200566B2B2445: on (station CBCA9AA8)
+[19:32:12] custom-radio: game radio station 914C61B6 (wheel current=clone: 0)
+[19:32:12] radios: radio object 000200566B2B2445: on (station 914C61B6)
+[19:32:12] custom-radio: game radio station 52D5C2C4 (wheel current=clone: 0)
+[19:32:12] radios: radio object 000200566B2B2445: on (station 52D5C2C4)
+[19:32:13] custom-radio: game radio station CBECB4F9 (wheel current=clone: 0)
+[19:32:13] custom-radio: game radio station 2D31AB60 (wheel current=clone: 0)
+[19:32:13] radios: radio object 000200566B2B2445: on (station 2D31AB60)
+[19:32:13] custom-radio: game radio station 1E46DD6F (wheel current=clone: 0)
+[19:32:13] radios: radio object 000200566B2B2445: on (station 1E46DD6F)
+[19:32:13] custom-radio: game radio station 0D1D1DEF (wheel current=clone: 0)
+[19:32:13] custom-radio: game radio station EF31C3E4 (wheel current=clone: 0)
+[19:32:13] radios: radio object 000200566B2B2445: on (station EF31C3E4)
+[19:32:14] custom-radio: game radio station BD4F1E73 (wheel current=clone: 0)
+[19:32:14] custom-radio: game radio station BD3EE99F (wheel current=clone: 0)
+[19:32:14] radios: radio object 000200566B2B2445: on (station BD3EE99F)
+[19:32:14] custom-radio: game radio station 89290E4E (wheel current=clone: 0)
+[19:32:14] radios: radio object 000200566B2B2445: on (station 89290E4E)
+[19:32:15] custom-radio: game radio station 6C585BEC (wheel current=clone: 0)
+[19:32:15] radios: radio object 000200566B2B2445: on (station 6C585BEC)
+[19:32:15] custom-radio: game radio station CBC02B72 (wheel current=clone: 0)
+[19:32:16] radios: radio object 000200566B2B2445: on (station CBC02B72)
+[19:32:16] custom-radio: game radio station A9A65866 (wheel current=clone: 0)
+[19:32:16] radios: radio object 000200566B2B2445: on (station A9A65866)
+[19:32:16] custom-radio: game radio station E3D4F136 (wheel current=clone: 0)
+[19:32:16] radios: radio object 000200566B2B2445: on (station E3D4F136)
+[19:32:16] custom-radio: game radio station 5869FB39 (wheel current=clone: 0)
+[19:32:16] radios: radio object 000200566B2B2445: on (station 5869FB39)
+[19:32:17] custom-radio: game radio station F2082835 (wheel current=clone: 0)
+[19:32:17] radios: radio object 000200566B2B2445: on (station F2082835)
+[19:32:17] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[19:32:17] bar: shown
+[19:32:17] card: [Custom] 105075 (station)
+[19:32:17] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[19:32:17] custom-radio: radio clock: 8 s away, on to 4:17
+[19:32:17] radios: radio object 000200566B2B2445: on, on Custom (station F60CF1EA)
+[19:32:17] radio HUD: car exit, quick-select unknown, last query 62 ms ago
+[19:32:18] bar: hidden
+[19:32:18] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[19:32:20] custom-radio: next track (Custom)
+[19:32:20] level: Taylor Dayne - Tell It to My Heart: not measured yet (measuring it now)
+[19:32:20] custom-radio: [❤️ Tracks] Taylor Dayne - Tell It to My Heart
+[19:32:20] card: [Custom] Tell It to My Heart - Taylor Dayne (skip)
+[19:32:20] cover: 192x192 for Taylor Dayne - Tell It to My Heart
+[19:32:21] plex: got Foreigner - Waiting for a Girl Like You (m4a, 0.3 s)
+[19:32:21] level: measured the playing song: -8.1 LUFS (0.7 s to measure)
+[19:32:21] level: Taylor Dayne - Tell It to My Heart: measured -8.1 LUFS, gain now -3.9 dB
+[19:32:36] native radio: 968 s of music played; music in 32231.4/s, taken 32830.7/s (+1.859%); cushion 0.70 s, rebuilt 4, waiting pumps 3494; lowest game buffer 0 bytes, short pumps 303, cushion used 26
+[19:32:57] native radio: Custom's voice stopped
+[19:33:12] native radio: Custom's voice playing
+[19:33:16] custom-radio: car radio off
+[19:33:16] radios: radio object 000200566B2B2445: off, on Custom (station F60CF1EA)
+[19:33:16] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:33:17] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[19:33:26] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[19:33:27] native radio: Custom's voice stopped
+[19:33:42] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:33:42] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:33:42] native radio: Custom's voice playing
+[19:33:42] native radio: 1000 s of music played; music in 24533.9/s, taken 23748.4/s (-3.202%); cushion 0.72 s, rebuilt 1, waiting pumps 122; lowest game buffer 0 bytes, short pumps 57, cushion used 6
+[19:33:48] native radio: Custom's voice stopped
+[19:34:01] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:34:01] native radio: Custom's voice playing
+[19:34:01] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:34:15] native radio: Custom's voice stopped
+[19:34:15] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:34:22] native radio: Custom's voice playing
+[19:34:22] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:34:22] custom-radio: radio clock: 7 s away, on to 1:14
+[19:34:42] native radio: 1036 s of music played; music in 30511.9/s, taken 28585.4/s (-6.314%); cushion 0.70 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[19:35:07] radios: a radio object is gone
+[19:35:22] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[19:35:22] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:35:22] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[19:35:22] custom-radio: car radio on
+[19:35:22] card: [Custom] Tell It to My Heart - Taylor Dayne (station)
+[19:35:22] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[19:35:42] native radio: 1096 s of music played; music in 48028.0/s, taken 48000.8/s (-0.057%); cushion 0.73 s, rebuilt 0, waiting pumps 0; lowest game buffer 6656 bytes, short pumps 14, cushion used 1
+[19:35:50] custom-radio: car radio off
+[19:35:50] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:35:52] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[19:35:55] native radio: Custom's voice stopped
+[19:36:07] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:36:07] native radio: Custom's voice playing
+[19:36:07] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:36:12] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[19:36:12] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:36:12] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[19:36:13] custom-radio: car radio on
+[19:36:13] card: [Custom] Tell It to My Heart - Taylor Dayne (station)
+[19:36:13] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[19:36:36] radios: radio object 000203786B2B2599: on (station BD4F1E73)
+[19:36:40] radios: a radio object is gone
+[19:36:42] native radio: 1141 s of music played; music in 35990.4/s, taken 35992.5/s (+0.006%); cushion 0.73 s, rebuilt 2, waiting pumps 272; lowest game buffer 0 bytes, short pumps 116, cushion used 10
+[19:37:03] level: Foreigner - Waiting for a Girl Like You: not measured yet (measuring it now)
+[19:37:03] custom-radio: [❤️ Tracks] Foreigner - Waiting for a Girl Like You
+[19:37:03] cover: 192x191 for Foreigner - Waiting for a Girl Like You
+[19:37:03] plex: got HUTS - Astronomia (Coffin Dance) (m4a, 0.2 s)
+[19:37:03] level: measured the playing song: -8.8 LUFS (0.9 s to measure)
+[19:37:04] level: Foreigner - Waiting for a Girl Like You: measured -8.8 LUFS, gain now -3.2 dB
+[19:37:42] native radio: 1201 s of music played; music in 48013.9/s, taken 48008.5/s (-0.011%); cushion 0.74 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[19:38:07] radios: radio object 000200006B2B25FF: off (station 00000000)
+[19:38:14] radios: radio object 000202AB6B2B2606: off (station 00000000)
+[19:38:14] radios: radio object 000202AC6B2B2606: off (station 00000000)
+[19:38:14] radios: radio object 000202AA6B2B2606: off (station 00000000)
+[19:38:14] radios: radio object 000202D56B2B2606: off (station 00000000)
+[19:38:17] radios: a radio object is gone
+[19:38:25] radios: a radio object is gone
+[19:38:26] radios: a radio object is gone
+[19:38:26] radios: a radio object is gone
+[19:38:26] radios: a radio object is gone
+[19:38:42] native radio: 1261 s of music played; music in 47988.0/s, taken 47992.3/s (+0.009%); cushion 0.73 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[19:38:57] custom-radio: car radio off
+[19:38:57] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:38:58] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[19:39:09] native radio: Custom's voice stopped
+[19:39:09] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:39:11] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[19:39:14] custom-radio: game radio station A9A65866 (wheel current=clone: 0)
+[19:39:14] custom-radio: car radio on
+[19:39:27] radios: radio object 000201536B2B263D: on (station F3992334)
+[19:39:29] native radio: Custom's voice playing
+[19:39:32] radios: a radio object is gone
+[19:39:35] custom-radio: car radio off
+[19:39:36] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:39:36] custom-radio: radio clock: 27 s away, on to 2:32
+[19:39:38] native radio: Custom's voice stopped
+[19:39:38] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:40:01] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[19:40:17] native radio: Custom's voice playing
+[19:40:17] native radio: 1287 s of music played; music in 14987.8/s, taken 13008.3/s (-13.207%); cushion 0.34 s, rebuilt 2, waiting pumps 1293; lowest game buffer 0 bytes, short pumps 116, cushion used 12
+[19:40:17] radios: radio object 000200FD6B2B2659: on (station 914C61B6)
+[19:40:17] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:40:17] custom-radio: radio clock: 6 s away, on to 2:42
+[19:40:23] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[19:40:23] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:40:23] custom-radio: game radio station A9A65866 (wheel current=clone: 0)
+[19:40:23] radios: radio object 000203DC6B2B2628: off (station A9A65866)
+[19:40:25] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:40:35] radios: radio object 0002025C6B2B2692: on (station 13302F6D)
+[19:41:01] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[19:41:01] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:41:01] radios: radio object 000203DC6B2B2628: off (station 00000000)
+[19:41:05] custom-radio: game radio station E3D4F136 (wheel current=clone: 0)
+[19:41:05] custom-radio: car radio on
+[19:41:09] radios: a radio object is gone
+[19:41:13] radios: radio object 000201686B2B26B9: off (station A9A65866)
+[19:41:13] radios: radio object 000201686B2B26B9: off (station 00000000)
+[19:41:17] native radio: 1349 s of music played; music in 34750.7/s, taken 49872.6/s (+43.515%); cushion 0.05 s, rebuilt 4, waiting pumps 3333; lowest game buffer 0 bytes, short pumps 274, cushion used 22
+[19:41:19] custom-radio: car radio off
+[19:41:20] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:41:20] custom-radio: radio clock: 19 s away, on to 3:44
+[19:41:38] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[19:41:39] native radio: Custom's voice stopped
+[19:41:52] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:41:52] native radio: Custom's voice playing
+[19:41:52] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:41:55] native radio: Custom's voice stopped
+[19:42:13] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:42:13] native radio: Custom's voice playing
+[19:42:13] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:42:17] native radio: 1386 s of music played; music in 18715.3/s, taken 29492.4/s (+57.584%); cushion 0.73 s, rebuilt 1, waiting pumps 983; lowest game buffer 0 bytes, short pumps 58, cushion used 7
+[19:42:20] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[19:42:20] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:42:20] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[19:42:20] radios: radio object 0002010A6B2B250F: off, on Custom (station F60CF1EA)
+[19:42:25] custom-radio: car radio on
+[19:42:25] card: [Custom] Waiting for a Girl Like You - Foreigner (station)
+[19:42:25] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[19:42:25] custom-radio: radio clock: 5 s away, on to 4:15
+[19:42:25] radios: radio object 0002010A6B2B250F: on, on Custom (station F60CF1EA)
+[19:42:27] custom-radio: next track (Custom)
+[19:42:27] level: HUTS - Astronomia (Coffin Dance): not measured yet (measuring it now)
+[19:42:27] custom-radio: [❤️ Tracks] HUTS - Astronomia (Coffin Dance)
+[19:42:27] card: [Custom] Astronomia (Coffin Dance) - HUTS (skip)
+[19:42:27] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[19:42:27] cover: 192x192 for HUTS - Astronomia (Coffin Dance)
+[19:42:27] plex: got Stefre Roland & Iriser - Lost (m4a, 0.2 s)
+[19:42:27] radios: a radio object is gone
+[19:42:27] level: measured the playing song: -9.2 LUFS (0.4 s to measure)
+[19:42:28] level: HUTS - Astronomia (Coffin Dance): measured -9.2 LUFS, gain now -2.8 dB
+[19:42:41] radios: a radio object is gone
+[19:42:56] radios: a radio object is gone
+[19:42:59] custom-radio: next track (Custom)
+[19:42:59] level: Stefre Roland & Iriser - Lost: not measured yet (measuring it now)
+[19:42:59] custom-radio: [❤️ Tracks] Stefre Roland & Iriser - Lost
+[19:42:59] card: [Custom] Lost - Stefre Roland & Iriser (skip)
+[19:42:59] cover: 192x192 for Stefre Roland & Iriser - Lost
+[19:42:59] plex: got Jessi - Ssenunni (mp3, 0.3 s)
+[19:43:00] level: measured the playing song: -6.8 LUFS (0.9 s to measure)
+[19:43:00] level: Stefre Roland & Iriser - Lost: measured -6.8 LUFS, gain now -5.2 dB
+[19:43:09] radios: radio object 000203136B2B272D: off (station A9A65866)
+[19:43:09] radios: radio object 000203156B2B272D: off (station A9A65866)
+[19:43:10] radios: radio object 000203136B2B272D: off (station 00000000)
+[19:43:10] radios: radio object 000203156B2B272D: off (station 00000000)
+[19:43:10] radios: radio object 0002031E6B2B272D: off (station 00000000)
+[19:43:10] radios: radio object 0002034D6B2B272E: off (station 00000000)
+[19:43:17] native radio: 1444 s of music played; music in 46347.6/s, taken 46575.3/s (+0.491%); cushion 0.70 s, rebuilt 2, waiting pumps 773; lowest game buffer 0 bytes, short pumps 82, cushion used 8
+[19:43:18] radios: radio object 000202196B2B2736: off (station 00000000)
+[19:43:20] radios: a radio object is gone
+[19:43:20] radios: a radio object is gone
+[19:43:21] radios: a radio object is gone
+[19:43:21] radios: a radio object is gone
+[19:43:29] radios: a radio object is gone
+[19:44:02] radios: radio object 000201296B2B2762: off (station 00000000)
+[19:44:02] radios: radio object 000201276B2B2762: off (station 00000000)
+[19:44:02] radios: radio object 0002012D6B2B2762: off (station 00000000)
+[19:44:02] radios: radio object 0002012C6B2B2762: off (station 00000000)
+[19:44:03] radios: radio object 000201256B2B2762: off (station 00000000)
+[19:44:03] radios: radio object 000201306B2B2762: off (station 00000000)
+[19:44:03] radios: radio object 000201456B2B2762: off (station 00000000)
+[19:44:03] radios: radio object 000201466B2B2762: off (station A7E557A1)
+[19:44:03] radios: radio object 0002014C6B2B2762: off (station A7E557A1)
+[19:44:03] radios: radio object 000201466B2B2762: off (station 00000000)
+[19:44:03] radios: radio object 0002014C6B2B2762: off (station 00000000)
+[19:44:03] radios: radio object 000201596B2B2763: off (station 00000000)
+[19:44:03] radios: radio object 0002015C6B2B2763: off (station 00000000)
+[19:44:03] radios: radio object 000201636B2B2763: off (station 00000000)
+[19:44:03] radios: radio object 000201646B2B2763: off (station 00000000)
+[19:44:03] radios: radio object 0002017A6B2B2763: off (station A7E557A1)
+[19:44:04] radios: radio object 0002017A6B2B2763: off (station 00000000)
+[19:44:06] radios: radio object 000202066B2B2766: off (station 00000000)
+[19:44:06] radios: radio object 000202076B2B2766: off (station 00000000)
+[19:44:06] radios: radio object 000202156B2B2766: off (station 00000000)
+[19:44:06] radios: radio object 000202186B2B2766: off (station 00000000)
+[19:44:06] radios: radio object 0002021C6B2B2766: off (station 00000000)
+[19:44:06] radios: radio object 0002021F6B2B2766: off (station 00000000)
+[19:44:06] radios: radio object 000202136B2B2766: off (station 00000000)
+[19:44:06] radios: radio object 000202176B2B2766: off (station 00000000)
+[19:44:06] radios: radio object 0002021A6B2B2766: off (station 00000000)
+[19:44:06] radios: radio object 0002021D6B2B2766: off (station 00000000)
+[19:44:06] radios: radio object 000202206B2B2766: off (station 00000000)
+[19:44:06] radios: radio object 0002021B6B2B2766: off (station 00000000)
+[19:44:06] radios: radio object 0002021E6B2B2766: off (station 00000000)
+[19:44:06] radios: radio object 000202276B2B2766: off (station 00000000)
+[19:44:08] radios: radio object 000202BB6B2B2768: off (station 00000000)
+[19:44:08] radios: radio object 000202C66B2B2768: off (station 00000000)
+[19:44:08] radios: radio object 000202C56B2B2768: off (station 00000000)
+[19:44:08] radios: radio object 000202C16B2B2768: off (station 00000000)
+[19:44:08] radios: radio object 000202C36B2B2768: off (station 00000000)
+[19:44:08] radios: radio object 000202C76B2B2768: off (station 00000000)
+[19:44:08] radios: radio object 000202C86B2B2768: off (station 00000000)
+[19:44:08] radios: radio object 000202D06B2B2768: off (station 00000000)
+[19:44:08] radios: radio object 000202D26B2B2768: off (station 00000000)
+[19:44:08] radios: radio object 000202D36B2B2768: off (station 00000000)
+[19:44:08] radios: radio object 000202D46B2B2768: off (station 00000000)
+[19:44:08] radios: radio object 000202CF6B2B2768: off (station 00000000)
+[19:44:08] radios: radio object 000202D16B2B2768: off (station 00000000)
+[19:44:08] radios: radio object 000202D96B2B2768: off (station 00000000)
+[19:44:08] radios: radio object 000202EE6B2B2768: off (station 00000000)
+[19:44:10] radios: a radio object is gone
+[19:44:11] radios: a radio object is gone
+[19:44:11] radios: a radio object is gone
+[19:44:11] radios: a radio object is gone
+[19:44:11] radios: a radio object is gone
+[19:44:12] radios: a radio object is gone
+[19:44:12] radios: a radio object is gone
+[19:44:12] radios: a radio object is gone
+[19:44:12] radios: a radio object is gone
+[19:44:13] radios: a radio object is gone
+[19:44:13] radios: a radio object is gone
+[19:44:13] radios: a radio object is gone
+[19:44:13] radios: a radio object is gone
+[19:44:17] native radio: 1505 s of music played; music in 48027.2/s, taken 48266.6/s (+0.498%); cushion 0.73 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[19:44:17] radios: a radio object is gone
+[19:44:17] radios: a radio object is gone
+[19:44:18] radios: a radio object is gone
+[19:44:19] radios: a radio object is gone
+[19:44:19] radios: a radio object is gone
+[19:44:19] radios: a radio object is gone
+[19:44:19] radios: a radio object is gone
+[19:44:19] radios: a radio object is gone
+[19:44:19] radios: a radio object is gone
+[19:44:19] radios: a radio object is gone
+[19:44:20] radios: a radio object is gone
+[19:44:20] radios: a radio object is gone
+[19:44:20] radios: a radio object is gone
+[19:44:20] radios: a radio object is gone
+[19:44:20] radios: a radio object is gone
+[19:44:20] radios: a radio object is gone
+[19:44:20] radios: a radio object is gone
+[19:44:20] radios: a radio object is gone
+[19:44:20] radios: a radio object is gone
+[19:44:54] custom-radio: car radio off
+[19:44:54] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:44:56] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[19:45:02] native radio: Custom's voice stopped
+[19:45:02] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:45:13] radios: radio object 000202596B2B27A8: on (station D1394ACD)
+[19:45:28] native radio: Custom's voice playing
+[19:45:28] native radio: 1548 s of music played; music in 30598.3/s, taken 29437.5/s (-3.794%); cushion 0.34 s, rebuilt 1, waiting pumps 152; lowest game buffer 0 bytes, short pumps 58, cushion used 6
+[19:45:28] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[19:45:28] custom-radio: radio clock: 25 s away, on to 2:28
+[19:45:52] radios: a radio object is gone
+[19:45:53] radios: radio object 000202E96B2B27D1: off (station 00000000)
+[19:45:53] native radio: Custom's voice stopped
+[19:45:53] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[19:45:54] radios: radio object 000203016B2B27D1: on (station 5869FB39)
+[19:46:03] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[19:46:07] radios: radio object 0002038A6B2B27DE: off, on Custom (station F60CF1EA)
+[19:46:07] radios: radio object 0002038A6B2B27DE: off (station 00000000)
+[19:52:27] custom-radio: car radio on
+[19:52:36] custom-radio: car radio off
+[19:58:02] custom-radio: car radio on
+[19:58:09] native radio: Custom's voice playing
+[19:58:09] native radio: 1572 s of music played; music in 1638.9/s, taken 1485.8/s (-9.344%); cushion 0.34 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[19:58:12] radios: a radio object is gone
+[19:58:55] native radio: Custom's voice stopped
+[19:59:13] custom-radio: car radio off
+[20:01:29] radios: radio object 000201FB6B2B2B79: off (station E3D4F136)
+[20:01:30] radios: radio object 000201FB6B2B2B79: off (station 00000000)
+[20:01:38] custom-radio: game radio station E3D4F136 (wheel current=clone: 0)
+[20:01:38] radios: radio object 000201FB6B2B2B79: off (station E3D4F136)
+[20:02:03] native radio: Custom's voice playing
+[20:02:03] native radio: 1574 s of music played; music in 0.0/s, taken 410.9/s (+0.000%); cushion 0.34 s, rebuilt 5, waiting pumps 7743; lowest game buffer 0 bytes, short pumps 290, cushion used 25
+[20:02:05] radio HUD: car enter, quick-select shown, last query 47 ms ago
+[20:02:05] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[20:02:08] custom-radio: game radio station 5869FB39 (wheel current=clone: 0)
+[20:02:08] custom-radio: car radio on
+[20:02:08] radios: radio object 000201FB6B2B2B79: on (station 5869FB39)
+[20:02:09] custom-radio: game radio station F2082835 (wheel current=clone: 0)
+[20:02:09] radios: radio object 000201FB6B2B2B79: on (station F2082835)
+[20:02:10] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[20:02:10] bar: shown
+[20:02:10] card: [Custom] Lost - Stefre Roland & Iriser (station)
+[20:02:10] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[20:02:10] song: the game had no song text for vehicle 448375a0e04471f7:000201fb6b2b2b79 (Custom's vehicle 448375a0e04471f7:000201fb6b2b2b79)
+[20:02:10] radios: radio object 000201FB6B2B2B79: on, on Custom (station F60CF1EA)
+[20:02:10] custom-radio: radio clock: 3 song(s) went by, now 1:28 into the next
+[20:02:10] level: T-Dre - Get Nice: measured -8.5 LUFS, gain -3.5 dB
+[20:02:10] custom-radio: [❤️ Tracks] T-Dre - Get Nice
+[20:02:10] card: [Custom] Get Nice - T-Dre (update)
+[20:02:10] cover: no picture for T-Dre - Get Nice
+[20:02:10] plex: got DeepTurco - Asos (m4a, 0.2 s)
+[20:02:11] radio HUD: car exit, quick-select unknown, last query 78 ms ago
+[20:02:11] bar: hidden
+[20:02:11] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[20:02:13] custom-radio: next track (Custom)
+[20:02:13] level: DeepTurco - Asos: not measured yet (measuring it now)
+[20:02:13] custom-radio: [❤️ Tracks] DeepTurco - Asos
+[20:02:13] card: [Custom] Asos - DeepTurco (skip)
+[20:02:13] cover: 192x192 for DeepTurco - Asos
+[20:02:14] plex: got MasterBoy - And I Need You (m4a, 0.6 s)
+[20:02:14] level: measured the playing song: -8.8 LUFS (0.7 s to measure)
+[20:02:14] level: DeepTurco - Asos: measured -8.8 LUFS, gain now -3.2 dB
+[20:02:18] custom-radio: next track (Custom)
+[20:02:18] level: MasterBoy - And I Need You: not measured yet (measuring it now)
+[20:02:18] custom-radio: [❤️ Tracks] MasterBoy - And I Need You
+[20:02:18] card: [Custom] And I Need You - MasterBoy (skip)
+[20:02:18] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[20:02:18] plex: got Phil Collins - In The Air Tonight (mp3, 0.2 s)
+[20:02:18] cover: 191x192 for MasterBoy - And I Need You
+[20:02:20] level: measured the playing song: -9.9 LUFS (1.1 s to measure)
+[20:02:20] level: MasterBoy - And I Need You: measured -9.9 LUFS, gain now -2.1 dB
+[20:02:24] native radio: Custom's voice stopped
+[20:03:37] native radio: Custom's voice playing
+[20:03:37] native radio: 1587 s of music played; music in 7824.4/s, taken 6674.1/s (-14.702%); cushion 1.09 s, rebuilt 2, waiting pumps 1255; lowest game buffer 0 bytes, short pumps 78, cushion used 6
+[20:03:46] native radio: Custom's voice stopped
+[20:03:58] native radio: Custom's voice playing
+[20:04:33] radios: radio object 000200B66B2B2C30: off (station 00000000)
+[20:04:37] native radio: 1633 s of music played; music in 37070.7/s, taken 37362.4/s (+0.787%); cushion 0.73 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[20:04:47] radios: a radio object is gone
+[20:04:53] radios: radio object 000201CB6B2B2C3D: on, on Custom (station F60CF1EA)
+[20:04:54] radios: a radio object is gone
+[20:04:58] radios: a radio object is gone
+[20:04:59] radios: a radio object is gone
+[20:05:37] native radio: 1693 s of music played; music in 47987.2/s, taken 48000.0/s (+0.027%); cushion 0.71 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[20:05:51] radios: radio object 0002014E6B2B2C7F: off (station A7E557A1)
+[20:05:51] radios: radio object 0002014E6B2B2C7F: off (station 00000000)
+[20:05:52] radios: radio object 0002016C6B2B2C7F: off (station 00000000)
+[20:05:58] radios: radio object 000202616B2B2C86: off (station 00000000)
+[20:05:58] radios: radio object 0002025E6B2B2C86: off (station 00000000)
+[20:05:58] radios: radio object 0002025F6B2B2C86: off (station 00000000)
+[20:05:58] radios: radio object 000202646B2B2C86: off (station 00000000)
+[20:05:58] radios: radio object 000202656B2B2C86: off (station 00000000)
+[20:05:58] radios: radio object 000202636B2B2C86: off (station 00000000)
+[20:05:58] radios: radio object 0002026A6B2B2C86: off (station A9A65866)
+[20:05:58] radios: radio object 0002026A6B2B2C86: off (station 00000000)
+[20:05:58] radios: radio object 000202686B2B2C86: off (station 00000000)
+[20:05:58] radios: radio object 000202696B2B2C86: off (station 00000000)
+[20:05:58] radios: radio object 000202666B2B2C86: off (station 00000000)
+[20:05:58] radios: radio object 000202736B2B2C86: off (station 00000000)
+[20:05:58] radios: radio object 000202886B2B2C86: off (station 00000000)
+[20:05:58] radios: radio object 0002028A6B2B2C86: off (station 00000000)
+[20:05:58] radios: radio object 0002028B6B2B2C86: off (station 00000000)
+[20:05:58] radios: radio object 000202896B2B2C86: off (station 00000000)
+[20:05:58] radios: radio object 000202916B2B2C86: off (station 00000000)
+[20:05:58] radios: radio object 0002029B6B2B2C86: off (station 00000000)
+[20:06:00] radios: radio object 0002016C6B2B2C7F: on (station A7E557A1)
+[20:06:04] radios: radio object 000203AD6B2B2C8C: off (station 00000000)
+[20:06:04] radios: radio object 000203B96B2B2C8C: off (station A9A65866)
+[20:06:05] radios: radio object 000203B96B2B2C8C: off (station 00000000)
+[20:06:05] radios: radio object 000203D86B2B2C8C: off (station A9A65866)
+[20:06:05] radios: radio object 000203D96B2B2C8C: off (station A9A65866)
+[20:06:05] radios: radio object 000203D86B2B2C8C: off (station 00000000)
+[20:06:05] radios: radio object 000203D96B2B2C8C: off (station 00000000)
+[20:06:06] radios: a radio object is gone
+[20:06:06] radios: a radio object is gone
+[20:06:07] radios: a radio object is gone
+[20:06:07] radios: a radio object is gone
+[20:06:07] radios: a radio object is gone
+[20:06:07] radios: a radio object is gone
+[20:06:07] radios: a radio object is gone
+[20:06:07] radios: a radio object is gone
+[20:06:08] radios: a radio object is gone
+[20:06:08] radios: a radio object is gone
+[20:06:09] radios: a radio object is gone
+[20:06:09] radios: a radio object is gone
+[20:06:09] radios: a radio object is gone
+[20:06:09] radios: a radio object is gone
+[20:06:09] radios: a radio object is gone
+[20:06:10] radios: a radio object is gone
+[20:06:10] radios: a radio object is gone
+[20:06:11] radios: a radio object is gone
+[20:06:11] radios: a radio object is gone
+[20:06:31] radios: a radio object is gone
+[20:06:31] radios: a radio object is gone
+[20:06:31] radios: a radio object is gone
+[20:06:31] radios: a radio object is gone
+[20:06:33] custom-radio: car radio off
+[20:06:33] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[20:06:33] radios: radio object 000201FB6B2B2B79: off, on Custom (station F60CF1EA)
+[20:06:34] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[20:06:35] radios: radio object 000200EE6B2B2CA4: on (station F3992334)
+[20:06:37] native radio: 1753 s of music played; music in 47748.1/s, taken 47727.8/s (-0.042%); cushion 0.74 s, rebuilt 1, waiting pumps 70; lowest game buffer 384 bytes, short pumps 57, cushion used 5
+[20:06:40] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[20:06:41] native radio: Custom's voice stopped
+[20:06:53] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[20:06:54] native radio: Custom's voice playing
+[20:06:54] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[20:07:37] native radio: 1799 s of music played; music in 36430.3/s, taken 36436.2/s (+0.016%); cushion 0.73 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[20:07:45] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[20:07:45] native radio: Custom's voice stopped
+[20:10:05] radios: a radio object is gone
+[20:10:07] native radio: Custom's voice playing
+[20:10:07] native radio: 1806 s of music played; music in 2852.4/s, taken 2311.9/s (-18.951%); cushion 0.34 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[20:10:07] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[20:10:07] custom-radio: radio clock: 24 s away, on to 4:10
+[20:10:07] radios: radio object 0002028C6B2B2D7F: off (station 00000000)
+[20:10:07] radios: radio object 0002028A6B2B2D7F: off (station 00000000)
+[20:10:07] radios: radio object 0002028D6B2B2D7F: off (station 00000000)
+[20:10:07] radios: radio object 000202946B2B2D7F: off (station C93A6878)
+[20:10:08] radios: radio object 000202946B2B2D7F: off (station 00000000)
+[20:11:07] native radio: 1866 s of music played; music in 48267.9/s, taken 47693.7/s (-1.190%); cushion 0.73 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[20:11:08] native radio: Custom's voice stopped
+[20:11:15] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[20:11:15] native radio: Custom's voice playing
+[20:11:15] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[20:11:19] radios: a radio object is gone
+[20:11:19] radios: a radio object is gone
+[20:11:19] radios: a radio object is gone
+[20:11:20] radios: a radio object is gone
+[20:11:21] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[20:11:21] native radio: Custom's voice stopped
+[20:12:30] native radio: Custom's voice playing
+[20:12:30] native radio: 1870 s of music played; music in 3408.8/s, taken 2424.6/s (-28.874%); cushion 0.34 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[20:12:30] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[20:12:30] custom-radio: radio clock: 16 s away, on to 5:33
+[20:12:34] level: Phil Collins - In The Air Tonight: not measured yet (measuring it now)
+[20:12:34] custom-radio: [❤️ Tracks] Phil Collins - In The Air Tonight
+[20:12:34] plex: got Eight Dayz - What's So Strange About Me? (m4a, 0.3 s)
+[20:12:34] level: measured the playing song: -10.9 LUFS (0.5 s to measure)
+[20:12:34] level: Phil Collins - In The Air Tonight: measured -10.9 LUFS, gain now -1.1 dB
+[20:13:01] native radio: Custom's voice stopped
+[20:13:01] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[20:13:16] native radio: Custom's voice playing
+[20:13:16] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[20:13:16] custom-radio: radio clock: 15 s away, on to 0:42
+[20:13:16] radios: radio object 000203DE6B2B2E1D: on, on Custom (station F60CF1EA)
+[20:13:30] native radio: 1913 s of music played; music in 38332.6/s, taken 34864.9/s (-9.046%); cushion 0.69 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 2, cushion used 3
+[20:13:51] radios: a radio object is gone
+[20:13:52] native radio: Custom's voice stopped
+[20:13:52] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[20:13:53] native radio: Custom's voice playing
+[20:13:53] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[20:14:02] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[20:14:02] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[20:14:02] radios: radio object 000201FB6B2B2B79: off (station 00000000)
+[20:14:13] custom-radio: car radio on
+[20:14:30] native radio: 1944 s of music played; music in 25193.3/s, taken 24661.2/s (-2.112%); cushion 0.05 s, rebuilt 3, waiting pumps 4922; lowest game buffer 0 bytes, short pumps 174, cushion used 15
+[20:14:49] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[20:14:49] custom-radio: radio clock: 46 s away, on to 2:17
+[20:14:49] custom-radio: car radio off
+[20:14:49] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[20:14:50] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[20:14:50] custom-radio: car radio on
+[20:14:50] card: [Custom] In The Air Tonight - Phil Collins (station)
+[20:14:50] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[20:14:50] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[20:14:50] cover: no picture for Phil Collins - In The Air Tonight
+[20:14:51] radios: radio object 000200046B2B2E3C: on, on Custom (station F60CF1EA)
+[20:14:57] custom-radio: game radio station FD094486 (wheel current=clone: 1)
+[20:14:57] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[20:14:57] radios: radio object 000200046B2B2E3C: on (station FD094486)
+[20:15:08] native radio: Custom's voice stopped
+[20:15:27] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[20:15:27] custom-radio: game radio station FD094486 (wheel current=clone: 0)
+[20:16:04] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[20:16:04] card: [Custom] In The Air Tonight - Phil Collins (station)
+[20:16:04] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[20:16:04] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[20:16:04] custom-radio: radio clock: 67 s away, on to 3:32
+[20:16:04] native radio: Custom's voice playing
+[20:16:04] native radio: 1954 s of music played; music in 4312.7/s, taken 4754.0/s (+10.233%); cushion 0.29 s, rebuilt 4, waiting pumps 4906; lowest game buffer 0 bytes, short pumps 237, cushion used 21
+[20:16:04] radios: radio object 000200046B2B2E3C: on, on Custom (station F60CF1EA)
+[20:16:12] custom-radio: game radio station FD094486 (wheel current=clone: 1)
+[20:16:12] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[20:16:12] radios: radio object 000200046B2B2E3C: on (station FD094486)
+[20:16:14] native radio: Custom's voice stopped
+[20:16:45] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[20:16:45] card: [Custom] In The Air Tonight - Phil Collins (station)
+[20:16:45] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[20:16:45] custom-radio: radio clock: 32 s away, on to 4:13
+[20:16:45] native radio: Custom's voice playing
+[20:16:45] radios: radio object 000200046B2B2E3C: on, on Custom (station F60CF1EA)
+[20:17:04] native radio: 1981 s of music played; music in 22954.3/s, taken 22076.6/s (-3.823%); cushion 0.69 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[20:17:16] custom-radio: game radio station FD094486 (wheel current=clone: 1)
+[20:17:16] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[20:17:16] radios: radio object 000200046B2B2E3C: on (station FD094486)
+[20:17:18] native radio: Custom's voice stopped
+[20:17:21] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[20:17:21] card: [Custom] In The Air Tonight - Phil Collins (station)
+[20:17:21] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[20:17:21] custom-radio: radio clock: 5 s away, on to 4:50
+[20:17:21] native radio: Custom's voice playing
+[20:17:21] radios: radio object 000200046B2B2E3C: on, on Custom (station F60CF1EA)
+[20:17:32] custom-radio: game radio station FD094486 (wheel current=clone: 1)
+[20:17:32] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[20:17:32] radios: radio object 000200046B2B2E3C: on (station FD094486)
+[20:17:33] native radio: Custom's voice stopped
+[20:17:40] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[20:17:40] card: [Custom] In The Air Tonight - Phil Collins (station)
+[20:17:40] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[20:17:40] custom-radio: radio clock: 8 s away, on to 5:10
+[20:17:40] native radio: Custom's voice playing
+[20:17:40] radios: radio object 000200046B2B2E3C: on, on Custom (station F60CF1EA)
+[20:18:04] native radio: 2029 s of music played; music in 39069.6/s, taken 37963.2/s (-2.832%); cushion 0.74 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 2
+[20:18:06] level: Eight Dayz - What's So Strange About Me?: not measured yet (measuring it now)
+[20:18:06] custom-radio: [❤️ Tracks] Eight Dayz - What's So Strange About Me?
+[20:18:06] cover: 192x192 for Eight Dayz - What's So Strange About Me?
+[20:18:06] plex: got Aurosonic & Frainbreeze - Tell Me Anything (Dub) (m4a, 0.3 s)
+[20:18:06] level: measured the playing song: -7.4 LUFS (0.6 s to measure)
+[20:18:07] level: Eight Dayz - What's So Strange About Me?: measured -7.4 LUFS, gain now -4.6 dB
+[20:18:48] native radio: Custom's voice stopped
+[20:19:26] native radio: Custom's voice playing
+[20:19:26] native radio: 2070 s of music played; music in 25041.7/s, taken 24508.8/s (-2.128%); cushion 1.05 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[20:19:29] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[20:19:29] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[20:19:40] native radio: Custom's voice stopped
+[20:20:19] native radio: Custom's voice playing
+[20:20:26] native radio: 2089 s of music played; music in 14916.0/s, taken 15168.2/s (+1.691%); cushion 0.73 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[20:20:36] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[20:20:36] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[20:20:43] native radio: Custom's voice stopped
+[20:20:47] native radio: Custom's voice playing
+[20:20:55] custom-radio: car radio off
+[20:20:55] custom-radio: music stops (car 0, left car 0, speaker 1, paused 0)
+[20:20:55] radios: radio object 000200046B2B2E3C: off, on Custom (station F60CF1EA)
+[20:20:55] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[20:20:56] native radio: Custom's voice stopped
+[20:20:56] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[20:21:44] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[20:21:44] radios: radio object 000200046B2B2E3C: off (station 00000000)
+[20:21:47] custom-radio: game radio station 1E46DD6F (wheel current=clone: 0)
+[20:21:47] custom-radio: car radio on
+[20:21:50] radios: a radio object is gone
+[20:22:21] radios: radio object 0002022F6B2B3044: off (station 00000000)
+[20:22:23] custom-radio: car radio off
+[20:22:32] radios: radio object 000202076B2B3013: off (station 1E46DD6F)
+[20:22:34] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[20:22:34] custom-radio: game radio station 1E46DD6F (wheel current=clone: 0)
+[20:22:38] custom-radio: car radio on
+[20:22:38] radios: radio object 000202076B2B3013: on (station 1E46DD6F)
+[20:23:25] custom-radio: car radio off
+[20:23:25] radios: radio object 000202076B2B3013: off (station 1E46DD6F)
+[20:23:41] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[20:23:41] radios: radio object 000202076B2B3013: off (station 00000000)
+[20:23:47] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[20:23:47] custom-radio: car radio on
+[20:23:47] card: [Custom] What's So Strange About Me? - Eight Dayz (station)
+[20:23:47] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[20:23:47] custom-radio: music runs (car 1, left car 0, speaker 0, paused 0)
+[20:23:47] custom-radio: radio clock: on to 0:11
+[20:23:47] level: Aurosonic & Frainbreeze - Tell Me Anything (Dub): not measured yet (measuring it now)
+[20:23:47] custom-radio: [❤️ Tracks] Aurosonic & Frainbreeze - Tell Me Anything (Dub)
+[20:23:47] radios: radio object 0002022F6B2B3044: on, on Custom (station F60CF1EA)
+[20:23:47] card: [Custom] Tell Me Anything (Dub) - Aurosonic & Frainbreeze (update)
+[20:23:47] cover: 192x192 for Aurosonic & Frainbreeze - Tell Me Anything (Dub)
+[20:23:47] native radio: Custom's voice playing
+[20:23:47] native radio: 2112 s of music played; music in 5653.9/s, taken 5349.1/s (-5.390%); cushion 0.24 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[20:23:47] plex: got Anton Ishutin - Feebleminded (feat. Irina Makosh) [Monoteq Mix] (m4a, 0.3 s)
+[20:23:47] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[20:23:48] level: measured the playing song: -8.4 LUFS (1.2 s to measure)
+[20:23:48] level: Aurosonic & Frainbreeze - Tell Me Anything (Dub): measured -8.4 LUFS, gain now -3.6 dB
+[20:23:51] radios: a radio object is gone
+[20:23:53] radios: radio object 000202DF6B2B30B9: off (station 1E46DD6F)
+[20:23:53] radios: radio object 000202DF6B2B30B9: off (station 00000000)
+[20:24:08] native radio: Custom's voice stopped
+[20:24:53] native radio: Custom's voice playing
+[20:24:53] native radio: 2132 s of music played; music in 15185.7/s, taken 14589.9/s (-3.923%); cushion 1.06 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[20:24:57] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[20:24:58] native radio: Custom's voice stopped
+[20:25:13] native radio: Custom's voice playing
+[20:25:26] radios: a radio object is gone
+[20:25:49] custom-radio: next track (Custom)
+[20:25:49] level: Anton Ishutin - Feebleminded (feat. Irina Makosh) [Monoteq Mix]: not measured yet (measuring it now)
+[20:25:49] custom-radio: [❤️ Tracks] Anton Ishutin - Feebleminded (feat. Irina Makosh) [Monoteq Mix]
+[20:25:49] card: [Custom] Feebleminded (feat. Irina Makosh) [Monoteq Mix] - Anton Ishutin (skip)
+[20:25:49] cover: 192x192 for Anton Ishutin - Feebleminded (feat. Irina Makosh) [Monoteq Mix]
+[20:25:50] level: measured the playing song: -11.4 LUFS (1.0 s to measure)
+[20:25:50] level: Anton Ishutin - Feebleminded (feat. Irina Makosh) [Monoteq Mix]: measured -11.4 LUFS, gain now -0.6 dB
+[20:25:51] custom-radio: next track (Custom)
+[20:25:51] level: Ayla - Liebe (Trance Mix): measured -10.2 LUFS, gain -1.8 dB
+[20:25:51] custom-radio: [❤️ Tracks] Ayla - Liebe (Trance Mix)
+[20:25:51] card: [Custom] Liebe (Trance Mix) - Ayla (skip)
+[20:25:51] cover: 192x192 for Ayla - Liebe (Trance Mix)
+[20:25:52] plex: got Bobina & May-Britt Scheffer - Born Again (Filatov & Karas Extended Remix) (m4a, 0.3 s)
+[20:25:53] native radio: 2176 s of music played; music in 35950.4/s, taken 35109.6/s (-2.339%); cushion 0.71 s, rebuilt 0, waiting pumps 0; lowest game buffer 17920 bytes, short pumps 4, cushion used 0
+[20:25:54] custom-radio: next track (Custom)
+[20:25:55] level: Bobina & May-Britt Scheffer - Born Again (Filatov & Karas Extended Remix): not measured yet (measuring it now)
+[20:25:55] custom-radio: [❤️ Tracks] Bobina & May-Britt Scheffer - Born Again (Filatov & Karas Extended Remix)
+[20:25:55] card: [Custom] Born Again (Filatov & Karas Extended Remix) - Bobina & May-Britt Scheffer (skip)
+[20:25:55] cover: 192x192 for Bobina & May-Britt Scheffer - Born Again (Filatov & Karas Extended Remix)
+[20:25:55] plex: got Norman Brown - That's the Way Love Goes (m4a, 0.3 s)
+[20:25:55] level: measured the playing song: -7.6 LUFS (0.7 s to measure)
+[20:25:56] level: Bobina & May-Britt Scheffer - Born Again (Filatov & Karas Extended Remix): measured -7.6 LUFS, gain now -4.4 dB
+[20:25:57] custom-radio: next track (Custom)
+[20:25:57] level: Norman Brown - That's the Way Love Goes: not measured yet (measuring it now)
+[20:25:57] custom-radio: [❤️ Tracks] Norman Brown - That's the Way Love Goes
+[20:25:57] card: [Custom] That's the Way Love Goes - Norman Brown (skip)
+[20:25:57] cover: 188x192 for Norman Brown - That's the Way Love Goes
+[20:25:57] plex: got Yaz - Situation (m4a, 0.3 s)
+[20:25:57] level: measured the playing song: -12.9 LUFS (0.8 s to measure)
+[20:25:58] level: Norman Brown - That's the Way Love Goes: measured -12.9 LUFS, gain now +0.9 dB
+[20:26:15] radios: radio object 000203716B2B3146: off (station A9A65866)
+[20:26:15] radios: radio object 000203706B2B3146: off (station 00000000)
+[20:26:15] radios: radio object 000203716B2B3146: off (station 00000000)
+[20:26:15] radios: radio object 000203726B2B3146: off (station 00000000)
+[20:26:15] radios: radio object 000203756B2B3147: off (station 00000000)
+[20:26:15] radios: radio object 000203886B2B3147: off (station 00000000)
+[20:26:15] radios: radio object 000203896B2B3147: off (station 00000000)
+[20:26:15] radios: radio object 0002038C6B2B3147: off (station 00000000)
+[20:26:15] radios: radio object 0002038D6B2B3147: off (station 00000000)
+[20:26:15] radios: radio object 0002038A6B2B3147: off (station 00000000)
+[20:26:15] radios: radio object 0002038B6B2B3147: off (station 00000000)
+[20:26:16] radios: radio object 0002039C6B2B3148: off (station 00000000)
+[20:26:25] radios: a radio object is gone
+[20:26:35] custom-radio: phone call connected (Custom pause)
+[20:26:35] custom-radio: music stops (car 1, left car 0, speaker 1, paused 0)
+[20:26:35] custom-radio: playback held by call
+[20:26:42] radios: a radio object is gone
+[20:26:42] radios: a radio object is gone
+[20:26:42] radios: a radio object is gone
+[20:26:42] radios: a radio object is gone
+[20:26:43] radios: a radio object is gone
+[20:26:43] radios: a radio object is gone
+[20:26:43] radios: a radio object is gone
+[20:26:43] radios: a radio object is gone
+[20:26:43] radios: a radio object is gone
+[20:26:43] radios: a radio object is gone
+[20:26:53] radios: a radio object is gone
+[20:26:53] native radio: 2218 s of music played; music in 34990.7/s, taken 33962.1/s (-2.939%); cushion 0.00 s, rebuilt 1, waiting pumps 3237; lowest game buffer 0 bytes, short pumps 30, cushion used 1
+[20:27:03] custom-radio: phone call: VISE still says a call is on, but the phone isn't in use: treated as over
+[20:27:03] custom-radio: phone call ended
+[20:27:03] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[20:27:04] custom-radio: phone call connected (Custom pause)
+[20:27:04] custom-radio: music stops (car 1, left car 0, speaker 1, paused 0)
+[20:27:04] custom-radio: playback held by call
+[20:27:06] radios: radio object 0002018C6B2B317A: off (station 00000000)
+[20:27:10] custom-radio: phone call ended
+[20:27:10] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[20:27:14] custom-radio: phone call connected (Custom pause)
+[20:27:14] custom-radio: music stops (car 1, left car 0, speaker 1, paused 0)
+[20:27:14] custom-radio: playback held by call
+[20:27:53] native radio: 2223 s of music played; music in 4438.9/s, taken 4208.0/s (-5.201%); cushion 0.00 s, rebuilt 2, waiting pumps 10129; lowest game buffer 0 bytes, short pumps 28, cushion used 2
+[20:28:16] custom-radio: phone call ended
+[20:28:16] custom-radio: music runs (car 1, left car 0, speaker 1, paused 0)
+[20:28:53] native radio: 2260 s of music played; music in 29512.1/s, taken 29297.8/s (-0.726%); cushion 0.72 s, rebuilt 0, waiting pumps 4365; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[20:29:13] native radio: Custom's voice stopped
+[20:29:30] native radio: Custom's voice playing
+[20:29:34] radios: a radio object is gone
+[20:29:39] radios: radio object 000203806B2B3213: off (station 00000000)
+[20:29:53] native radio: 2301 s of music played; music in 32871.2/s, taken 32883.0/s (+0.036%); cushion 0.70 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[20:29:55] custom-radio: car radio off
+[20:29:55] radios: radio object 0002022F6B2B3044: off, on Custom (station F60CF1EA)
+[20:29:55] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[20:29:56] custom-radio: music runs (car 0, left car 1, speaker 0, paused 0)
+[20:29:56] native radio: Custom's voice stopped
+[20:29:56] custom-radio: music stops (car 0, left car 1, speaker 0, paused 0)
+[20:30:35] radios: a radio object is gone
+[20:30:48] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[20:30:48] native radio: Custom's voice playing
+[20:30:48] custom-radio: radio clock: 52 s away, on to 2:57
+[20:30:53] native radio: 2308 s of music played; music in 6318.4/s, taken 5253.1/s (-16.861%); cushion 0.73 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[20:31:22] native radio: Custom's voice stopped
+[20:31:23] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[20:31:23] native radio: Custom's voice playing
+[20:31:23] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[20:31:23] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[20:31:25] native radio: Custom's voice stopped
+[20:31:25] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[20:31:25] native radio: Custom's voice playing
+[20:31:25] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[20:31:29] radios: a radio object is gone
+[20:31:50] native radio: Custom's voice stopped
+[20:32:01] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[20:32:01] native radio: Custom's voice playing
+[20:32:01] native radio: 2360 s of music played; music in 36699.6/s, taken 36720.4/s (+0.057%); cushion 0.70 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[20:32:01] custom-radio: music runs (car 0, left car 0, speaker 0, paused 0)
+[20:32:08] native radio: Custom's voice stopped
+[20:32:08] custom-radio: music stops (car 0, left car 0, speaker 0, paused 0)
+[20:33:04] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[20:33:04] radios: radio object 0002022F6B2B3044: off (station 00000000)
+[20:33:09] custom-radio: car radio on
+[20:33:14] custom-radio: car radio off
+[20:33:34] custom-radio: car radio on
+[20:33:56] custom-radio: car radio off
+[20:37:17] custom-radio: car radio on
+[20:37:55] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[20:39:35] custom-radio: car radio off
+[20:39:48] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
