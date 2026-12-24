@@ -534,6 +534,92 @@ void ensure_wine_bcryptprimitives()
          : "youtube: this Wine has no bcryptprimitives.dll (ffmpeg needs it), and the mod couldn't write its copy");
 }
 
+// The DLL names in a 64-bit exe's import list (pointers into the mapped file). -1 when it isn't one; cut = the list
+// couldn't be read to its end. Plain data only here (SEH: a damaged file mustn't crash the game).
+int import_names(const BYTE* base, uint64_t len, const char** names, int max, bool& cut)
+{
+    int n = 0;
+    cut = false;
+    __try {
+        const auto* dos = reinterpret_cast<const IMAGE_DOS_HEADER*>(base);
+        if (len < 0x400 || dos->e_magic != IMAGE_DOS_SIGNATURE || (uint64_t)dos->e_lfanew + 0x200 > len) return -1;
+        const auto* nt = reinterpret_cast<const IMAGE_NT_HEADERS64*>(base + dos->e_lfanew);
+        if (nt->Signature != IMAGE_NT_SIGNATURE || nt->OptionalHeader.Magic != IMAGE_NT_OPTIONAL_HDR64_MAGIC) return -1;
+        const IMAGE_SECTION_HEADER* sec = IMAGE_FIRST_SECTION(nt);
+        const WORD nsec = nt->FileHeader.NumberOfSections;
+        const DWORD rva = nt->OptionalHeader.DataDirectory[IMAGE_DIRECTORY_ENTRY_IMPORT].VirtualAddress;
+        // RVA -> file data
+        #define GTA6CR_AT(r, out) do { out = nullptr; for (WORD i_ = 0; i_ < nsec; ++i_) { \
+            const DWORD span_ = sec[i_].Misc.VirtualSize > sec[i_].SizeOfRawData ? sec[i_].Misc.VirtualSize : sec[i_].SizeOfRawData; \
+            if ((r) >= sec[i_].VirtualAddress && (r) < sec[i_].VirtualAddress + span_) { \
+                const uint64_t o_ = (uint64_t)(r) - sec[i_].VirtualAddress + sec[i_].PointerToRawData; \
+                if (o_ < len) out = base + o_; break; } } } while (0)
+        const BYTE* p = nullptr;
+        GTA6CR_AT(rva, p);
+        for (const auto* imp = reinterpret_cast<const IMAGE_IMPORT_DESCRIPTOR*>(p); imp && imp->Name; ++imp) {
+            if (n >= max) { cut = true; break; }
+            const BYTE* name = nullptr;
+            GTA6CR_AT(imp->Name, name);
+            if (!name || !memchr(name, 0, (size_t)std::min<uint64_t>(128, len - (uint64_t)(name - base)))) { cut = true; break; }
+            names[n++] = reinterpret_cast<const char*>(name);
+        }
+        #undef GTA6CR_AT
+    } __except (EXCEPTION_EXECUTE_HANDLER) {
+        cut = true;
+    }
+    return n;
+}
+
+// Under Wine: does ffmpeg.exe start at all? When Windows can't start it (0xC0000135, a DLL it needs is missing:
+// #147 on a Wine 11 runner), the log names each DLL from its import list that can't be loaded here, and Wine's
+// DLL overrides, which can switch DLLs off. Once per game start.
+void check_ffmpeg_starts()
+{
+    static bool done = false;
+    if (done || !on_wine()) return;
+    done = true;
+    const std::wstring exe = g_tools + L"\\ffmpeg.exe";
+    std::string out, err;
+    DWORD code = 0;
+    if (!run(q(exe) + L" -hide_banner -version", out, 30000, &code, &err)) {
+        L("youtube: couldn't run ffmpeg -version (Windows error %lu)", GetLastError());
+        return;
+    }
+    if (code == 0) return;
+    L("youtube: ffmpeg doesn't start here (exit code 0x%08lX)%s%s", (unsigned long)code, err.empty() ? "" : ": ",
+      tool_error(err).c_str());
+    wchar_t ov[2048] = {};
+    if (GetEnvironmentVariableW(L"WINEDLLOVERRIDES", ov, 2047))
+        L("youtube: WINEDLLOVERRIDES=%s", narrow(ov).c_str());
+    const HANDLE f = CreateFileW(exe.c_str(), GENERIC_READ, FILE_SHARE_READ, nullptr, OPEN_EXISTING, 0, nullptr);
+    if (f == INVALID_HANDLE_VALUE) return;
+    LARGE_INTEGER size{};
+    GetFileSizeEx(f, &size);
+    const HANDLE m = CreateFileMappingW(f, nullptr, PAGE_READONLY, 0, 0, nullptr);
+    CloseHandle(f);
+    const auto* base = m ? static_cast<const BYTE*>(MapViewOfFile(m, FILE_MAP_READ, 0, 0, 0)) : nullptr;
+    if (m) CloseHandle(m);
+    if (!base) return;
+    const uint64_t len = (uint64_t)size.QuadPart;
+    const char* names[200];
+    bool cut = false;
+    const int count = import_names(base, len, names, 200, cut);
+    std::string missing;
+    for (int i = 0; i < count; ++i) {
+        const HMODULE h = LoadLibraryA(names[i]);
+        if (h) { FreeLibrary(h); continue; }
+        char one[200];
+        snprintf(one, sizeof one, "%s%.120s (error %lu)", missing.empty() ? "" : ", ", names[i], GetLastError());
+        missing += one;
+    }
+    if (count < 0) missing = "(couldn't read ffmpeg.exe's DLL list)";
+    else if (cut) missing += missing.empty() ? "(couldn't read all of ffmpeg.exe's DLL list)" : " (couldn't read the rest)";
+    const int checked = count;
+    UnmapViewOfFile(base);
+    if (missing.empty()) L("youtube: all %d DLLs ffmpeg.exe asks for load in the game; something else stops it", checked);
+    else L("youtube: DLLs ffmpeg.exe needs that this Wine can't load: %s", missing.c_str());
+}
+
 bool ensure_tools()
 {
     CreateDirectoryW(g_tools.c_str(), nullptr);
@@ -574,6 +660,7 @@ bool ensure_tools()
             L("youtube: yt-dlp couldn't update itself (exit code %lu): %s", (unsigned long)code, tool_error(err).c_str());
     }
     if (ok) ensure_wine_bcryptprimitives();
+    if (ok) check_ffmpeg_starts();
     return ok;
 }
 
