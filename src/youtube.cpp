@@ -126,6 +126,26 @@ HANDLE start_hidden(const std::wstring& cmd, HANDLE in, HANDLE out, HANDLE err, 
                                        EXTENDED_STARTUPINFO_PRESENT,
                                    nullptr, g_tools.c_str(), &si.StartupInfo, &pi);
     DeleteProcThreadAttributeList(attrs);
+    if (!ok && n) {
+        // Some Windows layers (older Wine / Proton) refuse the handle list: start it the plain way, which passes on
+        // every inheritable handle (the pipes are made inheritable only around this, so that is safe enough).
+        STARTUPINFOW plain{};
+        plain.cb = sizeof plain;
+        plain.dwFlags = STARTF_USESTDHANDLES;
+        plain.hStdInput = in;
+        plain.hStdOutput = out;
+        plain.hStdError = err;
+        c = cmd;
+        if (CreateProcessW(nullptr, c.data(), nullptr, nullptr, TRUE, CREATE_NO_WINDOW | priority | CREATE_SUSPENDED,
+                           nullptr, g_tools.c_str(), &plain, &pi)) {
+            static std::atomic<bool> told{false};
+            if (!told.exchange(true)) L("youtube: started the tools without a handle list (this Windows layer refused it)");
+            if (job) AssignProcessToJobObject(job, pi.hProcess);
+            ResumeThread(pi.hThread);
+            CloseHandle(pi.hThread);
+            return pi.hProcess;
+        }
+    }
     if (!ok) return nullptr;
     if (job) AssignProcessToJobObject(job, pi.hProcess);
     ResumeThread(pi.hThread);
@@ -1050,14 +1070,29 @@ bool PcmProcess::start(const std::string& input, double start_seconds, bool is_p
         cmd += L" -i " + q(widen(input));
     }
     cmd += L" -vn -f s16le -ac 2 -ar 48000 pipe:1";
-    const HANDLE ff = start_hidden(cmd, is_page ? in_rd : nul, out_wr, nul, job,
+    // ffmpeg's error messages go to a temporary file (gone when closed), so a song with no sound can say why.
+    static std::atomic<unsigned> serial{0};
+    const std::wstring err_path = g_tools + L"\\ffmpeg-" + std::to_wstring(GetCurrentProcessId()) + L"-" +
+                                  std::to_wstring(++serial) + L".txt";
+    HANDLE errf = CreateFileW(err_path.c_str(), GENERIC_READ | GENERIC_WRITE, FILE_SHARE_READ | FILE_SHARE_WRITE | FILE_SHARE_DELETE,
+                              &sa, CREATE_ALWAYS, FILE_ATTRIBUTE_TEMPORARY | FILE_FLAG_DELETE_ON_CLOSE, nullptr);
+    if (errf == INVALID_HANDLE_VALUE) errf = nullptr;
+    const HANDLE ff = start_hidden(cmd, is_page ? in_rd : nul, out_wr, errf ? errf : nul, job,
                                    background ? IDLE_PRIORITY_CLASS : BELOW_NORMAL_PRIORITY_CLASS);
+    const DWORD start_err = ff ? 0 : GetLastError();
     cleanup();
     if (!ff) {
+        static std::atomic<int> told{0};
+        if (told++ < 3) L("youtube: couldn't start ffmpeg (Windows error %lu)", (unsigned long)start_err);
+        if (errf) CloseHandle(errf);
         if (job) { TerminateJobObject(job, 1); CloseHandle(job); }
         CloseHandle(out_rd);
         return false;
     }
+    if (errf) SetHandleInformation(errf, HANDLE_FLAG_INHERIT, 0);
+    err_ = errf;
+    frames_ = 0;
+    told_ = false;
     job_ = job;
     proc_ = ff;
     pipe_ = out_rd;
@@ -1134,7 +1169,35 @@ size_t PcmProcess::read(int16_t* out, size_t frames)
         got += n;
     }
     if (got) started_ms_ = GetTickCount64();
+    frames_ += got / 4;
+    if (!got && !frames_) tell_no_sound();
     return got / 4;
+}
+
+// The song gave no sound at all: ffmpeg's exit code and its error messages into the log (the first few times).
+void PcmProcess::tell_no_sound()
+{
+    if (told_) return;
+    told_ = true;
+    static std::atomic<int> count{0};
+    if (count++ >= 5) return;
+    DWORD code = STILL_ACTIVE;
+    if (proc_) {
+        WaitForSingleObject((HANDLE)proc_, 1000);
+        GetExitCodeProcess((HANDLE)proc_, &code);
+    }
+    std::string text;
+    if (err_) {
+        char buf[1024] = {};
+        DWORD n = 0;
+        OVERLAPPED at{};   // from the start of the file, whatever ffmpeg's write position
+        if (ReadFile((HANDLE)err_, buf, sizeof buf - 1, &n, &at) && n) text.assign(buf, n);
+    }
+    for (char& ch : text)
+        if (ch == '\r' || ch == '\n') ch = ' ';
+    while (!text.empty() && text.back() == ' ') text.pop_back();
+    if (code == STILL_ACTIVE) L("youtube: ffmpeg gave no sound%s%s", text.empty() ? "" : ": ", text.c_str());
+    else L("youtube: ffmpeg gave no sound (exit code %lu)%s%s", (unsigned long)code, text.empty() ? "" : ": ", text.c_str());
 }
 
 void PcmProcess::stop()
@@ -1148,6 +1211,7 @@ void PcmProcess::stop()
     }
     if (job_) { CloseHandle((HANDLE)job_); job_ = nullptr; }
     if (pipe_) { CloseHandle((HANDLE)pipe_); pipe_ = nullptr; }
+    if (err_) { CloseHandle((HANDLE)err_); err_ = nullptr; }
 }
 
 } // namespace fm

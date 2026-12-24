@@ -89,8 +89,12 @@ private:
     void* job_ = nullptr;    // yt-dlp and ffmpeg (and their children): ended together
     void* proc_ = nullptr;   // ffmpeg
     void* pipe_ = nullptr;
+    void* err_ = nullptr;    // ffmpeg's error messages (a temporary file), for the log when it gives no sound
     unsigned long long started_ms_ = 0;
+    unsigned long long frames_ = 0;   // frames read since start()
     bool has_sound_ = false;
+    bool told_ = false;
+    void tell_no_sound();
 };
 
 } // namespace fm
