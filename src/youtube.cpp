@@ -96,6 +96,32 @@ HANDLE open_nul()
     return h == INVALID_HANDLE_VALUE ? nullptr : h;
 }
 
+bool on_wine();
+
+// The environment the tools start with. Under Wine / Proton, runners often start the game with WINEDLLOVERRIDES
+// such as d3d11=n / dxgi=n (only the DXVK / vkd3d copies in the game folder). The tools inherit that, but their
+// folder has no such copies, and Wine's own d2d1.dll (which ffmpeg needs) loads d3d11: Windows then couldn't
+// start ffmpeg at all ("DLL not found", #147). So the tools get the graphics DLLs from Wine itself first.
+// Never on Windows (nullptr: the game's environment, unchanged).
+const wchar_t* tool_environment()
+{
+    static std::once_flag once;
+    static std::vector<wchar_t> env;
+    std::call_once(once, [] {
+        if (!on_wine()) return;
+        static const wchar_t kOverrides[] =
+            L"WINEDLLOVERRIDES=d3d8,d3d9,d3d10,d3d10_1,d3d10core,d3d11,d3d12,d3d12core,dxgi,ddraw,d3dcompiler_47=b,n";
+        wchar_t* all = GetEnvironmentStringsW();
+        if (!all) return;
+        for (const wchar_t* p = all; *p; p += wcslen(p) + 1)
+            if (_wcsnicmp(p, L"WINEDLLOVERRIDES=", 17) != 0) env.insert(env.end(), p, p + wcslen(p) + 1);
+        FreeEnvironmentStringsW(all);
+        env.insert(env.end(), kOverrides, kOverrides + wcslen(kOverrides) + 1);
+        env.push_back(0);
+    });
+    return env.empty() ? nullptr : env.data();
+}
+
 // Starts cmd hidden with the given standard handles (inheritable ones). Only these handles are
 // passed on, so two tools started at the same time never hold each other's pipes open. With a job,
 // the process (and what it starts) joins it before it runs.
@@ -121,10 +147,12 @@ HANDLE start_hidden(const std::wstring& cmd, HANDLE in, HANDLE out, HANDLE err, 
     si.lpAttributeList = attrs;
     PROCESS_INFORMATION pi{};
     std::wstring c = cmd;
+    const wchar_t* env = tool_environment();
+    const DWORD env_flag = env ? CREATE_UNICODE_ENVIRONMENT : 0;
     const BOOL ok = CreateProcessW(nullptr, c.data(), nullptr, nullptr, n ? TRUE : FALSE,
                                    CREATE_NO_WINDOW | priority | CREATE_SUSPENDED |
-                                       EXTENDED_STARTUPINFO_PRESENT,
-                                   nullptr, g_tools.c_str(), &si.StartupInfo, &pi);
+                                       EXTENDED_STARTUPINFO_PRESENT | env_flag,
+                                   (LPVOID)env, g_tools.c_str(), &si.StartupInfo, &pi);
     DeleteProcThreadAttributeList(attrs);
     if (!ok && n) {
         // Some Windows layers (older Wine / Proton) refuse the handle list: start it the plain way, which passes on
@@ -136,8 +164,8 @@ HANDLE start_hidden(const std::wstring& cmd, HANDLE in, HANDLE out, HANDLE err, 
         plain.hStdOutput = out;
         plain.hStdError = err;
         c = cmd;
-        if (CreateProcessW(nullptr, c.data(), nullptr, nullptr, TRUE, CREATE_NO_WINDOW | priority | CREATE_SUSPENDED,
-                           nullptr, g_tools.c_str(), &plain, &pi)) {
+        if (CreateProcessW(nullptr, c.data(), nullptr, nullptr, TRUE, CREATE_NO_WINDOW | priority | CREATE_SUSPENDED | env_flag,
+                           (LPVOID)env, g_tools.c_str(), &plain, &pi)) {
             static std::atomic<bool> told{false};
             if (!told.exchange(true)) L("youtube: started the tools without a handle list (this Windows layer refused it)");
             if (job) AssignProcessToJobObject(job, pi.hProcess);
@@ -493,46 +521,7 @@ bool fetch_unpacked_ytdlp(bool update)
     return ok;
 }
 
-// ffmpeg.exe needs bcryptprimitives.dll (its ProcessPrng), which Wine only has since 8.13: on older Wine / Proton
-// ffmpeg can't start at all (exit code 0xC0000135, DLL not found) and every YouTube song stays silent (#147).
-// There, the small bcryptprimitives.dll built into this mod (src/wine_shim) goes next to ffmpeg.exe, where Windows
-// looks first. Never on Windows, and never when Wine has its own.
-void ensure_wine_bcryptprimitives()
-{
-    static bool done = false;
-    if (done || !on_wine()) return;
-    done = true;
-    const std::wstring dll = g_tools + L"\\bcryptprimitives.dll";
-    if (HMODULE own = LoadLibraryExW(L"bcryptprimitives.dll", nullptr, LOAD_LIBRARY_SEARCH_SYSTEM32)) {
-        FreeLibrary(own);
-        return;
-    }
-    if (exists(dll)) {
-        L("youtube: this Wine has no bcryptprimitives.dll; using the mod's copy next to ffmpeg.exe");
-        return;
-    }
-    HMODULE self = nullptr;
-    GetModuleHandleExW(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT,
-                       reinterpret_cast<LPCWSTR>(&ensure_wine_bcryptprimitives), &self);
-    const HRSRC info = self ? FindResourceW(self, L"WINE_BCRYPTPRIMITIVES", MAKEINTRESOURCEW(10)) : nullptr;   // RCDATA
-    const HGLOBAL data = info ? LoadResource(self, info) : nullptr;
-    const void* bytes = data ? LockResource(data) : nullptr;
-    const DWORD size = info ? SizeofResource(self, info) : 0;
-    bool ok = false;
-    if (bytes && size) {
-        const std::wstring tmp = dll + L".new";
-        const HANDLE h = CreateFileW(tmp.c_str(), GENERIC_WRITE, 0, nullptr, CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL, nullptr);
-        if (h != INVALID_HANDLE_VALUE) {
-            DWORD wrote = 0;
-            ok = WriteFile(h, bytes, size, &wrote, nullptr) && wrote == size;
-            CloseHandle(h);
-            ok = ok && MoveFileExW(tmp.c_str(), dll.c_str(), MOVEFILE_REPLACE_EXISTING);
-            if (!ok) DeleteFileW(tmp.c_str());
-        }
-    }
-    L(ok ? "youtube: this Wine has no bcryptprimitives.dll (ffmpeg needs it); put the mod's copy next to ffmpeg.exe"
-         : "youtube: this Wine has no bcryptprimitives.dll (ffmpeg needs it), and the mod couldn't write its copy");
-}
+void pause_ffmpeg_starts();   // below
 
 // The DLL names in a 64-bit exe's import list (pointers into the mapped file). -1 when it isn't one; cut = the list
 // couldn't be read to its end. Plain data only here (SEH: a damaged file mustn't crash the game).
@@ -585,7 +574,11 @@ void check_ffmpeg_starts()
         L("youtube: couldn't run ffmpeg -version (Windows error %lu)", GetLastError());
         return;
     }
-    if (code == 0) return;
+    if (code == 0) {
+        L("youtube: ffmpeg starts fine here (Wine, with Wine's own graphics DLLs for the tools)");
+        return;
+    }
+    if (code == 0xC0000135) pause_ffmpeg_starts();
     L("youtube: ffmpeg doesn't start here (exit code 0x%08lX)%s%s", (unsigned long)code, err.empty() ? "" : ": ",
       tool_error(err).c_str());
     wchar_t ov[2048] = {};
@@ -659,7 +652,6 @@ bool ensure_tools()
         else if (code != 0)
             L("youtube: yt-dlp couldn't update itself (exit code %lu): %s", (unsigned long)code, tool_error(err).c_str());
     }
-    if (ok) ensure_wine_bcryptprimitives();
     if (ok) check_ffmpeg_starts();
     return ok;
 }
@@ -1158,9 +1150,20 @@ void yt_prefetch(const std::vector<std::string>& ids)
     g_cv.notify_all();
 }
 
+// When Windows can't start ffmpeg at all (0xC0000135), trying again for every song only made the game stutter
+// (#147: each failed start under Wine is a short hitch): no ffmpeg starts for a minute after that.
+std::atomic<unsigned long long> g_ffmpeg_pause_until{0};
+void pause_ffmpeg_starts()
+{
+    const unsigned long long until = GetTickCount64() + 60000;
+    if (GetTickCount64() >= g_ffmpeg_pause_until.exchange(until))
+        L("youtube: Windows can't start ffmpeg here; trying again in a minute (not for every song)");
+}
+
 bool PcmProcess::start(const std::string& input, double start_seconds, bool is_page, bool background, bool live)
 {
     stop();
+    if (GetTickCount64() < g_ffmpeg_pause_until.load()) return false;
     // A job ends yt-dlp, ffmpeg and anything they started together when the song stops.
     HANDLE job = CreateJobObjectW(nullptr, nullptr);
     if (job) {
@@ -1308,13 +1311,14 @@ void PcmProcess::tell_no_sound()
 {
     if (told_) return;
     told_ = true;
-    static std::atomic<int> count{0};
-    if (count++ >= 5) return;
     DWORD code = STILL_ACTIVE;
     if (proc_) {
         WaitForSingleObject((HANDLE)proc_, 1000);
         GetExitCodeProcess((HANDLE)proc_, &code);
     }
+    if (code == 0xC0000135) pause_ffmpeg_starts();
+    static std::atomic<int> count{0};
+    if (count++ >= 5) return;
     std::string text;
     if (err_) {
         char buf[1024] = {};
