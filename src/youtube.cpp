@@ -493,6 +493,47 @@ bool fetch_unpacked_ytdlp(bool update)
     return ok;
 }
 
+// ffmpeg.exe needs bcryptprimitives.dll (its ProcessPrng), which Wine only has since 8.13: on older Wine / Proton
+// ffmpeg can't start at all (exit code 0xC0000135, DLL not found) and every YouTube song stays silent (#147).
+// There, the small bcryptprimitives.dll built into this mod (src/wine_shim) goes next to ffmpeg.exe, where Windows
+// looks first. Never on Windows, and never when Wine has its own.
+void ensure_wine_bcryptprimitives()
+{
+    static bool done = false;
+    if (done || !on_wine()) return;
+    done = true;
+    const std::wstring dll = g_tools + L"\\bcryptprimitives.dll";
+    if (HMODULE own = LoadLibraryExW(L"bcryptprimitives.dll", nullptr, LOAD_LIBRARY_SEARCH_SYSTEM32)) {
+        FreeLibrary(own);
+        return;
+    }
+    if (exists(dll)) {
+        L("youtube: this Wine has no bcryptprimitives.dll; using the mod's copy next to ffmpeg.exe");
+        return;
+    }
+    HMODULE self = nullptr;
+    GetModuleHandleExW(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT,
+                       reinterpret_cast<LPCWSTR>(&ensure_wine_bcryptprimitives), &self);
+    const HRSRC info = self ? FindResourceW(self, L"WINE_BCRYPTPRIMITIVES", MAKEINTRESOURCEW(10)) : nullptr;   // RCDATA
+    const HGLOBAL data = info ? LoadResource(self, info) : nullptr;
+    const void* bytes = data ? LockResource(data) : nullptr;
+    const DWORD size = info ? SizeofResource(self, info) : 0;
+    bool ok = false;
+    if (bytes && size) {
+        const std::wstring tmp = dll + L".new";
+        const HANDLE h = CreateFileW(tmp.c_str(), GENERIC_WRITE, 0, nullptr, CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL, nullptr);
+        if (h != INVALID_HANDLE_VALUE) {
+            DWORD wrote = 0;
+            ok = WriteFile(h, bytes, size, &wrote, nullptr) && wrote == size;
+            CloseHandle(h);
+            ok = ok && MoveFileExW(tmp.c_str(), dll.c_str(), MOVEFILE_REPLACE_EXISTING);
+            if (!ok) DeleteFileW(tmp.c_str());
+        }
+    }
+    L(ok ? "youtube: this Wine has no bcryptprimitives.dll (ffmpeg needs it); put the mod's copy next to ffmpeg.exe"
+         : "youtube: this Wine has no bcryptprimitives.dll (ffmpeg needs it), and the mod couldn't write its copy");
+}
+
 bool ensure_tools()
 {
     CreateDirectoryW(g_tools.c_str(), nullptr);
@@ -532,6 +573,7 @@ bool ensure_tools()
         else if (code != 0)
             L("youtube: yt-dlp couldn't update itself (exit code %lu): %s", (unsigned long)code, tool_error(err).c_str());
     }
+    if (ok) ensure_wine_bcryptprimitives();
     return ok;
 }
 
@@ -1196,6 +1238,7 @@ void PcmProcess::tell_no_sound()
     for (char& ch : text)
         if (ch == '\r' || ch == '\n') ch = ' ';
     while (!text.empty() && text.back() == ' ') text.pop_back();
+    if (code == 0xC0000135 && text.empty()) text = "Windows couldn't start ffmpeg: a DLL it needs is missing";
     if (code == STILL_ACTIVE) L("youtube: ffmpeg gave no sound%s%s", text.empty() ? "" : ": ", text.c_str());
     else L("youtube: ffmpeg gave no sound (exit code %lu)%s%s", (unsigned long)code, text.empty() ? "" : ": ", text.c_str());
 }

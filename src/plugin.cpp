@@ -5599,6 +5599,11 @@ VISE_PLUGIN_ENTRY(const vise_host_api_v1* host, vise_plugin_info_v1* info)
     g_log_file = start_radio_log(dir);
     logf("custom-radio: session started");
     logf("custom-radio: GTA6 Custom Radio %s, game started by %s", kModVersion, narrow(executable).c_str());
+    if (const HMODULE nt = GetModuleHandleW(L"ntdll.dll")) {   // Wine / Proton: its version (Linux reports)
+        using WineVersion = const char*(__cdecl*)();
+        if (const auto ver = reinterpret_cast<WineVersion>(GetProcAddress(nt, "wine_get_version")))
+            if (const char* v = ver()) logf("custom-radio: running under Wine %s", v);
+    }
     log_vise_install(mdir);
 
     if (migrated) logf("custom-radio: moved your settings and music from plugins\\gta6-fm to plugins\\gta6-custom-radio");
