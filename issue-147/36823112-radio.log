@@ -1,0 +1,213 @@
+[23:40:15] custom-radio: session started
+[23:40:15] custom-radio: GTA6 Custom Radio 2.0.4, game started by Z:\home\hand\Documents\GTAVI\vodka4linux-release\vodka.exe
+[23:40:15] custom-radio: running under Wine 11.0
+[23:40:15] vise: VISE 0.7.1 (vise_core.dll has no version, vise-bundle.json 0.7.1) in Z:\home\hand\Documents\GTAVI\vodka4linux-release
+[23:40:15] vise: its plugins here: vise-luau ?, vise-menu ?, vise-mnk ?, vise-vfs ?
+[23:40:15] vise: picture site asset (game+4037A10): FF 25 00 00 00 00 20 8D BB DB FF 6F 00 00 90 4D 89 CE 4C 89 -> jumps to vise_core.dll+A8D20
+[23:40:15] vise: picture site ready (game+13B8A20): FF 25 00 00 00 00 20 C2 BB DB FF 6F 00 00 90 90 90 90 90 8B -> jumps to vise_core.dll+AC220
+[23:40:15] vise: picture site size (game+15BE960): FF 25 00 00 00 00 00 C3 BB DB FF 6F 00 00 90 74 55 48 89 CE -> jumps to vise_core.dll+AC300
+[23:40:15] vise: no vise-textures.asi here: station logos and song covers can't show on the wheel
+[23:40:15] custom-radio: Spotify levels (call 15, dialogue 25, cutscene 20)
+[23:40:15] custom-radio: parked Spotify early fade, range 35.0 m, outside 70%
+[23:40:15] club lights: ready (the game's lights and dancers can follow the beat of your music)
+[23:40:15] club lights: dancers ready
+[23:40:15] club lights: calm and wild parts ready
+[23:40:15] native radio: on (Custom is a station of its own: own track, song and decoder); 90 native stations
+[23:40:15] custom-radio: game audio requested 1, attached 1, auto car 0, tap count 2
+[23:40:15] places: clubs, bars and shops with fixed music can play your stations too (place_music=1), not during a mission
+[23:40:15] custom-radio: TIDAL is not installed; its source stays hidden
+[23:40:15] custom-radio: 0 music files, mode=wheel, data folder Z:\home\hand\Documents\GTAVI\vodka4linux-release\plugins\gta6-custom-radio
+[23:40:15] custom-radio: Custom starts on its last source: YouTube 2
+[23:40:15] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[23:40:15] controller: no PlayStation controller found yet (keeps looking)
+[23:40:15] stations: separate_stations=0: Custom holds all your sources (as always); stations\ folders are not on the wheel
+[23:40:15] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[23:40:15] radios: watching the game's radio objects (hook at game+4BF73E0)
+[23:40:15] custom-radio: remembered: last choice another station
+[23:40:15] logo: using bundled CUSTOM artwork as Custom's logo
+[23:40:15] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[23:40:15] spotify: running on Linux: Spotify is steered through the bridge
+[23:40:16] native radio: deferring VISE pause entry until first script tick
+[23:40:16] native radio: registered Settings callbacks, 111 rows
+[23:40:16] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[23:40:16] youtube: ffmpeg doesn't start here (exit code 0xC0000135)
+[23:40:16] youtube: WINEDLLOVERRIDES=d3dcompiler_47=n;d3d12,d3d12core,dxgi=n,b;*xinput1_4=n,b;xinput1_4=b;steam.exe=b;dotnetfx35.exe=b;dotnetfx35setup.exe=b;beclient.dll=b,n;beclient_x64.dll=b,n;winebth.sys=d;opencl=n,d;d3d11=n;d3d10core=n;d3d9=n;dxgi=n;d3d8=n;d3d12=n;d3d12core=n;nvapi64=n;nvofapi64=n;nvapi=n;nvcuda=b;ddraw=n,b;lsteamclient=d
+[23:40:16] youtube: all 46 DLLs ffmpeg.exe asks for load in the game; something else stops it
+[23:40:16] youtube: reading https://music.youtube.com/watch?v=270iMTxcvjY
+[23:40:21] youtube: 1 song(s) in https://music.youtube.com/watch?v=270iMTxcvjY
+[23:40:21] youtube: reading https://music.youtube.com/watch?v=yaCey5dclX8
+[23:40:22] youtube: ffmpeg gave no sound (exit code 3221225781): Windows couldn't start ffmpeg: a DLL it needs is missing
+[23:40:22] level: background measuring done: 0 songs in 0 s (some couldn't be read)
+[23:40:27] youtube: 1 song(s) in https://music.youtube.com/watch?v=yaCey5dclX8
+[23:40:27] youtube: ffmpeg gave no sound (exit code 3221225781): Windows couldn't start ffmpeg: a DLL it needs is missing
+[23:40:27] level: background measuring done: 0 songs in 0 s (some couldn't be read)
+[23:40:34] overlay: game picture 3840x2160, game window 2560x1600
+[23:40:34] native radio: Custom Radio Settings registered via VISE pause_menu API on first script tick
+[23:40:34] logo: Custom's logo comes from VISE's pictures
+[23:40:34] song: entity station lookup found; song lines follow each radio's station exactly
+[23:40:34] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[23:40:34] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[23:40:34] places: speakers ready, interiors ready
+[23:40:34] world mix: the game's station list picker answers the mod's own station lists (tuning by name)
+[23:40:34] text: template +00: 00006fffd6bb1a20 0000000c30762c72
+[23:40:34] text: template +10: 00006fffd6bb1a20 0000000c30762c8d
+[23:40:34] text: template +20: 00006fffd6bb1a20 0000000c30762c97
+[23:40:34] text: template +30: 00006fffd6bb1a20 0000000c30762dac
+[23:40:34] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[23:40:34] text: Custom label F60CF1EA now reads "77.2FM"
+[23:40:34] custom-radio: Custom text label check: exists
+[23:40:34] wheel: obj 196de24a0 count 141 wheel 22
+[23:40:34] wheel: tpl +000: 806039ae01000000 0e00000000000000 2000000004000000 a06039ae01000000
+[23:40:34] wheel: tpl +020: b003293e01000000 70ea2a3e01000000 10b0381f01000000 0000632401000000
+[23:40:34] wheel: tpl +040: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +060: 80200000ff6f0000 0100000000000000 0100000000000000 0000000000000000
+[23:40:34] wheel: tpl +080: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +0A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +0C0: e0200000ff6f0000 0000000000000000 0100000000000000 0000000000000000
+[23:40:34] wheel: tpl +0E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +100: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +120: 0a0000000a000000 0000000000000000 61adb47cb877ef9d af2c9c1da42c9c1d
+[23:40:34] wheel: tpl +140: 67adb47cbd77ef9d 963e8f4713b2cf46 79adb47cd8d0f926 00000000ffffffff
+[23:40:34] wheel: tpl +160: 7f00000000000000 0000000000000000 00000000e8030000 0000000000000000
+[23:40:34] wheel: tpl +180: 0000000000000000 0100000000000000 186239ae01000000 0000000000000000
+[23:40:34] wheel: tpl +1A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +1C0: 2400000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +1E0: 00220000ff6f0000 0000000000000000 0100000000000000 0000000000000000
+[23:40:34] wheel: tpl +200: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +220: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +240: 60220000ff6f0000 0000000000000000 0100000000000000 ffffffff00000000
+[23:40:34] wheel: tpl +260: 0100000000000000 f06239ae01000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[23:40:34] wheel: tpl +2A0: c0220000ff6f0000 0000000000000000 0100000000000000 0000000000000000
+[23:40:34] wheel: tpl +2C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +2E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +300: 20230000ff6f0000 0000000000000000 0100000000000000 0000000000000000
+[23:40:34] wheel: tpl +320: 0000000000000000 0000000000000000 ffffffff00000000 0000000000000000
+[23:40:34] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +360: 402b079901000000 0000000000000000 0000000000000000 b464079901000000
+[23:40:34] wheel: tpl +380: 38dc059901000000 0000000000000000 0000000000000000 2d8716d9cef7e33f
+[23:40:34] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 20bebdae01000000
+[23:40:34] wheel: tpl +3C0: 0b00000000000000 0700000000000001 20cc9cae01000000 1d00000000000000
+[23:40:34] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +400: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +420: 00000000ff6f0000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +440: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +480: 00000000ff6f0000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +4A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +4E0: 00000000ff6f0000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +600: 0000000007000000 0000000000000000 0700000000000000 8d65458affffffff
+[23:40:34] wheel: tpl +620: 000000001ec65644 0000000000000000 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000000000000 0000000000000000
+[23:40:34] wheel: tpl +660: e06639ae60060000 7006000000000104 f06639ae01000000 1100000000000000
+[23:40:34] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[23:40:34] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[23:40:34] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[23:40:34] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[23:40:34] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[23:40:34] wheel: clone 000000006B680000 (F60CF1EA) from template 1ae396080 (4 self-pointers rebased, asset 224 bytes)
+[23:40:34] world mix: Custom has the genre 'all': cars and world radios that like it may play Custom
+[23:40:34] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[23:40:34] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010104000000
+[23:40:34] wheel: obj +020: 30e638ae01000000 0000000004000000 80f938ae01000000 0100000004000000
+[23:40:34] wheel: F60CF1EA's logo is the new texture 55930B4670EDF6AB
+[23:40:34] wheel: ui table 1ae8c2570 count 24 capacity 24
+[23:40:34] wheel: ui table moved to 000000006B690000 with a F60CF1EA record (label F60CF1EA) ok
+[23:40:34] spotify: follow car radio power OFF (parked fade)
+[23:40:34] custom-radio: on foot, no car radio to restore; the restore wait is over
+[23:40:34] radio HUD: for VISE's overlay: body font ready, heading font ready, 41 button pictures
+[23:40:34] game-sound: Custom set to songs only (no ads or talk segments)
+[23:40:34] radiovol: game volume sliders 10 10 10 10 10 0
+[23:40:34] radio HUD: VISE can't read the HUD's fonts here; the HUD uses its own windows
+[23:40:34] native radio: Custom gets its own shuffle bag (18 slots)
+[23:40:34] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[23:40:34] radio HUD: renderer=window
+[23:40:34] native radio: Custom gets its own track table
+[23:40:34] places: interior 0000433E: station E2B6CD8C stays
+[23:40:34] places: list 02600482: plays station A7E0B216
+[23:40:34] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[23:40:36] radios: radio object 000200376B2D9F64: off (station 00000000)
+[23:40:37] places: speaker 0000153B: station 8F9989F8 stays
+[23:40:37] radios: radio object 000200856B2D9F65: off (station 00000000)
+[23:41:00] radios: radio object 000202C46B2D9F75: on (station ACBC6409)
+[23:41:30] custom-radio: phone call connected (Custom pause)
+[23:42:10] custom-radio: phone call ended
+[23:42:17] radio HUD: speaker enter, quick-select shown, last query 26 ms ago
+[23:42:17] bar: shown
+[23:42:17] radio HUD fit: speaker wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[23:42:17] native radio: Custom's track starts (sound 002FFE96)
+[23:42:17] radios: radio object 0002013C6B2D9F67: on, on Custom (station F60CF1EA)
+[23:42:17] custom-radio: music runs (car 0, left car 0, speaker 1, place 0, passing 0, paused 0)
+[23:42:17] native radio: Custom's track starts (sound 002FFE96)
+[23:42:17] youtube: preloading YouTube 2 (50 songs)
+[23:42:17] youtube: preload of YouTube 2 finished (no more songs in the source): 1 song(s) ready, 2 MiB; back to the usual few songs ahead
+[23:42:18] native radio: Custom's track starts (sound 002FFE96)
+[23:42:18] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[23:42:18] native radio: Custom's voice playing
+[23:42:18] native radio: 0 s of music played; music in 0.0/s, taken 0.0/s (+0.000%); cushion 0.00 s, rebuilt 0, waiting pumps 2; lowest game buffer 0 bytes, short pumps 0, cushion used 0
+[23:42:18] club lights: your music now: no beat found, a normal part
+[23:42:18] radio HUD: speaker exit, quick-select shown, last query 434 ms ago
+[23:42:18] places: you hear Custom's music on foot (interior 126465, room 89699CD2, at 2001 1592 26)
+[23:42:18] radio HUD: speaker enter, quick-select shown, last query 46 ms ago
+[23:42:18] level: SXMPRA, 1nonly - GET MOVIN!: not measured yet (measuring it now)
+[23:42:18] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN!
+[23:42:18] custom-radio: wheel label now shows songs, e.g. "77.2FM"
+[23:42:18] cover: no picture for SXMPRA, 1nonly - GET MOVIN!
+[23:42:18] song: the radio wheel now gets Custom's song / artist lines
+[23:42:19] radio HUD: speaker enter, quick-select shown, last query 71 ms ago
+[23:42:19] custom-radio: radio clock: 63 s away, on to 1:03
+[23:42:19] youtube: ffmpeg gave no sound (exit code 3221225781): Windows couldn't start ffmpeg: a DLL it needs is missing
+[23:42:20] native radio: a voice of station buffer 0 has waited 2 s for music (0.00 s ready)
+[23:42:20] radio HUD: speaker enter, quick-select shown, last query 56 ms ago
+[23:42:20] level: SXMPRA, 1nonly - GET MOVIN!: not measured yet (measuring it now)
+[23:42:20] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN!
+[23:42:20] youtube: ffmpeg gave no sound (exit code 3221225781): Windows couldn't start ffmpeg: a DLL it needs is missing
+[23:42:20] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN! didn't play (YouTube refused it, or it's unavailable)
+[23:42:21] radio HUD: speaker exit, quick-select shown, last query 421 ms ago
+[23:42:21] radio HUD: speaker enter, quick-select shown, last query 53 ms ago
+[23:42:21] level: SXMPRA, 1nonly - GET MOVIN!: not measured yet (measuring it now)
+[23:42:21] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN!
+[23:42:21] youtube: ffmpeg gave no sound (exit code 3221225781): Windows couldn't start ffmpeg: a DLL it needs is missing
+[23:42:21] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN! didn't play (YouTube refused it, or it's unavailable)
+[23:42:22] radio HUD: speaker enter, quick-select shown, last query 71 ms ago
+[23:42:22] level: SXMPRA, 1nonly - GET MOVIN!: not measured yet (measuring it now)
+[23:42:22] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN!
+[23:42:22] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN! didn't play (YouTube refused it, or it's unavailable)
+[23:42:22] radio HUD: speaker exit, quick-select shown, last query 403 ms ago
+[23:42:23] radio HUD: speaker enter, quick-select shown, last query 45 ms ago
+[23:42:23] level: SXMPRA, 1nonly - GET MOVIN!: not measured yet (measuring it now)
+[23:42:23] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN!
+[23:42:23] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN! didn't play (YouTube refused it, or it's unavailable)
+[23:42:24] level: SXMPRA, 1nonly - GET MOVIN!: not measured yet (measuring it now)
+[23:42:24] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN!
+[23:42:24] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN! didn't play (YouTube refused it, or it's unavailable)
+[23:42:24] custom-radio: 5 songs in a row didn't play; waiting 10 s
+[23:42:35] level: SXMPRA, 1nonly - GET MOVIN!: not measured yet (measuring it now)
+[23:42:35] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN!
+[23:42:35] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN! didn't play (YouTube refused it, or it's unavailable)
+[23:42:35] level: SXMPRA, 1nonly - GET MOVIN!: not measured yet (measuring it now)
+[23:42:35] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN!
+[23:42:35] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN! didn't play (YouTube refused it, or it's unavailable)
+[23:42:36] level: SXMPRA, 1nonly - GET MOVIN!: not measured yet (measuring it now)
+[23:42:36] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN!
+[23:42:36] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN! didn't play (YouTube refused it, or it's unavailable)
+[23:42:37] radio HUD: speaker exit, quick-select shown, last query 403 ms ago
+[23:42:37] radio HUD: speaker enter, quick-select shown, last query 34 ms ago
+[23:42:37] level: SXMPRA, 1nonly - GET MOVIN!: not measured yet (measuring it now)
+[23:42:37] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN!
+[23:42:37] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN! didn't play (YouTube refused it, or it's unavailable)
+[23:42:38] level: SXMPRA, 1nonly - GET MOVIN!: not measured yet (measuring it now)
+[23:42:38] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN!
+[23:42:38] custom-radio: [YouTube 2] SXMPRA, 1nonly - GET MOVIN! didn't play (YouTube refused it, or it's unavailable)
+[23:42:38] custom-radio: 10 songs in a row didn't play; waiting 10 s
+[23:42:39] radio HUD: speaker exit, quick-select hidden, last query 118 ms ago
+[23:42:40] bar: hidden
