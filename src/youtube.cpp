@@ -521,7 +521,16 @@ bool fetch_unpacked_ytdlp(bool update)
     return ok;
 }
 
-void pause_ffmpeg_starts();   // below
+// When Windows can't start ffmpeg at all (0xC0000135), trying again for every song only made the game stutter
+// (#147: each failed start under Wine is a short hitch): no ffmpeg starts for a minute after that.
+std::atomic<unsigned long long> g_ffmpeg_pause_until{0};
+void pause_ffmpeg_starts()
+{
+    const unsigned long long until = GetTickCount64() + 60000;
+    if (GetTickCount64() >= g_ffmpeg_pause_until.exchange(until))
+        L("youtube: Windows can't start ffmpeg here; trying again in a minute (not for every song)");
+}
+
 
 // The DLL names in a 64-bit exe's import list (pointers into the mapped file). -1 when it isn't one; cut = the list
 // couldn't be read to its end. Plain data only here (SEH: a damaged file mustn't crash the game).
@@ -1148,16 +1157,6 @@ void yt_prefetch(const std::vector<std::string>& ids)
         if (!id.empty() && std::find(g_queue.begin(), g_queue.end(), id) == g_queue.end()) g_queue.push_back(id);
     while (g_queue.size() > 4) g_queue.pop_front();
     g_cv.notify_all();
-}
-
-// When Windows can't start ffmpeg at all (0xC0000135), trying again for every song only made the game stutter
-// (#147: each failed start under Wine is a short hitch): no ffmpeg starts for a minute after that.
-std::atomic<unsigned long long> g_ffmpeg_pause_until{0};
-void pause_ffmpeg_starts()
-{
-    const unsigned long long until = GetTickCount64() + 60000;
-    if (GetTickCount64() >= g_ffmpeg_pause_until.exchange(until))
-        L("youtube: Windows can't start ffmpeg here; trying again in a minute (not for every song)");
 }
 
 bool PcmProcess::start(const std::string& input, double start_seconds, bool is_page, bool background, bool live)
