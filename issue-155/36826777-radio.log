@@ -1,0 +1,251 @@
+[02:10:35] custom-radio: session started
+[02:10:35] custom-radio: GTA6 Custom Radio 2.0.4, game started by I:\Vodka\vodka.exe
+[02:10:35] vise: VISE 0.9.10 (vise_core.dll has no version, vise-bundle.json 0.9.10) in I:\Vodka
+[02:10:35] vise: its plugins here: vise-console ?, vise-luau ?, vise-menu ?, vise-mnk ?, vise-textures ?, vise-vfs ?
+[02:10:35] vise: picture site asset (game+4037A10): FF 25 00 00 00 00 90 E7 A9 68 FE 7F 00 00 90 4D 89 CE 4C 89 -> jumps to vise_core.dll+12E790
+[02:10:35] vise: picture site ready (game+13B8A20): FF 25 00 00 00 00 40 2F AA 68 FE 7F 00 00 90 90 90 90 90 8B -> jumps to vise_core.dll+132F40
+[02:10:35] vise: picture site size (game+15BE960): FF 25 00 00 00 00 B0 31 AA 68 FE 7F 00 00 90 74 55 48 89 CE -> jumps to vise_core.dll+1331B0
+[02:10:35] custom-radio: Spotify levels (call 15, dialogue 25, cutscene 20)
+[02:10:35] custom-radio: parked Spotify early fade, range 35.0 m, outside 70%
+[02:10:35] club lights: ready (the game's lights and dancers can follow the beat of your music)
+[02:10:35] club lights: dancers ready
+[02:10:35] club lights: calm and wild parts ready
+[02:10:35] native radio: on (Custom is a station of its own: own track, song and decoder); 90 native stations
+[02:10:35] custom-radio: game audio requested 1, attached 1, auto car 0, tap count 2
+[02:10:35] places: clubs, bars and shops with fixed music can play your stations too (place_music=1), not during a mission
+[02:10:35] places: speakers ready, interiors ready
+[02:10:35] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any)
+[02:10:35] world mix: Custom: about 10.00% of the picks for cars and 10.00% for places
+[02:10:35] custom-radio: Spotify is not installed; its source stays hidden
+[02:10:35] custom-radio: TIDAL is not installed; its source stays hidden
+[02:10:35] custom-radio: 0 music files, mode=wheel, data folder I:\Vodka\plugins\gta6-custom-radio
+[02:10:35] custom-radio: Custom starts on its last source: Techno and hard
+[02:10:35] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[02:10:35] stations: separate_stations=0: Custom holds all your sources (as always); stations\ folders are not on the wheel
+[02:10:35] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[02:10:35] radios: watching the game's radio objects (hook at game+4BF73E0)
+[02:10:35] custom-radio: remembered: last choice Custom
+[02:10:35] logo: using bundled CUSTOM artwork as Custom's logo
+[02:10:35] youtube: first use: downloading the tools YouTube needs (about 150 MB, once)
+[02:10:35] youtube: downloading yt-dlp ...
+[02:10:35] controller: no PlayStation controller found yet (keeps looking)
+[02:10:35] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[02:10:35] native radio: VISE 0.9 or newer; using the radio's own pause row
+[02:10:35] youtube: could not download yt-dlp
+[02:10:35] youtube: the tools aren't available, so the YouTube playlists can't play (see the lines above)
+[02:10:35] native radio: sharing pause commands with VISE (verified UI handler)
+[02:10:35] native radio: registered Settings callbacks, 111 rows
+[02:10:35] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[02:11:29] places: interior with a list 00008982: plays station 9B76AC83
+[02:11:29] places: interior with a list 00008981: plays station C93A6878
+[02:11:32] overlay: game picture 3840x2160, game window 2560x1440
+[02:11:32] controller: reading 1 controller(s) through the runner's SDL3
+[02:11:32] logo: Custom's logo comes from VISE's pictures
+[02:11:32] song: entity station lookup found; song lines follow each radio's station exactly
+[02:11:32] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[02:11:32] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[02:11:32] world mix: the game's station list picker answers the mod's own station lists (tuning by name)
+[02:11:32] text: template +00: 00007ffe20751a20 0000001e4056f131
+[02:11:32] text: template +10: 00007ffe20751a20 0000001e4056f156
+[02:11:32] text: template +20: 00007ffe20751a20 0000001e4056f160
+[02:11:32] text: template +30: 00007ffe20751a20 0000001e4056f2a1
+[02:11:32] text: template text at +08 (UTF-8): "Radio del Club del barro Thrillbilly"
+[02:11:32] text: Custom label F60CF1EA now reads "Custom"
+[02:11:32] custom-radio: Custom text label check: exists
+[02:11:32] wheel: obj 10db7c230 count 141 wheel 22
+[02:11:32] wheel: tpl +000: 3033a83001000000 0e00963001000000 2000000003000000 5033a83001000000
+[02:11:32] wheel: tpl +020: f06da07f02000000 b054a27f02000000 4031a67f02000000 0000000000000000
+[02:11:32] wheel: tpl +040: 0000000000000000 0100000000000000 3984047300000000 0000000000000000
+[02:11:32] wheel: tpl +060: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +080: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +0A0: 6033000001000000 0000000000000000 0000000000000000 0100000000000000
+[02:11:32] wheel: tpl +0C0: 5421928100000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +0E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +100: 0000000000000000 0000000000000000 d033000001000000 0000000000000000
+[02:11:32] wheel: tpl +120: 0a0000000a000000 0000000000000000 7fadb47ceac836b9 6fadb47c6aadb47c
+[02:11:32] wheel: tpl +140: bb77ef9d64adb47c 5c25b35464e5bf95 717b9bfc520dc398 00000000ffffffff
+[02:11:32] wheel: tpl +160: 7f00000000000000 0000000000000000 00000000e8030000 0000000000000000
+[02:11:32] wheel: tpl +180: 0000000000000000 0100000000000000 c834a83001000000 0100000000000000
+[02:11:32] wheel: tpl +1A0: ba35b6aa00000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +1C0: 2400000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +1E0: 0000000000000000 0000000000000000 b034000001000000 0000000000000000
+[02:11:32] wheel: tpl +200: 0000000000000000 0100000000000000 8ecc325700000000 0000000000000000
+[02:11:32] wheel: tpl +220: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +240: 0000000000000000 0000000000000000 0000000000000000 ffffffff00000000
+[02:11:32] wheel: tpl +260: 0100000000000000 a035a83001000000 0000000000000000 0100000000000000
+[02:11:32] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[02:11:32] wheel: tpl +2A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +2C0: 0000000000000000 0000000000000000 9035000001000000 0000000000000000
+[02:11:32] wheel: tpl +2E0: 0000000000000000 0100010000000000 2c1be4c400000000 0000000000000000
+[02:11:32] wheel: tpl +300: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +320: 0000000000000000 0000000000000000 ffffffff00000000 0000000000000000
+[02:11:32] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +360: 9050e20d01000000 0000000000000000 0000000000000000 048ae20d01000000
+[02:11:32] wheel: tpl +380: 8801e10d01000000 0000000000000000 0000000000000000 2704560e2db2dd3f
+[02:11:32] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 8085a43001000000
+[02:11:32] wheel: tpl +3C0: 0b00000000000000 0700000000000001 d0e2973001000000 1d00000000000000
+[02:11:32] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +400: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +420: 0000000001000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +440: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +480: 0000000000000000 0000000000000000 0000000001000000 0000000000000000
+[02:11:32] wheel: tpl +4A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +600: 0000000007000000 0000000000000000 0700000000000000 b6f521b0ffffffff
+[02:11:32] wheel: tpl +620: 000000000825b643 0000000000000000 0000000000000000 0000000000000000
+[02:11:32] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000100000000 0000000000000000
+[02:11:32] wheel: tpl +660: 9039a83060060000 7006000000000104 a039a83001000000 1100963001000000
+[02:11:32] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[02:11:32] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[02:11:32] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[02:11:32] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[02:11:32] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[02:11:32] wheel: clone 0000026FD35F0000 (F60CF1EA) from template 130a83330 (4 self-pointers rebased, asset 224 bytes)
+[02:11:32] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[02:11:32] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[02:11:32] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010101000000
+[02:11:32] wheel: obj +020: a0b66d3001000000 0000000001000000 f0c96d3001000000 0100000001000000
+[02:11:32] wheel: F60CF1EA's logo is the new texture 55930B4670EDF6AB
+[02:11:32] wheel: ui table 1306c8810 count 24 capacity 24
+[02:11:32] wheel: ui table moved to 0000026FD3600000 with a F60CF1EA record (label F60CF1EA) ok
+[02:11:32] spotify: follow car radio power OFF (parked fade)
+[02:11:32] custom-radio: on foot, no car radio to restore; the restore wait is over
+[02:11:32] radio HUD: for VISE's overlay: body font ready, heading font ready, 41 button pictures
+[02:11:32] game-sound: Custom set to songs only (no ads or talk segments)
+[02:11:32] radiovol: game volume sliders 8 10 10 10 8 0
+[02:11:32] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[02:11:32] radio HUD: renderer=window
+[02:11:33] native radio: Custom gets its own shuffle bag (18 slots)
+[02:11:33] native radio: Custom gets its own track table
+[02:11:33] places: list 02600482: plays station A7E0B216
+[02:11:33] places: interior 0000433E: station E2B6CD8C stays
+[02:11:34] radios: radio object 000200446B2DC2C6: off (station 00000000)
+[02:11:34] radios: radio object 000201116B2DC2C6: off (station 00000000)
+[02:11:34] radios: radio object 000201136B2DC2C6: off (station 00000000)
+[02:11:34] places: speaker 0000153B: station 8F9989F8 stays
+[02:11:35] radio HUD: VISE overlay bound (HUD callback)
+[02:11:35] radio HUD: renderer=VISE
+[02:11:35] bar: watching the swap chain's size (VISE's overlay draws in it)
+[02:11:41] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[02:11:50] radios: radio object 000203BF6B2DC2D0: on (station BD3EE99F)
+[02:11:52] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[02:11:55] native radio: sidebar: radio action accepted
+[02:11:55] native radio: sidebar: launching radio tabs
+[02:11:55] native radio: opening Custom Radio Settings
+[02:11:59] native radio: radio context changed: 5 visible rows
+[02:12:04] native radio: radio context changed: 3 visible rows
+[02:12:06] native radio: radio context changed: 5 visible rows
+[02:12:07] native radio: radio context changed: 3 visible rows
+[02:12:08] native radio: radio context changed: 5 visible rows
+[02:12:09] native radio: radio context changed: 3 visible rows
+[02:12:16] native radio: radio context changed: 5 visible rows
+[02:12:21] native radio: radio context changed: 9 visible rows
+[02:12:22] native radio: radio context changed: 4 visible rows
+[02:12:28] native radio: radio context changed: 9 visible rows
+[02:12:30] radios: radio object 000202056B2DC2FE: off (station 00000000)
+[02:12:41] radio HUD: speaker enter, quick-select shown, last query 32 ms ago
+[02:12:41] bar: shown
+[02:12:41] radio HUD fit: speaker wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[02:12:41] bar: VISE overlay draws at 2560x1440 (game window 2560x1440)
+[02:12:41] radio HUD: VISE loaded the body font (36 px letters, 45.6 px line)
+[02:12:41] radio HUD: VISE loaded the heading font (33 px letters, 43.2 px line)
+[02:12:41] native radio: Custom's track starts (sound 002FFE96)
+[02:12:41] radios: radio object 0002022E6B2DC2C7: on, on Custom (station F60CF1EA)
+[02:12:41] custom-radio: music runs (car 0, left car 0, speaker 1, place 0, passing 0, paused 0)
+[02:12:41] native radio: Custom's track starts (sound 002FFE96)
+[02:12:41] native radio: Custom's track starts (sound 002FFE96)
+[02:12:41] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[02:12:41] native radio: Custom's voice playing
+[02:12:41] native radio: 0 s of music played; music in 0.0/s, taken 0.0/s (+0.000%); cushion 0.00 s, rebuilt 0, waiting pumps 2; lowest game buffer 0 bytes, short pumps 0, cushion used 0
+[02:12:41] club lights: your music now: no beat found, a normal part
+[02:12:41] places: you hear Custom's music on foot (interior 126465, room 89699CD2, at 2001 1593 26)
+[02:12:41] radio HUD: speaker exit, quick-select hidden, last query 62 ms ago
+[02:12:42] bar: hidden
+[02:12:43] native radio: a voice of station buffer 0 has waited 2 s for music (0.00 s ready)
+[02:12:44] radio HUD: speaker enter, quick-select shown, last query 31 ms ago
+[02:12:44] bar: shown
+[02:12:45] radios: radio object 0002022E6B2DC2C7: off, on Custom (station F60CF1EA)
+[02:12:45] native radio: a voice of station buffer 0 ended after 3.8 s (waiting for music; position 2828798 of 481352000; 0.00 s of music ready)
+[02:12:45] native radio: ... it had waited 3.8 s for music
+[02:12:45] radio HUD: speaker exit, quick-select hidden, last query 375 ms ago
+[02:12:45] bar: hidden
+[02:12:46] native radio: Custom's voice stopped
+[02:12:49] places: you no longer hear Custom's music on foot (interior 126465, room 89699CD2, at 2001 1596 26)
+[02:12:49] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[02:12:52] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[02:12:53] native radio: sidebar: radio action accepted
+[02:12:53] native radio: sidebar: launching radio tabs
+[02:12:53] native radio: opening Custom Radio Settings
+[02:12:59] native radio: radio context changed: 5 visible rows
+[02:13:00] native radio: radio context changed: 9 visible rows
+[02:13:00] native radio: radio context changed: 4 visible rows
+[02:13:04] native radio: radio context changed: 9 visible rows
+[02:13:05] native radio: radio context changed: 4 visible rows
+[02:13:06] custom-radio: source yt:652582813976865085 switched off (Your sources)
+[02:13:06] native radio: radio context changed: 4 visible rows
+[02:13:07] custom-radio: source yt:12484818134476835748 switched off (Your sources)
+[02:13:07] native radio: radio context changed: 4 visible rows
+[02:13:09] custom-radio: source yt:17190017540362444254 switched off (Your sources)
+[02:13:09] native radio: radio context changed: 4 visible rows
+[02:13:09] native radio: radio context changed: 9 visible rows
+[02:13:10] native radio: radio context changed: 4 visible rows
+[02:13:11] custom-radio: source yt:652582813976865085 switched on (Your sources)
+[02:13:11] native radio: radio context changed: 4 visible rows
+[02:13:12] custom-radio: source yt:12484818134476835748 switched on (Your sources)
+[02:13:12] native radio: radio context changed: 4 visible rows
+[02:13:13] custom-radio: source yt:17190017540362444254 switched on (Your sources)
+[02:13:13] native radio: radio context changed: 4 visible rows
+[02:13:13] native radio: radio context changed: 9 visible rows
+[02:13:22] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[02:13:25] native radio: sidebar: radio action accepted
+[02:13:25] native radio: sidebar: launching radio tabs
+[02:13:25] native radio: opening Custom Radio Settings
+[02:13:29] native radio: radio context changed: 5 visible rows
+[02:13:36] native radio: radio context changed: 3 visible rows
+[02:13:38] youtube: first use: downloading the tools YouTube needs (about 150 MB, once)
+[02:13:38] youtube: downloading yt-dlp ...
+[02:13:38] youtube: could not download yt-dlp
+[02:14:51] native radio: radio context changed: 5 visible rows
+[02:14:52] native radio: radio context changed: 3 visible rows
+[02:17:25] native radio: radio context changed: 5 visible rows
+[02:17:27] native radio: radio context changed: 3 visible rows
+[02:17:30] native radio: radio context changed: 5 visible rows
+[02:19:28] native radio: radio context changed: 2 visible rows
+[02:20:04] native radio: radio context changed: 2 visible rows
+[02:20:08] native radio: radio context changed: 5 visible rows
+[02:20:09] native radio: radio context changed: 3 visible rows
+[02:20:12] native radio: radio context changed: 5 visible rows
+[02:20:13] native radio: radio context changed: 3 visible rows
+[02:20:14] youtube: first use: downloading the tools YouTube needs (about 150 MB, once)
+[02:20:14] youtube: downloading yt-dlp ...
+[02:20:14] youtube: could not download yt-dlp
+[02:20:14] native radio: radio context changed: 5 visible rows
+[02:20:15] native radio: radio context changed: 3 visible rows
+[02:20:16] youtube: first use: downloading the tools YouTube needs (about 150 MB, once)
+[02:20:16] youtube: downloading yt-dlp ...
+[02:20:16] youtube: could not download yt-dlp
+[02:20:17] native radio: radio context changed: 5 visible rows
+[02:20:18] native radio: radio context changed: 3 visible rows
+[02:20:18] native radio: radio context changed: 5 visible rows
+[02:20:20] native radio: radio context changed: 5 visible rows
+[02:20:21] native radio: radio context changed: 3 visible rows
+[02:20:22] native radio: radio context changed: 5 visible rows
+[02:20:22] native radio: radio context changed: 3 visible rows
+[02:20:23] native radio: radio context changed: 5 visible rows
+[02:20:23] native radio: radio context changed: 3 visible rows
+[02:20:24] native radio: radio context changed: 5 visible rows
+[02:20:24] native radio: radio context changed: 9 visible rows
+[02:20:26] custom-radio: That YouTube link didn't work (private, removed, or not a video / playlist)
+[02:20:26] custom-radio: That YouTube link didn't work (private, removed, or not a video / playlist)
+[02:20:26] custom-radio: That YouTube link didn't work (private, removed, or not a video / playlist)
+[02:20:55] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
