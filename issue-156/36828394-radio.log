@@ -1,0 +1,303 @@
+[21:33:34] custom-radio: session started
+[21:33:34] custom-radio: GTA6 Custom Radio 2.0.4, game started by C:\Users\Redkirby01\AppData\Local\larp-more-better\bin\larp-znver5.exe
+[21:33:34] vise: VISE 0.9.10 (vise_core.dll has no version, vise-bundle.json 0.9.10) in C:\Users\Redkirby01\AppData\Local\larp-more-better\bin
+[21:33:34] vise: its plugins here: vise-luau ?, vise-menu ?, vise-mnk ?, vise-textures ?, vise-vfs ?
+[21:33:34] vise: picture site asset (game+4037A10): FF 25 00 00 00 00 90 E7 6A 77 FD 7F 00 00 90 4D 89 CE 4C 89 -> jumps to vise_core.dll+12E790
+[21:33:34] vise: picture site ready (game+13B8A20): FF 25 00 00 00 00 40 2F 6B 77 FD 7F 00 00 90 90 90 90 90 8B -> jumps to vise_core.dll+132F40
+[21:33:34] vise: picture site size (game+15BE960): FF 25 00 00 00 00 B0 31 6B 77 FD 7F 00 00 90 74 55 48 89 CE -> jumps to vise_core.dll+1331B0
+[21:33:34] custom-radio: Spotify levels (call 15, dialogue 25, cutscene 20)
+[21:33:34] custom-radio: parked Spotify early fade, range 35.0 m, outside 70%
+[21:33:34] club lights: ready (the game's lights and dancers can follow the beat of your music)
+[21:33:34] club lights: dancers ready
+[21:33:34] club lights: calm and wild parts ready
+[21:33:34] native radio: on (Custom is a station of its own: own track, song and decoder); 90 native stations
+[21:33:34] custom-radio: game audio requested 1, attached 1, auto car 0, tap count 2
+[21:33:34] places: clubs, bars and shops with fixed music can play your stations too (place_music=1), not during a mission
+[21:33:34] places: speakers ready, interiors ready
+[21:33:34] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any)
+[21:33:34] world mix: Custom: about 10.00% of the picks for cars and 10.00% for places
+[21:33:34] custom-radio: TIDAL is not installed; its source stays hidden
+[21:33:34] custom-radio: 0 music files, mode=wheel, data folder C:\Users\Redkirby01\AppData\Local\larp-more-better\bin\plugins\gta6-custom-radio
+[21:33:34] custom-radio: Custom starts on its last source: Spotify
+[21:33:34] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[21:33:34] stations: separate_stations=0: Custom holds all your sources (as always); stations\ folders are not on the wheel
+[21:33:34] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[21:33:34] radios: watching the game's radio objects (hook at game+4BF73E0)
+[21:33:34] custom-radio: remembered: last choice Custom
+[21:33:34] logo: using bundled CUSTOM artwork as Custom's logo
+[21:33:34] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[21:33:34] native radio: VISE 0.9 or newer; using the radio's own pause row
+[21:33:34] media: spotify.exe was left turned down last time (the game closed before the mod could turn it back up); turning it back up to 53%
+[21:33:34] native radio: sharing pause commands with VISE (verified UI handler)
+[21:33:34] native radio: registered Settings callbacks, 111 rows
+[21:33:34] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[21:33:34] controller: no PlayStation controller found yet (keeps looking)
+[21:33:54] places: interior with a list 00008982: plays station 9B76AC83
+[21:33:54] places: interior with a list 00008981: plays station C93A6878
+[21:33:55] world mix: cars and places don't pick Custom
+[21:33:55] overlay: game picture 3840x2160, game window 2560x1440
+[21:33:55] controller: reading 1 controller(s) through the runner's SDL3
+[21:33:55] logo: Custom's logo comes from VISE's pictures
+[21:33:55] song: entity station lookup found; song lines follow each radio's station exactly
+[21:33:55] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[21:33:55] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[21:33:55] world mix: the game's station list picker answers the mod's own station lists (tuning by name)
+[21:33:55] text: template +00: 00007ffc6a6a1a20 0000001e40562c72
+[21:33:55] text: template +10: 00007ffc6a6a1a20 0000001e40562c8d
+[21:33:55] text: template +20: 00007ffc6a6a1a20 0000001e40562c97
+[21:33:55] text: template +30: 00007ffc6a6a1a20 0000001e40562dac
+[21:33:55] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[21:33:55] text: Custom label F60CF1EA now reads "Custom"
+[21:33:55] custom-radio: Custom text label check: exists
+[21:33:55] wheel: obj 10e4a2770 count 141 wheel 22
+[21:33:55] wheel: tpl +000: f00c8a2f01000000 0e005c2f01000000 2000000001000000 100d8a2f01000000
+[21:33:55] wheel: tpl +020: 70366f7f02000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +040: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +060: 0000000000000000 0000000000000000 000d0000fc7f0000 0000000000000000
+[21:33:55] wheel: tpl +080: 0100000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +0A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +0C0: 0000000000000000 0000000000000000 600d0000fc7f0000 0000000000000000
+[21:33:55] wheel: tpl +0E0: 0100000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +100: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +120: 0a0000000a000000 0000000000000000 55bb688d62adb47c 9e3591ba94e794a7
+[21:33:55] wheel: tpl +140: 6af87d3213b2cf46 8123585df0398b93 79adb47ca92c9c1d 00000000ffffffff
+[21:33:55] wheel: tpl +160: 7f00000000000000 0000000000000000 00000000e8030000 0000000000000000
+[21:33:55] wheel: tpl +180: 0000000000000000 0100000000000000 880e8a2f01000000 0000000000000000
+[21:33:55] wheel: tpl +1A0: 0100000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +1C0: 2400000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +1E0: 0000000000000000 0000000000000000 800e0000fc7f0000 0000000000000000
+[21:33:55] wheel: tpl +200: 0100000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +220: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +240: 0000000000000000 0000000000000000 e00e0000fc7f0000 ffffffff00000000
+[21:33:55] wheel: tpl +260: 0100000000000000 600f8a2f01000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[21:33:55] wheel: tpl +2A0: 0000000000000000 0000000000000000 400f0000fc7f0000 0000000000000000
+[21:33:55] wheel: tpl +2C0: 0100000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +2E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +300: 0000000000000000 0000000000000000 a00f0000fc7f0000 0000000000000000
+[21:33:55] wheel: tpl +320: 0100000000000000 0000000000000000 ffffffff00000000 0000000000000000
+[21:33:55] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +360: 001feb0d01000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +380: f8cfe90d01000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 8023f92e01000000
+[21:33:55] wheel: tpl +3C0: 0b00000000000000 0700000000000001 00abfb2e01000000 1d00000000000000
+[21:33:55] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +400: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +420: 0000000000000000 0000000000000000 00000000fc7f0000 0000000000000000
+[21:33:55] wheel: tpl +440: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +480: 0000000000000000 0000000000000000 00000000fc7f0000 0000000000000000
+[21:33:55] wheel: tpl +4A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +600: 0000000007000000 0000000000000000 0700000000000000 03f7a0e4ffffffff
+[21:33:55] wheel: tpl +620: 0000000026389541 0000000000000000 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000000000000 0000000000000000
+[21:33:55] wheel: tpl +660: 50138a2f60060000 7006000000000104 60138a2f01000000 11005c2f01000000
+[21:33:55] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[21:33:55] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[21:33:55] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[21:33:55] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[21:33:55] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[21:33:55] wheel: clone 00000180CAC10000 (F60CF1EA) from template 12f8a0cf0 (4 self-pointers rebased, asset 224 bytes)
+[21:33:55] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[21:33:55] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[21:33:55] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010104000000
+[21:33:55] wheel: obj +020: b011592f01000000 0000000004000000 0025592f01000000 0100000004000000
+[21:33:55] wheel: F60CF1EA's logo is the new texture 55930B4670EDF6AB
+[21:33:55] wheel: ui table 12f6865a0 count 24 capacity 24
+[21:33:55] wheel: ui table moved to 00000180CAC20000 with a F60CF1EA record (label F60CF1EA) ok
+[21:33:55] spotify: follow car radio power OFF (parked fade)
+[21:33:55] custom-radio: on foot, no car radio to restore; the restore wait is over
+[21:33:55] radio HUD: for VISE's overlay: body font ready, heading font ready, 41 button pictures
+[21:33:55] game-sound: Custom set to songs only (no ads or talk segments)
+[21:33:55] radiovol: game volume sliders 10 10 10 10 10 0
+[21:33:55] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[21:33:55] radio HUD: renderer=window
+[21:33:55] native radio: Custom gets its own shuffle bag (18 slots)
+[21:33:55] native radio: Custom gets its own track table
+[21:33:55] places: list 02600482: plays station A7E0B216
+[21:33:56] radios: radio object 000200156B2DD614: off (station 00000000)
+[21:33:57] places: speaker 000008EB: station 8E6B22F1 stays
+[21:33:57] places: interior with a list 00001AE8: plays station 7AB72B91
+[21:33:57] places: speaker 000008EB: station F18D9E5D stays
+[21:33:57] radio HUD: VISE overlay bound (HUD callback)
+[21:33:57] radio HUD: renderer=VISE
+[21:33:57] bar: watching the swap chain's size (VISE's overlay draws in it)
+[21:34:08] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[21:34:24] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[21:34:24] custom-radio: car radio off
+[21:34:24] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[21:34:24] radios: radio object 000200156B2DD614: off, on Custom (station F60CF1EA)
+[21:34:27] custom-radio: car radio on
+[21:34:27] custom-radio: Spotify route Custom game audio requested
+[21:34:27] custom-radio: music runs (car 1, left car 0, speaker 0, place 0, passing 0, paused 0)
+[21:34:27] world mix: cars and places can pick Custom
+[21:34:27] media: no Spotify player is open (start the Spotify app, or play something in the web player)
+[21:34:27] native radio: Custom's track starts (sound 002FFE96)
+[21:34:27] native radio: Custom's track starts (sound 002FFE96)
+[21:34:27] custom-radio: wheel label now shows songs, e.g. "Custom"
+[21:34:27] card: [Custom] Spotify - Open Spotify to play (station)
+[21:34:27] cover: no picture for Open Spotify to play - Spotify
+[21:34:27] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[21:34:27] bar: VISE overlay draws at 2560x1440 (game window 2560x1440)
+[21:34:27] radio HUD: VISE loaded the body font (36 px letters, 45.6 px line)
+[21:34:27] radio HUD: VISE loaded the heading font (33 px letters, 43.2 px line)
+[21:34:27] native radio: Custom's track starts (sound 002FFE96)
+[21:34:27] radios: radio object 000200156B2DD614: on, on Custom (station F60CF1EA)
+[21:34:27] native radio: Custom's track starts (sound 002FFE96)
+[21:34:27] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[21:34:27] native radio: Custom's voice playing
+[21:34:27] media: starting the Spotify app
+[21:34:29] native radio: a voice of station buffer 0 has waited 2 s for music (0.00 s ready)
+[21:34:29] media: Spotify: using the player 'Spotify.exe'
+[21:34:29] media: Spotify reports paused, song 'Favourite Flavour', artist 'Stand Atlantic', length 197 s
+[21:34:29] custom-radio: [Spotify] Stand Atlantic - Favourite Flavour
+[21:34:30] card: [Custom] Favourite Flavour - Stand Atlantic (update)
+[21:34:30] spotify: opened Spotify process loopback, waiting for audio
+[21:34:30] cover: no picture for Stand Atlantic - Favourite Flavour
+[21:34:34] native radio: 4 s of music played; music in 3687.0/s, taken 3546.8/s (-3.803%); cushion 0.18 s, rebuilt 0, waiting pumps 579; lowest game buffer 0 bytes, short pumps 757, cushion used 55
+[21:34:34] club lights: your music now: no beat found, a normal part
+[21:34:37] song: the radio wheel now gets Custom's song / artist lines
+[21:34:37] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[21:34:37] bar: shown
+[21:34:37] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[21:34:41] custom-radio: next track (Custom)
+[21:34:41] media: Spotify reports playing, song 'Favourite Flavour', artist 'Stand Atlantic', length 186 s
+[21:34:41] media: Spotify reports playing, song 'finger', artist 'Stand Atlantic', length 186 s
+[21:34:41] custom-radio: [Spotify] Stand Atlantic - finger
+[21:34:41] card: [Custom] finger - Stand Atlantic (skip)
+[21:34:41] cover: 192x192 for Stand Atlantic - finger
+[21:34:41] spotify: native PCM signal -> game feed (48000 Hz stereo)
+[21:34:42] spotify: native capture active with Custom stream reads
+[21:34:42] radio HUD: car exit, quick-select unknown, last query 16 ms ago
+[21:34:42] bar: hidden
+[21:34:42] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[21:34:45] radio HUD: car enter, quick-select shown, last query 0 ms ago
+[21:34:45] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[21:34:45] bar: shown
+[21:34:45] club lights: Custom: 125.3 beats per minute
+[21:34:45] auto-radio: car Spotify volume 85
+[21:34:45] auto-radio: car Spotify volume 80
+[21:34:46] auto-radio: car Spotify volume 75
+[21:34:46] auto-radio: car Spotify volume 70
+[21:34:46] auto-radio: car Spotify volume 65
+[21:34:46] auto-radio: car Spotify volume 60
+[21:34:46] auto-radio: car Spotify volume 55
+[21:34:47] auto-radio: car Spotify volume 50
+[21:34:47] auto-radio: car Spotify volume 45
+[21:34:47] auto-radio: car Spotify volume 40
+[21:34:47] auto-radio: car Spotify volume 35
+[21:34:47] auto-radio: car Spotify volume 30
+[21:34:48] auto-radio: car Spotify volume 25
+[21:34:48] auto-radio: car Spotify volume 30
+[21:34:48] auto-radio: car Spotify volume 35
+[21:34:49] auto-radio: car Spotify volume 40
+[21:34:49] auto-radio: car Spotify volume 45
+[21:34:49] auto-radio: car Spotify volume 50
+[21:34:49] auto-radio: car Spotify volume 55
+[21:34:50] auto-radio: car Spotify volume 60
+[21:34:50] auto-radio: car Spotify volume 65
+[21:34:50] auto-radio: car Spotify volume 70
+[21:34:50] auto-radio: car Spotify volume 75
+[21:34:51] radio HUD: car exit, quick-select unknown, last query 32 ms ago
+[21:34:51] bar: hidden
+[21:34:52] custom-radio: car radio off
+[21:34:52] custom-radio: Spotify route vehicle radio off or another station
+[21:34:52] custom-radio: _SET_ENTITY_RADIO_VOLUME(0.0) -> true
+[21:34:52] spotify: parked audio continues buffered stream (215 ms behind live, cursor age 78 ms, first pump 0 ms, fade 40 ms, first target 0.455)
+[21:34:52] world mix: cars and places don't pick Custom
+[21:34:52] native radio: a voice of station buffer 0 ended after 25.5 s (waiting for music; position 5136382 of 481352000; 0.00 s of music ready)
+[21:34:52] native radio: ... it had waited 0.1 s for music
+[21:34:52] radios: radio object 000200156B2DD614: off, on Custom (station F60CF1EA)
+[21:34:52] custom-radio: Spotify route idle
+[21:34:52] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[21:34:52] custom-radio: _SET_ENTITY_RADIO_VOLUME(1.0) -> true
+[21:34:53] spotify: buffered audio stopped
+[21:34:53] media: Spotify reports paused, song 'finger', artist 'Stand Atlantic', length 186 s
+[21:34:53] custom-radio: out of the car: exists 1 engine 0 radio on 0 station F60CF1EA tuned F60CF1EA
+[21:34:53] places: you hear Custom's music on foot (interior 0, room 00000000, at -2005 -5366 6)
+[21:34:53] custom-radio: Spotify route Custom game audio requested
+[21:34:53] custom-radio: music runs (car 0, left car 0, speaker 0, place 1, passing 0, paused 0)
+[21:34:53] media: Spotify reports playing, song 'finger', artist 'Stand Atlantic', length 186 s
+[21:34:54] native radio: Custom's voice stopped
+[21:34:57] places: you no longer hear Custom's music on foot (interior 0, room 00000000, at -2005 -5366 6)
+[21:34:57] custom-radio: Spotify route idle
+[21:34:57] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[21:34:57] media: Spotify reports paused, song 'finger', artist 'Stand Atlantic', length 186 s
+[21:34:57] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[21:34:57] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[21:35:01] custom-radio: car radio on
+[21:35:01] card: [Custom] finger - Stand Atlantic (station)
+[21:35:01] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[21:35:01] custom-radio: Spotify route Custom game audio requested
+[21:35:01] custom-radio: music runs (car 1, left car 0, speaker 0, place 0, passing 0, paused 0)
+[21:35:01] world mix: cars and places can pick Custom
+[21:35:01] radios: radio object 000200156B2DD614: on, on Custom (station F60CF1EA)
+[21:35:01] native radio: Custom's track starts (sound 002FFE96)
+[21:35:01] native radio: Custom's track starts (sound 002FFE96)
+[21:35:01] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[21:35:01] native radio: Custom's voice playing
+[21:35:02] media: Spotify reports playing, song 'finger', artist 'Stand Atlantic', length 186 s
+[21:35:02] spotify: native capture active with Custom stream reads
+[21:35:04] custom-radio: car radio off
+[21:35:04] custom-radio: Spotify route idle
+[21:35:04] custom-radio: music stops (car 0, left car 0, speaker 1, place 0, passing 0, paused 0)
+[21:35:04] world mix: cars and places don't pick Custom
+[21:35:04] native radio: a voice of station buffer 0 ended after 2.7 s (waiting for music; position 6556158 of 481352000; 0.00 s of music ready)
+[21:35:04] native radio: ... it had waited 0.0 s for music
+[21:35:04] radios: radio object 000200156B2DD614: off, on Custom (station F60CF1EA)
+[21:35:05] media: Spotify reports paused, song 'finger', artist 'Stand Atlantic', length 186 s
+[21:35:05] places: you hear Custom's music on foot (interior 0, room 00000000, at -2005 -5366 6)
+[21:35:05] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[21:35:05] custom-radio: Spotify route Custom game audio requested
+[21:35:05] custom-radio: music runs (car 0, left car 0, speaker 0, place 1, passing 0, paused 0)
+[21:35:05] media: Spotify reports playing, song 'finger', artist 'Stand Atlantic', length 186 s
+[21:35:06] native radio: Custom's voice stopped
+[21:35:09] places: you no longer hear Custom's music on foot (interior 0, room 00000000, at -2005 -5366 6)
+[21:35:09] custom-radio: Spotify route idle
+[21:35:09] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[21:35:09] media: Spotify reports paused, song 'finger', artist 'Stand Atlantic', length 186 s
+[21:35:10] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[21:35:10] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 1)
+[21:35:12] custom-radio: car radio on
+[21:35:12] card: [Custom] finger - Stand Atlantic (station)
+[21:35:12] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[21:35:12] custom-radio: Spotify route Custom game audio requested
+[21:35:12] custom-radio: music runs (car 1, left car 0, speaker 0, place 0, passing 0, paused 0)
+[21:35:12] world mix: cars and places can pick Custom
+[21:35:12] spotify: native PCM signal -> game feed (48000 Hz stereo)
+[21:35:12] radios: radio object 000200156B2DD614: on, on Custom (station F60CF1EA)
+[21:35:12] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[21:35:12] native radio: Custom's voice playing
+[21:35:12] media: Spotify reports playing, song 'finger', artist 'Stand Atlantic', length 186 s
+[21:35:13] spotify: native capture active with Custom stream reads
+[21:35:15] custom-radio: car radio off
+[21:35:15] custom-radio: Spotify route vehicle radio off or another station
+[21:35:15] custom-radio: _SET_ENTITY_RADIO_VOLUME(0.0) -> true
+[21:35:15] spotify: parked audio continues buffered stream (255 ms behind live, cursor age 79 ms, first pump 0 ms, fade 40 ms, first target 0.455)
+[21:35:15] world mix: cars and places don't pick Custom
+[21:35:15] native radio: a voice of station buffer 0 ended after 2.8 s (waiting for music; position 7576576 of 481352000; 0.00 s of music ready)
+[21:35:15] native radio: ... it had waited 0.1 s for music
+[21:35:15] radios: radio object 000200156B2DD614: off, on Custom (station F60CF1EA)
+[21:35:15] custom-radio: Spotify route idle
+[21:35:15] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[21:35:15] custom-radio: _SET_ENTITY_RADIO_VOLUME(1.0) -> true
+[21:35:15] spotify: buffered audio stopped
+[21:35:15] media: Spotify reports paused, song 'finger', artist 'Stand Atlantic', length 186 s
+[21:35:16] places: you hear Custom's music on foot (interior 0, room 00000000, at -2005 -5366 6)
+[21:35:16] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[21:35:16] custom-radio: Spotify route Custom game audio requested
+[21:35:16] custom-radio: music runs (car 0, left car 0, speaker 0, place 1, passing 0, paused 0)
+[21:35:16] media: Spotify reports playing, song 'finger', artist 'Stand Atlantic', length 186 s
+[21:35:16] native radio: Custom's voice stopped
+[21:35:18] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[21:35:19] media: Spotify reports paused, song 'finger', artist 'Stand Atlantic', length 186 s
