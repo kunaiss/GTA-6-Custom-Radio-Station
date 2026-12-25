@@ -86,7 +86,8 @@ void paint(const View &v,Box box,Text text,Motion motion={},Thumb tween=nullptr,
             const float alpha=active ? 1.f : a.contains(v.mx,v.my) ? stock::off_edge : stock::off_alpha;
             shape(a,tint(stock::fill,a.x+a.w/2,a.y,alpha),active ? Shape::active_tab : Shape::tab);
             // Tab text is anchored at the center, not the left text origin.
-            label(a.x+a.w/2,a.y+a.h/2,short_tab(v.tabs[i]),active ? stock::label_on : stock::label_off,Face::tab);
+            const std::string tab_text = i < v.tab_labels.size() && !v.tab_labels[i].empty() ? v.tab_labels[i] : short_tab(v.tabs[i]);
+            label(a.x+a.w/2,a.y+a.h/2,tab_text,active ? stock::label_on : stock::label_off,Face::tab);
         }
         label(tab_area((int)v.tabs.size(),v.tabs).x,icon_y,v.xbox ? "RB" : "R1",ink,pad);
     }
@@ -126,7 +127,7 @@ void paint(const View &v,Box box,Text text,Motion motion={},Thumb tween=nullptr,
         if(v.slider_default)hint_pair(a.x+.006f,"R",v.xbox ? "X" : "Square",pad,"Restore default");
         else label(a.x+.006f,hint_y+.002f,"Restore default",body,Face::small);
     }
-    const bool picker_value=v.editor && v.value.starts_with("Saved: ");
+    const bool picker_value=v.editor && v.choice_editor;
     if (v.stepper) {
         button(minus_button,"-",Footer::minus);
         button(plus_button,"+",Footer::plus);

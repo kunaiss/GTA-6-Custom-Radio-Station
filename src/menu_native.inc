@@ -119,7 +119,8 @@ std::string keycap(const Field& f,std::string name){
 }
 std::string control_name(const Field& f){
     const auto p=placement(f);
-    return p?std::string(p->heading)+": "+p->label:f.label;
+    if(!p) return i18n::field_label(f.key, f.label);
+    return i18n::section_name(p->heading)+": "+i18n::field_label(f.key, p->label);
 }
 } // namespace
 // Renaming a station of your own: edited like Station name, saved to the station's station.ini.
@@ -195,7 +196,7 @@ bool NativePane::open_exit_confirmation(){
     // possible error feedback on the tab the game is actually displaying.
     auto from=std::string("game.exit");
     if(current_tab!=advanced_tab){
-        auto tab_name=upper(std::string(stock::tabs[current_tab].title));
+        auto tab_name=i18n::tab_title_upper(current_tab);
         const auto first=std::find_if(rows.begin(),rows.end(),[&](const NativeRow& r){return r.tab==tab_name;});
         if(first==rows.end())return false;
         from=first->id;
@@ -219,10 +220,10 @@ void NativePane::add(int t,const std::string& section,const std::string& id,
                      std::string label,std::string help,NativeRow::Kind kind,
                      int value,int max,bool enabled){
     if(!menu.loaded && active() && field(id))
-        help="Could not load your settings. Close and reopen this menu.";
+        help=i18n::tr("msg.load_failed", "Could not load your settings. Close and reopen this menu.");
     const bool child=rows.size()>=roots;
     if(!child && id==feedback && !menu.message.empty())help=menu.message+"\n\n"+help;
-    rows.push_back({id,upper(std::string(stock::tabs[t].title)),upper(section),std::move(label),
+    rows.push_back({id,i18n::tab_title_upper(t),i18n::ascii_upper(i18n::section_name(section)),std::move(label),
                     std::move(help),kind,value,std::max(1,max),enabled && active(),edit_token});
     auto& item=rows.back();
     if(child)item.flags|=NativeRow::child;
@@ -235,13 +236,15 @@ void NativePane::refresh(){
         const auto begin=rows.size();
         bool modified=false;
         if(t==sources_tab){
-            add(t,"Library","files.open","Local Files","Browse your songs, open the music folder or remove a song from your library.",NativeRow::action,0,1,true);
-            add(t,"Library","links.open","YouTube Links","Add or remove YouTube and YouTube Music links, or retry a failed link.\n\n"+youtube_access,NativeRow::action,0,1,true);
+            add(t,"Library","files.open",i18n::tr("sources.local_files", "Local Files"),
+                i18n::tr("sources.local_files_help", "Browse your songs, open the music folder or remove a song from your library."),NativeRow::action,0,1,true);
+            add(t,"Library","links.open",i18n::tr("sources.youtube_links", "YouTube Links"),
+                i18n::tr("sources.youtube_links_help", "Add or remove YouTube and YouTube Music links, or retry a failed link.")+"\n\n"+youtube_access(),NativeRow::action,0,1,true);
             if(menu.act.sources)
-                add(t,"Library","sources.open","Your sources",
-                    "Turn each music source on or off: the music folder, each link, stream and playlist, and the apps.\n\n"
+                add(t,"Library","sources.open",i18n::tr("sources.your_sources", "Your sources"),
+                    i18n::tr("sources.your_sources_help", "Turn each music source on or off: the music folder, each link, stream and playlist, and the apps.\n\n"
                     "Off: it isn't one of Custom's sources. With Multiple stations, it doesn't get a station of its own "
-                    "(from the next time the game starts).",NativeRow::action,0,1,true);
+                    "(from the next time the game starts)."),NativeRow::action,0,1,true);
         }
         if(t==advanced_tab){
             // Groups: several stations in one place on the radio wheel. Each opens its page (name, place, world radios).
@@ -252,20 +255,23 @@ void NativePane::refresh(){
                 if(!group_line(g))continue;
                 int members=0;
                 while(g+1+members<lines && station_kinds[g+1+members]==4)++members;
-                add(t,"Groups","grp."+std::to_string(g),stations.items[g].second+" ("+std::to_string(members)+(members==1?" station)":" stations)"),
+                const std::string g_label = members == 1
+                    ? i18n::trf("groups.entry_one", "{0} ({1} station)", {stations.items[g].second, std::to_string(members)})
+                    : i18n::trf("groups.entry_many", "{0} ({1} stations)", {stations.items[g].second, std::to_string(members)});
+                add(t,"Groups","grp."+std::to_string(g),g_label,
                     stations.items[g].first,NativeRow::action,0,1,true);
             }
-            add(t,"Groups","groups.new","New group...",
-                "Type a name for the new group. Its folder is made in the stations folder.\n\nThen open each station you want in it "
-                "(Stations tab), set Group to the new group, and restart the game.",
+            add(t,"Groups","groups.new",i18n::tr("groups.new", "New group..."),
+                i18n::tr("groups.new_help", "Type a name for the new group. Its folder is made in the stations folder.\n\nThen open each station you want in it "
+                "(Stations tab), set Group to the new group, and restart the game."),
                 NativeRow::action,0,1,true);
-            add(t,"Groups","groups.how","How to make a group",
-                "A group holds several stations in one place on the radio wheel. While it plays, the source button switches between them.\n\n"
+            add(t,"Groups","groups.how",i18n::tr("groups.how", "How to make a group"),
+                i18n::tr("groups.how_help", "A group holds several stations in one place on the radio wheel. While it plays, the source button switches between them.\n\n"
                 "In the menu: New group, then set Group on each station's page (Stations tab), and restart the game.\n\n"
                 "By hand: in the stations folder, make a folder with an empty file called group.ini in it, move station folders "
                 "into it, and restart the game.\n\nLogo: a logo.png in the group's folder, or else its first station's.\n"
                 "Each station keeps its own name, volume and shuffle.\n\n"
-                "Needs Multiple stations on (Stations tab). Select to open the stations folder.",
+                "Needs Multiple stations on (Stations tab). Select to open the stations folder."),
                 NativeRow::action,0,1,true);
         }
         for(const auto f:pages[t]){
@@ -275,10 +281,10 @@ void NativePane::refresh(){
             if(spotify_vehicle_option(*f) || parking_option(*f))section="Spotify in cars";
             if(spotify_fade_level(*f) || spotify_timing(*f))section="Spotify fades";
             if(f->key=="button_names")section=short_tab(groups[appearance_tab]);
-            auto label=p?std::string(p->label):f->label;
-            if(f->key=="volume")label="Custom Radio";
-            if(f->key=="game_radio_volume")label="Built-in stations";
-            if(!label.empty())label[0]=(char)std::toupper((unsigned char)label[0]);
+            auto label=i18n::field_label(f->key, p?std::string(p->label):f->label);
+            if(f->key=="volume")label=i18n::tr("field.volume.native_label", "Custom Radio");
+            if(f->key=="game_radio_volume")label=i18n::tr("field.game_radio_volume.native_label", "Built-in stations");
+            if(!label.empty() && (unsigned char)label[0] < 0x80)label[0]=(char)std::toupper((unsigned char)label[0]);
             const auto v=menu.numeric_value(*f);
             const auto display=keycap(*f,menu.display(*f,v));
             const bool enabled=menu.loaded && menu.show_field(*f,f->tier);
@@ -289,91 +295,92 @@ void NativePane::refresh(){
                 const auto& opt=*field(id);
                 return menu.display(opt,menu.setting(opt));
             };
-            std::string help=f->description;
+            std::string help=i18n::field_desc(f->key, f->description);
             auto paragraph=[&](const std::string& text){
                 if(!text.empty())help+="\n\n"+text;
             };
             const bool original_text=(key=="station_name" || key=="song_lines") && value("custom_text")=="0";
-            if(enabled && !original_text)paragraph(f->note);
+            if(enabled && !original_text)paragraph(i18n::field_note(f->key, f->note));
             if(key=="wheel_volume"){
-                paragraph("Volume up: "+button("pad_wheel_vol_up")+
-                    "\nVolume down: "+button("pad_wheel_vol_down")+
-                    "\nStep: "+menu.numeric_value(*field("volume_step"))+"%");
+                paragraph(i18n::trf("help.wheel_volume", "Volume up: {0}\nVolume down: {1}\nStep: {2}%",
+                    {button("pad_wheel_vol_up"), button("pad_wheel_vol_down"), menu.numeric_value(*field("volume_step"))}));
             }else if(key=="scrub_step_seconds"){
-                paragraph(menu.binding_xbox()?"RT: Fast-forward\nLT: Rewind":"R2: Fast-forward\nL2: Rewind");
+                paragraph(menu.binding_xbox()
+                    ? i18n::tr("help.scrub_xbox", "RT: Fast-forward\nLT: Rewind")
+                    : i18n::tr("help.scrub_ps", "R2: Fast-forward\nL2: Rewind"));
             }else if(enabled && key=="world_genre"){
-                paragraph("Applies the next time a station is chosen.");
+                paragraph(i18n::tr("help.next_station_choice", "Applies the next time a station is chosen."));
             }else if(original_text){
-                paragraph("Custom station text is off. The wheel will keep its original text.");
+                paragraph(i18n::tr("help.custom_text_off", "Custom station text is off. The wheel will keep its original text."));
             }else if(enabled && shortcut(*f) && !key.starts_with("key_scrub_")){
                 if(key.starts_with("pad_wheel_"))
-                    paragraph("Assign the button only, not the one that opens the wheel.");
+                    paragraph(i18n::tr("help.pad_wheel_assign", "Assign the button only, not the one that opens the wheel."));
                 else{
-                    paragraph("Works without opening the wheel.");
-                    if(p && p->wheel_key)help+="\nWheel shortcut: "+button(p->wheel_key);
+                    paragraph(i18n::tr("help.anytime_shortcut", "Works without opening the wheel."));
+                    if(p && p->wheel_key)help+="\n"+i18n::trf("fmt.wheel_shortcut", "Wheel shortcut: {0}", {button(p->wheel_key)});
                 }
             }
             if(!enabled){
                 if(shortcut(*f) && menu.preset_active() && preset_binding(key))
-                    paragraph("Set Controls preset to Custom to change this.");
+                    paragraph(i18n::tr("disabled.preset_owned", "Set Controls preset to Custom to change this."));
                 else if(key.starts_with("pad_wheel_vol_") || key=="volume_step")
-                    paragraph("Turn on \"Wheel volume controls\" first.");
+                    paragraph(i18n::tr("disabled.wheel_volume", "Turn on \"Wheel volume controls\" first."));
                 else if(key.starts_with("soloist_"))
                     paragraph(value("game_sound")!="1" || upper(value("mode"))!="WHEEL" ?
-                        "Soloist needs wheel mode and game sound. Separate playback uses the standard player." :
+                        i18n::tr("disabled.soloist_mode", "Soloist needs wheel mode and game sound. Separate playback uses the standard player.") :
                         value("spotify")!="1" || upper(value("spotify_player"))=="BROWSER" ?
-                        "Enable Spotify, select Automatic or Desktop app, then restart the game." :
+                        i18n::tr("disabled.soloist_spotify", "Enable Spotify, select Automatic or Desktop app, then restart the game.") :
                         value("soloist_prepare_early")!="1" ?
-                        "Enable Prepare early and restart the game." :
-                        "Choose Limit or Fixed to manage the app volume.");
+                        i18n::tr("disabled.soloist_early", "Enable Prepare early and restart the game.") :
+                        i18n::tr("disabled.soloist_volume_mode", "Choose Limit or Fixed to manage the app volume."));
                 else if(key=="level_target" || key=="level_mode")
-                    paragraph("Turn on \"Even out song volume\" in Playback.");
+                    paragraph(i18n::tr("disabled.level_songs", "Turn on \"Even out song volume\" in Playback."));
                 else if(key=="game_sound")
-                    paragraph("Available in radio wheel mode.");
+                    paragraph(i18n::tr("disabled.wheel_mode", "Available in radio wheel mode."));
                 else if(key.starts_with("spotify_") && value("spotify")!="1")
-                    paragraph("Turn on Spotify in Sources.");
+                    paragraph(i18n::tr("disabled.spotify_off", "Turn on Spotify in Sources."));
                 else if(parking_option(*f) || spotify_fade_level(*f) || spotify_timing(*f) || spotify_vehicle_option(*f)){
                     if(menu.audio_path()==AudioPath::starting)
-                        paragraph("Game audio is starting. Reopen Settings in a moment.");
+                        paragraph(i18n::tr("disabled.audio_starting", "Game audio is starting. Reopen Settings in a moment."));
                     else if(parking_option(*f) && value("play_outside_car")!="1")
-                        paragraph("Turn on outside playback first.");
+                        paragraph(i18n::tr("disabled.outside_off", "Turn on outside playback first."));
                     else if(value("spotify")!="1")
-                        paragraph("Turn on Spotify in Sources.");
+                        paragraph(i18n::tr("disabled.spotify_off", "Turn on Spotify in Sources."));
                     else if(upper(value("mode"))!="WHEEL")
-                        paragraph("Available in radio wheel mode.");
+                        paragraph(i18n::tr("disabled.wheel_mode", "Available in radio wheel mode."));
                     else if(menu.audio_path()==AudioPath::game && upper(value("spotify_player"))=="BROWSER")
-                        paragraph("Set Player to Automatic or Desktop app.");
+                        paragraph(i18n::tr("disabled.spotify_browser", "Set Player to Automatic or Desktop app."));
                     else if(key=="spotify_parked_seconds")
-                        paragraph("Turn off Follow car radio power and enable outside playback and Keep Spotify near parked car.");
+                        paragraph(i18n::tr("disabled.spotify_parked", "Turn off Follow car radio power and enable outside playback and Keep Spotify near parked car."));
                     else if(key=="spotify_double_tap")
-                        paragraph("Turn on \"Keep Spotify near parked car\" first.");
+                        paragraph(i18n::tr("disabled.spotify_double_tap", "Turn on \"Keep Spotify near parked car\" first."));
                     else if(key=="spotify_door_muffle")
-                        paragraph("Turn on outside playback first.");
+                        paragraph(i18n::tr("disabled.outside_off", "Turn on outside playback first."));
                 }
                 else if(key.starts_with("spotify_") && upper(value("spotify_player"))=="BROWSER")
-                    paragraph("Set Player to Automatic or Desktop app.");
+                    paragraph(i18n::tr("disabled.spotify_browser", "Set Player to Automatic or Desktop app."));
                 else if(key.starts_with("youtube_preload") && std::atoi(value("youtube_cache_mb").c_str())<=0)
-                    paragraph("Turn on the cache first: set Cache size above 0.");
+                    paragraph(i18n::tr("disabled.youtube_cache", "Turn on the cache first: set Cache size above 0."));
                 else if(key=="youtube_preload_songs")
-                    paragraph("Set Preload to Songs first.");
+                    paragraph(i18n::tr("disabled.youtube_preload_songs", "Set Preload to Songs first."));
                 else if(key=="youtube_preload_mb")
-                    paragraph("Set Preload to Size first.");
+                    paragraph(i18n::tr("disabled.youtube_preload_mb", "Set Preload to Size first."));
                 else if(key.starts_with("apple_music_") && value("apple_music")!="1")
-                    paragraph("Turn on Apple Music in Sources.");
+                    paragraph(i18n::tr("disabled.apple_off", "Turn on Apple Music in Sources."));
                 else if(key.starts_with("apple_music_") && upper(value("apple_music_player"))=="BROWSER")
-                    paragraph("Set Player to Automatic, Desktop app or App window.");
+                    paragraph(i18n::tr("disabled.apple_browser", "Set Player to Automatic, Desktop app or App window."));
                 else if(key=="key_toggle" || key=="pad_toggle")
-                    paragraph("Custom Radio already plays when the car radio is off.");
+                    paragraph(i18n::tr("disabled.radio_off_mode", "Custom Radio already plays when the car radio is off."));
                 else if(menu.audio_path()!=AudioPath::game)
                     paragraph(menu.audio_path()==AudioPath::starting
-                        ?"Game audio is starting. Reopen Settings in a moment."
-                        :"Only available when music plays through the game.");
+                        ? i18n::tr("disabled.audio_starting", "Game audio is starting. Reopen Settings in a moment.")
+                        : i18n::tr("disabled.game_audio_only", "Only available when music plays through the game."));
                 else if(key=="world_share")
-                    paragraph("Set the genre filter to Any taste first.");
+                    paragraph(i18n::tr("disabled.world_share", "Set the genre filter to Any taste first."));
                 else if(key=="spotify_boost")
-                    paragraph("The game could not get audio from the Spotify app.");
+                    paragraph(i18n::tr("disabled.spotify_capture", "The game could not get audio from the Spotify app."));
                 else if(key=="apple_music_boost")
-                    paragraph("The game could not get audio from the Apple Music app.");
+                    paragraph(i18n::tr("disabled.apple_capture", "The game could not get audio from the Apple Music app."));
             }
             int now=0,max=1,minimum=0,stride=1;
             auto kind=NativeRow::slider;
@@ -403,7 +410,7 @@ void NativePane::refresh(){
                     minimum=int(std::round(f->low*scale));
                     max=int(std::round(f->high*scale))-minimum;
                     now=std::clamp(int(std::round(x*scale))-minimum,0,max);
-                    if(f->key=="spotify_parked_seconds")label+=" (seconds)";
+                    if(f->key=="spotify_parked_seconds")label+=" ("+i18n::tr("unit.seconds_word", "seconds")+")";
                     else if(f->key=="outside_range")label+=" (m)";
                     else if(spotify_timing(*f))label+=" (ms)";
                     else if(!p && !unit(*f).empty())label+=" ("+unit(*f)+")";
@@ -416,37 +423,37 @@ void NativePane::refresh(){
                     max=std::min(max,std::max(ordinary_cache_mib,((std::max(now,previous)+1023)/1024)*1024));
                     stride=256;
                     if(auto warning=cache_warning(*f,v); !warning.empty())help=warning+"\n\n"+help;
-                    if(enabled)paragraph("Select for presets or an exact size.");
+                    if(enabled)paragraph(i18n::tr("help.cache_presets", "Select for presets or an exact size."));
                 }else if(f->key=="youtube_preload_mb"){
                     // Never past the cache: the slider ends at the cache size.
                     const int cache=std::atoi(menu.setting(*field("youtube_cache_mb")).c_str());
                     max=std::clamp(std::min(cache,ordinary_cache_mib)-minimum,1,max);
                     now=std::min(now,max);
                     stride=50;
-                    if(enabled)paragraph("Current: "+display+" of "+std::to_string(cache)+" MiB cache"
-                        "\nSelect to enter an exact size.");
+                    if(enabled)paragraph(i18n::trf("help.preload_mb_cur", "Current: {0} of {1} MiB cache\nSelect to enter an exact size.",
+                        {display, std::to_string(cache)}));
                 }else if(f->key=="spotify_parked_seconds"){
                     stride=60;
-                    if(enabled)paragraph("Current setting is "+display+". Select to enter exact seconds from 0 to 3600.");
+                    if(enabled)paragraph(i18n::trf("help.parked_seconds_cur", "Current setting is {0}. Select to enter exact seconds from 0 to 3600.", {display}));
                 }else if(spotify_timing(*f)){
                     stride=int(step(*f));
-                    if(enabled)paragraph("Select to enter an exact time in milliseconds.");
+                    if(enabled)paragraph(i18n::tr("help.exact_ms", "Select to enter an exact time in milliseconds."));
                 }else if(hold_time(*f)){
                     stride=5;   // half a second
-                    if(enabled)paragraph("Current: "+display+"\nSelect to enter a time in seconds.");
+                    if(enabled)paragraph(i18n::trf("help.exact_seconds_cur", "Current: {0}\nSelect to enter a time in seconds.", {display}));
                 }else if(duration){
                     stride=100;
-                    if(enabled)paragraph("Current: "+display+"\nSelect to enter a time in seconds.");
-                }else if(enabled && f->key!="outside_volume")help+="\nSelect to enter an exact value.";
+                    if(enabled)paragraph(i18n::trf("help.exact_seconds_cur", "Current: {0}\nSelect to enter a time in seconds.", {display}));
+                }else if(enabled && f->key!="outside_volume")help+="\n"+i18n::tr("help.exact_value", "Select to enter an exact value.");
                 if(v!=menu.setting(*f) && menu.pending_slider!=f)
-                    paragraph("The closest allowed value is shown. Your original setting has not changed.");
+                    paragraph(i18n::tr("help.closest_allowed", "The closest allowed value is shown. Your original setting has not changed."));
             }else{
                 kind=NativeRow::action;
                 label+=": "+display;
             }
-            if(f->key=="controls_preset")paragraph("Restart the game after choosing a preset. Until then your current controls stay active.");
-            else if(f->restart)paragraph("Restart the game for this change to take effect.");
-            paragraph("Default: "+keycap(*f,menu.display(*f,f->def)));
+            if(f->key=="controls_preset")paragraph(i18n::tr("help.controls_preset_restart", "Restart the game after choosing a preset. Until then your current controls stay active."));
+            else if(f->restart)paragraph(i18n::tr("help.restart_to_apply", "Restart the game for this change to take effect."));
+            paragraph(i18n::trf("fmt.default_nolang_dot", "Default: {0}", {keycap(*f,menu.display(*f,f->def))}));
             add(t,section,f->key,label,help,kind,now,max,enabled);
             if(menu.loaded && differs_from_default(*f,menu.pending_slider==f?menu.pending_value:menu.setting(*f))){
                 modified=true;
@@ -462,8 +469,8 @@ void NativePane::refresh(){
     }
     // Last root row keeps all existing indices stable. This action never resets settings.
     if(menu.act.request_exit_game)
-        add(advanced_tab,"Game","game.exit","Exit Game",
-            std::string("Exit the game after confirmation.\n\n")+exit_warning,
+        add(advanced_tab,"Game","game.exit",i18n::tr("sidebar.exit_game", "Exit Game"),
+            i18n::tr("menu.exit_desc", "Exit the game after confirmation.")+"\n\n"+i18n::tr("menu.exit_warning", exit_warning),
             NativeRow::action,0,1,true);
     roots=unsigned(rows.size());
     if(page!=Page::root && current_tab>=0)context_rows();
@@ -535,7 +542,7 @@ void NativePane::restore(const Field* f,std::string from){
     }
     std::string failure;
     if(!edits.empty()){
-        failure=menu.act.save_batch ? menu.act.save_batch(edits) : "Settings unavailable.";
+        failure=menu.act.save_batch ? menu.act.save_batch(edits) : i18n::tr("msg.settings_unavailable", "Settings unavailable.");
         if(failure.empty()){
             for(const auto& edit:edits){
                 menu.data[edit.field->key]=edit.after;
@@ -548,8 +555,8 @@ void NativePane::restore(const Field* f,std::string from){
         }
     }
     cancel();navigate(Page::root,from);feedback=from;
-    menu.message=!failure.empty()?"Could not restore defaults. "+failure:
-        (f?"Default restored.":"Defaults restored for this tab.");
+    menu.message=!failure.empty()?i18n::trf("msg.restore_failed", "Could not restore defaults. {0}", {failure}):
+        (f?i18n::tr("msg.default_restored", "Default restored."):i18n::tr("msg.defaults_restored_tab", "Defaults restored for this tab."));
 }
 void NativePane::load_stations(){
     Entries entries;
@@ -600,21 +607,24 @@ void NativePane::station_rows(){
     if(page==Page::library){
         // What waits for a restart is said in the heading: information, not a row to select.
         const int waiting=std::atoi(info("pending").c_str());
-        const std::string top=waiting>0?"Restart the game to apply "+std::to_string(waiting)+(waiting==1?" change":" changes"):"Stations";
+        const std::string top=waiting>0
+            ? (waiting==1 ? i18n::trf("stations.pending_one", "Restart the game to apply {0} change", {std::to_string(waiting)})
+                          : i18n::trf("stations.pending_many", "Restart the game to apply {0} changes", {std::to_string(waiting)}))
+            : "Stations";
         const bool started=info("started")=="1";   // off: everything is on Custom, so there is nothing to list
         if(const Field* f=field("separate_stations")){
             const bool can=menu.loaded && menu.show_field(*f,f->tier);
-            std::string help=std::string(f->description)+"\n\n"+f->note;
-            if(!can)help+=menu.setting(*field("game_sound"))!="1"
-                ?"\n\nNeeds music through the game's speakers: set game_sound=1 in radio.ini and restart the game."
-                :"\n\nNeeds the radio wheel mode: set mode=wheel in radio.ini.";
-            help+="\n\nRestart the game for this change to take effect. Turning it off keeps your folders and their settings, but songs that are only in the stations folder don't play.";
-            if(waiting>0)help="Saved, and used the next time the game starts:\n"+info("changes")+"\n\n"+help;
-            add(current_tab,top,"st.separate",f->label,help,NativeRow::toggle,menu.setting(*f)=="1",1,can);
+            std::string help=i18n::field_desc(f->key, f->description)+"\n\n"+i18n::field_note(f->key, f->note);
+            if(!can)help+="\n\n"+(menu.setting(*field("game_sound"))!="1"
+                ? i18n::tr("stations.need_game_sound", "Needs music through the game's speakers: set game_sound=1 in radio.ini and restart the game.")
+                : i18n::tr("stations.need_wheel_mode", "Needs the radio wheel mode: set mode=wheel in radio.ini."));
+            help+="\n\n"+i18n::tr("stations.separate_restart_note", "Restart the game for this change to take effect. Turning it off keeps your folders and their settings, but songs that are only in the stations folder don't play.");
+            if(waiting>0)help=i18n::trf("stations.saved_next_start", "Saved, and used the next time the game starts:\n{0}", {info("changes")})+"\n\n"+help;
+            add(current_tab,top,"st.separate",i18n::field_label(f->key, f->label),help,NativeRow::toggle,menu.setting(*f)=="1",1,can);
         }
         // Custom on the radio wheel: live, so only while Multiple stations runs.
         if(const Field* f=field("show_custom"); f && started && menu.setting(*field("separate_stations"))=="1")
-            add(current_tab,top,"st.custom",f->label,std::string(f->description)+"\n\n"+f->note,NativeRow::toggle,
+            add(current_tab,top,"st.custom",i18n::field_label(f->key, f->label),i18n::field_desc(f->key, f->description)+"\n\n"+i18n::field_note(f->key, f->note),NativeRow::toggle,
                 menu.setting(*f)!="0",1,menu.loaded);
         // Where double-tap D-pad Right goes: your previous station, or one of your stations on the wheel now.
         if(const Field* f=field("double_tap_station"); f && started && menu.setting(*field("separate_stations"))=="1"){
@@ -622,8 +632,8 @@ void NativePane::station_rows(){
             const std::string v=menu.setting(*f);
             int cur=0;
             for(int i=0;i<int(tap_targets.size());++i)if(upper(tap_targets[i].first)==upper(v))cur=i+1;
-            add(current_tab,top,"st.tap",std::string(f->label)+": "+(cur?tap_targets[cur-1].second:std::string("Previous station")),
-                std::string(f->description)+"\n\n"+f->note,NativeRow::choice,cur,int(tap_targets.size()),menu.loaded);
+            add(current_tab,top,"st.tap",i18n::field_label(f->key, f->label)+": "+(cur?tap_targets[cur-1].second:i18n::tr("stations.previous_station", "Previous station")),
+                i18n::field_desc(f->key, f->description)+"\n\n"+i18n::field_note(f->key, f->note),NativeRow::choice,cur,int(tap_targets.size()),menu.loaded);
         }
         struct Line{std::string section,id,label,help;};
         std::vector<Line> shown;
@@ -635,8 +645,10 @@ void NativePane::station_rows(){
             };
             // The places left on the wheel, only when few are left.
             const int left=std::atoi(info("room").c_str())-std::atoi(info("used").c_str());
-            const std::string on=left<=0?"On the radio wheel: full"
-                :left<=5?"On the radio wheel: "+std::to_string(left)+(left==1?" place left":" places left"):"On the radio wheel";
+            const std::string on=left<=0?i18n::tr("stations.wheel_full", "On the radio wheel: full")
+                :left<=5?(left==1?i18n::trf("stations.wheel_left_one", "On the radio wheel: {0} place left", {std::to_string(left)})
+                                 :i18n::trf("stations.wheel_left_many", "On the radio wheel: {0} places left", {std::to_string(left)}))
+                :i18n::tr("stations.on_wheel", "On the radio wheel");
             for(int i=0;i<lines;++i){
                 const int kind=station_kinds[i];
                 const std::string id="entry."+std::to_string(i);
@@ -644,20 +656,23 @@ void NativePane::station_rows(){
                 else if(kind==1 && group_line(i)){
                     int members=0;
                     while(i+1+members<lines && station_kinds[i+1+members]==4)++members;
-                    shown.push_back({on,id,stations.items[i].second+" (group of "+std::to_string(members)+")",stations.items[i].first+
-                        "\n\nSelect to see its stations. The group's own name, place and world radios: Advanced tab, Groups."});
+                    shown.push_back({on,id,i18n::trf("stations.group_count", "{0} (group of {1})", {stations.items[i].second, std::to_string(members)}),
+                        stations.items[i].first+"\n\n"+i18n::tr("stations.group_help", "Select to see its stations. The group's own name, place and world radios: Advanced tab, Groups.")});
                 }
                 else if(kind==1)shown.push_back({on,id,with_volume(i),stations.items[i].first});
             }
             for(int i=0;i<lines;++i)if(station_kinds[i]==2 || station_kinds[i]==3)
-                shown.push_back({"Not on the radio wheel","entry."+std::to_string(i),stations.items[i].second,stations.items[i].first});
+                shown.push_back({i18n::tr("stations.not_on_wheel", "Not on the radio wheel"),"entry."+std::to_string(i),stations.items[i].second,stations.items[i].first});
         }
         const int count=int(shown.size());
         const int start=count>library_window?std::clamp(station_start,0,(count-1)/library_window*library_window):0;
         const int end=std::min(count,start+library_window);
-        if(start)action(shown[start].section,"prev","Previous stations","Go back to the previous part of the list.");
+        if(start)action(shown[start].section,"prev",i18n::tr("stations.prev", "Previous stations"),i18n::tr("common.prev_part_help", "Go back to the previous part of the list."));
         for(int n=start;n<end;++n)action(shown[n].section,shown[n].id,shown[n].label,shown[n].help);
-        if(end<count)action(shown[end-1].section,"next","More stations","Show the next part of the list.");        action("Folders","stations.folder","Open stations folder","Each folder in it is a station: put songs and a logo.png in it.\n\nNew folders show up after a restart"+std::string(started?".":", with Multiple stations on."));
+        if(end<count)action(shown[end-1].section,"next",i18n::tr("stations.more", "More stations"),i18n::tr("common.next_part_help", "Show the next part of the list."));
+        action("Folders","stations.folder",i18n::tr("stations.open_folder", "Open stations folder"),
+            started?i18n::tr("stations.open_folder_help_on", "Each folder in it is a station: put songs and a logo.png in it.\n\nNew folders show up after a restart.")
+                   :i18n::tr("stations.open_folder_help_off", "Each folder in it is a station: put songs and a logo.png in it.\n\nNew folders show up after a restart, with Multiple stations on."));
         for(size_t i=roots;i<rows.size();++i)rows[i].flags|=NativeRow::top;
         return;
     }
@@ -668,7 +683,13 @@ void NativePane::station_rows(){
     const std::string title=st.empty()?listed:get("name");
     const int kind=std::atoi(get("kind").c_str());
     const std::string about=title+"\n\n"+details;
-    action(page==Page::item && get("is_group")=="1"?"Group: "+title:title,"list",page==Page::world?(get("is_group")=="1"?"Return to "+title+" settings":"Return to station"):from_advanced?"Return to Advanced":kind==4?"Return to "+get("group"):"Return to list",about);
+    const std::string sec_group=i18n::trf("stations.group_section", "Group: {0}", {title});
+    const std::string ret_label=page==Page::world
+        ?(get("is_group")=="1"?i18n::trf("stations.return_group_settings", "Return to {0} settings", {title}):i18n::tr("stations.return_station", "Return to station"))
+        :from_advanced?i18n::tr("stations.return_advanced", "Return to Advanced")
+        :kind==4?i18n::trf("stations.return_name", "Return to {0}", {get("group")})
+        :i18n::tr("common.return_list", "Return to list");
+    action(page==Page::item && get("is_group")=="1"?sec_group:title,"list",ret_label,about);
     if(page==Page::world){   // its place in the world: genre and chance (used at once)
         const Field* wg=field("world_genre");
         if(st.empty() || !wg)return;
@@ -676,14 +697,15 @@ void NativePane::station_rows(){
         int cur=0;
         for(int i=0;i<int(choices.size());++i)if(upper(choices[i])==upper(get("world_genre")))cur=i+1;
         const std::string general=get("general_genre");
-        add(current_tab,title,"st.world_genre","World genre: "+(cur?menu.display(*wg,choices[cur-1]):"Same as Custom ("+menu.display(*wg,general)+")"),
-            "Choose which cars and places can play this station.\n\nSame as Custom: Custom's genre filter.\nAny taste: set the chance below.\nOff: only you can tune in.\nA genre: cars and places that like it may tune in.",
+        add(current_tab,title,"st.world_genre",i18n::trf("stations.world_genre_label", "World genre: {0}",
+            {cur?menu.display(*wg,choices[cur-1]):i18n::trf("stations.same_as_custom", "Same as Custom ({0})", {menu.display(*wg,general)})}),
+            i18n::tr("stations.world_genre_help", "Choose which cars and places can play this station.\n\nSame as Custom: Custom's genre filter.\nAny taste: set the chance below.\nOff: only you can tune in.\nA genre: cars and places that like it may tune in."),
             NativeRow::choice,cur,int(choices.size()),true);
         const bool any_taste=upper(cur?choices[cur-1]:general)=="ANY";
         const int share=std::clamp(std::atoi(get("world_share").c_str()),-1,100);
-        add(current_tab,title,"st.world_share",share<0?std::string("World chance: shared"):"World chance: "+std::to_string(share)+"%",
-            any_taste?"How often cars and places choose this station.\n\nShared (far left): Custom Radio chance is shared by Custom and the stations without a chance of their own."
-                     :"Only with the Any taste genre.",
+        add(current_tab,title,"st.world_share",share<0?i18n::tr("stations.world_share_shared", "World chance: shared"):i18n::trf("stations.world_share_pct", "World chance: {0}%", {std::to_string(share)}),
+            any_taste?i18n::tr("stations.world_share_help", "How often cars and places choose this station.\n\nShared (far left): Custom Radio chance is shared by Custom and the stations without a chance of their own.")
+                     :i18n::tr("stations.world_share_any_only", "Only with the Any taste genre."),
             NativeRow::slider,share+1,101,any_taste);
         return;
     }
@@ -696,32 +718,35 @@ void NativePane::station_rows(){
         const int count=int(members.size());
         const int start=count>library_window?std::clamp(member_start,0,(count-1)/library_window*library_window):0;
         const int end=std::min(count,start+library_window);
-        const std::string in="Stations in "+title;
-        if(start)action(in,"prev","Previous stations","Go back to the previous part of the list.");
+        const std::string in=i18n::trf("stations.in_group", "Stations in {0}", {title});
+        if(start)action(in,"prev",i18n::tr("stations.prev", "Previous stations"),i18n::tr("common.prev_part_help", "Go back to the previous part of the list."));
         for(int n=start;n<end;++n){
             const int m=members[n];
             const auto& name=stations.items[m].second;
             action(in,"entry."+std::to_string(m),station_volumes[m]<0?name:name+" - "+std::to_string(station_volumes[m])+"%",stations.items[m].first);
         }
-        if(end<count)action(in,"next","More stations","Show the next part of the list.");
+        if(end<count)action(in,"next",i18n::tr("stations.more", "More stations"),i18n::tr("common.next_part_help", "Show the next part of the list."));
         return;
     }
     if(group){   // its stations are in the list, each with a page of its own
-        const std::string own="Group: "+title;
-        action(own,"st.name","Name: "+get("name"),"Change the group's name on the radio wheel.\n\nReopen the radio wheel to see it.");
-        action(own,"st.world","World radios...","Choose which cars and places can play this group, and how often.");
-        action(own,"st.open","Open folder",about);
+        action(sec_group,"st.name",i18n::trf("stations.name_label", "Name: {0}", {get("name")}),i18n::tr("stations.group_name_help", "Change the group's name on the radio wheel.\n\nReopen the radio wheel to see it."));
+        action(sec_group,"st.world",i18n::tr("stations.world_radios", "World radios..."),i18n::tr("stations.group_world_help", "Choose which cars and places can play this group, and how often."));
+        action(sec_group,"st.open",i18n::tr("stations.open_one_folder", "Open folder"),about);
     }
     if(!group && (kind==1 || kind==4)){
-        action(title,"st.name","Name: "+get("name"),kind==4?"Change the station's name.":"Change the name shown on the radio wheel.\n\nReopen the radio wheel to see it.");
+        action(title,"st.name",i18n::trf("stations.name_label", "Name: {0}", {get("name")}),
+            kind==4?i18n::tr("stations.member_name_help", "Change the station's name.")
+                   :i18n::tr("stations.name_help", "Change the name shown on the radio wheel.\n\nReopen the radio wheel to see it."));
         const bool local=get("local")=="1",engine=get("has_engine")=="1";
         const int vol=std::clamp(std::atoi(get("volume").c_str()),0,100);
-        add(current_tab,title,"st.volume","Volume: "+std::to_string(vol)+"%",engine?"Set this station's volume.\n\nThe volume keys change it too while the station plays in your car."
-            :kind==4?"This station has no songs yet: put some in its folder and restart the game."
-            :"This station plays Custom's music, at Custom's volume.",NativeRow::slider,vol,100,engine);
+        add(current_tab,title,"st.volume",i18n::trf("stations.volume_label", "Volume: {0}%", {std::to_string(vol)}),
+            engine?i18n::tr("stations.volume_help", "Set this station's volume.\n\nThe volume keys change it too while the station plays in your car.")
+            :kind==4?i18n::tr("stations.volume_no_songs", "This station has no songs yet: put some in its folder and restart the game.")
+            :i18n::tr("stations.volume_shared", "This station plays Custom's music, at Custom's volume."),NativeRow::slider,vol,100,engine);
         rows.back().step=5;
-        add(current_tab,title,"st.shuffle","Shuffle",local?"Play this station's songs in random order.\n\nStarts with the next song."
-            :"Only for stations that play the songs in their folder.",NativeRow::toggle,get("shuffle")=="1",1,local);
+        add(current_tab,title,"st.shuffle",i18n::tr("field.shuffle.label", "Shuffle"),
+            local?i18n::tr("stations.shuffle_help", "Play this station's songs in random order.\n\nStarts with the next song.")
+                 :i18n::tr("stations.shuffle_local_only", "Only for stations that play the songs in their folder."),NativeRow::toggle,get("shuffle")=="1",1,local);
     }
     // Its group: which one it is in (or will be after the next start), chosen from the group folders.
     auto group_row=[&](const std::string& section){
@@ -731,42 +756,43 @@ void NativePane::station_rows(){
         int cur=0;
         for(int i=0;i<int(station_groups.size());++i)if(upper(station_groups[i].first)==upper(now))cur=i+1;
         const bool any=!station_groups.empty();
-        add(current_tab,section,"st.group","Group: "+(cur?station_groups[cur-1].second:std::string("None")),
-            std::string("The group this station is in. None: a station on its own.\n\nA group takes one place on the radio "
-                        "wheel; while it plays, the source button switches between its stations.\n\n")+
-            (any?"Its folder moves the next time the game starts."
-                :"No groups yet: make one in the Advanced tab (Groups, New group)."),
+        add(current_tab,section,"st.group",i18n::trf("stations.group_label", "Group: {0}", {cur?station_groups[cur-1].second:i18n::tr("common.none", "None")}),
+            i18n::tr("stations.group_row_help", "The group this station is in. None: a station on its own.\n\nA group takes one place on the radio wheel; while it plays, the source button switches between its stations.")+"\n\n"+
+            (any?i18n::tr("stations.group_row_next_start", "Its folder moves the next time the game starts.")
+                :i18n::tr("stations.group_row_none_yet", "No groups yet: make one in the Advanced tab (Groups, New group).")),
             NativeRow::choice,cur,int(station_groups.size()),any);
     };
     if(kind==4){
         group_row("After a restart");
-        action("More","st.open","Open folder",about);
+        action("More","st.open",i18n::tr("stations.open_one_folder", "Open folder"),about);
         return;
     }
     const std::string wheel="Radio wheel - after a restart";
-    add(current_tab,wheel,"st.on_wheel","Show on the radio wheel","Off: not on the wheel and not played in the world. Its folder, music and settings are kept.\n\nTakes effect the next time the game starts.",
+    add(current_tab,wheel,"st.on_wheel",i18n::tr("stations.on_wheel_label", "Show on the radio wheel"),
+        i18n::tr("stations.on_wheel_help", "Off: not on the wheel and not played in the world. Its folder, music and settings are kept.\n\nTakes effect the next time the game starts."),
         NativeRow::toggle,get("on_wheel")=="1",1,true);
     {
         const int positions=std::max(1,std::atoi(get("positions").c_str()));
         const int pos=std::clamp(std::atoi(get("position").c_str()),0,positions);
         const std::string place=get("place");
-        add(current_tab,wheel,"st.position",pos?"Position: "+std::to_string(pos):"Position: automatic"+(place!="0"?" (now "+place+")":std::string()),
-            "Its place among your stations on the radio wheel: 1 is right after Custom.\n\nAutomatic: the next free place, by station number.\n\nTakes effect the next time the game starts.",
+        add(current_tab,wheel,"st.position",pos?i18n::trf("stations.position_num", "Position: {0}", {std::to_string(pos)})
+            :(place!="0"?i18n::trf("stations.position_auto_now", "Position: automatic (now {0})", {place}):i18n::tr("stations.position_auto", "Position: automatic")),
+            i18n::tr("stations.position_help", "Its place among your stations on the radio wheel: 1 is right after Custom.\n\nAutomatic: the next free place, by station number.\n\nTakes effect the next time the game starts."),
             NativeRow::slider,pos,positions,true);
     }
     if(group)return;
     if(kind==1)group_row(wheel);
-    action("More","st.world","World radios...",std::string("Choose which cars and places can play this station, and how often.")+
-        (kind==2 || kind==3?"\n\nOnly while it's on the radio wheel.":""));
-    action("More","st.open","Open folder",about);
+    action("More","st.world",i18n::tr("stations.world_radios", "World radios..."),
+        i18n::tr("stations.world_help", "Choose which cars and places can play this station, and how often.")+
+        (kind==2 || kind==3?"\n\n"+i18n::tr("stations.world_on_wheel_only", "Only while it's on the radio wheel."):""));
+    action("More","st.open",i18n::tr("stations.open_one_folder", "Open folder"),about);
 }
 // Your sources: one switch per music source Custom has (Actions::sources).
 void NativePane::source_rows(){
     const std::string title="Your sources";
-    action(title,"list","Return to Music sources",
-        "Each switch turns a music source on or off. Off: it isn't one of Custom's sources, and with Multiple stations it "
-        "doesn't get a station of its own (from the next time the game starts). Its link, playlist or files are kept.");
-    if(source_items.empty())action(title,"empty","No sources yet","Add songs, links, streams or a playlist first.",false);
+    action(title,"list",i18n::tr("sources.return_music_sources", "Return to Music sources"),
+        i18n::tr("sources.your_sources_page_help", "Each switch turns a music source on or off. Off: it isn't one of Custom's sources, and with Multiple stations it doesn't get a station of its own (from the next time the game starts). Its link, playlist or files are kept."));
+    if(source_items.empty())action(title,"empty",i18n::tr("sources.none_yet", "No sources yet"),i18n::tr("sources.none_yet_help", "Add songs, links, streams or a playlist first."),false);
     for(size_t i=0;i<source_items.size() && i<size_t(library_window);++i){
         const auto& s=source_items[i];
         add(current_tab,title,"src."+std::to_string(i),s.label,s.help,NativeRow::toggle,s.on?1:0,1,true);
@@ -775,8 +801,8 @@ void NativePane::source_rows(){
 void NativePane::context_rows(){
     if(page==Page::value){draft_rows();return;}
     if(page==Page::exit_confirm){
-        action("Exit Game?","exit.cancel","Cancel",exit_warning);
-        action("Exit Game?","exit.confirm","Exit Game",exit_warning);
+        action("Exit Game?","exit.cancel",i18n::tr("common.cancel", "Cancel"),i18n::tr("menu.exit_warning", exit_warning));
+        action("Exit Game?","exit.confirm",i18n::tr("sidebar.exit_game", "Exit Game"),i18n::tr("menu.exit_warning", exit_warning));
         return;
     }
     if(station_list){station_rows();return;}
@@ -784,37 +810,41 @@ void NativePane::context_rows(){
     auto& lib=youtube?links:files;
     const std::string title=youtube?"YouTube links":"Local files";
     if(page==Page::library){
-        if(youtube)action(title,"links.add","Add copied link","Copy a YouTube video or playlist link, then select this option to add it.\n\n"+youtube_access);
-        else action(title,"files.folder","Open music folder","Add songs to this folder, then refresh the list.");
-        action(title,"refresh","Refresh list",youtube?"Check for new or removed links.":"Check for new or removed songs.");
+        if(youtube)action(title,"links.add",i18n::tr("youtube.add_copied", "Add copied link"),i18n::tr("youtube.add_copied_help", "Copy a YouTube video or playlist link, then select this option to add it.")+"\n\n"+youtube_access());
+        else action(title,"files.folder",i18n::tr("local.open_folder", "Open music folder"),i18n::tr("local.open_folder_help", "Add songs to this folder, then refresh the list."));
+        action(title,"refresh",i18n::tr("common.refresh_list", "Refresh list"),youtube?i18n::tr("youtube.refresh_help", "Check for new or removed links."):i18n::tr("local.refresh_help", "Check for new or removed songs."));
         const int total=int(lib.items.size());
         const int start=lib.index/library_window*library_window;
-        if(!total)action(title,"empty",youtube?"No links yet":"No music found",youtube?"Copy a video or playlist link, then choose Add copied link.\n\n"+youtube_access:"Open the music folder to add songs, then refresh the list.",false);
-        if(start)action(title,"prev",youtube?"Previous links":"Previous songs","Go back to the previous part of the list.");
+        if(!total)action(title,"empty",youtube?i18n::tr("youtube.none_yet", "No links yet"):i18n::tr("local.none_yet", "No music found"),
+            youtube?i18n::tr("youtube.none_yet_help", "Copy a video or playlist link, then choose Add copied link.")+"\n\n"+youtube_access()
+                   :i18n::tr("local.none_yet_help", "Open the music folder to add songs, then refresh the list."),false);
+        if(start)action(title,"prev",youtube?i18n::tr("youtube.prev", "Previous links"):i18n::tr("local.prev", "Previous songs"),i18n::tr("common.prev_part_help", "Go back to the previous part of the list."));
         for(int i=start;i<std::min(total,start+library_window);++i){
             const auto& [key,name]=lib.items[i];
             action(title,"entry."+std::to_string(i),name.empty()?key:name,
-                std::to_string(i+1)+" / "+std::to_string(total)+"\n\n"+key+(youtube?"\n\nSelect to check the link or remove it.":"\n\nSelect to manage this song."));
+                std::to_string(i+1)+" / "+std::to_string(total)+"\n\n"+key+"\n\n"+
+                (youtube?i18n::tr("youtube.entry_help", "Select to check the link or remove it."):i18n::tr("local.item_desc", "Select to manage this song.")));
         }
-        if(start+library_window<total)action(title,"next",youtube?"More links":"More songs","Show the next part of the list.");
+        if(start+library_window<total)action(title,"next",youtube?i18n::tr("youtube.more", "More links"):i18n::tr("local.more", "More songs"),i18n::tr("common.next_part_help", "Show the next part of the list."));
         return;
     }
     if(lib.items.empty())return;
     const auto& [key,name]=lib.items[lib.index];
     auto info=name.empty() || name==key ? key : name+"\n"+key;
     if(youtube && page!=Page::remove){
-        if(status=="Failed")info+="\n\nCould not play this link.\n\n"+youtube_access;
-        else if(status=="No free slot")info+="\n\nSource limit reached. Remove an unused source and restart the game.";
-        else if(!status.empty())info+=status=="Ready"?"\n\nReady to play.":"\n\nChecking link...";
+        if(status=="Failed")info+="\n\n"+i18n::tr("youtube.status_failed_note", "Could not play this link.")+"\n\n"+youtube_access();
+        else if(status=="No free slot")info+="\n\n"+i18n::tr("youtube.source_limit_note", "Source limit reached. Remove an unused source and restart the game.");
+        else if(!status.empty())info+="\n\n"+(status=="Ready"?i18n::tr("youtube.status_ready_note", "Ready to play."):i18n::tr("youtube.status_checking", "Checking link..."));
     }
     if(page==Page::remove){
-        const std::string warning=info+(youtube?"\n\nRemove this link? Music already saved on disk will stay there.":"\n\nMove this song to removed-music? To restore it, move it back to the music folder.");
-        action("Confirm removal","no","Cancel",warning);
-        action("Confirm removal","yes",youtube?"Remove link":"Move song",warning);
+        const std::string warning=info+"\n\n"+(youtube?i18n::tr("youtube.remove_confirm", "Remove this link? Music already saved on disk will stay there.")
+                                                      :i18n::tr("local.remove_confirm", "Move this song to removed-music? To restore it, move it back to the music folder."));
+        action("Confirm removal","no",i18n::tr("common.cancel", "Cancel"),warning);
+        action("Confirm removal","yes",youtube?i18n::tr("youtube.remove_link", "Remove link"):i18n::tr("local.move_song", "Move song"),warning);
     }else{
-        action(title,"list","Return to list",info);
-        if(youtube)action(title,"links.retry","Retry link",info,status=="Failed");
-        action(title,"item.remove",youtube?"Remove link...":"Remove song...",info);
+        action(title,"list",i18n::tr("common.return_list", "Return to list"),info);
+        if(youtube)action(title,"links.retry",i18n::tr("youtube.retry_link", "Retry link"),info,status=="Failed");
+        action(title,"item.remove",youtube?i18n::tr("youtube.remove_link_ellipsis", "Remove link..."):i18n::tr("local.remove_song_ellipsis", "Remove song..."),info);
     }
 }
 void NativePane::library_event(const std::string& id,int value){
@@ -853,7 +883,7 @@ void NativePane::library_event(const std::string& id,int value){
         if(id=="st.custom"){
             if(const Field* f=field("show_custom")){
                 menu.write_inline(*f,value?"1":"0");
-                if(menu.failed_inline!=f)menu.message=value?"Custom is back on the radio wheel.":"Custom is off the radio wheel.";
+                if(menu.failed_inline!=f)menu.message=value?i18n::tr("stations.custom_on", "Custom is back on the radio wheel."):i18n::tr("stations.custom_off", "Custom is off the radio wheel.");
             }
             navigate(page,id);
         }
@@ -902,7 +932,7 @@ void NativePane::library_event(const std::string& id,int value){
     if(id=="files.folder" && a.folder)menu.message=a.folder();
     if(id=="refresh" || id=="links.add"){
         if(id=="links.add" && a.add)menu.message=a.add();
-        else menu.message="List refreshed.";
+        else menu.message=i18n::tr("msg.list_refreshed", "List refreshed.");
         load_library();
         navigate(Page::library,id);
     }
@@ -921,14 +951,14 @@ void NativePane::library_event(const std::string& id,int value){
     if(id=="item.remove"){
         if(!youtube && a.prepare_local_move)lib.move=a.prepare_local_move(key);
         if(youtube || lib.move)navigate(Page::remove,"no");
-        else menu.message="This song is no longer available. Refresh the list.";
+        else menu.message=i18n::tr("msg.song_unavailable", "This song is no longer available. Refresh the list.");
     }
     if(page==Page::remove && id=="yes"){
         auto move=std::move(lib.move);
         if(youtube && a.remove)menu.message=a.remove(key);
         else if(!youtube && move){
             menu.message=move();
-            if(menu.message.empty())menu.message="Moved to removed-music.";
+            if(menu.message.empty())menu.message=i18n::tr("msg.moved_removed_music", "Moved to removed-music.");
         }
         load_library();
         navigate(Page::library,lib.items.empty()?"refresh":"entry."+std::to_string(lib.index));
@@ -948,25 +978,26 @@ void NativePane::binding_rows(const Field& f){
     const auto name=control_name(f);
     const auto current=keycap(f,menu.display(f,menu.original));
     const auto draft=keycap(f,menu.display(f,menu.draft));
-    std::string detail="Current: "+current+"\nDefault: "+keycap(f,menu.display(f,f.def));
+    std::string detail=i18n::trf("binding.cur_default", "Current: {0}\nDefault: {1}", {current, keycap(f,menu.display(f,f.def))});
     if(menu.capturing()){
-        detail=std::string(pad?"Release all buttons, then press and release the new button or combination.":
-            "Release all keys, then press the new key.")+"\n\nPress Esc to cancel.\n\n"+detail;
-        action(name,"listen",pad?"Press your buttons":"Press a key",detail);
+        detail=(pad?i18n::tr("binding.capture_pad_help", "Release all buttons, then press and release the new button or combination.")
+                   :i18n::tr("binding.capture_key_help", "Release all keys, then press the new key."))+"\n\n"+i18n::tr("binding.esc_cancel", "Press Esc to cancel.")+"\n\n"+detail;
+        action(name,"listen",pad?i18n::tr("binding.press_buttons", "Press your buttons"):i18n::tr("binding.press_key", "Press a key"),detail);
     }else if(review){
         const bool clearing=menu.draft.empty();
-        detail=(clearing?"Remove this shortcut?":"New: "+draft)+"\n"+detail;
-        if(clearing)action(name,"cancel","Cancel",detail);
-        action(name,"save",clearing?"Remove shortcut":"Save: "+draft,detail);
+        detail=(clearing?i18n::tr("binding.remove_confirm", "Remove this shortcut?"):i18n::trf("binding.new_val", "New: {0}", {draft}))+"\n"+detail;
+        if(clearing)action(name,"cancel",i18n::tr("common.cancel", "Cancel"),detail);
+        action(name,"save",clearing?i18n::tr("binding.remove_shortcut", "Remove shortcut"):i18n::trf("fmt.save_value", "Save: {0}", {draft}),detail);
         if(!clearing){
-            action(name,"record","Try again",detail);
-            action(name,"cancel","Cancel",detail);
+            action(name,"record",i18n::tr("binding.try_again", "Try again"),detail);
+            action(name,"cancel",i18n::tr("common.cancel", "Cancel"),detail);
         }
     }else{
-        detail=std::string(pad?"Choose a button or press several buttons together.":"Choose a new key for this action.")+"\n\n"+detail;
-        action(name,"record",pad?"Change button":"Change key",detail);
-        if(!menu.original.empty())action(name,"clear","Unassign",detail);
-        action(name,"cancel","Cancel",detail);
+        detail=(pad?i18n::tr("binding.choose_pad_help", "Choose a button or press several buttons together.")
+                   :i18n::tr("binding.choose_key_help", "Choose a new key for this action."))+"\n\n"+detail;
+        action(name,"record",pad?i18n::tr("binding.change_button", "Change button"):i18n::tr("binding.change_key", "Change key"),detail);
+        if(!menu.original.empty())action(name,"clear",i18n::tr("common.unassign", "Unassign"),detail);
+        action(name,"cancel",i18n::tr("common.cancel", "Cancel"),detail);
     }
 }
 void NativePane::mark_input(){
@@ -981,44 +1012,49 @@ void NativePane::mark_input(){
 void NativePane::draft_rows(){
     const auto f=menu.spec;
     if(shortcut(*f)){binding_rows(*f);mark_input();return;}
-    const std::string title=f->label;
+    const std::string title=f->key==station_rename_field.key?i18n::field_label("station_name", f->label)
+                          :f->key==group_name_field.key?i18n::tr("groups.name_label", f->label)
+                          :i18n::field_label(f->key, f->label);
     if(f->key=="station_name" || f->key==station_rename_field.key || f->key==group_name_field.key){
         const auto& name=menu.draft;
-        const auto detail="Type a new name, paste one, or pick characters with Character and Insert character.\n\nEnter: Save\nEsc: Cancel\nBackspace: Delete a character\n\nNew name: "+
-            (name.empty()?std::string("(empty)"):name)+"\nCurrent: "+menu.original+"\nDefault: "+f->def;
-        action(title,"save",name.empty()?"Enter a name":"Save: "+name,detail);
+        const auto detail=i18n::trf("draft.name_detail",
+            "Type a new name, paste one, or pick characters with Character and Insert character.\n\nEnter: Save\nEsc: Cancel\nBackspace: Delete a character\n\nNew name: {0}\nCurrent: {1}\nDefault: {2}",
+            {name.empty()?i18n::tr("common.empty", "(empty)"):name, menu.original, f->def});
+        action(title,"save",name.empty()?i18n::tr("draft.enter_name", "Enter a name"):i18n::trf("fmt.save_value", "Save: {0}", {name}),detail);
         // A controller can't type: pick characters one at a time, as the number fields do.
-        add(current_tab,title,"picker","Character: "+picker_label(picker),detail,
+        add(current_tab,title,"picker",i18n::trf("fmt.character", "Character: {0}", {picker_label(picker)}),detail,
             NativeRow::choice,picker,backspace_key,true);
-        action(title,"append","Insert character",detail);
-        action(title,"paste","Paste name",detail);
-        action(title,"clear","Clear",detail);
-        action(title,"cancel","Cancel",detail);
+        action(title,"append",i18n::tr("draft.insert_char", "Insert character"),detail);
+        action(title,"paste",i18n::tr("draft.paste_name", "Paste name"),detail);
+        action(title,"clear",i18n::tr("common.clear", "Clear"),detail);
+        action(title,"cancel",i18n::tr("common.cancel", "Cancel"),detail);
         mark_input();
         return;
     }
-    auto detail="Type a number or use the controls below.\n\nRange: "+number(f->low)+" to "+
-        number(f->high)+unit(*f)+"\nNew value: "+(menu.draft.empty()?std::string("Not set"):menu.draft+unit(*f))+
-        "\nDefault: "+menu.display(*f,f->def)+"\n\nEnter: Save\nEsc: Cancel";
+    auto detail=i18n::trf("draft.number_detail",
+        "Type a number or use the controls below.\n\nRange: {0} to {1}{2}\nNew value: {3}\nDefault: {4}\n\nEnter: Save\nEsc: Cancel",
+        {number(f->low), number(f->high), unit(*f),
+         menu.draft.empty()?i18n::tr("common.not_set", "Not set"):menu.draft+unit(*f),
+         menu.display(*f,f->def)});
     if(auto warning=cache_warning(*f,menu.draft); !warning.empty())detail=warning+"\n\n"+detail;
-    action(title,"save",menu.draft.empty()?"Enter a number":"Save: "+menu.display(*f,menu.draft),detail);
-    action(title,"cancel","Cancel",detail);
+    action(title,"save",menu.draft.empty()?i18n::tr("draft.enter_number", "Enter a number"):i18n::trf("fmt.save_value", "Save: {0}", {menu.display(*f,menu.draft)}),detail);
+    action(title,"cancel",i18n::tr("common.cancel", "Cancel"),detail);
     if(cache_size(*f)){
         const int preset=cache_preset(menu.draft);
-        add(current_tab,title,"preset",std::string("Preset: ")+cache_labels[preset],
+        add(current_tab,title,"preset",i18n::trf("fmt.preset", "Preset: {0}", {cache_label(preset)}),
             detail,NativeRow::choice,preset,int(std::size(cache_values)),true);
     }
     if(numeric(*f)){
-        add(current_tab,title,"fine","Fine adjustment",detail+"\n\nStep: "+number(increment(*f,fine))+unit(*f),NativeRow::toggle,fine,1,true);
-        action(title,"less","Decrease",detail);
-        action(title,"more","Increase",detail);
+        add(current_tab,title,"fine",i18n::tr("draft.fine_adjust", "Fine adjustment"),detail+"\n\n"+i18n::trf("fmt.step", "Step: {0}{1}", {number(increment(*f,fine)), unit(*f)}),NativeRow::toggle,fine,1,true);
+        action(title,"less",i18n::tr("draft.decrease", "Decrease"),detail);
+        action(title,"more",i18n::tr("draft.increase", "Increase"),detail);
     }
-    add(current_tab,title,"picker","Character: "+picker_label(picker),detail,
+    add(current_tab,title,"picker",i18n::trf("fmt.character", "Character: {0}", {picker_label(picker)}),detail,
         NativeRow::choice,picker,backspace_key,true);
-    action(title,"append","Insert character",detail);
-    action(title,"paste","Paste",detail);
-    action(title,"clear","Clear",detail);
-    action(title,"default","Restore default",detail,!menu.capturing() &&
+    action(title,"append",i18n::tr("draft.insert_char", "Insert character"),detail);
+    action(title,"paste",i18n::tr("draft.paste", "Paste"),detail);
+    action(title,"clear",i18n::tr("common.clear", "Clear"),detail);
+    action(title,"default",i18n::tr("common.restore_default", "Restore default"),detail,!menu.capturing() &&
            (differs_from_default(*f,menu.setting(*f)) || differs_from_default(*f,menu.draft)));
     mark_input();
 }
@@ -1047,21 +1083,23 @@ void NativePane::draft_event(const std::string& id,int value){
     }
     if(id=="paste" && menu.act.paste){
         auto s=menu.act.paste();
-        if(s.empty() || s.size()>1024 || s.find_first_of("\r\n")!=s.npos)menu.message="Copy one line of text first.";
+        if(s.empty() || s.size()>1024 || s.find_first_of("\r\n")!=s.npos)menu.message=i18n::tr("msg.copy_one_line", "Copy one line of text first.");
         else{menu.draft=s;menu.capture=false;menu.replace_input=false;}
     }
     if(id=="clear"){menu.draft.clear();menu.capture=false;menu.replace_input=false;}
     if(id=="fine"){menu.fine=fine=value!=0;}
     if(id=="more" || id=="less")menu.adjust_number(id=="more"?1:-1);
     if(id=="save" && f->key==group_name_field.key){
-        const auto msg=menu.act.group_new?menu.act.group_new(menu.draft):std::string("Settings unavailable.");
-        if(!msg.starts_with("Made")){menu.message=msg;return;}   // refused: fix it here
+        const auto msg=menu.act.group_new?menu.act.group_new(menu.draft):i18n::tr("msg.settings_unavailable", "Settings unavailable.");
+        const auto made_prefix=i18n::tr("groups.made_prefix", "Made");
+        if(!msg.starts_with("Made") && (made_prefix.empty() || !msg.starts_with(made_prefix))){menu.message=msg;return;}   // refused: fix it here
         back();menu.message=msg;feedback="groups.new";
         return;
     }
     if(id=="save" && f->key==station_rename_field.key){
-        const auto msg=menu.act.station_set?menu.act.station_set(stations.index,"name",menu.draft):std::string("Settings unavailable.");
-        if(!msg.starts_with("Saved") && msg!="No changes."){menu.message=msg;return;}   // refused: fix it here
+        const auto msg=menu.act.station_set?menu.act.station_set(stations.index,"name",menu.draft):i18n::tr("msg.settings_unavailable", "Settings unavailable.");
+        const auto saved_prefix=i18n::tr("msg.saved_word", "Saved");
+        if(!msg.starts_with("Saved") && msg!="No changes." && (saved_prefix.empty() || !msg.starts_with(saved_prefix)) && msg!=i18n::tr("msg.no_changes", "No changes.")){menu.message=msg;return;}   // refused: fix it here
         back();menu.message=msg;feedback="st.name";
         return;
     }
@@ -1088,7 +1126,7 @@ bool NativePane::command(unsigned event,unsigned ix,uint32_t token){
     }
     if(page!=Page::root || !menu.loaded || ix>=roots)return false;
     const auto row=rows[ix];
-    if(row.tab!=upper(std::string(stock::tabs[current_tab].title)))return false;
+    if(row.tab!=i18n::tab_title_upper(current_tab))return false;
     const auto f=field(row.id);
     if(event==9 && (row.flags & NativeRow::reset_all)){
         restore(nullptr,row.id);
@@ -1101,7 +1139,7 @@ bool NativePane::apply(unsigned ix,int value,uint32_t token){
     if(!active() || ix>=rows.size() || current_tab<0 || (ix<roots)!=(page==Page::root))return false;
     const auto row=rows[ix];
     const auto& id=row.id;
-    if(row.tab!=upper(std::string(stock::tabs[current_tab].title)) ||
+    if(row.tab!=i18n::tab_title_upper(current_tab) ||
        !row.enabled || value<0 || value>row.maximum || row.token!=token ||
        (row.kind==NativeRow::action && value!=1))return false;
     const auto f=field(id);
@@ -1169,7 +1207,7 @@ bool NativePane::input(std::string text,bool erase,bool recorded){
         review=!text.empty() && valid(*menu.spec,text);
         menu.captured(text);menu.replace_input=false;
         if(review)menu.message.clear();
-        else menu.message="That shortcut is not supported. Try another.";
+        else menu.message=i18n::tr("msg.shortcut_try_another", "That shortcut is not supported. Try another.");
         navigate(Page::value,review?"save":"record");
     }
     else if(typing()){if(erase)menu.erase();else menu.type_from_keyboard(text);}

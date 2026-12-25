@@ -1,4 +1,5 @@
 #include "menu_native.hpp"
+#include "i18n.hpp"
 #include "menu_theme.hpp"
 #include <algorithm>
 #include <cctype>
@@ -8,8 +9,10 @@
 #include <sstream>
 #include <string_view>
 namespace fm::menu {
-static const std::string youtube_access =
-    "Videos and playlists must be public or unlisted. Private links won't play.";
+static std::string youtube_access() {
+    return i18n::tr("youtube.access",
+                    "Videos and playlists must be public or unlisted. Private links won't play.");
+}
 static const char *groups[] = {"Playback & volume", "Music sources", "Stations", "World radios", "Wheel & appearance", "Controls"};
 struct Binding {
     const char *label, *key, *pad;
@@ -39,17 +42,17 @@ static_assert(std::size(stock::tabs)==advanced_tab+1 && std::size(groups)==advan
 static constexpr char advanced_title[]="Advanced settings";
 static constexpr char exit_warning[]="Unsaved progress may be lost.";
 static std::string confirmed_game_exit(const Actions& actions) {
-    if (!actions.request_exit_game) return "Exit Game is unavailable.";
+    if (!actions.request_exit_game) return i18n::tr("menu.exit_unavailable", "Exit Game is unavailable.");
     auto error=actions.request_exit_game();
-    return error.empty() ? "Exit requested." : error;
+    return error.empty() ? i18n::tr("menu.exit_requested", "Exit requested.") : error;
 }
 static constexpr std::string_view alphabet =
     " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_.+!#{}[]:/,~|\"()";
 static constexpr int clear_key = (int)alphabet.size(), backspace_key = clear_key + 1;
 static std::string picker_label(int i) {
-    if (i == 0) return "Space";
-    if (i == clear_key) return "Clear";
-    if (i == backspace_key) return "Backspace";
+    if (i == 0) return i18n::tr("common.space", "Space");
+    if (i == clear_key) return i18n::tr("common.clear", "Clear");
+    if (i == backspace_key) return i18n::tr("common.backspace", "Backspace");
     return std::string(1, alphabet[i]);
 }
 static std::vector<std::string> split(const std::string &s) {
@@ -74,10 +77,16 @@ static int cache_preset(const std::string &value) {
     return (int)std::size(cache_values);
 }
 static constexpr int ordinary_cache_mib = 16 * 1024;
+static std::string cache_label(int i) {
+    if (i == 0) return i18n::tr("common.off", "Off");
+    if (i == (int)std::size(cache_values)) return i18n::tr("common.custom_ellipsis", "Custom...");
+    return cache_labels[i];
+}
 static std::string cache_warning(const Field &f, const std::string &value) {
     if (!cache_size(f) || !valid(f,value) || std::atoi(value.c_str()) <= ordinary_cache_mib)
         return {};
-    return "Warning: This can use more than 16 GiB. Check your free space before saving.";
+    return i18n::tr("youtube.cache_warning",
+                    "Warning: This can use more than 16 GiB. Check your free space before saving.");
 }
 static bool spotify_timing(const Field &f) {
     return f.key == "spotify_fade_ms" || f.key == "spotify_hold_ms" || f.key == "spotify_recovery_ms";
@@ -109,8 +118,9 @@ static std::string effective_number(const Field &f,const std::string &value) {
 }
 static bool shortcut(const Field &f) { return f.kind == "key" || f.kind == "pad"; }
 static std::string restart_notice(const Field &f) {
-    if (f.key == "controls_preset") return "Saved. Restart the game to use the new controls.";
-    return "Saved. Takes effect after restart.";
+    if (f.key == "controls_preset")
+        return i18n::tr("msg.saved_restart_controls", "Saved. Restart the game to use the new controls.");
+    return i18n::tr("msg.saved_restart", "Saved. Takes effect after restart.");
 }
 static std::string number(double n) {
     std::ostringstream out;
@@ -236,6 +246,7 @@ static double increment(const Field &f, bool fine) {
 static std::string choice_name(std::string s) {
     for (auto &c : s)
         c = (char)std::tolower((unsigned char)c);
+    if (const auto t = i18n::tr_opt("choice." + s); !t.empty()) return t;
     if (s == "wheel")
         return "Radio wheel";
     if (s == "radio_off")
@@ -266,6 +277,14 @@ static std::string choice_name(std::string s) {
     return s;
 }
 static std::string named_choice(const Field &f, const std::string &s) {
+    const std::string low = i18n::ascii_lower(s);
+    if (f.key == "language") {
+        if (low == "auto") return i18n::tr("choice.language.auto", "Automatic");
+        if (low == "en") return "English";
+        if (low == "zh-cn") return i18n::tr("choice.language.zh-cn", "简体中文");
+        return s;
+    }
+    if (const auto t = i18n::tr_opt("choice." + f.key + "." + low); !t.empty()) return t;
     if (f.key == "controls_preset") {
         const auto v = upper(s);
         if (v == "AUTO") return "Automatic";
@@ -273,12 +292,12 @@ static std::string named_choice(const Field &f, const std::string &s) {
         if (v == "DUALSENSE") return "DualSense";
     }
     if (f.key == "wheel_cover") {
-        if (s == "0") return "Off";
+        if (s == "0") return i18n::tr("common.off", "Off");
         if (s == "1") return "Stations without a logo";
         if (s == "2") return "Every station";
     }
     if (f.key == "now_playing") {
-        if (s == "0") return "Off";
+        if (s == "0") return i18n::tr("common.off", "Off");
         if (s == "1") return "On radio changes";
         if (s == "2") return "Every song";
     }
@@ -286,27 +305,32 @@ static std::string named_choice(const Field &f, const std::string &s) {
 }
 static std::string shown(const Field &f, const std::string &s) {
     if (f.key == "soloist_volume_mode") {
-        if (upper(s) == "UNMANAGED") return "Unmanaged";
-        if (upper(s) == "FIXED") return "Fixed";
-        if (upper(s) == "LIMIT") return "Limit";
+        if (upper(s) == "UNMANAGED") return i18n::tr("choice.soloist_volume_mode.unmanaged", "Unmanaged");
+        if (upper(s) == "FIXED") return i18n::tr("choice.soloist_volume_mode.fixed", "Fixed");
+        if (upper(s) == "LIMIT") return i18n::tr("choice.soloist_volume_mode.limit", "Limit");
     }
     if (s.empty())
-        return shortcut(f) ? "Unassigned" : "(empty)";
+        return shortcut(f) ? i18n::tr("common.unassigned", "Unassigned") : i18n::tr("common.empty", "(empty)");
     if (f.kind == "key") {
         if (auto name=key_name(key_code(upper(s))); !name.empty()) return name;
     }
     if (f.kind == "bool")
-        return s == "1" ? "On" : s == "0" ? "Off" : s;
+        return s == "1" ? i18n::tr("common.on", "On") : s == "0" ? i18n::tr("common.off", "Off") : s;
     if (f.key == "world_genre") {
-        if (upper(s) == "ANY") return "Any taste";
-        if (upper(s) == "NONE") return "Off";
+        if (upper(s) == "ANY") return i18n::tr("choice.world_genre.any", "Any taste");
+        if (upper(s) == "NONE") return i18n::tr("common.off", "Off");
     }
     if (f.kind == "choice")
         return named_choice(f, s);
     if (f.key=="spotify_parked_seconds" && valid(f,s)) {
         const int sec = std::atoi(s.c_str());
-        if (sec == 0) return "Off";
-        if (sec >= 60) return std::to_string(sec/60)+" min"+(sec%60 ? " "+std::to_string(sec%60)+" s" : "");
+        if (sec == 0) return i18n::tr("common.off", "Off");
+        if (sec >= 60) {
+            const std::string mins = std::to_string(sec / 60);
+            if (sec % 60)
+                return i18n::trf("fmt.min_sec", "{0} min {1} s", {mins, std::to_string(sec % 60)});
+            return i18n::trf("fmt.min", "{0} min", {mins});
+        }
     }
     // Keep the original 0..1 INI value. Both menus display a percentage.
     if (f.key == "outside_volume" && valid(f,s))
@@ -433,7 +457,7 @@ void Menu::open() {
     category_index=playback_tab;
     go(4);
     loaded = act.load(data);
-    message = loaded ? "" : "Could not load your settings. Close and reopen this menu.";
+    message = loaded ? "" : i18n::tr("msg.load_failed", "Could not load your settings. Close and reopen this menu.");
 }
 void Menu::close() {
     flush_slider();
@@ -497,8 +521,8 @@ bool Menu::switch_tab(int dir) {
 }
 void Menu::refresh_local_files() {
     local_rows.clear();
-    local_rows.push_back({"Open Music Folder","@folder",{},false,{}});
-    local_rows.push_back({"Refresh list","@refresh",{},false,{}});
+    local_rows.push_back({i18n::tr("local.open_folder", "Open Music Folder"),"@folder",{},false,{}});
+    local_rows.push_back({i18n::tr("common.refresh_list", "Refresh list"),"@refresh",{},false,{}});
     if (act.local_files) for (auto &[path,name]:act.local_files())
         local_rows.push_back({std::move(name),std::move(path),{},false,{}});
 }
@@ -510,26 +534,26 @@ Menu::Rows Menu::rows() const {
         r.push_back({std::move(l), std::move(id), std::move(value), restart, std::move(pad)});
     };
     if (page == 2) {
-        add("Add copied YouTube / SoundCloud link", "add");
+        add(i18n::tr("youtube.add_copied_full", "Add copied YouTube / SoundCloud link"), "add");
         for (auto &l : act.links())
             add(l.second,l.first,act.link_status ? act.link_status(l.first) : "");
     }
     if (page == 9) {
         const int preset=cache_preset(original);
         for (int i=0;i<(int)std::size(cache_values);++i)
-            add(cache_labels[i],cache_values[i],i==preset ? "Saved" : "");
-        add(cache_labels[std::size(cache_values)],"@custom",preset==(int)std::size(cache_values) ? shown(*spec,original) : "");
+            add(cache_label(i),cache_values[i],i==preset ? i18n::tr("common.saved", "Saved") : "");
+        add(cache_label((int)std::size(cache_values)),"@custom",preset==(int)std::size(cache_values) ? shown(*spec,original) : "");
     }
     if (page==4 && !advanced && group==advanced_title) {
-        for (const auto &g : categories(true)) add(g,g);
-        if (act.request_exit_game) add("Exit Game","game.exit");
+        for (const auto &g : categories(true)) add(i18n::tab_group(g),g);
+        if (act.request_exit_game) add(i18n::tr("sidebar.exit_game", "Exit Game"),"game.exit");
         return result;
     }
     if (page == 4) {
         auto tier = advanced ? Tier::advanced : Tier::regular;
         if (!advanced && group==groups[sources_tab]) {
-            add("Local Files","@files");
-            add("YouTube Links","@links");
+            add(i18n::tr("sources.local_files", "Local Files"),"@files");
+            add(i18n::tr("sources.youtube_links", "YouTube Links"),"@links");
         }
         if (group == "Controls") {
             auto cell = [&](const Field *f) { return f && show_field(*f, tier) ? display(*f,setting(*f)) : "-"; };
@@ -537,61 +561,61 @@ Menu::Rows Menu::rows() const {
                 if (b.tier != tier) continue;
                 auto k = field(b.key), p = field(b.pad);
                 if ((k && show_field(*k, tier)) || (p && show_field(*p, tier)))
-                    add(b.label, "@" + std::string(b.key[0] ? b.key : b.pad), cell(k), false, cell(p));
+                    add(i18n::tr("binding." + i18n::slug(b.label), b.label), "@" + std::string(b.key[0] ? b.key : b.pad), cell(k), false, cell(p));
             }
         }
         for (auto &f : fields())
             if (f.group == group && !shortcut(f) && show_field(f, tier))
-                add(f.label, f.key, cache_size(f) && cache_preset(setting(f))<(int)std::size(cache_values)
-                                      ? cache_labels[cache_preset(setting(f))]
+                add(i18n::field_label(f.key, f.label), f.key, cache_size(f) && cache_preset(setting(f))<(int)std::size(cache_values)
+                                      ? cache_label(cache_preset(setting(f)))
                                       : display(f,numeric(f) ? numeric_value(f) : setting(f)), f.restart);
     }
     if (page == 8) {
         auto tier = advanced ? Tier::advanced : Tier::regular;
         if (auto f = field(binding_key); f && show_field(*f, tier))
-            add("Keyboard", f->key, shown(*f, setting(*f)));
+            add(i18n::tr("common.keyboard", "Keyboard"), f->key, shown(*f, setting(*f)));
         if (auto f = field(binding_pad); f && show_field(*f, tier))
-            add("Controller", f->key, display(*f,setting(*f)));
+            add(i18n::tr("common.controller", "Controller"), f->key, display(*f,setting(*f)));
     }
     if (page == 5 && spec && !capture) {
         if (spec->kind == "choice") {
             if (spec->key == "world_genre" && !specific_genre) {
-                add("Any taste", "any", upper(original) == "ANY" ? "Saved" : "");
-                add("Off", "none", upper(original) == "NONE" ? "Saved" : "");
-                add("Specific genre...", "@genre",
+                add(i18n::tr("choice.world_genre.any", "Any taste"), "any", upper(original) == "ANY" ? i18n::tr("common.saved", "Saved") : "");
+                add(i18n::tr("common.off", "Off"), "none", upper(original) == "NONE" ? i18n::tr("common.saved", "Saved") : "");
+                add(i18n::tr("menu.specific_genre", "Specific genre..."), "@genre",
                     upper(original) != "ANY" && upper(original) != "NONE" ? shown(*spec, original) : "");
             } else {
                 for (const auto &option : split(spec->choices)) {
                     if (spec->key == "world_genre" && (option == "any" || option == "none")) continue;
-                    add(named_choice(*spec, option), option, upper(option) == upper(original) ? "Saved" : "");
+                    add(named_choice(*spec, option), option, upper(option) == upper(original) ? i18n::tr("common.saved", "Saved") : "");
                 }
             }
         } else {
-            add("Save", "save");
+            add(i18n::tr("common.save", "Save"), "save");
             if (shortcut(*spec)) {
-                add("Record again", "record");
-                add("Unassign", "clear");
+                add(i18n::tr("menu.record_again", "Record again"), "record");
+                add(i18n::tr("common.unassign", "Unassign"), "clear");
             } else if (numeric(*spec)) {
                 if (step(*spec) != increment(*spec, true))
-                    add("Step size", "precision", number(increment(*spec, fine)) + unit(*spec));
+                    add(i18n::tr("menu.step_size", "Step size"), "precision", number(increment(*spec, fine)) + unit(*spec));
             } else {
-                add("On-screen keyboard", "char", "<  " + picker_label(character) + "  >");
-                add("Paste text", "paste");
+                add(i18n::tr("menu.on_screen_keyboard", "On-screen keyboard"), "char", "<  " + picker_label(character) + "  >");
+                add(i18n::tr("menu.paste_text", "Paste text"), "paste");
             }
         }
     }
     if (page == 6) {
-        add("Keep link","keep");
-        add("Remove link","remove");
-        if (act.link_status && act.link_status(url)=="Failed") add("Retry link","retry");
+        add(i18n::tr("youtube.keep_link", "Keep link"),"keep");
+        add(i18n::tr("youtube.remove_link", "Remove link"),"remove");
+        if (act.link_status && act.link_status(url)=="Failed") add(i18n::tr("youtube.retry_link", "Retry link"),"retry");
     }
     if (page==local_confirm) {
-        add("Keep file","keep");
-        add("Delete file","delete");
+        add(i18n::tr("local.keep_file", "Keep file"),"keep");
+        add(i18n::tr("local.delete_file", "Delete file"),"delete");
     }
     if (page==exit_confirm) {
-        add("Cancel","exit.cancel");
-        add("Exit Game","exit.confirm");
+        add(i18n::tr("common.cancel", "Cancel"),"exit.cancel");
+        add(i18n::tr("sidebar.exit_game", "Exit Game"),"exit.confirm");
     }
     return result;
 }
@@ -789,7 +813,7 @@ void Menu::type(const std::string &s) {
     if (!editing() || !spec || capture || dragging || shortcut(*spec) || spec->kind == "choice" || s.empty())
         return;
     if ((!replace_input && draft.size() + s.size() > 1024) || s.size() > 1024 || s.find_first_of("\r\n") != s.npos) {
-        message = "Enter a single line of up to 1024 bytes.";
+        message = i18n::tr("msg.single_line_limit", "Enter a single line of up to 1024 bytes.");
         return;
     }
     if (replace_input)
@@ -827,9 +851,9 @@ void Menu::captured(const std::string &v) {
     cancel_drag();
     if (!v.empty() && valid(*spec, v)) {
         draft = v;
-        message = "Shortcut recorded. Select Save to keep it.";
+        message = i18n::tr("msg.shortcut_recorded", "Shortcut recorded. Select Save to keep it.");
     } else
-        message = "Unsupported shortcut. Choose Record again.";
+        message = i18n::tr("msg.shortcut_unsupported", "Unsupported shortcut. Choose Record again.");
 }
 void Menu::save() {
     if (spec->tier == Tier::ini) return;
@@ -838,11 +862,11 @@ void Menu::save() {
         draft=first==draft.npos ? "" : draft.substr(first,last-first+1);
     }
     if (!valid(*spec, draft)) {
-        message = numeric(*spec) ? "Enter a number from " + number(spec->low) + " to " + number(spec->high) + unit(*spec) + "."
-                  : spec->kind == "color"                        ? "Use six or eight hex digits, for example FD8AB4."
-                  : spec->key == "custom_logo"                   ? "Enter a filename only, without a folder path."
-                  : spec->key == "station_name" && draft.empty() ? "Enter a station name."
-                                                                 : "Invalid value. Check the format and try again.";
+        message = numeric(*spec) ? i18n::trf("msg.enter_number_range", "Enter a number from {0} to {1}{2}.", {number(spec->low), number(spec->high), unit(*spec)})
+                  : spec->kind == "color"                        ? i18n::tr("msg.invalid_color", "Use six or eight hex digits, for example FD8AB4.")
+                  : spec->key == "custom_logo"                   ? i18n::tr("msg.invalid_logo_name", "Enter a filename only, without a folder path.")
+                  : spec->key == "station_name" && draft.empty() ? i18n::tr("msg.enter_station_name", "Enter a station name.")
+                                                                 : i18n::tr("msg.invalid_value", "Invalid value. Check the format and try again.");
         return;
     }
     if (draft != effective_number(*spec,original)) {
@@ -853,9 +877,9 @@ void Menu::save() {
         }
         data[spec->key] = draft;
         reload_after(*spec);
-        message = spec->restart ? restart_notice(*spec) : "Saved.";
+        message = spec->restart ? restart_notice(*spec) : i18n::tr("msg.saved", "Saved.");
     } else
-        message = "No changes.";
+        message = i18n::tr("msg.no_changes", "No changes.");
     specific_genre = false;
     go(editor_parent, field_index);
 }
@@ -907,11 +931,11 @@ void Menu::choose() {
     message.clear();
     if (page==local_list) {
         if (index==0) { if (act.folder) message=act.folder(); }
-        else if (index==1) { refresh_local_files(); message="File list refreshed."; }
+        else if (index==1) { refresh_local_files(); message=i18n::tr("msg.files_refreshed", "File list refreshed."); }
         else {
             local_move=act.prepare_local_move ? act.prepare_local_move(id) : LocalMove{};
             if (!local_move) {
-                message="Could not identify this song. Refresh the list and select it again.";
+                message=i18n::tr("msg.song_not_identified", "Could not identify this song. Refresh the list and select it again.");
                 return;
             }
             local_path=id; local_index=index;
@@ -922,7 +946,7 @@ void Menu::choose() {
         message=local_move();
         refresh_local_files();
         go(local_list,std::min(local_index,(int)local_rows.size()-1));
-        if (message.empty()) message="Moved to removed-music. Restore it from there if needed.";
+        if (message.empty()) message=i18n::tr("msg.moved_removed_music_restore", "Moved to removed-music. Restore it from there if needed.");
     } else if (page==2) {
         if (id == "add")
             message = act.add();
@@ -956,13 +980,13 @@ void Menu::choose() {
             if (id=="@links") { go(2); return; }
         }
         if (!loaded) {
-            message = "Reopen the menu to load settings first.";
+            message = i18n::tr("msg.reopen_to_load", "Reopen the menu to load settings first.");
             return;
         }
         if (page == 4 && !id.empty() && id[0] == '@') {
             for (const auto &b : bindings)
                 if (id.substr(1) == (b.key[0] ? b.key : b.pad)) {
-                    binding_title = b.label;
+                    binding_title = i18n::tr("binding." + i18n::slug(b.label), b.label);
                     binding_key = b.key;
                     binding_pad = b.pad;
                     binding_index = index;
@@ -1004,7 +1028,7 @@ void Menu::choose() {
                 replace_input = false;
                 index = 0;
             } else
-                message = "Paste a single line (up to 1024 bytes).";
+                message = i18n::tr("msg.paste_single_line", "Paste a single line (up to 1024 bytes).");
         } else if (id == "char") {
             if (character < clear_key)
                 type(std::string(1, alphabet[character]));
@@ -1038,28 +1062,35 @@ View Menu::view(unsigned long long now) const {
         v.services_sections=!advanced && group==groups[sources_tab];
         v.volume_sections = volume_section(page,advanced,group);
         v.tabs = categories(advanced);
+        for (const auto &g : v.tabs) {
+            const auto *item = stock_tab(g);
+            v.tab_labels.push_back(item ? i18n::tr("tab." + i18n::slug(item->title), item->title) : i18n::tab_group(g));
+        }
         v.active_tab = category_index;
     }
-    static const char *titles[] = {"", "", "YouTube Links", "", "", "", "", "Advanced settings", ""};
-    v.title = page == 4 ? group : page == 5 ? (specific_genre ? "Choose a genre" : spec->label)
-              : page == 9 ? spec->label : page == 6 ? linkname : page == 8 ? binding_title
-              : page == local_list ? "Local Files" : page == local_confirm ? "Delete local file?"
-              : page == exit_confirm ? "Exit Game?" : titles[page];
-    v.detail=page==2 ? "Select a link to check its status, retry it or remove it."
-             : page==4 && group==advanced_title ? "Choose a category for its advanced settings."
-             : page==8 ? "Choose which device to rebind."
+    v.title = page == 4 ? i18n::tab_group(group) : page == 5 ? (specific_genre ? i18n::tr("menu.choose_genre", "Choose a genre") : i18n::field_label(spec->key, spec->label))
+              : page == 9 ? i18n::field_label(spec->key, spec->label) : page == 6 ? linkname : page == 8 ? binding_title
+              : page == local_list ? i18n::tr("sources.local_files", "Local Files")
+              : page == local_confirm ? i18n::tr("local.confirm_title", "Delete local file?")
+              : page == exit_confirm ? i18n::tr("menu.exit_confirm_title", "Exit Game?")
+              : page == 2 ? i18n::tr("sources.youtube_links", "YouTube Links")
+              : page == 7 ? i18n::tab_group(advanced_title) : "";
+    v.detail=page==2 ? i18n::tr("youtube.list_detail", "Select a link to check its status, retry it or remove it.")
+             : page==4 && group==advanced_title ? i18n::tr("menu.advanced_detail", "Choose a category for its advanced settings.")
+             : page==8 ? i18n::tr("menu.rebind_detail", "Choose which device to rebind.")
              : page==6 ? url : "";
     if (page==6 && act.link_status) {
         const auto status=act.link_status(url);
-        if (status=="Failed") v.note="Could not play this link.\n\n"+youtube_access;
-        else if (status=="No free slot") v.note="Remove an unused source and restart the game.";
-        else v.note=status=="Ready" ? "Ready to play." : "Checking this link.";
+        if (status=="Failed") v.note=i18n::tr("youtube.status_failed_note", "Could not play this link.")+"\n\n"+youtube_access();
+        else if (status=="No free slot") v.note=i18n::tr("youtube.status_full_note", "Remove an unused source and restart the game.");
+        else v.note=status=="Ready" ? i18n::tr("youtube.status_ready_note", "Ready to play.")
+                                    : i18n::tr("youtube.status_checking_note", "Checking this link.");
     }
     if (page==4 && group=="World radios") {
         switch (audio_path()) {
-        case AudioPath::starting: v.detail = "Game audio is starting. Reopen the menu to refresh."; break;
-        case AudioPath::fallback: v.detail = "Game audio is unavailable. Music is playing separately."; break;
-        case AudioPath::compatibility: v.detail = "Music is set to play separately from the game."; break;
+        case AudioPath::starting: v.detail = i18n::tr("audio.starting", "Game audio is starting. Reopen the menu to refresh."); break;
+        case AudioPath::fallback: v.detail = i18n::tr("audio.fallback", "Game audio is unavailable. Music is playing separately."); break;
+        case AudioPath::compatibility: v.detail = i18n::tr("audio.compatibility", "Music is set to play separately from the game."); break;
         case AudioPath::game: break;
         }
     }
@@ -1069,21 +1100,21 @@ View Menu::view(unsigned long long now) const {
     v.first = first_visible(v.total);
     v.paired_controls = page == 4 && group == "Controls";
     if (page==local_list) {
-        if (v.selected==0) v.description="Opens the music folder in File Explorer.";
-        else if (v.selected==1) v.description="Rescans the music folder for added or removed files.";
-        else {v.description="Select to manage this file."; v.detail=r[v.selected].id;}
-        if (r.size()==2) v.note="No playable files found in the music folder.";
+        if (v.selected==0) v.description=i18n::tr("local.open_folder_desc", "Opens the music folder in File Explorer.");
+        else if (v.selected==1) v.description=i18n::tr("local.refresh_desc", "Rescans the music folder for added or removed files.");
+        else {v.description=i18n::tr("local.item_desc", "Select to manage this file."); v.detail=r[v.selected].id;}
+        if (r.size()==2) v.note=i18n::tr("local.empty_note", "No playable files found in the music folder.");
     } else if (page==exit_confirm) {
-        v.description=exit_warning;
-        v.detail="Choose Cancel to return to settings.";
+        v.description=i18n::tr("menu.exit_warning", exit_warning);
+        v.detail=i18n::tr("menu.exit_cancel_detail", "Choose Cancel to return to settings.");
     } else if (page==local_confirm) {
-        v.description="Moves this file out of the music library.";
+        v.description=i18n::tr("local.remove_desc", "Moves this file out of the music library.");
         v.detail=local_path;
-        v.note="To restore it, move it from removed-music back to the music folder.";
+        v.note=i18n::tr("local.restore_note", "To restore it, move it from removed-music back to the music folder.");
     }
     if (page==2 && !r.empty() && r[v.selected].id=="add") {
-        v.description="Copy a video or playlist link, then select this option to add it.";
-        v.note=youtube_access;
+        v.description=i18n::tr("youtube.add_desc", "Copy a video or playlist link, then select this option to add it.");
+        v.note=youtube_access();
     } else if (page==2 && !r.empty()) {
         const auto &item=r[v.selected];
         v.description=item.value.empty() ? item.label : item.value+": "+item.label;
@@ -1092,93 +1123,99 @@ View Menu::view(unsigned long long now) const {
         const auto &id = r[v.selected].id;
         const bool binding = id.starts_with('@');
         if (id=="game.exit") {
-            v.description="Exit the game after confirmation.";
-            v.detail=exit_warning;
+            v.description=i18n::tr("menu.exit_desc", "Exit the game after confirmation.");
+            v.detail=i18n::tr("menu.exit_warning", exit_warning);
         }
-        if (id=="@files") v.description="Browse songs, remove a song or open the music folder.";
+        if (id=="@files") v.description=i18n::tr("sources.local_files_desc", "Browse songs, remove a song or open the music folder.");
         if (id=="@links") {
-            v.description="View, add or remove YouTube and YouTube Music links.";
-            v.note=youtube_access;
+            v.description=i18n::tr("sources.youtube_links_desc", "View, add or remove YouTube and YouTube Music links.");
+            v.note=youtube_access();
         }
         if (auto f = field(binding ? id.substr(1) : id)) {
-            v.description=f->description;
-            v.note=f->note;
+            v.description=i18n::field_desc(f->key, f->description);
+            v.note=i18n::field_note(f->key, f->note);
             if (effective_number(*f,setting(*f))!=setting(*f))
-                v.note+=" Your saved value is outside the range. It stays saved until you change it.";
-            v.defaults="Default: "+display(*f,f->def)+".";
+                v.note+=" "+i18n::tr("msg.out_of_range_saved", "Your saved value is outside the range. It stays saved until you change it.");
+            v.defaults=i18n::trf("fmt.default", "Default: {0}.", {display(*f,f->def)});
             if (binding) {
                 for (const auto &b : bindings) {
                     if (id.substr(1)!=(b.key[0] ? b.key : b.pad)) continue;
                     const auto k=field(b.key), p=field(b.pad);
-                    v.defaults="Default:";
-                    if (k) v.defaults+=" keyboard "+display(*k,k->def)+".";
-                    if (p) v.defaults+=" controller "+display(*p,p->def)+".";
+                    v.defaults=i18n::tr("common.default_prefix", "Default:");
+                    if (k) v.defaults+=" "+i18n::trf("fmt.default_keyboard", "keyboard {0}.", {display(*k,k->def)});
+                    if (p) v.defaults+=" "+i18n::trf("fmt.default_controller", "controller {0}.", {display(*p,p->def)});
                     break;
                 }
             }
             if (page == 4) {
                 v.slider_default=loaded && !binding && percent(*f);
-                v.detail = binding             ? "Select a device, record a shortcut, then select Save."
-                           : id == "game_sound" ? "Select to toggle. Restart the game to apply."
-                           : f->kind == "bool" ? "Select to toggle. Saves immediately."
-                           : cache_size(*f) ? "Select a preset or enter an exact size."
-                           : numeric(*f) ? (percent(*f) ? "Drag or use A/D or D-pad Left/Right. Saves automatically."
-                                                        : "Slider changes save automatically. Select for exact entry.")
-                           : f->kind == "choice" ? (f->key=="world_genre" ? "Select to choose a genre." : "Click < or >, or use A/D or D-pad Left/Right. Select to see all options.")
-                                                 : "Select to edit, then select Save.";
+                v.detail = binding             ? i18n::tr("hint.binding_row", "Select a device, record a shortcut, then select Save.")
+                           : id == "game_sound" ? i18n::tr("hint.toggle_restart", "Select to toggle. Restart the game to apply.")
+                           : f->kind == "bool" ? i18n::tr("hint.toggle_immediate", "Select to toggle. Saves immediately.")
+                           : cache_size(*f) ? i18n::tr("hint.cache_preset", "Select a preset or enter an exact size.")
+                           : numeric(*f) ? (percent(*f) ? i18n::tr("hint.slider_percent", "Drag or use A/D or D-pad Left/Right. Saves automatically.")
+                                                        : i18n::tr("hint.slider_numeric", "Slider changes save automatically. Select for exact entry."))
+                           : f->kind == "choice" ? (f->key=="world_genre" ? i18n::tr("hint.choice_genre", "Select to choose a genre.")
+                                                                           : i18n::tr("hint.choice_cycle", "Click < or >, or use A/D or D-pad Left/Right. Select to see all options."))
+                                                 : i18n::tr("hint.edit_save", "Select to edit, then select Save.");
                 if (!binding && (f->kind == "text" || r[v.selected].value.size() > (f->kind=="choice" ? 9u : 16u)))
-                    v.value = "Saved: " + r[v.selected].value;
+                    v.value = i18n::trf("fmt.saved_value", "Saved: {0}", {r[v.selected].value});
             }
         }
     }
     if (page==9) {
-        v.description=spec->description; v.note=spec->note;
+        v.description=i18n::field_desc(spec->key, spec->description);
+        v.note=i18n::field_note(spec->key, spec->note);
         v.editor=true;
-        v.defaults="Default: "+std::string(cache_labels[cache_preset(spec->def)])+".";
-        v.detail="Choose a preset to save it, or choose Custom for exact entry.";
+        v.defaults=i18n::trf("fmt.default", "Default: {0}.", {cache_label(cache_preset(spec->def))});
+        v.detail=i18n::tr("hint.cache_page", "Choose a preset to save it, or choose Custom for exact entry.");
     }
     if (page == 5) {
         const auto &f = *spec;
-        v.description=f.description;
-        v.note=f.note;
-        v.defaults="Default: "+display(f,f.def)+".";
+        v.description=i18n::field_desc(f.key, f.description);
+        v.note=i18n::field_note(f.key, f.note);
+        v.defaults=i18n::trf("fmt.default", "Default: {0}.", {display(f,f.def)});
         v.show_default = default_action();
-        v.detail = f.kind=="choice" ? "Choosing an option saves it." : "Select Save to keep your edit.";
+        v.detail = f.kind=="choice" ? i18n::tr("hint.choice_saves", "Choosing an option saves it.")
+                                    : i18n::tr("hint.select_save", "Select Save to keep your edit.");
         if (f.kind == "choice") {
+            v.choice_editor = true;
             const auto &option = r[v.selected].id;
             if (f.key == "wheel_cover") {
-                v.detail += option == "0" ? " Stations show their logos."
-                           : option == "1" ? " Custom and your stations without a logo show the song's cover."
-                                           : " Every station of yours shows the song's cover.";
+                v.detail += std::string(" ") + (option == "0" ? i18n::tr("detail.wheel_cover.0", "Stations show their logos.")
+                           : option == "1" ? i18n::tr("detail.wheel_cover.1", "Custom and your stations without a logo show the song's cover.")
+                                           : i18n::tr("detail.wheel_cover.2", "Every station of yours shows the song's cover."));
             } else if (f.key == "now_playing") {
-                v.detail += option == "0" ? " Hide song notifications."
-                           : option == "1" ? " Show when you turn on the radio, change stations or sources, or skip a song."
-                                           : " Also show when a new song starts on Custom Radio.";
+                v.detail += std::string(" ") + (option == "0" ? i18n::tr("detail.now_playing.0", "Hide song notifications.")
+                           : option == "1" ? i18n::tr("detail.now_playing.1", "Show when you turn on the radio, change stations or sources, or skip a song.")
+                                           : i18n::tr("detail.now_playing.2", "Also show when a new song starts on Custom Radio."));
             } else if (f.key == "world_genre" && !specific_genre) {
-                v.detail += option == "any" ? " Use the Custom Radio chance slider."
-                            : option == "none" ? " Only you can tune in to Custom Radio."
-                                              : " Pick a genre on the next screen.";
+                v.detail += std::string(" ") + (option == "any" ? i18n::tr("detail.world_genre.any", "Use the Custom Radio chance slider.")
+                            : option == "none" ? i18n::tr("detail.world_genre.none", "Only you can tune in to Custom Radio.")
+                                               : i18n::tr("detail.world_genre.pick", "Pick a genre on the next screen."));
             }
-            v.value = "Saved: " + shown(f, original);
+            v.value = i18n::trf("fmt.saved_value", "Saved: {0}", {shown(f, original)});
         } else if (numeric(f)) {
             v.stepper = true;
             v.value = shown(f, draft);
             if (const auto warning=cache_warning(f,draft); !warning.empty()) v.note=warning;
-            v.detail += "   |   " + number(f.low) + " to " + number(f.high) + unit(f);
-            v.hint = "A/D or Left/Right: adjust    W / Up from Save: focus -/+";
+            v.detail += "   |   " + i18n::trf("fmt.range_to", "{0} to {1}{2}", {number(f.low), number(f.high), unit(f)});
+            v.hint = i18n::tr("hint.editor_numeric", "A/D or Left/Right: adjust    W / Up from Save: focus -/+");
         } else if (shortcut(f)) {
             v.value = display(f,draft);
-            if (capture) v.hint="Esc or right-click: stop recording without changing the shortcut.";
-            if (capture) v.detail = f.kind=="key" ? "Press a key, then select Save." : "Hold the buttons, release, then select Save.";
+            if (capture) v.hint=i18n::tr("hint.capture_cancel", "Esc or right-click: stop recording without changing the shortcut.");
+            if (capture) v.detail = f.kind=="key" ? i18n::tr("hint.capture_key", "Press a key, then select Save.")
+                                                  : i18n::tr("hint.capture_pad", "Hold the buttons, release, then select Save.");
         } else {
             v.value = shown(f, draft);
             v.detail +=
-                f.kind == "color" ? "   |   Enter RRGGBB or RRGGBBAA." : "   |   Type to replace, or paste text.";
+                f.kind == "color" ? "   |   " + i18n::tr("hint.enter_color", "Enter RRGGBB or RRGGBBAA.")
+                                  : "   |   " + i18n::tr("hint.enter_text", "Type to replace, or paste text.");
             v.hint = r[v.selected].id == "char"
-                         ? "D-pad Left/Right: pick a key. Select to enter it."
-                         : "Type or Ctrl+V    Tab: move focus    Backspace: delete";
+                         ? i18n::tr("hint.picker_nav", "D-pad Left/Right: pick a key. Select to enter it.")
+                         : i18n::tr("hint.text_nav", "Type or Ctrl+V    Tab: move focus    Backspace: delete");
         }
-        if (f.restart) v.detail += " Requires a game restart.";
+        if (f.restart) v.detail += " " + i18n::tr("hint.requires_restart", "Requires a game restart.");
     }
     for (int i = v.first; i < v.total && i < v.first + page_size; ++i) {
         v.rows.push_back(r[i].label);
@@ -1212,10 +1249,10 @@ View Menu::view(unsigned long long now) const {
         v.widgets.push_back(widget);
     }
     if (on_stepper(v.footer))
-        v.hint = std::string("A/D or Left/Right: choose -/+    Enter / ")+(v.xbox ? "A" : "Cross")+": adjust    S / Down: Save";
+        v.hint = i18n::trf("hint.footer_stepper", "A/D or Left/Right: choose -/+    Enter / {0}: adjust    S / Down: Save", {v.xbox ? "A" : "Cross"});
     else if (v.footer != Footer::rows && !capture)
-        v.hint = keyboard_text_entry() ? "Tab / Shift+Tab: move focus    Enter: select    Esc: cancel" :
-                 "A/D or Left/Right: choose action    W/S or Up/Down: return";
+        v.hint = keyboard_text_entry() ? i18n::tr("hint.footer_text", "Tab / Shift+Tab: move focus    Enter: select    Esc: cancel")
+                                       : i18n::tr("hint.footer_action", "A/D or Left/Right: choose action    W/S or Up/Down: return");
     return v;
 }
 Menu::Target Menu::hit(float x, float y, unsigned long long now) const {

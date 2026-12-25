@@ -73,8 +73,9 @@ struct View {
     Footer footer = Footer::rows;
     std::string title, description, note, defaults, detail, message, value, hint;
     std::vector<std::string> rows, values, controller_values;
-    bool paired_controls = false, editor = false, volume_sections = false;
+    bool paired_controls = false, editor = false, choice_editor = false, volume_sections = false;
     std::vector<std::string> tabs;
+    std::vector<std::string> tab_labels; // Localized display labels parallel to tabs (empty = short_tab(tabs[i])).
     int active_tab = 0;
     unsigned generation=0;
     unsigned long long opened_at = 0, page_at = 0, exit_at = 0;

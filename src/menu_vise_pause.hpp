@@ -4,6 +4,7 @@
 #include <cstddef>
 #include <cstdint>
 #include <cstring>
+#include <string_view>
 
 // Keep the release plugin's minimum host at ABI 1.1. VISE appends new
 // operations to its public table; do not require them just to load the ASI.
@@ -106,13 +107,15 @@ public:
         return true;
     }
     enum class Result { idle, added, failed };
-    Result register_on_tick(bool exit_row=false) {
+    Result register_on_tick(bool exit_row=false, std::string_view custom_label={}) {
         if(!pending)return Result::idle;
         pending=false;
         static constexpr char label[]="Custom Radio Settings";
         static constexpr char exit_label[]="Exit Game";
-        const vise_str_view_t text = exit_row ? vise_str_view_t{exit_label,sizeof(exit_label)-1}
-                                              : vise_str_view_t{label,sizeof(label)-1};
+        const vise_str_view_t text = !custom_label.empty()
+                                         ? vise_str_view_t{custom_label.data(),custom_label.size()}
+                                         : (exit_row ? vise_str_view_t{exit_label,sizeof(exit_label)-1}
+                                                     : vise_str_view_t{label,sizeof(label)-1});
         const Entry entry{sizeof(Entry),0,text,select,command,this};
         vise_handle_t handle{};
         if(ops.add(ctx,&entry,&handle)!=VISE_OK || !handle.id)return Result::failed;

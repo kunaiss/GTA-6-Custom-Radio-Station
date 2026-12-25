@@ -149,6 +149,7 @@ struct OverlayState {
     bool xbox_names = false;      // button labels: Xbox (LT/RT) instead of PlayStation (L2/R2)
     int game_w = 0, game_h = 0;   // the game's output size (VISE's overlay draws in it); 0 = use the window
     std::string controls_title;
+    std::string now_playing_title = "NOW PLAYING";
     std::vector<ControlHint> controls;
     // Lyrics: the current line, one line, bottom-centre by default (fractions of the window).
     bool   lyric_show = false;

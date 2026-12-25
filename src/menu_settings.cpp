@@ -1,4 +1,5 @@
 #include "menu_settings.hpp"
+#include "i18n.hpp"
 #include <algorithm>
 #include <cctype>
 #include <charconv>
@@ -71,7 +72,7 @@ bool valid(const Field &f, const std::string &v) {
     if (f.kind == "bool")
         return v == "0" || v == "1";
     if (f.kind == "choice")
-        return oneof(lower(v), f.choices);
+        return f.key == "language" ? i18n::valid_code(v) : oneof(lower(v), f.choices);
     if (f.kind == "color") {
         auto h = v.substr(!v.empty() && v[0] == '#');
         return (h.size() == 6 || h.size() == 8) && h.find_first_not_of("0123456789abcdefABCDEF") == h.npos;

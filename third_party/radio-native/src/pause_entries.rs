@@ -650,9 +650,9 @@ impl Hosted {
         }
     }
     fn caption(text: &std::ffi::CStr, exit_registered: bool) -> Option<Self> {
-        if text == c"Custom Radio Settings" {
+        if crate::matches_sidebar_radio(text) {
             Some(Self::Radio)
-        } else if exit_registered && text == c"Exit Game" {
+        } else if exit_registered && crate::matches_sidebar_exit(text) {
             Some(Self::Exit)
         } else {
             None
@@ -1172,7 +1172,7 @@ unsafe fn bind_sidebar(base: usize, after_exit: bool) -> bool {
 #[unsafe(no_mangle)]
 pub extern "C" fn cr_radio_label(hash: u32) -> *const c_char {
     if hash == HASH_RADIO {
-        return c"Custom Radio Settings".as_ptr();
+        return crate::sidebar_radio_ptr();
     }
     crate::native_screen::text_for(hash).unwrap_or(std::ptr::null())
 }
@@ -1644,6 +1644,31 @@ pub(crate) mod tests {
         assert_eq!(Hosted::caption(c"Exit Game Settings", true), None);
         assert_ne!(Hosted::Exit.widget(), Hosted::Radio.widget());
         assert_ne!(Hosted::Exit.widget(), SETTINGS_WIDGET);
+    }
+    #[test]
+    fn localized_caption_matcher_accepts_custom_and_english_default() {
+        let custom_radio = c"自定义电台设置";
+        let custom_exit = c"退出游戏";
+        assert!(crate::caption_matches(
+            custom_radio,
+            custom_radio.as_ptr(),
+            c"Custom Radio Settings"
+        ));
+        assert!(crate::caption_matches(
+            c"Custom Radio Settings",
+            custom_radio.as_ptr(),
+            c"Custom Radio Settings"
+        ));
+        assert!(!crate::caption_matches(
+            c"Other Plugin",
+            custom_radio.as_ptr(),
+            c"Custom Radio Settings"
+        ));
+        assert!(crate::caption_matches(
+            custom_exit,
+            custom_exit.as_ptr(),
+            c"Exit Game"
+        ));
     }
     #[test]
     fn stale_plugin_focus_cannot_redirect_map_or_settings() {
