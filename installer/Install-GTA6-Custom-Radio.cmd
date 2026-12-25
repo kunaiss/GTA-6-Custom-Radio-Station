@@ -680,6 +680,15 @@ function Copy-ModFiles([string]$src, [string]$dir, [string]$profilePath) {
             }
         }
     }
+    # Ship built-in language packs (updating them in place) without removing user-added packs.
+    $srcLang = Join-Path $srcData 'lang'
+    $langDir = Join-Path $data 'lang'
+    if (Test-Path -LiteralPath $srcLang -PathType Container) {
+        New-Item -ItemType Directory -Force -Path $langDir | Out-Null
+        foreach ($pack in Get-ChildItem -LiteralPath $srcLang -File -Filter '*.ini') {
+            Copy-Item -LiteralPath $pack.FullName -Destination (Join-Path $langDir $pack.Name) -Force
+        }
+    }
     # Earlier versions' song fingerprints: no longer used (Custom is a native station).
     foreach ($f in @('custom-index.lsix', 'dj-index.lsix')) {
         $old = Join-Path $data $f

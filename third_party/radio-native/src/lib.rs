@@ -7,13 +7,80 @@ mod native_screen;
 mod pause_entries;
 
 use std::collections::VecDeque;
-#[cfg(not(test))]
-use std::ffi::CString;
-use std::ffi::{CStr, c_char};
+use std::ffi::{CStr, CString, c_char};
 use std::sync::{
     Mutex,
-    atomic::{AtomicBool, AtomicUsize, Ordering},
+    atomic::{AtomicBool, AtomicPtr, AtomicUsize, Ordering},
 };
+
+const DEFAULT_SIDEBAR_RADIO: &CStr = c"Custom Radio Settings";
+const DEFAULT_SCREEN_TITLE: &CStr = c"CUSTOM RADIO SETTINGS";
+const DEFAULT_SIDEBAR_EXIT: &CStr = c"Exit Game";
+
+static UI_RADIO_PTR: AtomicPtr<c_char> = AtomicPtr::new(DEFAULT_SIDEBAR_RADIO.as_ptr().cast_mut());
+static UI_TITLE_PTR: AtomicPtr<c_char> = AtomicPtr::new(DEFAULT_SCREEN_TITLE.as_ptr().cast_mut());
+static UI_EXIT_PTR: AtomicPtr<c_char> = AtomicPtr::new(DEFAULT_SIDEBAR_EXIT.as_ptr().cast_mut());
+// Retain replaced CString allocations for the process lifetime so pointers returned
+// to the game's text lookup never dangle even if labels are updated.
+static UI_LABEL_ARENA: Mutex<Vec<CString>> = Mutex::new(Vec::new());
+
+fn store_ui_label(slot: &AtomicPtr<c_char>, raw: *const c_char, default: &CStr) {
+    if raw.is_null() {
+        return;
+    }
+    let incoming = unsafe { CStr::from_ptr(raw) };
+    let bytes = incoming.to_bytes();
+    if bytes.is_empty() || bytes.len() > 256 {
+        return;
+    }
+    if incoming == default {
+        slot.store(default.as_ptr().cast_mut(), Ordering::Release);
+        return;
+    }
+    let owned = CString::new(bytes).expect("CStr contains no interior NUL");
+    let mut arena = UI_LABEL_ARENA.lock().unwrap_or_else(|e| e.into_inner());
+    if let Some(existing) = arena.iter().find(|s| s.as_c_str() == incoming) {
+        slot.store(existing.as_ptr().cast_mut(), Ordering::Release);
+        return;
+    }
+    let ptr = owned.as_ptr().cast_mut();
+    arena.push(owned);
+    slot.store(ptr, Ordering::Release);
+}
+
+#[unsafe(no_mangle)]
+pub unsafe extern "C" fn cr_set_ui_labels(
+    sidebar_radio: *const c_char,
+    screen_title: *const c_char,
+    sidebar_exit: *const c_char,
+) {
+    store_ui_label(&UI_RADIO_PTR, sidebar_radio, DEFAULT_SIDEBAR_RADIO);
+    store_ui_label(&UI_TITLE_PTR, screen_title, DEFAULT_SCREEN_TITLE);
+    store_ui_label(&UI_EXIT_PTR, sidebar_exit, DEFAULT_SIDEBAR_EXIT);
+}
+
+pub(crate) fn sidebar_radio_ptr() -> *const c_char {
+    UI_RADIO_PTR.load(Ordering::Acquire)
+}
+
+pub(crate) fn screen_title_ptr() -> *const c_char {
+    UI_TITLE_PTR.load(Ordering::Acquire)
+}
+
+pub(crate) fn caption_matches(text: &CStr, custom_ptr: *const c_char, default: &CStr) -> bool {
+    if text == default {
+        return true;
+    }
+    unsafe { CStr::from_ptr(custom_ptr) == text }
+}
+
+pub(crate) fn matches_sidebar_radio(text: &CStr) -> bool {
+    caption_matches(text, UI_RADIO_PTR.load(Ordering::Acquire), DEFAULT_SIDEBAR_RADIO)
+}
+
+pub(crate) fn matches_sidebar_exit(text: &CStr) -> bool {
+    caption_matches(text, UI_EXIT_PTR.load(Ordering::Acquire), DEFAULT_SIDEBAR_EXIT)
+}
 
 #[cfg(not(test))]
 unsafe extern "C" {

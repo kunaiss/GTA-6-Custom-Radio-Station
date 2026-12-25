@@ -5,6 +5,7 @@
 // Its own thread draws; the game tick only hands over the numbers with overlay_update().
 
 #include "overlay.hpp"
+#include "i18n.hpp"
 #include "radio_hud.hpp"
 #include "hud_font.hpp"
 #include "logo_off.hpp"
@@ -230,13 +231,12 @@ struct TextPicture {
     int px = 0;
     int w = 0, h = 0;
     std::vector<uint8_t> rgba;   // white, with the text's coverage as alpha
-    uint32_t canvas = 0;
-    bool uploaded = false;
     unsigned used = 0;
 };
 
-// The picture of one text at one size, made once and kept (a few at a time).
-TextPicture* system_text(const fm::UiBridge* b, const std::string& t, int px)
+// CPU-only cached glyph bitmap of one text at one size. Never allocates VISE live canvases
+// (VISE caps live canvases globally at kMaxLiveCanvases = 16).
+TextPicture* system_text(const std::string& t, int px)
 {
     static std::vector<TextPicture> cache;
     static unsigned clock = 0;
@@ -254,8 +254,9 @@ TextPicture* system_text(const fm::UiBridge* b, const std::string& t, int px)
         return out;
     }();
     if (HDC dc = CreateCompatibleDC(nullptr)) {
+        const wchar_t* face = i18n::has_cjk_chars(t) ? L"Microsoft YaHei UI" : L"Segoe UI";
         HFONT f = CreateFontW(-px, 0, 0, 0, FW_SEMIBOLD, FALSE, FALSE, FALSE, DEFAULT_CHARSET, OUT_DEFAULT_PRECIS,
-                              CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH, L"Segoe UI");
+                              CLIP_DEFAULT_PRECIS, ANTIALIASED_QUALITY, DEFAULT_PITCH, face);
         HGDIOBJ old_font = f ? SelectObject(dc, f) : nullptr;
         RECT r{0, 0, 0, 0};
         DrawTextW(dc, w.c_str(), (int)w.size(), &r, DT_CALCRECT | DT_SINGLELINE | DT_NOPREFIX);
@@ -292,14 +293,140 @@ TextPicture* system_text(const fm::UiBridge* b, const std::string& t, int px)
         if (f) DeleteObject(f);
         DeleteDC(dc);
     }
-    if (cache.size() >= 6) {
+    if (cache.size() >= 32) {
         auto oldest = std::min_element(cache.begin(), cache.end(), [](const auto& a, const auto& b) { return a.used < b.used; });
-        if (oldest->canvas && b->destroy_canvas) b->destroy_canvas(b->ctx, oldest->canvas);
         cache.erase(oldest);
     }
     cache.push_back(std::move(pic));
     return cache.back().rgba.empty() ? nullptr : &cache.back();
 }
+
+// Single composite RGBA8 canvas per HUD surface (controls, track, source toast),
+// keeping total VISE live canvases <= 4 (well under VISE's kMaxLiveCanvases = 16).
+struct TextCanvasItem {
+    std::string text;
+    int px = 0;
+    float x = 0, y = 0, w = 0, h = 0;
+    float shade = 1.f;
+};
+
+struct TextCanvasLayer {
+    std::string key;
+    uint32_t canvas = 0;
+    int cw = 0, ch = 0;
+    float x = 0, y = 0, w = 0, h = 0;
+    bool uploaded = false;
+    std::vector<uint8_t> rgba;
+
+    void reset(const fm::UiBridge* b) {
+        if (canvas && b && b->destroy_canvas) b->destroy_canvas(b->ctx, canvas);
+        canvas = 0;
+        cw = ch = 0;
+        uploaded = false;
+        key.clear();
+    }
+
+    static void blit_scaled(std::vector<uint8_t>& dst, int dw, int dh,
+                            const TextPicture& src, int ox, int oy, int tw, int th, uint8_t shade_byte) {
+        if (tw <= 0 || th <= 0 || src.w <= 0 || src.h <= 0) return;
+        for (int yy = 0; yy < th; ++yy) {
+            const int dy = oy + yy;
+            if (dy < 0 || dy >= dh) continue;
+            const float sy = (yy + 0.5f) * float(src.h) / float(th) - 0.5f;
+            const int y0 = std::clamp(int(std::floor(sy)), 0, src.h - 1);
+            const int y1 = std::min(y0 + 1, src.h - 1);
+            const float fy = std::clamp(sy - y0, 0.f, 1.f);
+            for (int xx = 0; xx < tw; ++xx) {
+                const int dx = ox + xx;
+                if (dx < 0 || dx >= dw) continue;
+                const float sx = (xx + 0.5f) * float(src.w) / float(tw) - 0.5f;
+                const int x0 = std::clamp(int(std::floor(sx)), 0, src.w - 1);
+                const int x1 = std::min(x0 + 1, src.w - 1);
+                const float fx = std::clamp(sx - x0, 0.f, 1.f);
+                const float a00 = src.rgba[(size_t(y0) * src.w + x0) * 4 + 3];
+                const float a10 = src.rgba[(size_t(y0) * src.w + x1) * 4 + 3];
+                const float a01 = src.rgba[(size_t(y1) * src.w + x0) * 4 + 3];
+                const float a11 = src.rgba[(size_t(y1) * src.w + x1) * 4 + 3];
+                const float a_top = a00 + (a10 - a00) * fx;
+                const float a_bot = a01 + (a11 - a01) * fx;
+                const uint8_t a = uint8_t(std::clamp(int(std::lround(a_top + (a_bot - a_top) * fy)), 0, 255));
+                if (!a) continue;
+                uint8_t* p = &dst[(size_t(dy) * dw + dx) * 4];
+                if (a >= p[3]) {
+                    p[0] = p[1] = p[2] = shade_byte;
+                    p[3] = a;
+                }
+            }
+        }
+    }
+
+    bool prepare(const fm::UiBridge* b, const std::vector<TextCanvasItem>& items) {
+        if (items.empty()) return false;
+        std::string next_key;
+        float bx0 = items[0].x, by0 = items[0].y;
+        float bx1 = items[0].x + items[0].w, by1 = items[0].y + items[0].h;
+        for (const auto& it : items) {
+            bx0 = std::min(bx0, it.x);
+            by0 = std::min(by0, it.y);
+            bx1 = std::max(bx1, it.x + it.w);
+            by1 = std::max(by1, it.y + it.h);
+            next_key += it.text;
+            next_key.push_back('\x1f');
+            next_key += std::to_string(it.px) + "," + std::to_string(int(std::lround(it.x * 2))) + "," +
+                        std::to_string(int(std::lround(it.y * 2))) + "," +
+                        std::to_string(int(std::lround(it.w * 2))) + "," +
+                        std::to_string(int(std::lround(it.h * 2))) + "," +
+                        std::to_string(int(std::lround(it.shade * 255))) + ";";
+        }
+        if (next_key == key && canvas && uploaded) return true;
+
+        const float bw = std::max(1.f, bx1 - bx0);
+        const float bh = std::max(1.f, by1 - by0);
+        constexpr float kMaxDim = 1024.f;
+        const float scale = std::min(1.f, kMaxDim / std::max(bw, bh));
+        const int need_w = std::clamp(int(std::ceil(bw * scale)), 1, 1024);
+        const int need_h = std::clamp(int(std::ceil(bh * scale)), 1, 1024);
+
+        rgba.assign(size_t(need_w) * need_h * 4, 0);
+        for (const auto& it : items) {
+            const TextPicture* pic = system_text(it.text, it.px);
+            if (!pic) continue;
+            const int ox = int(std::lround((it.x - bx0) * scale));
+            const int oy = int(std::lround((it.y - by0) * scale));
+            const int tw = std::max(1, int(std::lround(it.w * scale)));
+            const int th = std::max(1, int(std::lround(it.h * scale)));
+            const uint8_t shade_byte = uint8_t(std::clamp(int(std::lround(it.shade * 255.f)), 0, 255));
+            blit_scaled(rgba, need_w, need_h, *pic, ox, oy, tw, th, shade_byte);
+        }
+
+        if (need_w != cw || need_h != ch || !canvas) {
+            if (canvas && b->destroy_canvas) b->destroy_canvas(b->ctx, canvas);
+            canvas = b->create_canvas(b->ctx, (uint32_t)need_w, (uint32_t)need_h);
+            cw = need_w;
+            ch = need_h;
+            uploaded = false;
+        }
+        if (!canvas) {
+            static std::atomic<bool> said{false};
+            if (g_log && !said.exchange(true))
+                g_log("radio HUD: VISE create_canvas(%d x %d) failed; falling back to GDI overlay windows", need_w, need_h);
+            return false;
+        }
+        uploaded = b->update_canvas(b->ctx, canvas, rgba.data(), rgba.size(), (uint32_t)need_w * 4) != 0;
+        if (!uploaded) {
+            static std::atomic<bool> said{false};
+            if (g_log && !said.exchange(true))
+                g_log("radio HUD: VISE update_canvas(%d x %d) failed; falling back to GDI overlay windows", need_w, need_h);
+            return false;
+        }
+        key = std::move(next_key);
+        x = bx0;
+        y = by0;
+        w = bw;
+        h = bh;
+        return true;
+    }
+};
 
 // The "Now playing" card's cover: the picture fitted into its square (aspect kept, centred), bilinear.
 void blit_cover(Canvas& c, const hud::Card& card, float fade)
@@ -539,20 +666,31 @@ void run()
         const bool show = ingame && wnd && opacity && (song || vol_k > 0);
 
         // Font for the controls box and the source note, sized to the window.
+        static bool last_cjk_hud = false;
+        const bool cjk_hud = i18n::is_cjk() || i18n::has_cjk_chars(s.source) ||
+                             i18n::has_cjk_chars(s.np_title) || i18n::has_cjk_chars(s.np_artist);
         if (have) {
             const int cpx = hud::card_px(float(rc.right),float(rc.bottom));
-            if (cpx != pfont_px || !pfont || !tfont) {
+            if (cpx != pfont_px || !pfont || !tfont || cjk_hud != last_cjk_hud) {
+                last_cjk_hud = cjk_hud;
                 if (pfont) DeleteObject(pfont);
+                const wchar_t* body_face = (cjk_hud && (!hud_assets().face(1) || hud_assets().bundled[0]))
+                                               ? L"Microsoft YaHei UI"
+                                               : (hud_assets().face(1)?hud_assets().face(1):L"Segoe UI Semibold");
                 pfont = CreateFontW(-cpx, 0, 0, 0, FW_SEMIBOLD, 0, 0, 0, DEFAULT_CHARSET, OUT_TT_PRECIS, CLIP_DEFAULT_PRECIS,
-                                    ANTIALIASED_QUALITY, DEFAULT_PITCH, hud_assets().face(1)?hud_assets().face(1):L"Segoe UI Semibold");
+                                    ANTIALIASED_QUALITY, DEFAULT_PITCH, body_face);
                 // The theme heading face is already bold. Keep keycap text
                 // separate so changing the captions never changes its metrics.
                 const auto face=hud_assets().face(2);
+                const wchar_t* head_face = (cjk_hud && (!face || hud_assets().bundled[1]))
+                                               ? L"Microsoft YaHei UI"
+                                               : (face?face:L"Bahnschrift Condensed");
                 auto condensed=[&](HFONT& handle,float scale){
                     if(handle)DeleteObject(handle);
-                    handle=CreateFontW(-int(std::lround(cpx*scale)),0,0,0,face && !hud_assets().bundled[1]?FW_NORMAL:FW_BOLD,0,0,0,
+                    handle=CreateFontW(-int(std::lround(cpx*scale)),0,0,0,
+                        (head_face==face && face && !hud_assets().bundled[1])?FW_NORMAL:FW_BOLD,0,0,0,
                         DEFAULT_CHARSET,OUT_TT_PRECIS,CLIP_DEFAULT_PRECIS,ANTIALIASED_QUALITY,DEFAULT_PITCH,
-                        face?face:L"Bahnschrift Condensed");
+                        head_face);
                 };
                 condensed(label_font,1.15f);
                 condensed(hfont,1.28f);
@@ -976,8 +1114,18 @@ bool bridge_draw(const fm::UiBridge* b)
         s = fm::g_state;
     }
     // Hosts from before the RGBA canvases draw the card without its cover, as before.
-    if (b->size < offsetof(fm::UiBridge, draw_canvas) + sizeof(void*) || !b->create_canvas || !b->update_canvas || b->draw_canvas == nullptr)
+    const bool has_canvas_api = b->size >= offsetof(fm::UiBridge, draw_canvas) + sizeof(void*) && b->create_canvas &&
+                                b->update_canvas && b->draw_canvas;
+    if (!has_canvas_api) {
         s.np_cover.reset();
+        // Option A: without RGBA canvases, CJK UI falls back to the GDI layered-window renderer (Microsoft YaHei UI).
+        if (fm::i18n::is_cjk()) {
+            static std::atomic<bool> said_cjk{false};
+            if (fm::g_log && !said_cjk.exchange(true))
+                fm::g_log("radio HUD: CJK UI without VISE canvases; using GDI overlay windows");
+            return false;
+        }
+    }
     if(!b->draw_rect || (!b->draw_text &&
        (b->size<offsetof(fm::UiBridge,draw_text_ex)+sizeof(void*) || !b->draw_text_ex)))return false;
     // VISE reads fonts from its scripts folder only, and only with vise-luau installed. Without them the text comes in a
@@ -1125,7 +1273,7 @@ bool bridge_draw(const fm::UiBridge* b)
                 float w,h;
                 text_size(t,w,h);
                 if(has_canvas && fm::needs_system_font(t))
-                    if(const fm::TextPicture* p=fm::system_text(b,t,std::max(8,(int)std::lround(h*0.78f))))
+                    if(const fm::TextPicture* p=fm::system_text(t,std::max(8,(int)std::lround(h*0.78f))))
                         w=p->w*(h/(float)p->h);
                 return fm::hud::Size{w,h};
             });
@@ -1150,42 +1298,65 @@ bool bridge_draw(const fm::UiBridge* b)
             b->draw_canvas(b->ctx,canvas_id,card.x+card.art_x+(card.art_w-dw)*.5f,
                            card.y+card.art_y+(card.art_h-dh)*.5f,dw,dh,1,1,1,fade);
         };
-        auto panel=[&](const fm::hud::Card& card,float fade){
+        auto panel=[&](const fm::hud::Card& card,fm::TextCanvasLayer& layer,float fade){
+            std::vector<fm::TextCanvasItem> cjk_items;
+            for(const auto& t:card.labels){
+                if(has_canvas && fm::needs_system_font(t.text)){
+                    font=faces[t.face];
+                    float w,h;
+                    text_size(t.text,w,h);
+                    const int px=std::max(8,(int)std::lround(h*0.78f));
+                    if(const fm::TextPicture* p=fm::system_text(t.text,px))
+                        cjk_items.push_back({t.text,px,t.x,t.y,p->w*(h/(float)p->h),h,t.shade});
+                }
+            }
+            const bool need_cjk=!cjk_items.empty();
+            const bool layer_ok=!need_cjk || layer.prepare(b,cjk_items);
+            if(need_cjk && !layer_ok)return false;
             for(const auto& box:card.boxes)
                 b->draw_rect(b->ctx,card.x+box.x,card.y+box.y,box.w,box.h,box.r,box.g,box.b,box.a*fade,box.radius);
             cover(card,fade);
             for(const auto& t:card.labels){
+                if(has_canvas && fm::needs_system_font(t.text))continue;
                 font=faces[t.face];
-                if(has_canvas && fm::needs_system_font(t.text)){
-                    float w,h;
-                    text_size(t.text,w,h);
-                    if(fm::TextPicture* p=fm::system_text(b,t.text,std::max(8,(int)std::lround(h*0.78f)))){
-                        if(!p->canvas)p->canvas=b->create_canvas(b->ctx,(uint32_t)p->w,(uint32_t)p->h);
-                        if(p->canvas && !p->uploaded)
-                            p->uploaded=b->update_canvas(b->ctx,p->canvas,p->rgba.data(),p->rgba.size(),(uint32_t)p->w*4)!=0;
-                        if(p->uploaded){
-                            b->draw_canvas(b->ctx,p->canvas,card.x+t.x,card.y+t.y,p->w*(h/(float)p->h),h,
-                                           t.shade,t.shade,t.shade,fade);
-                            continue;
-                        }
-                    }
-                }
                 put_text(card.x+t.x,card.y+t.y,t.text,t.shade,t.shade,t.shade,fade);
             }
+            if(need_cjk && layer_ok)
+                b->draw_canvas(b->ctx,layer.canvas,card.x+layer.x,card.y+layer.y,layer.w,layer.h,1,1,1,fade);
             font=g_font_ctl;
             for(const auto& g:card.glyphs)glyph(g,card.x,card.y,fade);
+            return true;
         };
-        if(ctl)panel(cards.controls,reveal);
-        if(np_k>0)panel(cards.track,np_k);
+        static fm::TextCanvasLayer controls_layer, track_layer;
+        if(ctl && !panel(cards.controls,controls_layer,reveal))return false;
+        if(np_k>0 && !panel(cards.track,track_layer,np_k))return false;
         font=g_font_times;
     }
     if (src_k > 0) {
+        static fm::TextCanvasLayer source_layer;
         const std::string& t = s.source;
         float w, h;
         text_size(t, w, h);
+        const bool has_canvas = b->size >= offsetof(fm::UiBridge, draw_canvas) + sizeof(void*) && b->create_canvas &&
+                                b->update_canvas && b->draw_canvas;
+        const bool need_cjk = has_canvas && fm::needs_system_font(t);
+        bool layer_ok = false;
+        if (need_cjk) {
+            const int px = std::max(8, (int)std::lround(h * 0.78f));
+            if (const fm::TextPicture* pic = fm::system_text(t, px)) {
+                w = pic->w * (h / (float)pic->h);
+                layer_ok = source_layer.prepare(b, {{t, px, 0.f, 0.f, w, h, 1.f}});
+            }
+            if (!layer_ok) return false;
+        }
         const float px = bx + bw / 2 - w / 2 - h * 0.6f, py = by - h * 2.6f;
         b->draw_rect(b->ctx, px, py, w + h * 1.2f, h * 1.5f, 0, 0, 0, 0.55f * src_k, h * 0.4f);
-        shadow_text(px + h * 0.6f, py + h * 0.25f, t, src_k);
+        if (need_cjk && layer_ok) {
+            b->draw_canvas(b->ctx, source_layer.canvas, px + h * 0.6f + 2, py + h * 0.25f + 2, w, h, 0, 0, 0, 0.6f * src_k);
+            b->draw_canvas(b->ctx, source_layer.canvas, px + h * 0.6f, py + h * 0.25f, w, h, 1, 1, 1, src_k);
+        } else {
+            shadow_text(px + h * 0.6f, py + h * 0.25f, t, src_k);
+        }
     }
     if (vol_k > 0) {
         float tw, th;

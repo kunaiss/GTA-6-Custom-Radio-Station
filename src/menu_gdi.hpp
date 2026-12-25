@@ -177,24 +177,49 @@ inline void gdi_stock_shape(HDC dc,RECT r,unsigned c,Shape kind) {
 }
 struct StockFonts {
     std::array<HFONT,std::size(font_scales)> fonts{};
+    std::array<HFONT,std::size(font_scales)> cjk_fonts{};
     const StockFaces *assets;
+    int base_height = 0;
     StockFonts(int w,int h,const StockFaces *faces=nullptr) : assets(faces) {
-        h=std::min(h,w*9/16);
+        base_height=std::min(h,w*9/16);
         for (int i=0;i<(int)fonts.size();++i) {
             const auto face=faces ? faces->face(i) : nullptr;
-            fonts[i]=CreateFontW(-std::max(12,int(h*font_scales[i]+.5f)),0,0,0,face ? FW_NORMAL : i>=2 ? FW_BOLD : FW_SEMIBOLD,
+            fonts[i]=CreateFontW(-std::max(12,int(base_height*font_scales[i]+.5f)),0,0,0,face ? FW_NORMAL : i>=2 ? FW_BOLD : FW_SEMIBOLD,
                                 FALSE,FALSE,FALSE,DEFAULT_CHARSET,OUT_DEFAULT_PRECIS,CLIP_DEFAULT_PRECIS,
                                 ANTIALIASED_QUALITY,DEFAULT_PITCH,face ? face : L"Segoe UI");
         }
     }
-    ~StockFonts() { for (auto f : fonts) if (f) DeleteObject(f); }
+    ~StockFonts() {
+        for (auto f : fonts) if (f) DeleteObject(f);
+        for (auto f : cjk_fonts) if (f) DeleteObject(f);
+    }
+    static bool contains_cjk(const wchar_t* s, int n) {
+        for (int i=0;i<n;++i) {
+            const unsigned c=s[i];
+            if ((c>=0x2E80 && c<=0x9FFF) || (c>=0xAC00 && c<=0xD7AF) ||
+                (c>=0xF900 && c<=0xFAFF) || (c>=0xFE30 && c<=0xFE4F) || (c>=0xFF00 && c<=0xFFEF))
+                return true;
+        }
+        return false;
+    }
+    HFONT pick_font(int role, const wchar_t* s, int n) const {
+        if (contains_cjk(s, n) && (!assets || !assets->face(role) || assets->bundled[role>=2])) {
+            auto& slot=const_cast<HFONT&>(cjk_fonts[role]);
+            if (!slot)
+                slot=CreateFontW(-std::max(12,int(base_height*font_scales[role]+.5f)),0,0,0,role>=2?FW_BOLD:FW_SEMIBOLD,
+                                 FALSE,FALSE,FALSE,DEFAULT_CHARSET,OUT_DEFAULT_PRECIS,CLIP_DEFAULT_PRECIS,
+                                 ANTIALIASED_QUALITY,DEFAULT_PITCH,L"Microsoft YaHei UI");
+            if (slot) return slot;
+        }
+        return fonts[role];
+    }
     size_t detail_fit(HDC dc,int w,const std::string &text) const {
         // Match DrawText's selected face, client width and integer bounds; the helper transports 383 bytes per draw.
         size_t bytes=std::min<size_t>(text.size(),383);
         while (bytes<text.size() && bytes && ((unsigned char)text[bytes]&0xc0)==0x80) --bytes;
         wchar_t wide[384]; int count=MultiByteToWideChar(CP_UTF8,0,text.data(),(int)bytes,wide,384),chars=0;
         if (!dc || !count) return std::min<size_t>(32,bytes);
-        auto old=SelectObject(dc,fonts[1]); SIZE size{};
+        auto old=SelectObject(dc,pick_font(1,wide,count)); SIZE size{};
         const int room=int(info_right*w)-int(info_x*w)-2;
         const bool ok=GetTextExtentExPointW(dc,wide,count,std::max(1,room),&chars,nullptr,&size)!=0;
         if (old) SelectObject(dc,old);
@@ -235,7 +260,8 @@ struct StockFonts {
         }
         const int role = font_role(y,face);
         if (face==Face::heading || face==Face::tab || face==Face::compact_heading) CharUpperBuffW(buffer,(DWORD)n);
-        auto original = fonts[role] ? SelectObject(dc, fonts[role]) : nullptr;
+        HFONT chosen_font = pick_font(role, buffer, n);
+        auto original = chosen_font ? SelectObject(dc, chosen_font) : nullptr;
         SetTextColor(dc,gdi_rgb(c));
         RECT r{int(x*w),int(y*h),int(text_right(x,y,face)*w),h};
         if (face==Face::tab || face==Face::heading) {

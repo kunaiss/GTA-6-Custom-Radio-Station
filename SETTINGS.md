@@ -78,6 +78,7 @@ Each station's own settings (name, volume, shuffle, position, group, world radio
 
 | Key | Where | Default | What it does |
 | --- | --- | --- | --- |
+| `language` | Settings (restart) | `auto` | Interface language for menus, HUD cards and notifications: `auto` (follow Windows UI language; Traditional Chinese falls back to `zh-CN`), `en` (English), `zh-CN` (Simplified Chinese), or any pack code placed in `lang\<code>.ini`. Missing keys fall back to English. When `station_name` is the default `Custom`, Chinese mode displays `自定义电台`. |
 | `station_name` | Settings | `Custom` | Changes the name of Custom on the radio wheel. Requires the mod's custom station text. Reopen the radio wheel to see the new name. |
 | `custom_text` | INI only | `1` | Gives Custom its own name and song text on the radio wheel. `0` never touches the game's text, for translation mods that hook it too. |
 | `logo_hook` | INI only | `0` | Only for a VISE that can't show pictures on the wheel: `1` puts your logo in through the game's file reads, the way 1.9.1 did. That can freeze loading on newer runners (Larp City 1.3.1, vodka 1.8). |

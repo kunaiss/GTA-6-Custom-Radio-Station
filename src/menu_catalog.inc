@@ -135,4 +135,5 @@
 {"remember_position","Remember song position","Music sources","0","bool","",0,0,false,Tier::regular,"After a restart, carry on with the song you were on, where you left it.","For the music folder, YouTube links, Plex and Subsonic. Spotify, Apple Music and TIDAL remember on their own."},
 {"speaker_bar_x","Speaker bar x","Wheel & appearance","0.4350","float","",0,1,false,Tier::ini,"Horizontal position of the progress bar on speaker screens."},
 {"speaker_bar_y","Speaker bar y","Wheel & appearance","0.2800","float","",0,1,false,Tier::ini,"Vertical position of the progress bar on speaker screens."},
-{"media_slider","Game media volume channel","Playback & volume","1","int","",-1,5,true,Tier::ini,"Internal mixer channel for the Media slider. Minus one disables the hook."}
+{"media_slider","Game media volume channel","Playback & volume","1","int","",-1,5,true,Tier::ini,"Internal mixer channel for the Media slider. Minus one disables the hook."},
+{"language","Language","Wheel & appearance","auto","choice","auto|en|zh-cn",0,0,true,Tier::regular,"Choose the language for menus, HUD cards and notifications.","Automatic follows your Windows display language. Restart the game after changing."}

@@ -1,5 +1,6 @@
 // Native pause entry and Settings host. Only game UI callbacks cross this bridge.
 #include "menu_pause_row.hpp"
+#include "i18n.hpp"
 #include "menu_native.hpp"
 #include "text_hook.hpp"
 #include "wheel_probe.hpp"
@@ -26,6 +27,7 @@ struct Event { unsigned kind,row; int value; unsigned token; };
 static_assert(sizeof(Wire)==64 && sizeof(Event)==16);
 extern "C" {
     bool cr_publish(const Wire*,size_t);
+    void cr_set_ui_labels(const char*,const char*,const char*);
     bool cr_install(uintptr_t,bool,bool);
     void cr_request_settings();
     bool cr_exit_sidebar_supported();
@@ -205,6 +207,12 @@ void install(LogFn log,const menu::Actions& actions,const vise_host_api_v1* host
     auto game=find_game_base();
     if(!game){log("native radio: game UI unavailable");return;}
     report=log;
+    {
+        const std::string radio_label = i18n::tr("sidebar.radio_settings", "Custom Radio Settings");
+        const std::string screen_title = i18n::tr("screen.title", "CUSTOM RADIO SETTINGS");
+        const std::string exit_label = i18n::tr("sidebar.exit_game", "Exit Game");
+        cr_set_ui_labels(radio_label.c_str(), screen_title.c_str(), exit_label.c_str());
+    }
     menu::NativePane model;
     model.open(actions);
     if(!publish(model))return;
@@ -267,7 +275,8 @@ bool service(menu::NativePane& model,const menu::Actions& actions,bool paused,bo
     if(was_paused && !paused)cr_cancel_sidebar_return();
     was_paused=paused;
     // service() runs on the game's script tick. Legacy hosts have no pending row.
-    const auto result=official.register_on_tick();
+    const std::string radio_label = i18n::tr("sidebar.radio_settings", "Custom Radio Settings");
+    const auto result=official.register_on_tick(false, radio_label);
     if(result==api15::PausePage::Result::failed){
         cr_log("VISE pause registration failed on first tick; using the pause-only compatibility panel.");
         shutdown();
@@ -276,7 +285,8 @@ bool service(menu::NativePane& model,const menu::Actions& actions,bool paused,bo
     }
     if(result==api15::PausePage::Result::added){
         cr_log("Custom Radio Settings registered via VISE pause_menu API on first script tick");
-        const auto extra=exit_page.register_on_tick(true);
+        const std::string exit_label = i18n::tr("sidebar.exit_game", "Exit Game");
+        const auto extra=exit_page.register_on_tick(true, exit_label);
         cr_set_exit_sidebar(extra==api15::PausePage::Result::added);
         if(extra==api15::PausePage::Result::added) cr_log("Exit Game registered with confirmation and focus check");
         if(extra==api15::PausePage::Result::failed) cr_log("Exit Game available in Advanced only");

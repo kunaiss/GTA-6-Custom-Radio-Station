@@ -87,6 +87,10 @@ jobs:
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           build/tests/Release/gta6cr_menu_tests.exe package/plugins/gta6-custom-radio/radio.ini
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          build/tests/Release/gta6cr_i18n_tests.exe package/plugins/gta6-custom-radio/lang
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python tools/check_i18n.py
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
           build/tests/Release/gta6cr_switch_raster.exe
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           build/tests/Release/gta6cr_station_controls.exe

@@ -1,5 +1,6 @@
 #pragma once
 #include "menu_native.hpp"
+#include "i18n.hpp"
 #include "menu_settings_layout.hpp"
 #include <windows.h>
 #include <algorithm>
@@ -179,17 +180,16 @@ private:
                 SendMessageW(list,LB_RESETCONTENT,0,0);
                 editing=!view.empty() && (view.back().flags&(Row::typing|Row::recording));
                 const bool child=!view.empty() && (view.back().flags&Row::child);
-                std::string name(menu::stock::tabs[t].title);
-                for(char& c:name)if(c>='a' && c<='z')c-=32;
+                std::string name=fm::i18n::tab_title_upper(t);
                 int chosen=0;
                 for(unsigned i=0;i<view.size();++i){
                     const auto& row=view[i];
                     if(row.tab!=name || bool(row.flags&Row::child)!=child)continue;
                     auto text=row.label;
-                    if(row.kind==Row::toggle)text+=row.current?"   On":"   Off";
+                    if(row.kind==Row::toggle)text+=row.current?"   "+i18n::tr("common.on","On"):"   "+i18n::tr("common.off","Off");
                     if(row.kind==Row::slider && text.find(": ")==std::string::npos)
                         text+="   "+std::to_string(row.minimum+row.current);
-                    if(!row.enabled)text+="   (locked)";
+                    if(!row.enabled)text+="   ("+i18n::tr("common.locked","locked")+")";
                     auto at=SendMessageW(list,LB_ADDSTRING,0,LPARAM(wide(text).c_str()));
                     if(at<0)continue;
                     SendMessageW(list,LB_SETITEMDATA,at,i);
@@ -231,23 +231,34 @@ private:
         wc.hbrBackground=GetSysColorBrush(COLOR_BTNFACE);
         wc.hCursor=LoadCursorW(nullptr,MAKEINTRESOURCEW(32512));
         if(!RegisterClassW(&wc))return;
-        panel=CreateWindowExW(WS_EX_TOOLWINDOW,wc.lpszClassName,L"Custom Radio Settings",
+        const std::wstring panel_title=wide(i18n::tr("sidebar.radio_settings","Custom Radio Settings"));
+        panel=CreateWindowExW(WS_EX_TOOLWINDOW,wc.lpszClassName,panel_title.c_str(),
             WS_POPUP|WS_BORDER,0,0,224,42,game,nullptr,wc.hInstance,nullptr);
         if(!panel){UnregisterClassW(wc.lpszClassName,wc.hInstance);return;}
         SetWindowLongPtrW(panel,GWLP_USERDATA,LONG_PTR(this));
+        HFONT ui_font=nullptr;
+        if(i18n::is_cjk())
+            ui_font=CreateFontW(-14,0,0,0,FW_NORMAL,FALSE,FALSE,FALSE,DEFAULT_CHARSET,OUT_DEFAULT_PRECIS,
+                                CLIP_DEFAULT_PRECIS,CLEARTYPE_QUALITY,DEFAULT_PITCH,L"Microsoft YaHei UI");
         auto add=[&](int id,const wchar_t* type,const wchar_t* text,DWORD style,int x,int y,int w,int h){
             HWND wnd=CreateWindowExW(0,type,text,WS_CHILD|style,x,y,w,h,panel,HMENU(INT_PTR(id)),wc.hInstance,nullptr);
-            SendMessageW(wnd,WM_SETFONT,WPARAM(GetStockObject(DEFAULT_GUI_FONT)),TRUE);
+            SendMessageW(wnd,WM_SETFONT,WPARAM(ui_font?ui_font:GetStockObject(DEFAULT_GUI_FONT)),TRUE);
             return wnd;
         };
-        add(launch,L"BUTTON",L"Custom Radio Settings  (F7)",WS_VISIBLE|WS_TABSTOP,0,0,221,39);
+        const std::wstring launch_label=panel_title+L"  (F7)";
+        add(launch,L"BUTTON",launch_label.c_str(),WS_VISIBLE|WS_TABSTOP,0,0,221,39);
         tabs=add(tab,L"COMBOBOX",L"",CBS_DROPDOWNLIST|WS_TABSTOP|WS_VSCROLL,12,12,612,232);
-        for(auto& t:menu::stock::tabs)SendMessageW(tabs,CB_ADDSTRING,0,LPARAM(wide(std::string(t.title)).c_str()));
+        for(size_t i=0;i<std::size(menu::stock::tabs);++i)
+            SendMessageW(tabs,CB_ADDSTRING,0,LPARAM(wide(fm::i18n::tab_title(i)).c_str()));
         list=add(40,L"LISTBOX",L"",LBS_NOTIFY|LBS_NOINTEGRALHEIGHT|WS_VSCROLL|WS_BORDER|WS_TABSTOP,12,46,612,212);
         description=add(41,L"STATIC",L"",SS_NOPREFIX,14,268,608,119);
         auto button=[&](int id,const wchar_t* text,int x,int w){add(id,L"BUTTON",text,WS_TABSTOP,x,397,w,34);};
-        button(less,L"-",12,42);button(more,L"+",60,42);button(select,L"Select",108,99);
-        button(reset,L"Restore default",213,130);button(all,L"Restore tab",349,122);button(back,L"Back",477,147);
+        const std::wstring sel=wide(i18n::tr("common.select","Select"));
+        const std::wstring rst=wide(i18n::tr("common.restore_default","Restore default"));
+        const std::wstring rst_tab=wide(i18n::tr("common.restore_tab","Restore tab"));
+        const std::wstring bk=wide(i18n::tr("common.back","Back"));
+        button(less,L"-",12,42);button(more,L"+",60,42);button(select,sel.c_str(),108,99);
+        button(reset,rst.c_str(),213,130);button(all,rst_tab.c_str(),349,122);button(back,bk.c_str(),477,147);
         while(!stopping && IsWindow(game) && IsWindow(panel)){
             MSG msg{};
             while(PeekMessageW(&msg,panel,0,0,PM_REMOVE)){
@@ -259,7 +270,7 @@ private:
             }
             hotkey(game);draw(game);Sleep(20);
         }
-        DestroyWindow(panel);UnregisterClassW(wc.lpszClassName,wc.hInstance);
+        DestroyWindow(panel);if(ui_font)DeleteObject(ui_font);UnregisterClassW(wc.lpszClassName,wc.hInstance);
     }
 };
 } // namespace fm::pause_row
