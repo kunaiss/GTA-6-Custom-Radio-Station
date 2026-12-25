@@ -47,9 +47,26 @@ if(MSVC)
 endif()
 
 add_library(gta6-custom-radio MODULE src/menu_ui.cpp src/menu_settings.cpp src/plugin.cpp src/menu_pause_row.cpp src/custom_logo.cpp src/logo_off.cpp src/radio_engine.cpp src/tags.cpp src/wheel_probe.cpp src/wheel_inject.cpp src/text_hook.cpp src/meta_hook.cpp src/song_hook.cpp src/overlay.cpp src/radio_volume_hook.cpp src/radio_objects.cpp src/game_audio.cpp src/real_station.cpp src/ds_pad.cpp src/spotify_capture.cpp src/youtube.cpp src/plex.cpp src/server_music.cpp src/subsonic.cpp src/spotify.cpp src/apple_music.cpp src/apple_uia.cpp src/world_mix.cpp src/loudness.cpp src/level.cpp src/mf_audio.cpp src/shell_tags.cpp src/lyrics.cpp src/cover_art.cpp src/unzip.cpp)
+# d2d1.dll stand-in for ffmpeg under Wine runners that lock the graphics DLLs to the game folder (see
+# src/wine_shim/d2d1.c). Built here, carried inside the ASI, written next to ffmpeg.exe only when ffmpeg can't start.
+add_library(gta6cr_wine_d2d1 SHARED src/wine_shim/d2d1.c)
+# "$<0:>" keeps the output in this one folder for every configuration (no Release\ under it).
+set_target_properties(gta6cr_wine_d2d1 PROPERTIES
+    OUTPUT_NAME "d2d1"
+    RUNTIME_OUTPUT_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}/wine_shim$<0:>"
+    LIBRARY_OUTPUT_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}/wine_shim$<0:>"
+    ARCHIVE_OUTPUT_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}/wine_shim$<0:>")
+if(MSVC)
+    target_compile_options(gta6cr_wine_d2d1 PRIVATE /GS- /O1)
+    target_link_options(gta6cr_wine_d2d1 PRIVATE /NODEFAULTLIB /ENTRY:StandInMain)
+endif()
+set(GTA6CR_WINE_D2D1 "${CMAKE_CURRENT_BINARY_DIR}/wine_shim/d2d1.dll")
+
 # Ship the station artwork inside the ASI, never over a user's logo.png.
 configure_file(src/custom_logo.rc.in custom_logo.rc @ONLY)
 target_sources(gta6-custom-radio PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/custom_logo.rc")
+add_dependencies(gta6-custom-radio gta6cr_wine_d2d1)
+set_source_files_properties("${CMAKE_CURRENT_BINARY_DIR}/custom_logo.rc" PROPERTIES OBJECT_DEPENDS "${GTA6CR_WINE_D2D1}")
 target_link_libraries(gta6-custom-radio PRIVATE vise::sdk_cpp radio_native radio_pause_reader gta6fm_decoders winmm winhttp bcrypt normaliz ole32 gdi32 user32 windowsapp windowscodecs oleaut32 version d3d11 dxgi mfplat mfreadwrite mfuuid propsys shell32)
 target_compile_features(gta6-custom-radio PRIVATE cxx_std_20)
 target_compile_definitions(gta6-custom-radio PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX _CRT_SECURE_NO_WARNINGS)

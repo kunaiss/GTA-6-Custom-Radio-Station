@@ -96,32 +96,6 @@ HANDLE open_nul()
     return h == INVALID_HANDLE_VALUE ? nullptr : h;
 }
 
-bool on_wine();
-
-// The environment the tools start with. Under Wine / Proton, runners often start the game with WINEDLLOVERRIDES
-// such as d3d11=n / dxgi=n (only the DXVK / vkd3d copies in the game folder). The tools inherit that, but their
-// folder has no such copies, and Wine's own d2d1.dll (which ffmpeg needs) loads d3d11: Windows then couldn't
-// start ffmpeg at all ("DLL not found", #147). So the tools get the graphics DLLs from Wine itself first.
-// Never on Windows (nullptr: the game's environment, unchanged).
-const wchar_t* tool_environment()
-{
-    static std::once_flag once;
-    static std::vector<wchar_t> env;
-    std::call_once(once, [] {
-        if (!on_wine()) return;
-        static const wchar_t kOverrides[] =
-            L"WINEDLLOVERRIDES=d3d8,d3d9,d3d10,d3d10_1,d3d10core,d3d11,d3d12,d3d12core,dxgi,ddraw,d3dcompiler_47=b,n";
-        wchar_t* all = GetEnvironmentStringsW();
-        if (!all) return;
-        for (const wchar_t* p = all; *p; p += wcslen(p) + 1)
-            if (_wcsnicmp(p, L"WINEDLLOVERRIDES=", 17) != 0) env.insert(env.end(), p, p + wcslen(p) + 1);
-        FreeEnvironmentStringsW(all);
-        env.insert(env.end(), kOverrides, kOverrides + wcslen(kOverrides) + 1);
-        env.push_back(0);
-    });
-    return env.empty() ? nullptr : env.data();
-}
-
 // Starts cmd hidden with the given standard handles (inheritable ones). Only these handles are
 // passed on, so two tools started at the same time never hold each other's pipes open. With a job,
 // the process (and what it starts) joins it before it runs.
@@ -147,12 +121,10 @@ HANDLE start_hidden(const std::wstring& cmd, HANDLE in, HANDLE out, HANDLE err, 
     si.lpAttributeList = attrs;
     PROCESS_INFORMATION pi{};
     std::wstring c = cmd;
-    const wchar_t* env = tool_environment();
-    const DWORD env_flag = env ? CREATE_UNICODE_ENVIRONMENT : 0;
     const BOOL ok = CreateProcessW(nullptr, c.data(), nullptr, nullptr, n ? TRUE : FALSE,
                                    CREATE_NO_WINDOW | priority | CREATE_SUSPENDED |
-                                       EXTENDED_STARTUPINFO_PRESENT | env_flag,
-                                   (LPVOID)env, g_tools.c_str(), &si.StartupInfo, &pi);
+                                       EXTENDED_STARTUPINFO_PRESENT,
+                                   nullptr, g_tools.c_str(), &si.StartupInfo, &pi);
     DeleteProcThreadAttributeList(attrs);
     if (!ok && n) {
         // Some Windows layers (older Wine / Proton) refuse the handle list: start it the plain way, which passes on
@@ -164,8 +136,8 @@ HANDLE start_hidden(const std::wstring& cmd, HANDLE in, HANDLE out, HANDLE err, 
         plain.hStdOutput = out;
         plain.hStdError = err;
         c = cmd;
-        if (CreateProcessW(nullptr, c.data(), nullptr, nullptr, TRUE, CREATE_NO_WINDOW | priority | CREATE_SUSPENDED | env_flag,
-                           (LPVOID)env, g_tools.c_str(), &plain, &pi)) {
+        if (CreateProcessW(nullptr, c.data(), nullptr, nullptr, TRUE, CREATE_NO_WINDOW | priority | CREATE_SUSPENDED,
+                           nullptr, g_tools.c_str(), &plain, &pi)) {
             static std::atomic<bool> told{false};
             if (!told.exchange(true)) L("youtube: started the tools without a handle list (this Windows layer refused it)");
             if (job) AssignProcessToJobObject(job, pi.hProcess);
@@ -532,94 +504,73 @@ void pause_ffmpeg_starts()
 }
 
 
-// The DLL names in a 64-bit exe's import list (pointers into the mapped file). -1 when it isn't one; cut = the list
-// couldn't be read to its end. Plain data only here (SEH: a damaged file mustn't crash the game).
-int import_names(const BYTE* base, uint64_t len, const char** names, int max, bool& cut)
+// Writes the d2d1.dll stand-in built into this mod (src/wine_shim) next to ffmpeg.exe. True when it's there.
+bool write_d2d1_stand_in()
 {
-    int n = 0;
-    cut = false;
-    __try {
-        const auto* dos = reinterpret_cast<const IMAGE_DOS_HEADER*>(base);
-        if (len < 0x400 || dos->e_magic != IMAGE_DOS_SIGNATURE || (uint64_t)dos->e_lfanew + 0x200 > len) return -1;
-        const auto* nt = reinterpret_cast<const IMAGE_NT_HEADERS64*>(base + dos->e_lfanew);
-        if (nt->Signature != IMAGE_NT_SIGNATURE || nt->OptionalHeader.Magic != IMAGE_NT_OPTIONAL_HDR64_MAGIC) return -1;
-        const IMAGE_SECTION_HEADER* sec = IMAGE_FIRST_SECTION(nt);
-        const WORD nsec = nt->FileHeader.NumberOfSections;
-        const DWORD rva = nt->OptionalHeader.DataDirectory[IMAGE_DIRECTORY_ENTRY_IMPORT].VirtualAddress;
-        // RVA -> file data
-        #define GTA6CR_AT(r, out) do { out = nullptr; for (WORD i_ = 0; i_ < nsec; ++i_) { \
-            const DWORD span_ = sec[i_].Misc.VirtualSize > sec[i_].SizeOfRawData ? sec[i_].Misc.VirtualSize : sec[i_].SizeOfRawData; \
-            if ((r) >= sec[i_].VirtualAddress && (r) < sec[i_].VirtualAddress + span_) { \
-                const uint64_t o_ = (uint64_t)(r) - sec[i_].VirtualAddress + sec[i_].PointerToRawData; \
-                if (o_ < len) out = base + o_; break; } } } while (0)
-        const BYTE* p = nullptr;
-        GTA6CR_AT(rva, p);
-        for (const auto* imp = reinterpret_cast<const IMAGE_IMPORT_DESCRIPTOR*>(p); imp && imp->Name; ++imp) {
-            if (n >= max) { cut = true; break; }
-            const BYTE* name = nullptr;
-            GTA6CR_AT(imp->Name, name);
-            if (!name || !memchr(name, 0, (size_t)std::min<uint64_t>(128, len - (uint64_t)(name - base)))) { cut = true; break; }
-            names[n++] = reinterpret_cast<const char*>(name);
-        }
-        #undef GTA6CR_AT
-    } __except (EXCEPTION_EXECUTE_HANDLER) {
-        cut = true;
-    }
-    return n;
+    const std::wstring dll = g_tools + L"\\d2d1.dll";
+    HMODULE self = nullptr;
+    GetModuleHandleExW(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT,
+                       reinterpret_cast<LPCWSTR>(&write_d2d1_stand_in), &self);
+    const HRSRC info = self ? FindResourceW(self, L"WINE_D2D1", MAKEINTRESOURCEW(10)) : nullptr;   // RCDATA
+    const HGLOBAL data = info ? LoadResource(self, info) : nullptr;
+    const void* bytes = data ? LockResource(data) : nullptr;
+    const DWORD size = info ? SizeofResource(self, info) : 0;
+    if (!bytes || !size) return false;
+    const std::wstring tmp = dll + L".new";
+    const HANDLE h = CreateFileW(tmp.c_str(), GENERIC_WRITE, 0, nullptr, CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL, nullptr);
+    if (h == INVALID_HANDLE_VALUE) return false;
+    DWORD wrote = 0;
+    bool ok = WriteFile(h, bytes, size, &wrote, nullptr) && wrote == size;
+    CloseHandle(h);
+    ok = ok && MoveFileExW(tmp.c_str(), dll.c_str(), MOVEFILE_REPLACE_EXISTING);
+    if (!ok) DeleteFileW(tmp.c_str());
+    return ok;
 }
 
-// Under Wine: does ffmpeg.exe start at all? When Windows can't start it (0xC0000135, a DLL it needs is missing:
-// #147 on a Wine 11 runner), the log names each DLL from its import list that can't be loaded here, and Wine's
-// DLL overrides, which can switch DLLs off. Once per game start.
+// ffmpeg's exit code for "ffmpeg -version" (0 = it starts), or 0xFFFFFFFF when it couldn't be run.
+DWORD ffmpeg_version_exit()
+{
+    std::string out, err;
+    DWORD code = 0;
+    if (!run(q(g_tools + L"\\ffmpeg.exe") + L" -hide_banner -version", out, 30000, &code, &err)) return 0xFFFFFFFF;
+    return code;
+}
+
+// Under Wine: does ffmpeg.exe start at all? Runners like vodka start the game with WINEDLLOVERRIDES such as
+// d3d11=n, dxgi=n, d3d10core=n, d3dcompiler_47=n: only the DXVK / vkd3d copies in the game folder may load.
+// ffmpeg inherits that (Wine reads it from the Linux environment, which the mod can't change for it), but it runs
+// from the tools folder, where those copies aren't. ffmpeg needs d2d1.dll (only for ARIB TV subtitles, which the
+// mod never uses), and Wine's d2d1 loads d3d10_1 -> d3d10core, dxgi, d3d11 and d3dcompiler_47: so Windows
+// couldn't start ffmpeg at all (0xC0000135, DLL not found), and no song, YouTube or radio stream, had sound (#147).
+// Then the small d2d1.dll stand-in built into this mod goes next to ffmpeg.exe (Wine loads it before its own, and
+// it needs nothing). Once per game start; never on Windows.
 void check_ffmpeg_starts()
 {
     static bool done = false;
     if (done || !on_wine()) return;
     done = true;
-    const std::wstring exe = g_tools + L"\\ffmpeg.exe";
-    std::string out, err;
-    DWORD code = 0;
-    if (!run(q(exe) + L" -hide_banner -version", out, 30000, &code, &err)) {
-        L("youtube: couldn't run ffmpeg -version (Windows error %lu)", GetLastError());
-        return;
-    }
-    if (code == 0) {
-        L("youtube: ffmpeg starts fine here (Wine, with Wine's own graphics DLLs for the tools)");
-        return;
+    DWORD code = ffmpeg_version_exit();
+    if (code == 0) return;
+    if (code == 0xC0000135) {
+        wchar_t ov[2048] = {};
+        if (GetEnvironmentVariableW(L"WINEDLLOVERRIDES", ov, 2047))
+            L("youtube: WINEDLLOVERRIDES=%s", narrow(ov).c_str());
+        if (write_d2d1_stand_in()) {
+            code = ffmpeg_version_exit();
+            if (code == 0) {
+                g_ffmpeg_pause_until = 0;
+                L("youtube: ffmpeg couldn't start under this runner's DLL overrides (Wine's d2d1.dll needs the "
+                  "graphics DLLs they lock to the game folder); put the mod's d2d1.dll next to ffmpeg.exe, and "
+                  "ffmpeg starts now");
+                return;
+            }
+        } else {
+            L("youtube: couldn't write the mod's d2d1.dll next to ffmpeg.exe");
+        }
     }
     if (code == 0xC0000135) pause_ffmpeg_starts();
-    L("youtube: ffmpeg doesn't start here (exit code 0x%08lX)%s%s", (unsigned long)code, err.empty() ? "" : ": ",
-      tool_error(err).c_str());
-    wchar_t ov[2048] = {};
-    if (GetEnvironmentVariableW(L"WINEDLLOVERRIDES", ov, 2047))
-        L("youtube: WINEDLLOVERRIDES=%s", narrow(ov).c_str());
-    const HANDLE f = CreateFileW(exe.c_str(), GENERIC_READ, FILE_SHARE_READ, nullptr, OPEN_EXISTING, 0, nullptr);
-    if (f == INVALID_HANDLE_VALUE) return;
-    LARGE_INTEGER size{};
-    GetFileSizeEx(f, &size);
-    const HANDLE m = CreateFileMappingW(f, nullptr, PAGE_READONLY, 0, 0, nullptr);
-    CloseHandle(f);
-    const auto* base = m ? static_cast<const BYTE*>(MapViewOfFile(m, FILE_MAP_READ, 0, 0, 0)) : nullptr;
-    if (m) CloseHandle(m);
-    if (!base) return;
-    const uint64_t len = (uint64_t)size.QuadPart;
-    const char* names[200];
-    bool cut = false;
-    const int count = import_names(base, len, names, 200, cut);
-    std::string missing;
-    for (int i = 0; i < count; ++i) {
-        const HMODULE h = LoadLibraryA(names[i]);
-        if (h) { FreeLibrary(h); continue; }
-        char one[200];
-        snprintf(one, sizeof one, "%s%.120s (error %lu)", missing.empty() ? "" : ", ", names[i], GetLastError());
-        missing += one;
-    }
-    if (count < 0) missing = "(couldn't read ffmpeg.exe's DLL list)";
-    else if (cut) missing += missing.empty() ? "(couldn't read all of ffmpeg.exe's DLL list)" : " (couldn't read the rest)";
-    const int checked = count;
-    UnmapViewOfFile(base);
-    if (missing.empty()) L("youtube: all %d DLLs ffmpeg.exe asks for load in the game; something else stops it", checked);
-    else L("youtube: DLLs ffmpeg.exe needs that this Wine can't load: %s", missing.c_str());
+    if (code == 0xFFFFFFFF) L("youtube: couldn't run ffmpeg -version");
+    else L("youtube: ffmpeg doesn't start here (exit code 0x%08lX)", (unsigned long)code);
 }
 
 bool ensure_tools()
