@@ -1,0 +1,249 @@
+[18:32:34] custom-radio: session started
+[18:32:34] custom-radio: GTA6 Custom Radio 2.0.4, game started by Z:\home\kabooma\Applications\vodka\vodka.exe
+[18:32:34] custom-radio: running under Wine 11.0
+[18:32:34] vise: VISE 0.9.10 (vise_core.dll has no version, vise-bundle.json 0.9.10) in Z:\home\kabooma\Applications\vodka
+[18:32:34] vise: its plugins here: vise-luau ?, vise-textures ?, vise-vfs ?
+[18:32:34] vise: picture site asset (game+4037A10): FF 25 00 00 00 00 90 E7 C0 F7 FF 6F 00 00 90 4D 89 CE 4C 89 -> jumps to vise_core.dll+12E790
+[18:32:34] vise: picture site ready (game+13B8A20): FF 25 00 00 00 00 40 2F C1 F7 FF 6F 00 00 90 90 90 90 90 8B -> jumps to vise_core.dll+132F40
+[18:32:34] vise: picture site size (game+15BE960): FF 25 00 00 00 00 B0 31 C1 F7 FF 6F 00 00 90 74 55 48 89 CE -> jumps to vise_core.dll+1331B0
+[18:32:34] custom-radio: Spotify levels (call 15, dialogue 25, cutscene 20)
+[18:32:34] custom-radio: parked Spotify early fade, range 35.0 m, outside 70%
+[18:32:34] club lights: ready (the game's lights and dancers can follow the beat of your music)
+[18:32:34] club lights: dancers ready
+[18:32:34] club lights: calm and wild parts ready
+[18:32:34] native radio: on (Custom is a station of its own: own track, song and decoder); 90 native stations
+[18:32:34] custom-radio: game audio requested 1, attached 1, auto car 0, tap count 2
+[18:32:34] places: clubs, bars and shops with fixed music can play your stations too (place_music=1), not during a mission
+[18:32:34] places: speakers ready, interiors ready
+[18:32:34] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any)
+[18:32:34] world mix: Custom: about 10.00% of the picks for cars and 10.00% for places
+[18:32:34] custom-radio: 0 music files, mode=wheel, data folder Z:\home\kabooma\Applications\vodka\plugins\gta6-custom-radio
+[18:32:34] custom-radio: Custom starts on its last source: YouTube 1
+[18:32:34] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[18:32:34] controller: no PlayStation controller found yet (keeps looking)
+[18:32:34] custom-radio: 2 source(s) switched off (Your sources)
+[18:32:34] stations: separate_stations=0: Custom holds all your sources (as always); stations\ folders are not on the wheel
+[18:32:34] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[18:32:34] radios: watching the game's radio objects (hook at game+4BF73E0)
+[18:32:34] custom-radio: remembered: last choice Custom
+[18:32:34] logo: using bundled CUSTOM artwork as Custom's logo
+[18:32:34] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[18:32:34] youtube: first use: downloading the tools YouTube needs (about 150 MB, once)
+[18:32:34] youtube: downloading yt-dlp (unpacked build, for Wine / Proton) ...
+[18:32:34] native radio: VISE 0.9 or newer; using the radio's own pause row
+[18:32:34] native radio: sharing pause commands with VISE (verified UI handler)
+[18:32:34] native radio: registered Settings callbacks, 111 rows
+[18:32:34] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[18:32:46] places: interior with a list 00008982: plays station 9B76AC83
+[18:32:46] places: interior with a list 00008981: plays station C93A6878
+[18:32:47] overlay: game picture 3840x2160, game window 3840x2160
+[18:32:47] controller: reading 1 controller(s) through the runner's SDL3
+[18:32:47] logo: Custom's logo comes from VISE's pictures
+[18:32:47] song: entity station lookup found; song lines follow each radio's station exactly
+[18:32:47] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[18:32:47] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[18:32:47] world mix: the game's station list picker answers the mod's own station lists (tuning by name)
+[18:32:47] text: template +00: 00006ffff2c41a20 0000001030762c72
+[18:32:47] text: template +10: 00006ffff2c41a20 0000001030762c8d
+[18:32:47] text: template +20: 00006ffff2c41a20 0000001030762c97
+[18:32:47] text: template +30: 00006ffff2c41a20 0000001030762dac
+[18:32:47] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[18:32:47] text: Custom label F60CF1EA now reads "Custom"
+[18:32:47] custom-radio: Custom text label check: exists
+[18:32:47] wheel: obj 18ca78430 count 141 wheel 22
+[18:32:47] wheel: tpl +000: 105449af01000000 0e00000000000000 2000000001000000 305449af01000000
+[18:32:47] wheel: tpl +020: 3036ef6701000000 ffff010000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +040: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +060: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +080: 0000000000000000 000080bf000080bf 3074c7f2ff6f0000 0000000000000000
+[18:32:47] wheel: tpl +0A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +0C0: 0000000000000000 0000000000000000 0500000000000000 0000000000000000
+[18:32:47] wheel: tpl +0E0: 0000000000000000 ffff010000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +100: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +120: 0a0000000a000000 0000000000000000 be35ecd778adb47c cec96998bc77ef9d
+[18:32:47] wheel: tpl +140: aa2c9c1d2faeb08d a9fecd766290aa96 d9d0f926a93699a6 00000000ffffffff
+[18:32:47] wheel: tpl +160: 7f00000000000000 0000000000000000 00000000e8030000 0000000000000000
+[18:32:47] wheel: tpl +180: 0000000000000000 0100000000000000 a85549af01000000 0000000000000000
+[18:32:47] wheel: tpl +1A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +1C0: 2400000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +1E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +200: 0000000000000000 000080bf000080bf 3074c7f2ff6f0000 0000000000000000
+[18:32:47] wheel: tpl +220: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +240: 0000000000000000 0000000000000000 0500000000000000 ffffffff00000000
+[18:32:47] wheel: tpl +260: 0100000000000000 805649af01000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[18:32:47] wheel: tpl +2A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +2C0: 0000000000000000 000080bf000080bf 3074c7f2ff6f0000 0000000000000000
+[18:32:47] wheel: tpl +2E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +300: 0000000000000000 0000000000000000 0500000000000000 0000000000000000
+[18:32:47] wheel: tpl +320: 0000000000000000 ffff010000000000 ffffffff00000000 0000000000000000
+[18:32:47] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +360: 80f0fe8d01000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +380: 78a1fd8d01000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 0034bbae01000000
+[18:32:47] wheel: tpl +3C0: 0b00000000000000 0700000000000001 f0b92eaf01000000 1d00000000000000
+[18:32:47] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +400: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +440: 0000000000000000 0000000000000000 00000000ff6f0000 0000000000000000
+[18:32:47] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +480: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +4A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +600: 0000000007000000 0000000000000000 0700000000000000 23e9f255ffffffff
+[18:32:47] wheel: tpl +620: 00000000671e3643 0000000000000000 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000000000000 0000000000000000
+[18:32:47] wheel: tpl +660: 705a49af00010000 7006000000000104 0000000000000000 0000000000000000
+[18:32:47] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[18:32:47] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[18:32:47] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[18:32:47] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[18:32:47] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[18:32:47] wheel: clone 000000007EA90000 (F60CF1EA) from template 1af495410 (4 self-pointers rebased, asset 224 bytes)
+[18:32:47] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[18:32:47] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[18:32:47] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010104f7b400
+[18:32:47] wheel: obj +020: c0d948af01000000 0000000028f7b400 10ed48af01000000 0100000048f7b400
+[18:32:47] wheel: F60CF1EA's logo is the new texture 55930B4670EDF6AB
+[18:32:47] wheel: ui table 1a9dbb2b0 count 24 capacity 24
+[18:32:47] wheel: ui table moved to 000000007EAA0000 with a F60CF1EA record (label F60CF1EA) ok
+[18:32:47] spotify: follow car radio power OFF (parked fade)
+[18:32:47] custom-radio: on foot, no car radio to restore; the restore wait is over
+[18:32:47] radio HUD: for VISE's overlay: body font ready, heading font ready, 41 button pictures
+[18:32:47] game-sound: Custom set to songs only (no ads or talk segments)
+[18:32:47] radiovol: game volume sliders 8 6 10 10 10 0
+[18:32:47] native radio: Custom gets its own shuffle bag (18 slots)
+[18:32:47] native radio: Custom gets its own track table
+[18:32:47] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[18:32:47] radio HUD: renderer=window
+[18:32:47] places: list 02600482: plays station A7E0B216
+[18:32:48] youtube: ... 20 MB
+[18:32:48] radios: radio object 000200226B2DB9B0: off (station 00000000)
+[18:32:49] radio HUD: VISE overlay bound (HUD callback)
+[18:32:49] radio HUD: VISE can't read the HUD's fonts here; the HUD uses its own windows
+[18:32:49] bar: watching the swap chain's size (VISE's overlay draws in it)
+[18:32:50] places: speaker 000008EB: station 9B76AC83 stays
+[18:32:50] youtube: yt-dlp ready (unpacked build)
+[18:32:50] youtube: downloading deno ...
+[18:33:01] youtube: ... 20 MB
+[18:33:08] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[18:33:08] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[18:33:09] native radio: sidebar: radio action accepted
+[18:33:09] native radio: sidebar: launching radio tabs
+[18:33:10] native radio: opening Custom Radio Settings
+[18:33:13] native radio: radio context changed: 3 visible rows
+[18:33:13] youtube: ... 40 MB
+[18:33:15] native radio: radio context changed: 9 visible rows
+[18:33:16] youtube: deno unpacked by the mod (Windows' tar.exe isn't here)
+[18:33:16] youtube: deno ready
+[18:33:16] youtube: downloading ffmpeg ...
+[18:33:23] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[18:33:23] custom-radio: car radio off
+[18:33:23] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[18:33:23] radios: radio object 000200226B2DB9B0: off, on Custom (station F60CF1EA)
+[18:33:24] youtube: ... 20 MB
+[18:33:26] youtube: ... 40 MB
+[18:33:26] custom-radio: car radio on
+[18:33:26] custom-radio: music runs (car 1, left car 0, speaker 0, place 0, passing 0, paused 0)
+[18:33:26] native radio: Custom's track starts (sound 002FFE96)
+[18:33:27] native radio: Custom's track starts (sound 002FFE96)
+[18:33:27] native radio: Custom's track starts (sound 002FFE96)
+[18:33:27] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[18:33:27] native radio: Custom's voice playing
+[18:33:27] radios: radio object 000200226B2DB9B0: on, on Custom (station F60CF1EA)
+[18:33:28] radio HUD: car enter, quick-select shown, last query 29 ms ago
+[18:33:28] bar: shown
+[18:33:28] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[18:33:29] native radio: a voice of station buffer 0 has waited 2 s for music (0.00 s ready)
+[18:33:30] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[18:33:30] bar: hidden
+[18:33:32] youtube: ... 60 MB
+[18:33:34] native radio: 0 s of music played; music in 0.0/s, taken 0.0/s (+0.000%); cushion 0.00 s, rebuilt 0, waiting pumps 1350; lowest game buffer 0 bytes, short pumps 0, cushion used 0
+[18:33:34] club lights: your music now: no beat found, a normal part
+[18:33:37] youtube: ... 80 MB
+[18:33:46] youtube: ... 100 MB
+[18:33:52] youtube: ... 120 MB
+[18:33:58] youtube: ... 140 MB
+[18:34:09] youtube: ... 160 MB
+[18:34:16] youtube: ... 180 MB
+[18:34:25] youtube: ffmpeg unpacked by the mod (Windows' tar.exe isn't here)
+[18:34:25] youtube: ffmpeg ready
+[18:34:26] youtube: Windows can't start ffmpeg here; trying again in a minute (not for every song)
+[18:34:26] youtube: ffmpeg doesn't start here (exit code 0xC0000135)
+[18:34:26] youtube: WINEDLLOVERRIDES=xinput1_4=n,b;d3dcompiler_47=n;steam.exe=b;dotnetfx35.exe=b;dotnetfx35setup.exe=b;beclient.dll=b,n;beclient_x64.dll=b,n;winebth.sys=d;opencl=n,d;d3d11=n;d3d10core=n;d3d9=n;dxgi=n;d3d8=n;d3d12=n;d3d12core=n;nvapi64=n;nvofapi64=n;nvapi=n;nvcuda=b;ddraw=n,b;lsteamclient=d
+[18:34:26] youtube: all 46 DLLs ffmpeg.exe asks for load in the game; something else stops it
+[18:34:26] youtube: reading https://music.youtube.com/playlist?list=PLP5DIDDuDrEI&si=vLgevZNmZivQDLEM&drli=1
+[18:34:31] youtube: 341 song(s) in https://music.youtube.com/playlist?list=PLP5DIDDuDrEI&si=vLgevZNmZivQDLEM&drli=1
+[18:34:31] level: background measuring done: 0 songs in 0 s (some couldn't be read)
+[18:34:32] custom-radio: skipped Find My Way (couldn't play it)
+[18:34:32] level: Gringo the MC - Superman: not measured yet (measuring it now)
+[18:34:32] custom-radio: [YouTube 1] Gringo the MC - Superman
+[18:34:32] custom-radio: wheel label now shows songs, e.g. "Custom"
+[18:34:32] cover: no picture for Gringo the MC - Superman
+[18:34:34] native radio: 0 s of music played; music in 0.0/s, taken 0.0/s (+0.000%); cushion 0.00 s, rebuilt 0, waiting pumps 11184; lowest game buffer 0 bytes, short pumps 0, cushion used 0
+[18:34:34] club lights: your music now: no beat found, a normal part
+[18:34:42] youtube: saved W0JhxOyCO0U in 11.5 s (3.6 MiB)
+[18:34:46] song: the radio wheel now gets Custom's song / artist lines
+[18:34:46] radio HUD: car enter, quick-select shown, last query 24 ms ago
+[18:34:46] bar: shown
+[18:34:47] level: background measuring done: 0 songs in 0 s (some couldn't be read)
+[18:34:48] radio HUD: car exit, quick-select unknown, last query 34 ms ago
+[18:34:48] bar: hidden
+[18:34:51] radio HUD: car enter, quick-select shown, last query 28 ms ago
+[18:34:51] bar: shown
+[18:34:51] custom-radio: car radio off
+[18:34:51] bar: hidden
+[18:34:51] native radio: a voice of station buffer 0 ended after 84.8 s (waiting for music; position 2864126 of 481352000; 0.00 s of music ready)
+[18:34:51] native radio: ... it had waited 84.8 s for music
+[18:34:52] radios: radio object 000200226B2DB9B0: off, on Custom (station F60CF1EA)
+[18:34:53] native radio: Custom's voice stopped
+[18:34:53] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[18:34:53] custom-radio: car radio on
+[18:34:53] bar: shown
+[18:34:53] card: [Custom] Superman - Gringo the MC (station)
+[18:34:53] custom-radio: music runs (car 1, left car 0, speaker 0, place 0, passing 0, paused 0)
+[18:34:53] native radio: Custom's track starts (sound 002FFE96)
+[18:34:53] native radio: Custom's track starts (sound 002FFE96)
+[18:34:53] radios: radio object 000200226B2DB9B0: on, on Custom (station F60CF1EA)
+[18:34:53] native radio: Custom's track starts (sound 002FFE96)
+[18:34:54] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[18:34:54] native radio: Custom's voice playing
+[18:34:54] custom-radio: [YouTube 1] Gringo the MC - Superman didn't play (YouTube refused it, or it's unavailable)
+[18:34:54] level: Sam Hunt - Outskirts: not measured yet (measuring it now)
+[18:34:54] custom-radio: [YouTube 1] Sam Hunt - Outskirts
+[18:34:54] card: [Custom] Outskirts - Sam Hunt (update)
+[18:34:54] cover: no picture for Sam Hunt - Outskirts
+[18:34:54] youtube: saved VRa6rTRI04g in 11.4 s (2.4 MiB)
+[18:34:56] native radio: a voice of station buffer 0 has waited 2 s for music (0.00 s ready)
+[18:34:56] radio HUD: car exit, quick-select unknown, last query 35 ms ago
+[18:34:56] bar: hidden
+[18:34:56] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[18:34:57] radio HUD: car enter, quick-select shown, last query 31 ms ago
+[18:34:57] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[18:34:58] bar: shown
+[18:34:58] radio HUD: car exit, quick-select unknown, last query 34 ms ago
+[18:34:59] bar: hidden
+[18:35:02] radio HUD: car enter, quick-select shown, last query 28 ms ago
+[18:35:02] bar: shown
+[18:35:03] radio HUD: car exit, quick-select unknown, last query 34 ms ago
+[18:35:04] bar: hidden
+[18:35:05] custom-radio: [YouTube 1] Sam Hunt - Outskirts didn't play (YouTube refused it, or it's unavailable)
+[18:35:05] level: Kane Brown - Heaven: not measured yet (measuring it now)
+[18:35:05] custom-radio: [YouTube 1] Kane Brown - Heaven
+[18:35:05] cover: no picture for Kane Brown - Heaven
+[18:35:05] youtube: saved tnAeU-bnUiU in 11.4 s (3.0 MiB)
+[18:35:07] radio HUD: car enter, quick-select shown, last query 30 ms ago
+[18:35:07] bar: shown
+[18:35:08] radio HUD: car exit, quick-select unknown, last query 37 ms ago
+[18:35:08] bar: hidden
+[18:35:09] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[18:35:11] native radio: Custom's voice stopped
