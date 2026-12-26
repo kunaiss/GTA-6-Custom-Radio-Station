@@ -5213,12 +5213,13 @@ void VISE_CALL on_tick(void*, double dt)
     // Choose again on a source switch, even when a call is already in progress.
     const bool spotify_source = g_spotify_station >= 0 && g_engine.station_index() == g_spotify_station;
     const bool enhanced = spotify_source && g_cfg.wheel_mode;
+    static auto last_route = fm::SpotifyRoute::idle;
     const auto route = fm::SpotifyRoute::choose(enhanced, g_game_sound, in_vehicle, selected,
         g_radio_on_last == 1 && g_last_station_hash == fm::kCustomHash,
-        src_kind == 1, parked_custom, g_engine.spotify_fallback(), follow_power);
+        src_kind == 1, parked_custom, g_engine.spotify_fallback(), follow_power)
+        .during_exit(last_route, exitY.secondBy != 0);
     // Publish the route after the physical speaker levels below.
     const bool direct_output = !follow_power && (!g_game_sound || route.local_audio());
-    static auto last_route = fm::SpotifyRoute::idle;
     const auto audible_route = (selected && in_vehicle) || outside || heard ? route.kind : fm::SpotifyRoute::idle;
     if (last_route != audible_route) {
         last_route = audible_route;

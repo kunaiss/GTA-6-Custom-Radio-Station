@@ -5,7 +5,40 @@
 #include <cstdio>
 #include <cmath>
 using R = fm::SpotifyRoute;
+
+static void test_exit_handoff() {
+    ExitGesture gesture;
+    fm::SpotifyHandoff handoff;
+    auto last = R::native;
+    auto step = [&](uint64_t now, bool tap, bool seated, bool was_custom) {
+        const bool keep = gesture.update(now, tap, seated, false, was_custom, true);
+        const auto route = R::choose(true, true, seated, seated && keep, false,
+                                     !seated && keep, false, false)
+                               .during_exit(last, gesture.secondBy != 0);
+        last = keep ? route.kind : R::idle;
+        return handoff.update(now, route.force_direct(), keep, false, now - 80, false);
+    };
+    using H = fm::SpotifyHandoff;
+    // Power goes off before the player leaves the seat. A single tap
+    // must never start the parked speaker, even briefly.
+    assert(step(1000, true, true, true) == H::idle);
+    assert(step(1200, false, false, false) == H::idle);
+    assert(step(1550, false, false, false) == H::idle);
+    assert(step(1551, false, false, false) == H::idle && last == R::idle);
+
+    // A second tap still works on foot at the 550 ms boundary.
+    last = R::native;
+    assert(step(2000, true, true, true) == H::idle);
+    assert(step(2550, true, false, false) == H::start);
+    const auto local = R{R::bridge};
+    assert(local.during_exit(R::native, false).force_direct());
+    assert(local.during_exit(R::bridge, true).force_direct());
+    assert(R{R::direct}.during_exit(R::native, true).kind == R::direct);
+    assert(R{R::fallback}.during_exit(R::native, true).kind == R::fallback);
+}
+
 int main() {
+    test_exit_handoff();
     using T = fm::SpotifyParkingTimer;
     T timer;
     assert(T::retain(false,false,true,true,false,false));

@@ -50,6 +50,12 @@ struct SpotifyRoute {
     Kind kind = idle;
     bool force_direct() const { return kind == bridge; }
     bool local_audio() const { return kind == direct || kind == bridge || kind == fallback; }
+    // A single Y can cut radio power before the player leaves the seat.
+    // Keep the native feed until the second tap confirms outside playback.
+    SpotifyRoute during_exit(Kind previous, bool waiting_for_tap) const {
+        if (waiting_for_tap && previous == native && kind == bridge) return {native};
+        return *this;
+    }
     const char* label() const {
         switch (kind) {
         case native: return "Custom game audio requested";
