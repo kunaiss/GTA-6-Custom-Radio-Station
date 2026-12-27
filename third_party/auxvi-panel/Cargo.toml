@@ -1,0 +1,22 @@
+[package]
+name = "auxvi-panel"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-only"
+description = "AuxVI's cover library under GTA VI's radio wheel, as a small library for other radio mods."
+repository = "https://github.com/MenfaMAN/auxvi"
+publish = false
+
+[lib]
+crate-type = ["staticlib", "rlib"]
+
+[profile.release]
+panic = "abort"
+
+# The tests paint whole pages.
+[profile.test]
+opt-level = 2
+
+[dependencies]
+# Reads the shapes of letters out of the PC's own font files.
+ttf-parser = "0.25"

@@ -116,6 +116,10 @@ public:
     void heartbeat();                 // called every game tick; audio pauses if ticks stop (game paused)
     void set_tracks(int station, std::vector<YtTrack> tracks);   // a YouTube station's songs (any thread)
     int track_list_state(int station); // 0 checking, 1 ready, 2 failed
+    std::shared_ptr<const std::vector<YtTrack>> track_list(int station);   // its songs now (null = still checking)
+    // Plays this song of a source (its file, or its YouTube / server id) from its start. The source's own order goes on
+    // from it; with shuffle, a new round begins with it (in Local Music the rest of its folder comes first).
+    bool play_song(int station, std::wstring song);
     // A new list of local music files (any thread): new songs join the play order at random places among
     // the ones not played yet, removed ones drop out, the song playing goes on.
     void set_files(std::vector<std::wstring> files);
@@ -227,6 +231,8 @@ private:
     double resume_pos_ = 0;
     int cur_station_ = -1;
     std::wstring cur_song_;
+    int pick_station_ = -1;      // play_song, until the worker has it
+    std::wstring pick_song_;
     bool is_stream(int i) const { return i >= 0 && i < count() && !stations_[i].url.empty() && !stations_[i].youtube; }
     bool is_spotify(int i) const { return i >= 0 && i < count() && stations_[i].media != 0; }
 };

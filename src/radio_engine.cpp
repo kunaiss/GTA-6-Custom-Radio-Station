@@ -982,6 +982,24 @@ int RadioEngine::track_list_state(int station)
     return yt_[station]->empty() ? 2 : 1;
 }
 
+std::shared_ptr<const std::vector<YtTrack>> RadioEngine::track_list(int station)
+{
+    std::lock_guard<std::mutex> lk(yt_mu_);
+    return station >= 0 && station < (int)yt_.size() ? yt_[station] : nullptr;
+}
+
+bool RadioEngine::play_song(int i, std::wstring song)
+{
+    if (i < 0 || i >= count() || station_off(i)) return false;
+    std::lock_guard<std::mutex> lk(resume_mu_);   // the worker takes the song together with this station change
+    pick_station_ = i;
+    pick_song_ = std::move(song);
+    track_cmd_ = 0;
+    if (station_.exchange(i) != i) requested_media_ = -1;
+    station_gen_++;
+    return true;
+}
+
 void RadioEngine::set_files(std::vector<std::wstring> files)
 {
     std::lock_guard<std::mutex> lk(files_mu_);
@@ -1534,6 +1552,37 @@ void RadioEngine::worker()
         } else if (selecting && (shuffle_changed || latest != tracks)) {
             tracks = latest;
             reshuffle(true);
+        }
+        if (selecting) {
+            std::wstring picked;   // play_song: this one now, from its start
+            {
+                std::lock_guard<std::mutex> lk(resume_mu_);
+                if (pick_station_ == st && station_gen_.load() == gen) {
+                    picked.swap(pick_song_);
+                    pick_station_ = -1;
+                    if (resume_station_ == st) resume_song_.clear();
+                }
+            }
+            if (!picked.empty()) {
+                const bool shuffled = source_shuffle(st);
+                if (shuffled) reshuffle();
+                size_t at = 0;
+                while (at < order.size() && song_key(st, at) != picked) ++at;
+                if (at < order.size()) {
+                    back_s = -1;
+                    away_s = clock_skip_s = 0; clock_walk = 0;
+                    order_pos = at;
+                    if (shuffled) {
+                        std::swap(order[0], order[at]);
+                        order_pos = 0;
+                        if (!stations_[st].youtube) {
+                            const auto in = [&](size_t i) { return files_[i].substr(0, files_[i].find_last_of(L'\\')); };
+                            const std::wstring folder = in(order[0]);
+                            std::stable_partition(order.begin() + 1, order.end(), [&](size_t i) { return in(i) == folder; });
+                        }
+                    }
+                }
+            }
         }
         if (!src || gen != src_gen || st != src_station) {
             const bool user_change = src && (gen != src_gen || st != src_station);

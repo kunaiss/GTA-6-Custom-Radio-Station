@@ -61,4 +61,13 @@ private:
     std::unordered_map<std::string, std::shared_ptr<const CoverImage>> mem_;
 };
 
+// A cover as a square of side x side pixels (RGBA, rows top to bottom), cut from the middle of its picture. False: there
+// is none. The calling thread must have COM initialized, and waits for the read.
+// Of a song's file: the picture in its own tags, else the one in its folder (cover.jpg, folder.png, ...);
+// folder_first: the other way round.
+bool cover_square(const std::wstring& file, int side, bool folder_first, std::vector<uint8_t>& rgba);
+bool cover_square(const std::vector<uint8_t>& picture, int side, std::vector<uint8_t>& rgba);
+// Of a picture file. tall: how much of its height the picture itself fills, the rest being bars above and below it.
+bool cover_square_picture(const std::wstring& file, int side, float tall, std::vector<uint8_t>& rgba);
+
 } // namespace fm

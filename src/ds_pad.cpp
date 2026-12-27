@@ -34,6 +34,7 @@ Kind kind_of(USHORT pid)
 std::atomic<bool> g_run{false};
 std::thread g_thread;
 std::atomic<uint32_t> g_state{0};                  // buttons | lt << 16 | rt << 24
+std::atomic<uint16_t> g_right{0};                  // the right stick: x | y << 8, as the controller sends them
 std::atomic<unsigned long long> g_state_ms{0};
 LogFn g_log = nullptr;
 
@@ -76,6 +77,8 @@ bool parse(Kind k, const uint8_t* r, DWORD n)
     }
     const uint32_t s = map_buttons(r[b0], r[b1]) | (uint32_t)r[lt] << 16 | (uint32_t)r[rt] << 24;
     g_state.store(s, std::memory_order_relaxed);
+    const size_t rx = (std::min)(b0, lt) - 2;   // in every layout the right stick comes right before these
+    g_right.store((uint16_t)(r[rx] | r[rx + 1] << 8), std::memory_order_relaxed);
     g_state_ms.store(GetTickCount64(), std::memory_order_relaxed);
     return true;
 }
@@ -182,6 +185,16 @@ bool ds_pad_state(uint16_t* buttons, uint8_t* lt, uint8_t* rt)
     *buttons = (uint16_t)s;
     *lt = (uint8_t)(s >> 16);
     *rt = (uint8_t)(s >> 24);
+    return true;
+}
+
+bool ds_pad_right_stick(int16_t* x, int16_t* y)
+{
+    const unsigned long long t = g_state_ms.load(std::memory_order_relaxed);
+    if (!t || GetTickCount64() - t > 1000) return false;
+    const int s = g_right.load(std::memory_order_relaxed);
+    *x = (int16_t)(((s & 0xFF) - 128) * 256);
+    *y = (int16_t)((127 - (s >> 8)) * 256);   // the controller sends less for up
     return true;
 }
 

@@ -50,6 +50,7 @@
 #include "lyrics.hpp"
 #include "cover_art.hpp"
 #include "wheel_hold.hpp"
+#include "auxvi_panel.hpp"
 
 #include <vise_game.hpp>
 #include "spotify_game_signals.hpp"
@@ -190,6 +191,7 @@ struct Config {
     std::string lyrics_font;                          // font face; empty = Segoe UI / Microsoft YaHei UI
     bool cover_art = true;                            // the song's cover picture on the "Now playing" card
     int wheel_cover = 1;    // the song's cover on the wheel (#145): 0 off, 1 stations without a logo, 2 every station
+    bool auxvi_panel = true;                          // your music as covers under the open wheel (auxvi_panel.cpp)
     bool wheel_volume = true;                         // Y/B on the open radio wheel = volume
     bool show_controls = true;                        // controls box in the bottom-left while the wheel is open
     int button_names = 0;                             // 0 = from the controller in use, 1 = PlayStation, 2 = Xbox
@@ -481,6 +483,12 @@ const char kDefaultIni[] =
     "; wheel_cover: the playing song's cover as the station's picture on the radio wheel (VISE 0.9 and newer).\n"
     "; 1 = on stations without a logo of their own (Custom with the CUSTOM artwork), 2 = on every station, 0 = off\n"
     "wheel_cover=1\n"
+    ";\n"
+    "; auxvi_panel: while you hold the radio wheel open on Custom, your music shows under it as covers: your folders,\n"
+    "; YouTube links, Plex and Subsonic playlists. Right stick down goes in, the stick moves, A opens and plays, B goes\n"
+    "; back. Keyboard: K goes in, I J K L move, Enter and Backspace. The library is AuxVI's. Needs VISE 0.6.2 or newer.\n"
+    "; on, or off = the wheel without it (restart the game after a change)\n"
+    "auxvi_panel=on\n"
     ";\n"
     "; volume on the radio wheel: while the wheel is open, the configured buttons change the volume of the\n"
     "; station playing (Custom's own volume, or the game radio's). A vertical bar under the song\n"
@@ -964,6 +972,7 @@ Config parse_config(const std::string& text)
         else if (k == "LYRICS_FONT") c.lyrics_font = trim(v);
         else if (k == "COVER_ART") c.cover_art = atoi(v.c_str()) != 0;
         else if (k == "WHEEL_COVER") c.wheel_cover = std::clamp(atoi(v.c_str()), 0, 2);
+        else if (k == "AUXVI_PANEL") c.auxvi_panel = upper(v) != "OFF" && v != "0";
     });
     // A preset replaces every binding, including ones the file leaves out or spells twice.
     if (preset) {
@@ -1576,6 +1585,16 @@ struct PadPromptFamily {
     }
 } g_pad_prompts;
 
+WORD g_pad_raw = 0;              // the buttons as pressed; g_pad_now is without those that are the library's
+int16_t g_pad_right[2] = {};     // the right stick (of the controller that pushes it furthest): right and up are more
+void pad_right(int x, int y)
+{
+    const auto push = [](int a, int b) { return std::max(std::abs(a), std::abs(b)); };
+    if (push(x, y) <= push(g_pad_right[0], g_pad_right[1])) return;
+    g_pad_right[0] = (int16_t)std::clamp(x, -32768, 32767);
+    g_pad_right[1] = (int16_t)std::clamp(y, -32768, 32767);
+}
+
 // ---- controllers through the runner's SDL3 (Larp 1.3+) -------------------------------------
 // Larp 1.3 reads controllers with SDL3, and inside the game XInput then reports none. The runner's
 // SDL3.dll is already loaded and has the pads open: their state is read with SDL's own getters (no hook,
@@ -1658,6 +1677,7 @@ struct SdlPads {
                 if (kMap[i] && button(pad,i)) buttons|=kMap[i];
             *lt = std::max<uint8_t>(*lt, (uint8_t)(std::max<int>(0, axis(pad, 4)) * 255 / 32767));
             *rt = std::max<uint8_t>(*rt, (uint8_t)(std::max<int>(0, axis(pad, 5)) * 255 / 32767));
+            pad_right(axis(pad, 2), -axis(pad, 3));   // SDL has down as more
         }
         if (any && !told) {
             told = true;
@@ -1670,12 +1690,15 @@ SdlPads g_sdl_pads;
 
 void poll_pad()
 {
+    const fm::PanelPadAsItIs as_it_is;
     g_pad_prev = g_pad_now;
     g_pad_now = 0;
+    g_pad_right[0] = g_pad_right[1] = 0;
     g_lt = g_rt = 0;
     uint16_t b=0, xb=0;
     uint8_t lt = 0, rt = 0;
     g_pad_sony = fm::ds_pad_state(&b, &lt, &rt);
+    if (int16_t x, y; fm::ds_pad_right_stick(&x, &y)) pad_right(x, y);
     g_pad_xinput = false;
     g_pad_stick = false;
     // Every connected XInput controller counts: a virtual one (vise-mnk, bundled with VISE) in the first
@@ -1687,6 +1710,7 @@ void poll_pad()
             xb |= st.Gamepad.wButtons;
             for (SHORT v : {st.Gamepad.sThumbLX, st.Gamepad.sThumbLY, st.Gamepad.sThumbRX, st.Gamepad.sThumbRY})
                 if (std::abs(int(v)) > 16000) g_pad_stick = true;
+            pad_right(st.Gamepad.sThumbRX, st.Gamepad.sThumbRY);
             g_lt = std::max(g_lt, st.Gamepad.bLeftTrigger);
             g_rt = std::max(g_rt, st.Gamepad.bRightTrigger);
         }
@@ -1703,7 +1727,8 @@ void poll_pad()
         g_lt=std::max(g_lt,slt);
         g_rt=std::max(g_rt,srt);
     }
-    g_pad_now=b|xb;
+    g_pad_raw=b|xb;
+    g_pad_now=fm::panel_pad(g_pad_raw);   // in the library its buttons aren't the wheel's
     g_pad_prompts.update(b,xb,g_pad_sony,g_pad_xinput);
 }
 
@@ -2715,6 +2740,7 @@ void watch_folder(std::wstring dir, std::vector<std::wstring> known, fm::RadioEn
             known = ready;
             fm::level_add_files(added);   // measured in the background before they come up
             if (!known.empty() && eng == &g_engine) g_local_songs = true;
+            if (eng == &g_engine) fm::panel_set_files(ready);
             eng->set_files(std::move(ready));
         }
     }
@@ -4020,6 +4046,124 @@ bool ad_break_tick(const vise::game::NativeInvoker& inv, double dt)
     }
 }
 
+// ---- the cover library under the wheel (auxvi_panel.cpp) ----
+// Custom's sources it shows: not the streaming apps and the internet radio streams, which have no list of songs.
+std::vector<fm::PanelSource> library_sources()
+{
+    std::vector<fm::PanelSource> out;
+    for (int i = 0; i < (int)g_engine.station_count() && i < (int)source_ids.size(); ++i) {
+        const std::string& id = source_ids[i];
+        const int kind = id == "local" ? AUXVI_LOCAL : id.starts_with("yt:") ? AUXVI_YOUTUBE
+                       : !plex_scope.empty() && id.starts_with(plex_scope) ? AUXVI_PLEX
+                       : !subsonic_scope.empty() && id.starts_with(subsonic_scope) ? AUXVI_SUBSONIC : 0;
+        if (kind && !g_engine.station_off(i))
+            out.push_back({i, kind, id, narrow(g_engine.station_name(i)), g_engine.track_list(i)});
+    }
+    return out;
+}
+
+void toggle_shuffle()
+{
+    g_cfg.shuffle = !g_cfg.shuffle;
+    g_engine.set_shuffle(g_cfg.shuffle);
+    logf("custom-radio: shuffle %s", g_cfg.shuffle ? "on" : "off");
+    note(g_cfg.shuffle ? "Shuffle on" : "Shuffle off");
+}
+
+// The keys that the runners give the game as the right stick, A, B, X and Y.
+WORD library_keys(int16_t (&stick)[2])
+{
+    const fm::PanelPadAsItIs as_it_is;
+    const auto down = [](int key) { return (GetAsyncKeyState(key) & 0x8000) != 0; };
+    stick[0] = (int16_t)((down('L') - down('J')) * 32767);
+    stick[1] = (int16_t)((down('I') - down('K')) * 32767);
+    return WORD((down(VK_RETURN) ? XINPUT_GAMEPAD_A : 0) | (down(VK_BACK) ? XINPUT_GAMEPAD_B : 0) |
+                (down(VK_SPACE) ? XINPUT_GAMEPAD_X : 0) | (down('F') ? XINPUT_GAMEPAD_Y : 0));
+}
+
+// wheel: it is open on Custom, and faded in this far. volume: changes Custom's volume, gives the new one.
+void library_tick(bool wheel, bool focused, float fade, const std::function<int(int)>& volume)
+{
+    if (!fm::panel_on()) return;
+    const unsigned long long now = GetTickCount64();
+    fm::PanelTick t;
+    t.wheel = wheel;
+    t.tuned = g_custom_live;
+    t.pad = g_pad_raw;
+    std::copy_n(g_pad_right, 2, t.stick);
+    // Opened without a controller's D-pad Left, the wheel is the keyboard's until it closes.
+    static bool s_open = false, s_keyboard = false;
+    static unsigned long long s_left_ms = 0;
+    const bool opened = wheel && !s_open;
+    s_open = wheel;
+    if (g_pad_raw & XINPUT_GAMEPAD_DPAD_LEFT) s_left_ms = now;
+    if (opened) s_keyboard = now - s_left_ms > 1000;
+    if (s_keyboard && (wheel || fm::panel_shown())) {
+        t.pad = focused ? library_keys(t.stick) : 0;
+        if (wheel) t.pad |= XINPUT_GAMEPAD_DPAD_LEFT;
+    }
+    t.buttons = s_keyboard ? AUXVI_KEYBOARD : xbox_names() ? AUXVI_XBOX : AUXVI_PLAYSTATION;
+    if (wheel || fm::panel_shown()) {
+        static unsigned long long s_sources_ms = 0;
+        if (opened || now - s_sources_ms >= 1000) {
+            s_sources_ms = now;
+            fm::panel_set_sources(library_sources());
+        }
+        const int source = g_engine.station_index();
+        const fm::NowPlaying np = g_engine.now_playing();
+        t.fade = fade;
+        t.shape = g_game_h ? (float)g_game_w / (float)g_game_h : 0.f;
+        t.color = g_cfg.bar_color;
+        t.paused = g_user_paused;
+        t.shuffle = g_engine.source_shuffle(source);
+        t.repeat = g_engine.repeat();
+        t.title = np.title;
+        t.artist = np.artist;
+        t.source = narrow(g_engine.station_name(source));
+        t.file = np.file;
+        t.art = np.art;
+        t.pos_s = np.pos_s;
+        t.len_s = np.len_s;
+        int of = -1;
+        double pos = 0;
+        if (!g_engine.now_song(of, t.song, pos) || of != source) t.song.clear();
+        if (now - g_note_ms < 3000) t.note = g_note;
+        t.controls = controls_list(true);
+    }
+    for (const fm::PanelAsk& a : fm::panel_tick(t)) {
+        switch (a.what) {
+        case AUXVI_PLAY: {
+            const bool other = a.station != g_engine.station_index();
+            if (!g_engine.play_song(a.station, a.song)) break;
+            logf("custom-radio: picked in the library: %s on %s", narrow(a.song).c_str(), narrow(g_engine.station_name(a.station)).c_str());
+            resume_after_pause("picked in the library");
+            if (other) remember_source();
+            g_np.skipped(-1, now);
+            break;
+        }
+        case AUXVI_NEXT:
+        case AUXVI_PREVIOUS:
+            if (a.what == AUXVI_NEXT) g_engine.next_track(); else g_engine.prev_track();
+            g_np.skipped(-1, now);
+            logf("custom-radio: %s track (library)", a.what == AUXVI_NEXT ? "next" : "previous");
+            break;
+        case AUXVI_PAUSE:
+            g_user_paused = !g_user_paused;
+            logf("custom-radio: %s (library)", g_user_paused ? "paused" : "playing");
+            break;
+        case AUXVI_SHUFFLE:
+            toggle_shuffle();
+            break;
+        case AUXVI_LOUDER:
+        case AUXVI_QUIETER: {
+            const int step = std::clamp(g_cfg.volume_step, 1, fm::menu::max_wheel_volume_step);
+            fm::panel_say("Volume " + std::to_string(volume(a.what == AUXVI_LOUDER ? step : -step)) + "%");
+            break;
+        }
+        }
+    }
+}
+
 void VISE_CALL on_tick(void*, double dt)
 {
     flush_log_to_host();
@@ -4170,12 +4314,7 @@ void VISE_CALL on_tick(void*, double dt)
             logf("custom-radio: the music folder got songs: Local Music added as a source");
         }
     }
-    if (k_shuffle) {
-        g_cfg.shuffle = !g_cfg.shuffle;
-        g_engine.set_shuffle(g_cfg.shuffle);
-        logf("custom-radio: shuffle %s", g_cfg.shuffle ? "on" : "off");
-        note(g_cfg.shuffle ? "Shuffle on" : "Shuffle off");
-    }
+    if (k_shuffle) toggle_shuffle();
     if (k_repeat) toggle_repeat("shortcut");
 
     if (k_toggle && !g_cfg.radio_off_mode) {
@@ -4960,6 +5099,7 @@ void VISE_CALL on_tick(void*, double dt)
         }
         return volume_saves.adjust(custom, delta, g_vol_ms);
     };
+    library_tick(wheel_open && g_custom_live, focused, session.fade.sample(now), [&](int d) { return adjust_level(true, d); });
 
     // Wheel source feedback belongs to this menu, not the following drive.
     // Separate player notifications (e.g. added links) retain their own timer.
@@ -5160,6 +5300,10 @@ void VISE_CALL on_tick(void*, double dt)
             o.lyric_color[2] = (uint8_t)(lc >> 8);  o.lyric_color[3] = (uint8_t)lc;
             o.lyric_bg[0] = (uint8_t)(lb >> 24); o.lyric_bg[1] = (uint8_t)(lb >> 16);
             o.lyric_bg[2] = (uint8_t)(lb >> 8);  o.lyric_bg[3] = (uint8_t)lb;
+        }
+        if (fm::panel_shown()) {   // the library is where these are; it shows the song, its time and the controls itself
+            o.show = o.wheel_open = o.lyric_show = false;
+            o.vol_ms = o.np_ms = o.source_ms = 0;
         }
         fm::overlay_update(o);
     }
@@ -5820,6 +5964,7 @@ VISE_PLUGIN_ENTRY(const vise_host_api_v1* host, vise_plugin_info_v1* info)
     }
     {   // Watch the music folder for new songs (also when it's empty: then Local Music appears with them)
         CreateDirectoryW((dir + L"\\music").c_str(), nullptr);
+        if (g_cfg.auxvi_panel && g_cfg.wheel_mode && fm::panel_start(&logf, api.get(), dir)) fm::panel_set_files(files);
         g_watch_quit = CreateEventW(nullptr, TRUE, FALSE, nullptr);
         g_watch = std::thread(watch_music, dir + L"\\music", files);
     }
@@ -6093,6 +6238,7 @@ VISE_PLUGIN_SHUTDOWN(const vise_host_api_v1* host)
     { std::lock_guard<std::recursive_mutex> wait(g_pause_menu_mu); }   // a frame that was serving the page is done
     fm::overlay_unbind_vise_hud();
     if (g_tick_registered) g_host.unregister_tick(g_tick);
+    fm::panel_stop();
     fm::radio_volume_set(1.0f);
     g_game_vol_applied = -1;
     g_tick_registered = false;

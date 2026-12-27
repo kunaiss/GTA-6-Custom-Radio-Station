@@ -33,6 +33,22 @@ set_target_properties(radio_native PROPERTIES IMPORTED_LOCATION "${native_lib}")
 add_dependencies(radio_native radio_native_build)
 target_link_libraries(radio_native INTERFACE ws2_32 userenv bcrypt ntdll advapi32 synchronization)
 
+# Rust static library: the cover library under the radio wheel (AuxVI's, AGPL-3.0), built the same way.
+set(panel_src "${CMAKE_CURRENT_SOURCE_DIR}/third_party/auxvi-panel")
+set(panel_target "${CMAKE_CURRENT_BINARY_DIR}/auxvi-panel")
+set(panel_lib "${panel_target}/x86_64-pc-windows-msvc/release/auxvi_panel.lib")
+file(GLOB panel_files CONFIGURE_DEPENDS "${panel_src}/src/*.rs")
+add_custom_command(OUTPUT "${panel_lib}"
+    COMMAND "${CMAKE_COMMAND}" -E env "RUSTFLAGS=-C target-feature=+crt-static"
+        "${CARGO_EXE}" build --manifest-path "${panel_src}/Cargo.toml" --locked --release
+        --target-dir "${panel_target}" --target x86_64-pc-windows-msvc
+    DEPENDS "${panel_src}/Cargo.toml" "${panel_src}/Cargo.lock" ${panel_files}
+    VERBATIM)
+add_custom_target(auxvi_panel_build DEPENDS "${panel_lib}")
+add_library(auxvi_panel STATIC IMPORTED)
+set_target_properties(auxvi_panel PROPERTIES IMPORTED_LOCATION "${panel_lib}")
+add_dependencies(auxvi_panel auxvi_panel_build)
+
 # MinHook v1.3.4, pinned x64 sources (license in third_party/minhook).
 add_library(radio_pause_reader STATIC third_party/minhook/src/buffer.c
     third_party/minhook/src/hook.c third_party/minhook/src/trampoline.c third_party/minhook/src/hde/hde64.c)
@@ -46,11 +62,11 @@ if(MSVC)
     target_compile_definitions(gta6fm_decoders PRIVATE _CRT_SECURE_NO_WARNINGS)
 endif()
 
-add_library(gta6-custom-radio MODULE src/menu_ui.cpp src/menu_settings.cpp src/plugin.cpp src/menu_pause_row.cpp src/custom_logo.cpp src/logo_off.cpp src/radio_engine.cpp src/tags.cpp src/wheel_probe.cpp src/wheel_inject.cpp src/text_hook.cpp src/meta_hook.cpp src/song_hook.cpp src/overlay.cpp src/radio_volume_hook.cpp src/radio_objects.cpp src/game_audio.cpp src/real_station.cpp src/ds_pad.cpp src/spotify_capture.cpp src/youtube.cpp src/plex.cpp src/server_music.cpp src/subsonic.cpp src/spotify.cpp src/apple_music.cpp src/apple_uia.cpp src/world_mix.cpp src/loudness.cpp src/level.cpp src/mf_audio.cpp src/shell_tags.cpp src/lyrics.cpp src/cover_art.cpp src/unzip.cpp)
+add_library(gta6-custom-radio MODULE src/menu_ui.cpp src/menu_settings.cpp src/plugin.cpp src/menu_pause_row.cpp src/custom_logo.cpp src/logo_off.cpp src/radio_engine.cpp src/tags.cpp src/wheel_probe.cpp src/wheel_inject.cpp src/text_hook.cpp src/meta_hook.cpp src/song_hook.cpp src/overlay.cpp src/radio_volume_hook.cpp src/radio_objects.cpp src/game_audio.cpp src/real_station.cpp src/ds_pad.cpp src/spotify_capture.cpp src/youtube.cpp src/plex.cpp src/server_music.cpp src/subsonic.cpp src/spotify.cpp src/apple_music.cpp src/apple_uia.cpp src/world_mix.cpp src/loudness.cpp src/level.cpp src/mf_audio.cpp src/shell_tags.cpp src/lyrics.cpp src/cover_art.cpp src/unzip.cpp src/auxvi_panel.cpp)
 # Ship the station artwork inside the ASI, never over a user's logo.png.
 configure_file(src/custom_logo.rc.in custom_logo.rc @ONLY)
 target_sources(gta6-custom-radio PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/custom_logo.rc")
-target_link_libraries(gta6-custom-radio PRIVATE vise::sdk_cpp radio_native radio_pause_reader gta6fm_decoders winmm winhttp bcrypt normaliz ole32 gdi32 user32 windowsapp windowscodecs oleaut32 version d3d11 dxgi mfplat mfreadwrite mfuuid propsys shell32)
+target_link_libraries(gta6-custom-radio PRIVATE vise::sdk_cpp radio_native auxvi_panel radio_pause_reader gta6fm_decoders winmm winhttp bcrypt normaliz ole32 gdi32 user32 windowsapp windowscodecs oleaut32 version d3d11 dxgi mfplat mfreadwrite mfuuid propsys shell32)
 target_compile_features(gta6-custom-radio PRIVATE cxx_std_20)
 target_compile_definitions(gta6-custom-radio PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX _CRT_SECURE_NO_WARNINGS)
 # Dev test builds (not releases): CR_DEV_BUILD, for test-only options (none at the moment).
@@ -90,7 +106,15 @@ get_target_property(menu_test_libs gta6-custom-radio LINK_LIBRARIES)
 # The worker test supplies a timed silent output and a local stand-in for a cached remote song.
 list(REMOVE_ITEM menu_test_sources src/radio_engine.cpp)
 add_executable(gta6cr_playback_tests EXCLUDE_FROM_ALL tests/playback_test.cpp ${menu_test_sources})
-foreach(t gta6cr_menu_integration gta6cr_playback_tests)
+# The cover library with a made-up runner (its own vise_core.dll, so in a folder of its own).
+add_library(gta6cr_fake_vise SHARED EXCLUDE_FROM_ALL tests/fake_vise_core.cpp)
+target_link_libraries(gta6cr_fake_vise PRIVATE vise::sdk_cpp)
+target_compile_features(gta6cr_fake_vise PRIVATE cxx_std_20)
+add_executable(gta6cr_panel_test EXCLUDE_FROM_ALL tests/auxvi_panel_test.cpp tests/silent_engine.cpp ${menu_test_sources})
+target_link_libraries(gta6cr_panel_test PRIVATE gta6cr_fake_vise)
+set_target_properties(gta6cr_fake_vise PROPERTIES OUTPUT_NAME vise_core)
+set_target_properties(gta6cr_fake_vise gta6cr_panel_test PROPERTIES RUNTIME_OUTPUT_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}/panel-test")
+foreach(t gta6cr_menu_integration gta6cr_playback_tests gta6cr_panel_test)
     target_link_libraries(${t} PRIVATE ${menu_test_libs})
     target_compile_features(${t} PRIVATE cxx_std_20)
     target_compile_definitions(${t} PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX _CRT_SECURE_NO_WARNINGS)

@@ -459,7 +459,7 @@ Output: `build\modules\Release\gta6-custom-radio.asi`. The release build uses th
 
 For a Windows release with the optional Soloist worker, run `.\soloist\Build.ps1` from the repository root in PowerShell. This compiles and self-tests the worker with the system .NET Framework compiler. Copy `soloist\out\Soloist.Native.exe` next to `radio.ini` on Vodka. The release packaging workflow performs this step automatically.
 
-See the [license](#license) and the [MinHook license](third_party/minhook/LICENSE.txt).
+See the [license](#license), the [MinHook license](third_party/minhook/LICENSE.txt) and the [license of the cover library](third_party/auxvi-panel/LICENSE).
 
 </details>
 
@@ -469,7 +469,7 @@ GTA6 Custom Radio's code is free software under the **GNU General Public License
 
 The license covers the mod's own code only, not GTA VI or anything that comes from the game: its music, sounds, station and song data, names, logos, and data made from the game (such as the list of the game's commercials and news). Those belong to Rockstar Games and Take-Two Interactive.
 
-Included components keep their own licenses: MinHook (BSD 2-clause), dr_mp3, dr_flac, dr_wav and stb_vorbis (public domain or MIT) and the VISE SDK (MIT).
+Included components keep their own licenses: MinHook (BSD 2-clause), dr_mp3, dr_flac, dr_wav and stb_vorbis (public domain or MIT), the VISE SDK (MIT) and AuxVI's cover library ([AGPL-3.0](third_party/auxvi-panel/LICENSE)).
 
 ## Credits
 
@@ -492,3 +492,4 @@ It runs on **VISE** by letilav0: https://github.com/letilav0/VISE
 | [Switchbladd](https://github.com/Switchbladd) | **Settings:** The native Custom Radio Settings menu, control remapping, custom station logos and the settings guide.<br>**Controls and HUD:** Direct PlayStation support, skipping and seeking on the radio wheel and speakers, the controls legend, updated Now Playing panel and progress bar, HUD positioning, button icons and Cyrillic fonts.<br>**Music library:** Managing local files and YouTube links in-game, adding music or removing the current song during playback, Radio Clock, remembering the selected playlist and preserving queue order.<br>**Audio:** Routing music (including Spotify) through the game, world radios and speakers (`world_genre`), WMA support, the `music_boost` limiter, the volume curve, saved volume levels and fixes for the Spotify mixer and web player.<br>**Compatibility:** VISE 0.4.0 and 0.5.0 support, optional VISE updates in the installer, upgrade safeguards and automated compatibility tests. |
 | [JaredWogan](https://github.com/JaredWogan) | In-game audio on runners that decode sound on their own threads, such as vodka |
 | [Mbappinho](https://github.com/Mbappinho) | The fix for a crash when a media player hands back an empty session |
+| [MenfaMAN](https://github.com/MenfaMAN) | The cover library under the radio wheel, from [AuxVI](https://github.com/MenfaMAN/auxvi) |

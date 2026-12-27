@@ -72,6 +72,39 @@ bool decode_memory(IWICImagingFactory* f, const std::vector<uint8_t>& bytes, std
     return decode_frame(f, dec.Get(), out);
 }
 
+// The decoder's first frame, its middle square scaled to side x side (see cover_square_picture for `tall`).
+bool decode_square(IWICImagingFactory* f, IWICBitmapDecoder* dec, int side, float tall, std::vector<uint8_t>& rgba)
+{
+    ComPtr<IWICBitmapFrameDecode> frame;
+    ComPtr<IWICFormatConverter> plain, conv;
+    ComPtr<IWICBitmapClipper> clip;
+    ComPtr<IWICBitmapScaler> scaler;
+    UINT w = 0, h = 0;
+    if (!dec || side <= 0 || FAILED(dec->GetFrame(0, &frame)) || FAILED(frame->GetSize(&w, &h)) || !w || !h) return false;
+    const int cut = std::max(1, std::min((int)w, (int)((float)h * tall)));
+    const WICRect middle{((int)w - cut) / 2, ((int)h - cut) / 2, cut, cut};
+    rgba.assign((size_t)side * side * 4, 0);
+    // The scaler gives its pixels in an order of its own (blue first), so they are converted after it.
+    return SUCCEEDED(f->CreateBitmapClipper(&clip)) && SUCCEEDED(clip->Initialize(frame.Get(), &middle)) &&
+           SUCCEEDED(f->CreateFormatConverter(&plain)) &&
+           SUCCEEDED(plain->Initialize(clip.Get(), GUID_WICPixelFormat32bppBGRA, WICBitmapDitherTypeNone, nullptr, 0.0,
+                                       WICBitmapPaletteTypeCustom)) &&
+           SUCCEEDED(f->CreateBitmapScaler(&scaler)) &&
+           SUCCEEDED(scaler->Initialize(plain.Get(), (UINT)side, (UINT)side, WICBitmapInterpolationModeFant)) &&
+           SUCCEEDED(f->CreateFormatConverter(&conv)) &&
+           SUCCEEDED(conv->Initialize(scaler.Get(), GUID_WICPixelFormat32bppRGBA, WICBitmapDitherTypeNone, nullptr, 0.0,
+                                      WICBitmapPaletteTypeCustom)) &&
+           SUCCEEDED(conv->CopyPixels(nullptr, (UINT)side * 4, (UINT)rgba.size(), rgba.data()));
+}
+
+bool memory_decoder(IWICImagingFactory* f, const std::vector<uint8_t>& bytes, ComPtr<IWICBitmapDecoder>& dec)
+{
+    ComPtr<IWICStream> stream;
+    return !bytes.empty() && bytes.size() <= kMaxArt && SUCCEEDED(f->CreateStream(&stream)) &&
+           SUCCEEDED(stream->InitializeFromMemory(const_cast<BYTE*>(bytes.data()), (DWORD)bytes.size())) &&
+           SUCCEEDED(f->CreateDecoderFromStream(stream.Get(), nullptr, WICDecodeMetadataCacheOnDemand, &dec));
+}
+
 // The cover picture Explorer shows for the file: its tags' cover art (MP3, FLAC, MP4, …).
 bool shell_picture(const std::wstring& path, std::vector<uint8_t>& bytes)
 {
@@ -120,7 +153,42 @@ bool folder_picture(const std::wstring& file, std::wstring& out)
     return false;
 }
 
+ComPtr<IWICImagingFactory> imaging()
+{
+    ComPtr<IWICImagingFactory> f;
+    CoCreateInstance(CLSID_WICImagingFactory, nullptr, CLSCTX_INPROC_SERVER, IID_PPV_ARGS(&f));
+    return f;
+}
+
 } // namespace
+
+bool cover_square_picture(const std::wstring& file, int side, float tall, std::vector<uint8_t>& rgba)
+{
+    const auto f = imaging();
+    ComPtr<IWICBitmapDecoder> dec;
+    return f && SUCCEEDED(f->CreateDecoderFromFilename(file.c_str(), nullptr, GENERIC_READ, WICDecodeMetadataCacheOnDemand, &dec)) &&
+           decode_square(f.Get(), dec.Get(), side, tall, rgba);
+}
+
+bool cover_square(const std::vector<uint8_t>& picture, int side, std::vector<uint8_t>& rgba)
+{
+    const auto f = imaging();
+    ComPtr<IWICBitmapDecoder> dec;
+    return f && memory_decoder(f.Get(), picture, dec) && decode_square(f.Get(), dec.Get(), side, 1.f, rgba);
+}
+
+bool cover_square(const std::wstring& file, int side, bool folder_first, std::vector<uint8_t>& rgba)
+{
+    const auto folder = [&] {
+        std::wstring pic;
+        return folder_picture(file, pic) && cover_square_picture(pic, side, 1.f, rgba);
+    };
+    const auto own = [&] {
+        std::vector<uint8_t> bytes;
+        return shell_picture(file, bytes) && cover_square(bytes, side, rgba);
+    };
+    return folder_first ? folder() || own() : own() || folder();
+}
 
 void CoverArt::start(LogFn log)
 {

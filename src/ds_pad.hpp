@@ -15,5 +15,7 @@ void ds_pad_start(LogFn log);
 void ds_pad_stop();
 // The latest state; false if no PlayStation controller sent a report in the last second.
 bool ds_pad_state(uint16_t* buttons, uint8_t* lt, uint8_t* rt);
+// Its right stick as XInput has it (right and up are more); false as above.
+bool ds_pad_right_stick(int16_t* x, int16_t* y);
 
 } // namespace fm
