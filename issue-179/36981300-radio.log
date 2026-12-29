@@ -1,0 +1,248 @@
+[14:47:01] custom-radio: session started
+[14:47:01] custom-radio: GTA6 Custom Radio 2.1.0, game started by C:\Users\OneDrive\Desktop\GTA 6\LMB\larp.exe
+[14:47:01] vise: VISE 1.2.1 (vise_core.dll has no version, vise-bundle.json 1.2.1) in C:\Users\OneDrive\Desktop\GTA 6\LMB
+[14:47:01] vise: its plugins here: none
+[14:47:01] vise: picture site asset (game+4037A10): 41 56 56 57 53 48 83 EC 58 48 89 CF 4C 89 C1 4D 89 CE E9 D9 
+[14:47:01] vise: picture site ready (game+13B8A20): 41 57 41 56 41 55 41 54 56 57 53 48 83 EC 30 4C 8B 79 08 8B 
+[14:47:01] vise: picture site size (game+15BE960): 56 48 83 EC 20 48 C7 01 00 00 00 00 48 85 D2 74 55 E9 8A 16 
+[14:47:01] vise: no vise-textures.asi here: station logos and song covers can't show on the wheel
+[14:47:01] custom-radio: language=en (configured auto)
+[14:47:01] custom-radio: Spotify levels (call 15, dialogue 25, cutscene 20)
+[14:47:01] custom-radio: parked Spotify early fade, range 35.0 m, outside 70%
+[14:47:01] native radio: voice start at game+7FC70 is not what was expected (another game version?); off
+[14:47:01] game-sound: Custom uses the plugin's own player (the native station is off for this game version)
+[14:47:01] custom-radio: game audio requested 1, attached 0, auto car 0, tap count 2
+[14:47:01] places: clubs, bars and shops with fixed music keep it (place_music=0)
+[14:47:01] places: speakers ready, interiors ready
+[14:47:01] world mix: never: a car or place whose pick lands on Custom picks again (world_genre=none)
+[14:47:01] custom-radio: no songs in C:\Users\OneDrive\Desktop\GTA 6\LMB\plugins\.vise-hot\gta6-custom-radio\music yet: Custom plays them as you add them (Multiple stations)
+[14:47:01] custom-radio: 0 music files, mode=wheel, data folder C:\Users\OneDrive\Desktop\GTA 6\LMB\plugins\.vise-hot\gta6-custom-radio
+[14:47:01] custom-radio: Custom starts on its last source: Local Music
+[14:47:01] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[14:47:01] controller: reading the DualSense directly (product 0CE6)
+[14:47:01] wheel: the wheel can show up to 112 entries (list window raised from 30 when needed); room for 89 stations of your own
+[14:47:01] stations: your station 1: "Apple Music" (id 2, 8422CC64): plays Apple Music, Custom's logo
+[14:47:01] stations: your station 2: "Media app" (id 3, 33E8ABF1): plays the Media app, Custom's logo
+[14:47:01] stations: 2 source(s) moved from Custom to stations of their own; Custom plays your music folder
+[14:47:01] radiovol: audio variable setter not where expected; game station volume unavailable
+[14:47:01] radios: watching the game's radio objects (hook at game+4BF73E0)
+[14:47:01] custom-radio: remembered: last choice another station
+[14:47:01] logo: using bundled CUSTOM artwork as Custom's logo
+[14:47:01] text: another plugin already hooks the dictionary lookup at game+4FFE10 (a translation mod?); chained after it, Custom label F60CF1EA
+[14:47:01] native radio: VISE 0.9 or newer; using the radio's own pause row
+[14:47:01] native radio: pause entries: settings tabs is hooked by VISE (its Settings Pages); hooking in front of it
+[14:47:01] native radio: pause entries: settings rows is hooked by VISE (its Settings Pages); hooking in front of it
+[14:47:01] native radio: pause entries: settings update is hooked by VISE (its Settings Pages); hooking in front of it
+[14:47:01] native radio: preserving runner text lookup; using shared radio dictionary
+[14:47:01] native radio: sharing pause commands with VISE (verified UI handler)
+[14:47:01] native radio: registered Settings callbacks, 112 rows
+[14:47:01] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[14:47:01] world mix: cars and places don't pick Apple Music
+[14:47:01] world mix: cars and places don't pick Media app
+[14:47:01] overlay: game picture 5160x2160, game window 3440x1440
+[14:47:02] logo: Custom's logo comes from VISE's pictures
+[14:47:02] song: radio song text functions not where expected; the wheel's song lines stay empty on Custom
+[14:47:02] meta: audio metadata lookup not where expected; Custom can't be restored by name
+[14:47:02] text: template +00: 00007ff71e891a20 0000001d40562c72
+[14:47:02] text: template +10: 00007ff71e891a20 0000001d40562c8d
+[14:47:02] text: template +20: 00007ff71e891a20 0000001d40562c97
+[14:47:02] text: template +30: 00007ff71e891a20 0000001d40562dac
+[14:47:02] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[14:47:02] text: station label 8422CC64 reads "Apple Music"
+[14:47:02] text: station label 33E8ABF1 reads "Media app"
+[14:47:02] text: Custom label F60CF1EA now reads "Custom"
+[14:47:02] custom-radio: Custom text label check: exists
+[14:47:02] wheel: obj 10ed0c200 count 142 wheel 24
+[14:47:02] wheel: tpl +000: 0000720afc010000 0e00000000000000 2000000002000000 2000720afc010000
+[14:47:02] wheel: tpl +020: a058a27f02000000 b063a27f02000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +040: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +060: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +080: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +0A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +0C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +0E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +100: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +120: 0a00000000000000 0000000000000000 a52c9c1dae2c9c1d 304e0d20cec96998
+[14:47:02] wheel: tpl +140: be77ef9d6bf87d32 61adb47c29bb97eb 314e0d206af87d32 00000000ffffffff
+[14:47:02] wheel: tpl +160: 7f00000000000000 0000000000000000 00000000e8030000 0000000000000000
+[14:47:02] wheel: tpl +180: 0000000000000000 0100000000000000 9801720afc010000 0000000000000000
+[14:47:02] wheel: tpl +1A0: 7013000001000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +1C0: 2400000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +1E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +200: 0000000000000000 0000000000000000 1016000001000000 0000000000000000
+[14:47:02] wheel: tpl +220: 0000000000000000 0100000000000000 9c04a17300000000 0000000000000000
+[14:47:02] wheel: tpl +240: 0000000000000000 0000000000000000 0000000000000000 ffffffff00000000
+[14:47:02] wheel: tpl +260: 0100000000000000 7002720afc010000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[14:47:02] wheel: tpl +2A0: dc1a5abc00000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +2C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +2E0: 0000000000000000 0000000000000000 f016000001000000 0000000000000000
+[14:47:02] wheel: tpl +300: 0000000000000000 0100000000000000 01a1d38100000000 0000000000000000
+[14:47:02] wheel: tpl +320: 0000000000000000 0000000000000000 ffffffff00000000 0000000000000000
+[14:47:02] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +360: 0007720afc010000 0000000000000000 0000000000000000 b489180e01000000
+[14:47:02] wheel: tpl +380: 0000000000000000 0000000000000000 0000000000000000 7e327a5bd6eae83f
+[14:47:02] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 6025403001000000
+[14:47:02] wheel: tpl +3C0: 0b00000000000000 0200000000000001 2026403001000000 0b00000000000000
+[14:47:02] wheel: tpl +3E0: 0100000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +400: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +440: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +480: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +4A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +600: 00000000a3130000 0000000000000000 aa13000000000000 81d38910ffffffff
+[14:47:02] wheel: tpl +620: 0000000038b03145 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000010000000000 0000000000000000
+[14:47:02] wheel: tpl +660: d01a843060060000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl-asset +000: 1002a0aaaa000000 eaf10cf6d0070000 000000007a222000 b0282000b1282000
+[14:47:02] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0000000000000000
+[14:47:02] wheel: tpl-asset +040: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl-asset +060: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: clone 000001FC0BAE0000 (F60CF1EA) from template 1fc0a720000 (4 self-pointers rebased, asset 1024 bytes)
+[14:47:02] world mix: Custom has no genre (world_genre=none)
+[14:47:02] wheel: Custom added to the wheel at slot 24 (wheel now 25, total 143)
+[14:47:02] wheel: obj +000: 0000000019000000 0000000000000000 0000000001000000 01000100ad151300
+[14:47:02] wheel: obj +020: 209a833001000000 00000000cc151300 70ad833001000000 01000000eb151300
+[14:47:02] wheel: F60CF1EA's logo is the new texture 55930B4670EDF6AB
+[14:47:02] wheel: F60CF1EA ui record already present (24), refreshed
+[14:47:02] wheel: tpl-asset +000: 1002a0aaaa000000 eaf10cf6d0070000 000000007a222000 b0282000b1282000
+[14:47:02] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0000000000000000
+[14:47:02] wheel: tpl-asset +040: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl-asset +060: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: clone 000001FC35B00000 (8422CC64) from template 1fc0a720000 (4 self-pointers rebased, asset 1024 bytes)
+[14:47:02] wheel: station 1 (8422CC64) added to the wheel at slot 25 (wheel now 26, total 144)
+[14:47:02] wheel: 8422CC64's logo is the new texture 97EFCE7143EAEC5A
+[14:47:02] wheel: ui table 1fc0a730000 count 25 capacity 25
+[14:47:02] wheel: ui table moved to 000001FC35B10000 with a 8422CC64 record (label 8422CC64) ok
+[14:47:02] wheel: tpl-asset +000: 1002a0aaaa000000 eaf10cf6d0070000 000000007a222000 b0282000b1282000
+[14:47:02] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0000000000000000
+[14:47:02] wheel: tpl-asset +040: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: tpl-asset +060: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:47:02] wheel: clone 000001FC35B20000 (33E8ABF1) from template 1fc0a720000 (4 self-pointers rebased, asset 1024 bytes)
+[14:47:02] wheel: station 2 (33E8ABF1) added to the wheel at slot 26 (wheel now 27, total 145)
+[14:47:02] wheel: 33E8ABF1's logo is the new texture 118079BF6DF568E8
+[14:47:02] wheel: ui table 1fc35b10000 count 26 capacity 26
+[14:47:02] wheel: ui table moved to 000001FC35B10000 with a 33E8ABF1 record (label 33E8ABF1) ok
+[14:47:02] spotify: follow car radio power OFF (parked fade)
+[14:47:02] custom-radio: game radio station 5869FB39 (wheel current=clone: 0)
+[14:47:02] custom-radio: car radio off
+[14:47:02] radio HUD: for VISE's overlay: body font missing, heading font missing, 0 button pictures
+[14:47:02] radiovol: game volume sliders 10 10 10 10 10 0
+[14:47:02] bar: watching the swap chain's size (VISE's overlay draws in it)
+[14:47:02] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[14:47:02] radio HUD: renderer=VISE
+[14:47:02] places: list 02600482: plays station A7E0B216
+[14:47:05] custom-radio: game radio station E3D4F136 (wheel current=clone: 0)
+[14:47:05] custom-radio: car radio on
+[14:47:05] custom-radio: now playing on the radio: Don't Break My Heart - JIMI JULES
+[14:47:05] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[14:47:05] bar: VISE overlay draws at 3440x1440 (game window 3440x1440)
+[14:47:06] custom-radio: game radio station 5869FB39 (wheel current=clone: 0)
+[14:47:06] custom-radio: now playing on the radio: Blood And Thunder - MASTODON
+[14:47:06] custom-radio: game radio station 8422CC64 = your station Apple Music (wheel current=clone: 0)
+[14:47:06] custom-radio: the controls follow your station Apple Music
+[14:47:06] world mix: cars and places can pick Apple Music
+[14:47:06] card: [Apple Music] Apple Music - Open Apple Music to play (station)
+[14:47:06] cover: no picture for Open Apple Music to play - Apple Music
+[14:47:07] radio HUD: opener held but no car HUD; quick-select=unknown, recent metadata=0
+[14:47:07] custom-radio: game radio station 33E8ABF1 = your station Media app (wheel current=clone: 0)
+[14:47:07] custom-radio: the controls follow your station Media app
+[14:47:07] world mix: cars and places don't pick Apple Music
+[14:47:07] world mix: cars and places can pick Media app
+[14:47:07] card: [Media app] Media app - Open Media app to play (station)
+[14:47:07] cover: no picture for Open Media app to play - Media app
+[14:47:07] custom-radio: game radio station 8422CC64 = your station Apple Music (wheel current=clone: 0)
+[14:47:07] custom-radio: the controls follow your station Apple Music
+[14:47:07] card: [Apple Music] Apple Music - Open Apple Music to play (station)
+[14:47:07] cover: no picture for Open Apple Music to play - Apple Music
+[14:47:07] world mix: cars and places can pick Apple Music
+[14:47:07] world mix: cars and places don't pick Media app
+[14:47:08] custom-radio: game radio station 33E8ABF1 = your station Media app (wheel current=clone: 0)
+[14:47:08] custom-radio: the controls follow your station Media app
+[14:47:08] card: [Media app] Media app - Open Media app to play (station)
+[14:47:08] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[14:47:08] cover: no picture for Open Media app to play - Media app
+[14:47:08] world mix: cars and places don't pick Apple Music
+[14:47:08] world mix: cars and places can pick Media app
+[14:47:08] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[14:47:08] custom-radio: music runs (car 1, left car 0, speaker 0, place 0, passing 0, paused 0)
+[14:47:08] custom-radio: _SET_ENTITY_RADIO_VOLUME(0.0) -> true
+[14:47:08] custom-radio: Local Music has no songs yet; songs put in the music folder play a few seconds later
+[14:47:08] world mix: cars and places don't pick Media app
+[14:47:08] custom-radio: wheel label now shows songs, e.g. "Custom"
+[14:47:08] card: [Custom] No songs yet (station)
+[14:47:08] cover: no picture for No songs yet
+[14:47:12] custom-radio: game radio station F3992334 (wheel current=clone: 0)
+[14:47:12] custom-radio: now playing on the radio: From London To Lagos (Bayaka Remix) - EPARAPO FT. DELE SOSIMI
+[14:47:12] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[14:47:12] custom-radio: _SET_ENTITY_RADIO_VOLUME(1.0) -> true
+[14:47:12] custom-radio: game radio station ACBC6409 (wheel current=clone: 0)
+[14:47:12] custom-radio: now playing on the radio: DEL ORO - FLOATING POINTS
+[14:47:12] custom-radio: game radio station F3992334 (wheel current=clone: 0)
+[14:47:12] custom-radio: now playing on the radio: From London To Lagos (Bayaka Remix) - EPARAPO FT. DELE SOSIMI
+[14:47:12] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[14:47:12] card: [Custom] No songs yet (station)
+[14:47:12] custom-radio: music runs (car 1, left car 0, speaker 0, place 0, passing 0, paused 0)
+[14:47:12] custom-radio: _SET_ENTITY_RADIO_VOLUME(0.0) -> true
+[14:47:13] radio HUD: opener held but no car HUD; quick-select=unknown, recent metadata=0
+[14:47:14] custom-radio: car radio off
+[14:47:14] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[14:47:14] custom-radio: _SET_ENTITY_RADIO_VOLUME(1.0) -> true
+[14:47:15] custom-radio: car radio on
+[14:47:15] card: [Custom] No songs yet (station)
+[14:47:15] custom-radio: music runs (car 1, left car 0, speaker 0, place 0, passing 0, paused 0)
+[14:47:15] custom-radio: _SET_ENTITY_RADIO_VOLUME(0.0) -> true
+[14:47:17] custom-radio: game radio station F2082835 (wheel current=clone: 0)
+[14:47:17] custom-radio: now playing on the radio: A Country Boy Can Survive - HANK WILLIAMS JR.
+[14:47:17] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[14:47:17] custom-radio: _SET_ENTITY_RADIO_VOLUME(1.0) -> true
+[14:47:17] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[14:47:17] card: [Custom] No songs yet (station)
+[14:47:17] custom-radio: music runs (car 1, left car 0, speaker 0, place 0, passing 0, paused 0)
+[14:47:17] custom-radio: _SET_ENTITY_RADIO_VOLUME(0.0) -> true
+[14:47:18] custom-radio: game radio station F2082835 (wheel current=clone: 0)
+[14:47:18] custom-radio: now playing on the radio: A Country Boy Can Survive - HANK WILLIAMS JR.
+[14:47:18] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[14:47:18] custom-radio: _SET_ENTITY_RADIO_VOLUME(1.0) -> true
+[14:47:18] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[14:47:18] radio HUD: opener held but no car HUD; quick-select=unknown, recent metadata=0
+[14:47:18] card: [Custom] No songs yet (station)
+[14:47:18] custom-radio: music runs (car 1, left car 0, speaker 0, place 0, passing 0, paused 0)
+[14:47:18] custom-radio: _SET_ENTITY_RADIO_VOLUME(0.0) -> true
+[14:47:18] custom-radio: game radio station 33E8ABF1 = your station Media app (wheel current=clone: 0)
+[14:47:18] custom-radio: the controls follow your station Media app
+[14:47:18] card: [Media app] Media app - Open Media app to play (station)
+[14:47:18] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[14:47:18] custom-radio: _SET_ENTITY_RADIO_VOLUME(1.0) -> true
+[14:47:18] cover: no picture for Open Media app to play - Media app
+[14:47:18] world mix: cars and places can pick Media app
+[14:47:19] custom-radio: game radio station 8422CC64 = your station Apple Music (wheel current=clone: 0)
+[14:47:19] custom-radio: the controls follow your station Apple Music
+[14:47:19] card: [Apple Music] Apple Music - Open Apple Music to play (station)
+[14:47:19] cover: no picture for Open Apple Music to play - Apple Music
+[14:47:19] world mix: cars and places can pick Apple Music
+[14:47:19] world mix: cars and places don't pick Media app
+[14:47:19] custom-radio: game radio station 33E8ABF1 = your station Media app (wheel current=clone: 0)
+[14:47:19] custom-radio: the controls follow your station Media app
+[14:47:19] card: [Media app] Media app - Open Media app to play (station)
+[14:47:19] cover: no picture for Open Media app to play - Media app
+[14:47:19] world mix: cars and places don't pick Apple Music
+[14:47:19] world mix: cars and places can pick Media app
+[14:47:20] custom-radio: car radio off
+[14:47:20] world mix: cars and places don't pick Media app
+[14:47:20] custom-radio: car radio on
+[14:47:20] custom-radio: the controls follow your station Media app
+[14:47:20] card: [Media app] Media app - Open Media app to play (station)
+[14:47:20] world mix: cars and places can pick Media app
+[14:47:33] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
