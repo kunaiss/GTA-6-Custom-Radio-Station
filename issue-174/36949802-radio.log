@@ -1,0 +1,1474 @@
+[19:22:39] custom-radio: session started
+[19:22:39] custom-radio: GTA6 Custom Radio 2.1.0, game started by D:\Games\GTA6\game\native\darner.exe
+[19:22:39] vise: VISE 1.1.0 (vise_core.dll has no version, vise-bundle.json 1.1.0) in D:\Games\GTA6\game\native\mods
+[19:22:39] vise: its plugins here: vise-luau ?, vise-menu ?, vise-mnk ?, vise-textures ?, vise-vfs ?
+[19:22:39] vise: picture site asset (game+4037A10): 41 56 56 57 53 48 83 EC 58 48 89 CF 4C 89 C1 4D 89 CE E9 D9 
+[19:22:39] vise: picture site ready (game+13B8A20): 41 57 41 56 41 55 41 54 56 57 53 48 83 EC 30 4C 8B 79 08 8B 
+[19:22:39] vise: picture site size (game+15BE960): 56 48 83 EC 20 48 C7 01 00 00 00 00 48 85 D2 74 55 E9 8A 16 
+[19:22:39] custom-radio: language=en (configured auto)
+[19:22:39] custom-radio: Spotify levels (call 15, dialogue 25, cutscene 20)
+[19:22:39] custom-radio: parked Spotify early fade, range 35.0 m, outside 70%
+[19:22:40] club lights: ready (the game's lights and dancers can follow the beat of your music)
+[19:22:40] club lights: dancers ready
+[19:22:40] club lights: calm and wild parts ready
+[19:22:40] native radio: on (Custom is a station of its own: own track, song and decoder); 90 native stations
+[19:22:40] custom-radio: game audio requested 1, attached 1, auto car 0, tap count 2
+[19:22:40] places: clubs, bars and shops with fixed music can play your stations too (place_music=1), not during a mission
+[19:22:40] places: speakers ready, interiors ready
+[19:22:40] world mix: any genre: about 65% of the stations picked for cars and 65% for places become Custom (world_genre=any)
+[19:22:40] world mix: Custom: about 65.00% of the picks for cars and 65.00% for places
+[19:22:40] custom-radio: no songs in D:\Games\GTA6\game\native\mods\plugins\gta6-custom-radio\music yet: Custom plays them as you add them (Multiple stations)
+[19:22:40] custom-radio: 0 music files, mode=wheel, data folder D:\Games\GTA6\game\native\mods\plugins\gta6-custom-radio
+[19:22:40] custom-radio: Custom starts on its last source: Local Music
+[19:22:40] controller: no PlayStation controller found yet (keeps looking)
+[19:22:40] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[19:22:40] wheel: the wheel can show up to 112 entries (list window raised from 30 when needed); room for 89 stations of your own
+[19:22:40] stations: your station 1: "Awesome 80s" (id 2, 8422CC64): plays a Plex playlist, its own logo
+[19:22:40] stations: your station 2: "Awesome 90s" (id 3, 33E8ABF1): plays a Plex playlist, its own logo
+[19:22:40] stations: your station 3: "Christmas" (id 4, 689D1559): plays a Plex playlist, Custom's logo
+[19:22:40] stations: your station 4: "FOB Music" (id 5, 965EF0DC): plays a Plex playlist, Custom's logo
+[19:22:40] stations: your station 5: "Freestyle" (id 6, CB0A5A32): plays a Plex playlist, Custom's logo
+[19:22:40] stations: your station 6: "Italo-Disco" (id 7, 7AB43987): plays a Plex playlist, Custom's logo
+[19:22:40] stations: your station 7: "K-Pop" (id 8, AF92A343): plays a Plex playlist, Custom's logo
+[19:22:40] stations: your station 8: "Old Skool Hip-Hop" (id 9, DD59FED1): plays a Plex playlist, Custom's logo
+[19:22:40] stations: your station 9: "Deep House" (id 10, CF9F5AB3): plays a Plex playlist, Custom's logo
+[19:22:40] stations: your station 10: "BBC 1Xtra" (id 11, E22BFFCC): plays an internet radio stream, Custom's logo
+[19:22:40] stations: your station 11: "KISSTORY" (id 12, ABE99348): plays an internet radio stream, Custom's logo
+[19:22:40] stations: 11 source(s) moved from Custom to stations of their own; Custom plays your music folder
+[19:22:40] world mix: Custom: about 5.41% of the picks for cars and 5.41% for places
+[19:22:40] world mix: Awesome 80s: about 5.41% of the picks for cars and 5.41% for places
+[19:22:40] world mix: Awesome 90s: about 5.41% of the picks for cars and 5.41% for places
+[19:22:40] world mix: Christmas: about 5.41% of the picks for cars and 5.41% for places
+[19:22:40] world mix: FOB Music: about 5.41% of the picks for cars and 5.41% for places
+[19:22:40] world mix: Freestyle: about 5.41% of the picks for cars and 5.41% for places
+[19:22:40] world mix: Italo-Disco: about 5.41% of the picks for cars and 5.41% for places
+[19:22:40] world mix: K-Pop: about 5.41% of the picks for cars and 5.41% for places
+[19:22:40] world mix: Old Skool Hip-Hop: about 5.41% of the picks for cars and 5.41% for places
+[19:22:40] world mix: Deep House: about 5.41% of the picks for cars and 5.41% for places
+[19:22:40] world mix: BBC 1Xtra: about 5.41% of the picks for cars and 5.41% for places
+[19:22:40] world mix: KISSTORY: about 5.41% of the picks for cars and 5.41% for places
+[19:22:40] plex: server http://192.168.68.21:32400, 9 source(s) asked for in plex.txt
+[19:22:40] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[19:22:40] radios: watching the game's radio objects (hook at game+4BF73E0)
+[19:22:40] custom-radio: remembered: last choice another station
+[19:22:40] logo: using bundled CUSTOM artwork as Custom's logo
+[19:22:40] logo: 2 station(s) of yours get their own logo from VISE's pictures
+[19:22:40] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[19:22:40] native radio: VISE 0.9 or newer; using the radio's own pause row
+[19:22:40] native radio: sharing pause commands with VISE (verified UI handler)
+[19:22:40] native radio: registered Settings callbacks, 112 rows
+[19:22:40] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[19:22:40] plex: connected to http://192.168.68.21:32400
+[19:22:40] plex: 36 music playlist(s) on the server
+[19:22:41] plex: playlist 'Awesome 80s': 542 song(s)
+[19:22:42] plex: playlist 'Awesome 90s': 226 song(s)
+[19:22:42] plex: playlist 'Christmas': 40 song(s)
+[19:22:42] plex: playlist 'FOB Music': 7 song(s)
+[19:22:42] plex: playlist 'Freestyle': 56 song(s)
+[19:22:42] plex: playlist 'Italo-Disco': 79 song(s)
+[19:22:42] plex: playlist 'K-Pop': 32 song(s)
+[19:22:43] plex: playlist 'Old Skool Hip-Hop': 269 song(s)
+[19:22:43] plex: playlist 'Deep House': 85 song(s)
+[19:23:17] places: interior with a list 00008982: plays station 9B76AC83
+[19:23:17] places: interior with a list 00008981: plays station C93A6878
+[19:23:20] overlay: game picture 3840x2160, game window 3840x2160
+[19:23:20] plex: 'Awesome 80s' plays on your station Awesome 80s (542 songs)
+[19:23:20] plex: 'Awesome 90s' plays on your station Awesome 90s (226 songs)
+[19:23:20] plex: 'Christmas' plays on your station Christmas (40 songs)
+[19:23:20] plex: 'FOB Music' plays on your station FOB Music (7 songs)
+[19:23:20] plex: 'Freestyle' plays on your station Freestyle (56 songs)
+[19:23:20] plex: 'Italo-Disco' plays on your station Italo-Disco (79 songs)
+[19:23:20] plex: 'K-Pop' plays on your station K-Pop (32 songs)
+[19:23:20] plex: 'Old Skool Hip-Hop' plays on your station Old Skool Hip-Hop (269 songs)
+[19:23:20] plex: 'Deep House' plays on your station Deep House (85 songs)
+[19:23:20] logo: Custom's logo comes from VISE's pictures
+[19:23:20] logo: gta6cr_station_1's logo comes from VISE's pictures
+[19:23:20] logo: gta6cr_station_2's logo comes from VISE's pictures
+[19:23:20] song: entity station lookup found; song lines follow each radio's station exactly
+[19:23:20] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[19:23:20] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[19:23:20] world mix: the game's station list picker answers the mod's own station lists (tuning by name)
+[19:23:20] text: template +00: 00007ff6da751a20 0000001c40562c72
+[19:23:20] text: template +10: 00007ff6da751a20 0000001c40562c8d
+[19:23:20] text: template +20: 00007ff6da751a20 0000001c40562c97
+[19:23:20] text: template +30: 00007ff6da751a20 0000001c40562dac
+[19:23:20] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[19:23:20] text: station label 8422CC64 reads "Awesome 80s"
+[19:23:20] text: station label 33E8ABF1 reads "Awesome 90s"
+[19:23:20] text: station label 689D1559 reads "Christmas"
+[19:23:20] text: station label 965EF0DC reads "FOB Music"
+[19:23:20] text: station label CB0A5A32 reads "Freestyle"
+[19:23:20] text: station label 7AB43987 reads "Italo-Disco"
+[19:23:20] text: station label AF92A343 reads "K-Pop"
+[19:23:20] text: station label DD59FED1 reads "Old Skool Hip-Hop"
+[19:23:20] text: station label CF9F5AB3 reads "Deep House"
+[19:23:20] text: station label E22BFFCC reads "BBC 1Xtra"
+[19:23:20] text: station label ABE99348 reads "KISSTORY"
+[19:23:20] text: Custom label F60CF1EA now reads "Custom"
+[19:23:20] custom-radio: Custom text label check: exists
+[19:23:20] wheel: obj 10e205210 count 141 wheel 22
+[19:23:20] wheel: tpl +000: 40a6602d01000000 0e00000000000000 2000000001000000 60a6602d01000000
+[19:23:20] wheel: tpl +020: b00c398002000000 0000000000000000 0000000000000000 000080bf03ffff00
+[19:23:20] wheel: tpl +040: 20260000f67f0000 1c00000000000000 0100008a00000000 0000000000000000
+[19:23:20] wheel: tpl +060: 0000000000000000 00009bbe00000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +080: 0000000000000000 0000000000000000 0000000000000000 00000000000080bf
+[19:23:20] wheel: tpl +0A0: 80260000f67f0000 fa00000000000000 0100000000000000 0000000000000000
+[19:23:20] wheel: tpl +0C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +0E0: 0000000000000000 0000000000000000 0000000000000000 000080bff4fd343f
+[19:23:20] wheel: tpl +100: e0260000f67f0000 2500000000000000 0100000000000000 0000000000000000
+[19:23:20] wheel: tpl +120: 0a0000000a000000 0000000000000000 b92c9c1dbf77ef9d ab2c9c1d7460b16d
+[19:23:20] wheel: tpl +140: 64adb47caa2c9c1d 6eadb47caef5ba95 54bb688da22c9c1d 00000000ffffffff
+[19:23:20] wheel: tpl +160: 7f00000000000000 0000000000000000 010080bfe8030000 0000000000000000
+[19:23:20] wheel: tpl +180: 0000000000000000 0100000000000000 d8a7602d01000000 0000000000000000
+[19:23:20] wheel: tpl +1A0: 00002d0900000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +1C0: 2400000000000000 1b00000000000000 01000000000080bf 0000000000000000
+[19:23:20] wheel: tpl +1E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +200: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +220: 00280000f67f0000 f200000000000000 010080bff4fd343f 0000000000000000
+[19:23:20] wheel: tpl +240: 0000000000000000 0000000000000000 0000000000000000 ffffffff00000000
+[19:23:20] wheel: tpl +260: 0100000000000000 b0a8602d01000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[19:23:20] wheel: tpl +2A0: 0000000000000000 000080bf03ffff00 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +2C0: 0000009907000000 0000000000000000 0000000000000000 0000e4f500000000
+[19:23:20] wheel: tpl +2E0: c0280000f67f0000 e700000000000000 0100000000000000 0000000000000000
+[19:23:20] wheel: tpl +300: 0000000000000000 00000000000080bf 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +320: 0000000000000000 0000000000000000 ffffffff00000000 0000000000000000
+[19:23:20] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +360: 60348a0d01000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +380: 58e5880d01000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 a0c37f2d01000000
+[19:23:20] wheel: tpl +3C0: 0b00000000000000 0700000000008001 104dd12d01000000 1d00000000000000
+[19:23:20] wheel: tpl +3E0: 13000000ffffff01 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +400: 00000000f67f0000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +440: 00000000000080bf 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +460: 00000000f67f0000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +480: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +4A0: 00000000f4fd343f 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +4C0: 00000000f67f0000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +600: 0000000007000000 0000000000000000 0700000000000000 bfd20977ffffffff
+[19:23:20] wheel: tpl +620: 00000000d9b8cf44 0000000000000000 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000000000000 0000000000000000
+[19:23:20] wheel: tpl +660: a0ac602d60060000 7006000007000104 b0ac602d01000000 1100000000000000
+[19:23:20] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[19:23:20] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[19:23:20] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[19:23:20] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[19:23:20] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[19:23:20] wheel: clone 0000024D53840000 (F60CF1EA) from template 12d60a640 (4 self-pointers rebased, asset 224 bytes)
+[19:23:20] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[19:23:20] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[19:23:20] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 010001012afa3700
+[19:23:20] wheel: obj +020: 0027312e01000000 0000000049fa3700 503a312e01000000 0100000068fa3700
+[19:23:20] wheel: F60CF1EA's logo is the new texture 55930B4670EDF6AB
+[19:23:20] wheel: ui table 12dd1a2c0 count 24 capacity 24
+[19:23:20] wheel: ui table moved to 0000024D53850000 with a F60CF1EA record (label F60CF1EA) ok
+[19:23:20] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[19:23:20] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[19:23:20] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[19:23:20] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[19:23:20] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[19:23:20] wheel: clone 0000024D53860000 (8422CC64) from template 12d60a640 (4 self-pointers rebased, asset 224 bytes)
+[19:23:20] wheel: station 1 (8422CC64) added to the wheel at slot 23 (wheel now 24, total 143)
+[19:23:20] wheel: 8422CC64's logo is the new texture 97EFCE7143EAEC5A
+[19:23:20] wheel: ui table 24d53850000 count 25 capacity 25
+[19:23:20] wheel: ui table moved to 0000024D53850000 with a 8422CC64 record (label 8422CC64) ok
+[19:23:20] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[19:23:20] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[19:23:20] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[19:23:20] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[19:23:20] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[19:23:20] wheel: clone 0000024D553D0000 (33E8ABF1) from template 12d60a640 (4 self-pointers rebased, asset 224 bytes)
+[19:23:20] wheel: station 2 (33E8ABF1) added to the wheel at slot 24 (wheel now 25, total 144)
+[19:23:20] wheel: 33E8ABF1's logo is the new texture 118079BF6DF568E8
+[19:23:20] wheel: ui table 24d53850000 count 26 capacity 26
+[19:23:20] wheel: ui table moved to 0000024D53850000 with a 33E8ABF1 record (label 33E8ABF1) ok
+[19:23:20] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[19:23:20] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[19:23:20] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[19:23:20] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[19:23:20] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[19:23:20] wheel: clone 0000024D555B0000 (689D1559) from template 12d60a640 (4 self-pointers rebased, asset 224 bytes)
+[19:23:20] wheel: station 3 (689D1559) added to the wheel at slot 25 (wheel now 26, total 145)
+[19:23:20] wheel: 689D1559's logo is the new texture 02363D0240C351E4
+[19:23:20] wheel: ui table 24d53850000 count 27 capacity 27
+[19:23:20] wheel: ui table moved to 0000024D53850000 with a 689D1559 record (label 689D1559) ok
+[19:23:20] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[19:23:20] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[19:23:20] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[19:23:20] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[19:23:20] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[19:23:20] wheel: clone 0000024D555C0000 (965EF0DC) from template 12d60a640 (4 self-pointers rebased, asset 224 bytes)
+[19:23:20] wheel: station 4 (965EF0DC) added to the wheel at slot 26 (wheel now 27, total 146)
+[19:23:20] wheel: 965EF0DC's logo is the new texture 6B3E67F26EF1D94C
+[19:23:20] wheel: ui table 24d53850000 count 28 capacity 28
+[19:23:20] wheel: ui table moved to 0000024D53850000 with a 965EF0DC record (label 965EF0DC) ok
+[19:23:20] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[19:23:20] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[19:23:20] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[19:23:20] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[19:23:20] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[19:23:20] wheel: clone 0000024D68B80000 (CB0A5A32) from template 12d60a640 (4 self-pointers rebased, asset 224 bytes)
+[19:23:20] wheel: station 5 (CB0A5A32) added to the wheel at slot 27 (wheel now 28, total 147)
+[19:23:20] wheel: CB0A5A32's logo is the new texture 56C29AA4B1029FD3
+[19:23:20] wheel: ui table 24d53850000 count 29 capacity 29
+[19:23:20] wheel: ui table moved to 0000024D53850000 with a CB0A5A32 record (label CB0A5A32) ok
+[19:23:20] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[19:23:20] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[19:23:20] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[19:23:20] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[19:23:20] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[19:23:20] wheel: clone 0000024D68B90000 (7AB43987) from template 12d60a640 (4 self-pointers rebased, asset 224 bytes)
+[19:23:20] wheel: station 6 (7AB43987) added to the wheel at slot 28 (wheel now 29, total 148)
+[19:23:20] wheel: 7AB43987's logo is the new texture BE57D15AA8971E6A
+[19:23:20] wheel: ui table 24d53850000 count 30 capacity 30
+[19:23:20] wheel: ui table moved to 0000024D53850000 with a 7AB43987 record (label 7AB43987) ok
+[19:23:20] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[19:23:20] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[19:23:20] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[19:23:20] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[19:23:20] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[19:23:20] wheel: clone 0000024D68BA0000 (AF92A343) from template 12d60a640 (4 self-pointers rebased, asset 224 bytes)
+[19:23:20] wheel: station 7 (AF92A343) added to the wheel at slot 29 (wheel now 30, total 149)
+[19:23:20] wheel: AF92A343's logo is the new texture 46A7C19239B28E8D
+[19:23:20] wheel: ui table 24d53850000 count 31 capacity 31
+[19:23:20] wheel: ui table moved to 0000024D53850000 with a AF92A343 record (label AF92A343) ok
+[19:23:20] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[19:23:20] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[19:23:20] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[19:23:20] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[19:23:20] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[19:23:20] wheel: clone 0000024D68BB0000 (DD59FED1) from template 12d60a640 (4 self-pointers rebased, asset 224 bytes)
+[19:23:20] wheel: station 8 (DD59FED1) added to the wheel at slot 30 (wheel now 31, total 150)
+[19:23:20] wheel: DD59FED1's logo is the new texture 5141746EE789E158
+[19:23:20] wheel: ui table 24d53850000 count 32 capacity 32
+[19:23:20] wheel: ui table moved to 0000024D53850000 with a DD59FED1 record (label DD59FED1) ok
+[19:23:20] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[19:23:20] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[19:23:20] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[19:23:20] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[19:23:20] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[19:23:20] wheel: clone 0000024D68BC0000 (CF9F5AB3) from template 12d60a640 (4 self-pointers rebased, asset 224 bytes)
+[19:23:20] wheel: station 9 (CF9F5AB3) added to the wheel at slot 31 (wheel now 32, total 151)
+[19:23:20] wheel: CF9F5AB3's logo is the new texture 0091D2A55BE62E65
+[19:23:20] wheel: ui table 24d53850000 count 33 capacity 33
+[19:23:20] wheel: ui table moved to 0000024D53850000 with a CF9F5AB3 record (label CF9F5AB3) ok
+[19:23:20] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[19:23:20] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[19:23:20] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[19:23:20] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[19:23:20] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[19:23:20] wheel: clone 0000024D68BD0000 (E22BFFCC) from template 12d60a640 (4 self-pointers rebased, asset 224 bytes)
+[19:23:20] wheel: station 10 (E22BFFCC) added to the wheel at slot 32 (wheel now 33, total 152)
+[19:23:20] wheel: E22BFFCC's logo is the new texture 098FC19CD507835B
+[19:23:20] wheel: ui table 24d53850000 count 34 capacity 34
+[19:23:20] wheel: ui table moved to 0000024D53850000 with a E22BFFCC record (label E22BFFCC) ok
+[19:23:20] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[19:23:20] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[19:23:20] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[19:23:20] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[19:23:20] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[19:23:20] wheel: clone 0000024D68BE0000 (ABE99348) from template 12d60a640 (4 self-pointers rebased, asset 224 bytes)
+[19:23:20] wheel: station 11 (ABE99348) added to the wheel at slot 33 (wheel now 34, total 153)
+[19:23:20] wheel: ABE99348's logo is the new texture 586072178191B6D3
+[19:23:20] wheel: ui table 24d53850000 count 35 capacity 35
+[19:23:20] wheel: ui table moved to 0000024D53850000 with a ABE99348 record (label ABE99348) ok
+[19:23:20] spotify: follow car radio power OFF (parked fade)
+[19:23:20] custom-radio: on foot, no car radio to restore; the restore wait is over
+[19:23:20] radio HUD: for VISE's overlay: body font ready, heading font ready, 41 button pictures
+[19:23:20] game-sound: Custom set to songs only (no ads or talk segments)
+[19:23:20] radiovol: game volume sliders 10 10 10 10 10 0
+[19:23:20] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[19:23:20] radio HUD: renderer=window
+[19:23:20] native radio: Custom gets its own shuffle bag (18 slots)
+[19:23:20] native radio: station 1 gets its own shuffle bag (18 slots)
+[19:23:20] native radio: station 2 gets its own shuffle bag (18 slots)
+[19:23:20] native radio: station 3 gets its own shuffle bag (18 slots)
+[19:23:20] native radio: station 4 gets its own shuffle bag (18 slots)
+[19:23:20] native radio: station 5 gets its own shuffle bag (18 slots)
+[19:23:20] native radio: station 6 gets its own shuffle bag (18 slots)
+[19:23:20] native radio: station 7 gets its own shuffle bag (18 slots)
+[19:23:20] native radio: station 8 gets its own shuffle bag (18 slots)
+[19:23:20] native radio: station 9 gets its own shuffle bag (18 slots)
+[19:23:20] native radio: station 10 gets its own shuffle bag (18 slots)
+[19:23:20] native radio: station 11 gets its own shuffle bag (18 slots)
+[19:23:20] native radio: Custom gets its own track table
+[19:23:20] native radio: station 1 gets its own track table
+[19:23:20] native radio: station 2 gets its own track table
+[19:23:20] native radio: station 3 gets its own track table
+[19:23:20] native radio: station 4 gets its own track table
+[19:23:20] native radio: station 5 gets its own track table
+[19:23:20] native radio: station 6 gets its own track table
+[19:23:20] native radio: station 7 gets its own track table
+[19:23:20] native radio: station 8 gets its own track table
+[19:23:20] native radio: station 9 gets its own track table
+[19:23:20] native radio: station 10 gets its own track table
+[19:23:20] native radio: station 11 gets its own track table
+[19:23:20] world mix: Custom is off the radio wheel: cars and places don't pick it
+[19:23:20] stations: Custom taken off the radio wheel (Custom on the radio wheel: off)
+[19:23:20] places: list 02600482: plays station A7E0B216
+[19:23:20] plex: got Cameo - Candy (m4a, 0.2 s)
+[19:23:21] radios: radio object 0002000A6B330B89: off (station 00000000)
+[19:23:22] radios: radio object 0002004E6B330B89: off (station 00000000)
+[19:23:22] radio HUD: VISE overlay bound (HUD callback)
+[19:23:22] radio HUD: renderer=VISE
+[19:23:22] bar: watching the swap chain's size (VISE's overlay draws in it)
+[19:23:35] radios: a radio object is gone
+[19:25:22] native radio: station 11's track starts (sound 002FFEC2)
+[19:25:22] native radio: station 11's track starts (sound 002FFEC2)
+[19:25:22] native radio: station 11's voice plays your music (song FF89, buffer 11)
+[19:25:22] native radio: Custom's voice playing
+[19:25:22] native radio: 0 s of music played; music in 0.0/s, taken 0.0/s (+0.000%); cushion 0.00 s, rebuilt 0, waiting pumps 2; lowest game buffer 0 bytes, short pumps 0, cushion used 0
+[19:25:22] club lights: your music now: no beat found, a normal part
+[19:25:22] custom-radio: your station KISSTORY: music runs
+[19:25:22] custom-radio: [KISSTORY] KISSTORY
+[19:25:24] native radio: a voice of station buffer 11 has waited 2 s for music (0.00 s ready)
+[19:25:27] club lights: station 11: 92.3 beats per minute
+[19:26:09] native radio: a voice of station buffer 11 ended after 47.8 s (playing; position 15990272 of 481352000; 0.70 s of music ready)
+[19:26:11] custom-radio: your station KISSTORY: music stops
+[19:26:11] native radio: Custom's voice stopped
+[19:26:27] native radio: station 6's track starts (sound 002FFEAE)
+[19:26:27] native radio: station 6's track starts (sound 002FFEAE)
+[19:26:27] native radio: station 6's voice plays your music (song FF84, buffer 6)
+[19:26:27] native radio: Custom's voice playing
+[19:26:27] native radio: 46 s of music played; music in 0.0/s, taken 33395.5/s (+0.000%); cushion 0.00 s, rebuilt 0, waiting pumps 444; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[19:26:27] club lights: your music now: no beat found, a normal part
+[19:26:27] custom-radio: your station Italo-Disco: music runs
+[19:26:27] level: Roxanne - Show Me (Remix): measured -11.9 LUFS, gain -0.1 dB
+[19:26:27] custom-radio: [Italo-Disco] Roxanne - Show Me (Remix)
+[19:26:27] custom-radio: radio clock: 187 s away, on to 3:07
+[19:26:27] plex: got C.C. Catch - 'Cause You Are Young (Maxi-Version) (m4a, 0.2 s)
+[19:26:30] club lights: station 6: 114.9 beats per minute
+[19:26:49] places: speaker 000008EB: station 9B76AC83 stays
+[19:26:50] radios: a radio object is gone
+[19:26:50] places: speaker with a list 0000153A: plays station 33E8ABF1
+[19:26:50] radios: radio object 000201BF6B330C5A: off (station 00000000)
+[19:26:50] radios: radio object 000201E06B330C5A: off (station 00000000)
+[19:26:50] radios: radio object 000201E16B330C5A: off (station 00000000)
+[19:26:56] native radio: a voice of station buffer 6 ended after 29.0 s (playing; position 20683264 of 481352000; 0.72 s of music ready)
+[19:26:58] custom-radio: your station Italo-Disco: music stops
+[19:26:58] native radio: Custom's voice stopped
+[19:27:03] places: interior with a list 000014F2: plays station 689D1559
+[19:27:03] places: interior with a list 0000153A: plays station ABE99348
+[19:27:07] places: speaker 0000090E: station 399F7AC7 stays
+[19:31:56] places: interior 00004636: station D62AB46E stays
+[19:31:58] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[19:31:58] custom-radio: car radio off
+[19:31:58] custom-radio: game radio station 8422CC64 = your station Awesome 80s (wheel current=clone: 0)
+[19:31:58] radios: radio object 000201BF6B330C5A: off (station 8422CC64)
+[19:32:01] custom-radio: car radio on
+[19:32:01] custom-radio: the controls follow your station Awesome 80s
+[19:32:01] radios: radio object 000201BF6B330C5A: on (station 8422CC64)
+[19:32:01] native radio: station 1's track starts (sound 002FFE9A)
+[19:32:01] native radio: station 1's track starts (sound 002FFE9A)
+[19:32:01] native radio: station 1's voice plays your music (song FF7F, buffer 1)
+[19:32:01] native radio: Custom's voice playing
+[19:32:01] native radio: 75 s of music played; music in 0.0/s, taken 4170.7/s (+0.000%); cushion 0.00 s, rebuilt 0, waiting pumps 17; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[19:32:01] club lights: your music now: no beat found, a normal part
+[19:32:01] custom-radio: your station Awesome 80s: music runs
+[19:32:01] level: Jody Watley - Looking For a New Love: measured -11.1 LUFS, gain -0.9 dB
+[19:32:01] custom-radio: [Awesome 80s] Jody Watley - Looking For a New Love
+[19:32:01] card: [Awesome 80s] Looking For a New Love - Jody Watley (station)
+[19:32:01] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[19:32:01] bar: VISE overlay draws at 3840x2160 (game window 3840x2160)
+[19:32:01] radio HUD: VISE loaded the body font (54 px letters, 68.4 px line)
+[19:32:01] radio HUD: VISE loaded the heading font (49 px letters, 64.1 px line)
+[19:32:01] cover: 192x190 for Jody Watley - Looking For a New Love
+[19:32:01] plex: got Chris de Burgh - The Lady in Red (m4a, 0.2 s)
+[19:32:01] custom-radio: radio clock: on to 3:31
+[19:32:01] level: Chris de Burgh - The Lady in Red: not measured yet (measuring it now)
+[19:32:01] custom-radio: [Awesome 80s] Chris de Burgh - The Lady in Red
+[19:32:01] card: [Awesome 80s] The Lady in Red - Chris de Burgh (update)
+[19:32:01] cover: 192x192 for Chris de Burgh - The Lady in Red
+[19:32:01] plex: got Keith Sweat - I Want Her (m4a, 0.2 s)
+[19:32:02] level: measured the playing song: -14.1 LUFS (0.9 s to measure)
+[19:32:02] level: Chris de Burgh - The Lady in Red: measured -14.1 LUFS, gain now +2.1 dB
+[19:32:04] club lights: station 1: 98.9 beats per minute
+[19:32:05] club lights: station 1: 123.3 beats per minute
+[19:32:17] radios: a radio object is gone
+[19:32:17] radios: a radio object is gone
+[19:32:18] native radio: station 6's track starts (sound 002FFEAE)
+[19:32:18] native radio: station 6's track starts (sound 002FFEAE)
+[19:32:18] native radio: station 6's voice plays your music (song FF84, buffer 6)
+[19:32:18] custom-radio: your station Italo-Disco: music runs
+[19:32:18] custom-radio: radio clock: on to 3:01
+[19:32:18] level: C.C. Catch - 'Cause You Are Young (Maxi-Version): not measured yet (measuring it now)
+[19:32:18] custom-radio: [Italo-Disco] C.C. Catch - 'Cause You Are Young (Maxi-Version)
+[19:32:18] plex: got Sabrina - Boys (Summertime Love) (m4a, 0.2 s)
+[19:32:18] level: measured the playing song: -11.6 LUFS (0.7 s to measure)
+[19:32:19] level: C.C. Catch - 'Cause You Are Young (Maxi-Version): measured -11.6 LUFS, gain now -0.4 dB
+[19:32:24] club lights: station 1: 77.2 beats per minute
+[19:32:34] radios: radio object 000201E16B330DA9: on (station 7AB43987)
+[19:32:39] radios: a radio object is gone
+[19:32:45] native radio: a voice of station buffer 6 ended after 27.1 s (playing; position 54173184 of 481352000; 0.70 s of music ready)
+[19:32:45] native radio: break: station 1's table with 5 categories of station F2082835's (7 entries)
+[19:32:45] break: after "Chris de Burgh - The Lady in Red" on Awesome 80s: looking for an advert or the news
+[19:32:45] custom-radio: your station Awesome 80s: music stops
+[19:32:45] custom-radio: _SET_ENTITY_RADIO_VOLUME(0.0) -> true
+[19:32:45] native radio: station 1's track starts (sound 002FFE9A)
+[19:32:45] native radio: a voice of station buffer 1 ended after 44.7 s (playing; position 54191616 of 481352000; 0.61 s of music ready)
+[19:32:45] native radio: station 1's track starts (sound 002FFE9A)
+[19:32:45] native radio: station 1's voice plays your music (song FF7F, buffer 1)
+[19:32:45] native radio: a voice of station buffer 1 ended after 0.0 s (playing; position 23306 of 481352000; 0.30 s of music ready)
+[19:32:45] native radio: station 1's track starts (sound 002FFE9A)
+[19:32:46] native radio: station 1's track starts (sound 002FFE9A)
+[19:32:46] native radio: station 1's voice plays your music (song FF7F, buffer 1)
+[19:32:46] native radio: a voice of station buffer 1 ended after 0.1 s (playing; position 173752128 of 481352000; 0.30 s of music ready)
+[19:32:46] native radio: station 1's voice plays your music (song FF7F, buffer 1)
+[19:32:46] native radio: a voice of station buffer 1 ended after 0.1 s (playing; position 62399094 of 481352000; 0.30 s of music ready)
+[19:32:46] places: interior with a list 000014F2: plays station ABE99348
+[19:32:46] native radio: station 1's voice plays your music (song FF7F, buffer 1)
+[19:32:46] native radio: a voice of station buffer 1 ended after 0.0 s (playing; position 361723068 of 481352000; 0.30 s of music ready)
+[19:32:46] native radio: station 1's voice plays your music (song FF7F, buffer 1)
+[19:32:46] native radio: a voice of station buffer 1 ended after 0.1 s (playing; position 169541214 of 481352000; 0.30 s of music ready)
+[19:32:46] native radio: station 1's voice plays your music (song FF7F, buffer 1)
+[19:32:46] native radio: a voice of station buffer 1 ended after 0.0 s (playing; position 247173510 of 481352000; 0.30 s of music ready)
+[19:32:46] custom-radio: your station Italo-Disco: music stops
+[19:32:46] native radio: station 1's voice plays your music (song FF7F, buffer 1)
+[19:32:46] native radio: a voice of station buffer 1 ended after 0.1 s (playing; position 202052918 of 481352000; 0.30 s of music ready)
+[19:32:47] native radio: station 1's voice plays your music (song FF7F, buffer 1)
+[19:32:47] native radio: a voice of station buffer 1 ended after 0.1 s (playing; position 140748802 of 481352000; 0.30 s of music ready)
+[19:32:47] native radio: a voice of station buffer 1 ended after 0.1 s (playing; position 243428150 of 481352000; 0.30 s of music ready)
+[19:32:47] native radio: a voice of station buffer 1 ended after 0.1 s (playing; position 335546976 of 481352000; 0.30 s of music ready)
+[19:32:47] native radio: a voice of station buffer 1 ended after 0.1 s (playing; position 369669994 of 481352000; 0.30 s of music ready)
+[19:32:47] native radio: a voice of station buffer 1 ended after 0.1 s (playing; position 298448698 of 481352000; 0.30 s of music ready)
+[19:32:47] break: none came up (13 items passed, 2.0 s); on with the songs
+[19:32:47] custom-radio: your station Awesome 80s: music runs
+[19:32:47] level: Keith Sweat - I Want Her: not measured yet (measuring it now)
+[19:32:47] custom-radio: [Awesome 80s] Keith Sweat - I Want Her
+[19:32:47] cover: 192x185 for Keith Sweat - I Want Her
+[19:32:47] custom-radio: _SET_ENTITY_RADIO_VOLUME(1.0) -> true
+[19:32:47] plex: got Real Life - Send Me an Angel (m4a, 0.2 s)
+[19:32:48] break: back to your music after 0.3 s
+[19:32:48] native radio: station 5's track starts (sound 002FFEAA)
+[19:32:48] native radio: station 3's track starts (sound 002FFEA2)
+[19:32:48] native radio: station 5's track starts (sound 002FFEAA)
+[19:32:48] native radio: station 3's track starts (sound 002FFEA2)
+[19:32:48] level: measured the playing song: -11.8 LUFS (0.6 s to measure)
+[19:32:48] custom-radio: your station Christmas: music runs
+[19:32:48] custom-radio: your station Freestyle: music runs
+[19:32:48] level: Living Strings - Blue Christmas: measured -14.0 LUFS, gain +2.0 dB
+[19:32:48] custom-radio: [Christmas] Living Strings - Blue Christmas
+[19:32:48] level: Voyce - Within My Heart: measured -11.9 LUFS, gain -0.1 dB
+[19:32:48] custom-radio: [Freestyle] Voyce - Within My Heart
+[19:32:48] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[19:32:48] plex: got Seduction - Seduction's Theme (m4a, 0.2 s)
+[19:32:48] custom-radio: radio clock: on to 4:00
+[19:32:48] level: Seduction - Seduction's Theme: not measured yet (measuring it now)
+[19:32:48] custom-radio: [Freestyle] Seduction - Seduction's Theme
+[19:32:48] plex: got Frank Sinatra - Jingle Bells (m4a, 0.1 s)
+[19:32:48] custom-radio: radio clock: 2 song(s) went by, now 1:54 into the next
+[19:32:48] level: Frank Sinatra - Jingle Bells: not measured yet (measuring it now)
+[19:32:48] custom-radio: [Christmas] Frank Sinatra - Jingle Bells
+[19:32:48] plex: got The Jets - Cross My Broken Heart (m4a, 0.2 s)
+[19:32:49] level: measured the playing song: -15.6 LUFS (1.0 s to measure)
+[19:32:50] level: measured the playing song: -14.5 LUFS (0.4 s to measure)
+[19:32:50] native radio: Custom's voice stopped
+[19:33:06] custom-radio: your station Awesome 80s: music stops
+[19:33:06] custom-radio: your station Christmas: music stops
+[19:33:06] custom-radio: your station Freestyle: music stops
+[19:33:06] native radio: a voice of station buffer 3 has waited 2 s for music (0.05 s ready)
+[19:33:06] native radio: Custom's voice playing
+[19:33:06] native radio: 149 s of music played; music in 0.0/s, taken 54683.3/s (+0.000%); cushion 0.05 s, rebuilt 0, waiting pumps 108; lowest game buffer 0 bytes, short pumps 29, cushion used 16
+[19:33:06] club lights: your music now: no beat found, a normal part
+[19:33:06] custom-radio: your station Awesome 80s: music runs
+[19:33:06] custom-radio: your station Christmas: music runs
+[19:33:06] custom-radio: your station Freestyle: music runs
+[19:33:06] level: Frank Sinatra - Jingle Bells: measured -14.5 LUFS, gain now +2.5 dB
+[19:33:06] level: Seduction - Seduction's Theme: measured -15.6 LUFS, gain now +3.6 dB
+[19:33:06] native radio: a voice of station buffer 5 ended after 18.1 s (playing; position 54474752 of 481352000; 0.69 s of music ready)
+[19:33:06] native radio: a voice of station buffer 3 ended after 18.1 s (playing; position 54473216 of 481352000; 0.71 s of music ready)
+[19:33:06] level: Keith Sweat - I Want Her: measured -11.8 LUFS, gain now -0.2 dB
+[19:33:08] custom-radio: your station Christmas: music stops
+[19:33:08] custom-radio: your station Freestyle: music stops
+[19:33:08] club lights: station 1: 108.2 beats per minute
+[19:33:16] native radio: station 3's track starts (sound 002FFEA2)
+[19:33:16] native radio: station 3's track starts (sound 002FFEA2)
+[19:33:16] custom-radio: your station Christmas: music runs
+[19:33:17] plex: got Jackie Gleason - I'll Be Home For Christmas (m4a, 0.2 s)
+[19:33:17] plex: got Andy Williams - It's the Most Wonderful Time of the Year (m4a, 0.2 s)
+[19:33:17] custom-radio: radio clock: on to 0:03
+[19:33:17] level: Andy Williams - It's the Most Wonderful Time of the Year: not measured yet (measuring it now)
+[19:33:17] custom-radio: [Christmas] Andy Williams - It's the Most Wonderful Time of the Year
+[19:33:17] level: measured the playing song: -10.5 LUFS (0.5 s to measure)
+[19:33:17] level: Andy Williams - It's the Most Wonderful Time of the Year: measured -10.5 LUFS, gain now -1.5 dB
+[19:33:21] places: interior with a list 000014F5: plays station C2FAF71C
+[19:33:30] native radio: a voice of station buffer 3 ended after 13.5 s (playing; position 56747006 of 481352000; 0.71 s of music ready)
+[19:33:31] native radio: station 11's track starts (sound 002FFEC2)
+[19:33:31] native radio: station 11's track starts (sound 002FFEC2)
+[19:33:31] custom-radio: your station KISSTORY: music runs
+[19:33:31] custom-radio: [KISSTORY] KISSTORY
+[19:33:31] custom-radio: your station Christmas: music stops
+[19:33:32] native radio: station 10's track starts (sound 002FFEBE)
+[19:33:32] native radio: station 10's track starts (sound 002FFEBE)
+[19:33:32] custom-radio: your station BBC 1Xtra: music runs
+[19:33:32] custom-radio: [BBC 1Xtra] BBC 1Xtra
+[19:33:33] native radio: a voice of station buffer 11 has waited 2 s for music (0.00 s ready)
+[19:33:33] places: speaker 000008EB: station A7E0B216 -> CB0A5A32
+[19:33:34] places: interior with a list 000014F2: plays station CB0A5A32
+[19:33:43] native radio: a voice of station buffer 10 ended after 11.4 s (playing; position 57922046 of 481352000; 0.71 s of music ready)
+[19:33:43] places: interior with a list 000014F2: plays station E22BFFCC
+[19:33:43] native radio: station 5's track starts (sound 002FFEAA)
+[19:33:44] native radio: station 5's track starts (sound 002FFEAA)
+[19:33:44] custom-radio: your station Freestyle: music runs
+[19:33:44] custom-radio: radio clock: 36 s away, on to 4:39
+[19:33:45] custom-radio: your station BBC 1Xtra: music stops
+[19:33:45] native radio: station 8's track starts (sound 002FFEB6)
+[19:33:45] native radio: station 8's track starts (sound 002FFEB6)
+[19:33:46] custom-radio: your station Old Skool Hip-Hop: music runs
+[19:33:46] level: Spice 1 - The Thug In Me: measured -9.8 LUFS, gain -2.2 dB
+[19:33:46] custom-radio: [Old Skool Hip-Hop] Spice 1 - The Thug In Me
+[19:33:46] plex: got Black Moon - How Many MC's... (m4a, 0.2 s)
+[19:33:46] plex: got Method Man - Bring the Pain (m4a, 0.2 s)
+[19:33:46] custom-radio: radio clock: 1 song(s) went by, now 2:51 into the next
+[19:33:46] level: Method Man - Bring the Pain: not measured yet (measuring it now)
+[19:33:46] custom-radio: [Old Skool Hip-Hop] Method Man - Bring the Pain
+[19:33:46] plex: got Smif-N-Wessun - Sound Bwoy Bureill (Jaguar Skills Bucktown Remix) (m4a, 0.2 s)
+[19:33:47] level: measured the playing song: -9.8 LUFS (0.7 s to measure)
+[19:33:47] level: Method Man - Bring the Pain: measured -9.8 LUFS, gain now -2.2 dB
+[19:33:47] native radio: a voice of station buffer 11 ended after 16.0 s (playing; position 58203134 of 481352000; 0.68 s of music ready)
+[19:33:47] native radio: station 3's track starts (sound 002FFEA2)
+[19:33:47] native radio: station 3's track starts (sound 002FFEA2)
+[19:33:47] custom-radio: your station Christmas: music runs
+[19:33:47] custom-radio: radio clock: 16 s away, on to 0:35
+[19:33:49] custom-radio: your station KISSTORY: music stops
+[19:33:51] native radio: a voice of station buffer 5 ended after 7.6 s (playing; position 58818558 of 481352000; 0.71 s of music ready)
+[19:33:53] custom-radio: your station Freestyle: music stops
+[19:33:54] native radio: a voice of station buffer 3 ended after 6.5 s (playing; position 59080190 of 481352000; 0.70 s of music ready)
+[19:33:54] native radio: station 5's track starts (sound 002FFEAA)
+[19:33:54] native radio: station 5's track starts (sound 002FFEAA)
+[19:33:54] custom-radio: your station Freestyle: music runs
+[19:33:54] places: interior with a list 00008981: plays station 689D1559
+[19:33:55] custom-radio: your station Christmas: music stops
+[19:33:59] native radio: station 11's track starts (sound 002FFEC2)
+[19:33:59] native radio: station 11's track starts (sound 002FFEC2)
+[19:33:59] custom-radio: your station KISSTORY: music runs
+[19:33:59] custom-radio: [KISSTORY] KISSTORY
+[19:34:01] native radio: a voice of station buffer 11 has waited 2 s for music (0.00 s ready)
+[19:34:01] native radio: a voice of station buffer 11 ended after 2.4 s (playing; position 59542014 of 481352000; 0.73 s of music ready)
+[19:34:02] native radio: a voice of station buffer 5 ended after 8.0 s (playing; position 59862526 of 481352000; 0.72 s of music ready)
+[19:34:03] custom-radio: your station KISSTORY: music stops
+[19:34:03] native radio: a voice of station buffer 8 ended after 17.4 s (playing; position 59898878 of 481352000; 0.71 s of music ready)
+[19:34:03] level: Smif-N-Wessun - Sound Bwoy Bureill (Jaguar Skills Bucktown Remix): not measured yet (measuring it now)
+[19:34:03] custom-radio: [Old Skool Hip-Hop] Smif-N-Wessun - Sound Bwoy Bureill (Jaguar Skills Bucktown Remix)
+[19:34:04] custom-radio: your station Freestyle: music stops
+[19:34:04] level: measured the playing song: -10.6 LUFS (0.8 s to measure)
+[19:34:05] native radio: Custom's voice stopped
+[19:34:19] custom-radio: your station Awesome 80s: music stops
+[19:34:19] custom-radio: your station Old Skool Hip-Hop: music stops
+[19:34:19] native radio: Custom's voice playing
+[19:34:19] native radio: 283 s of music played; music in 0.0/s, taken 88873.7/s (+0.000%); cushion 0.71 s, rebuilt 1, waiting pumps 1375; lowest game buffer 0 bytes, short pumps 18, cushion used 10
+[19:34:19] club lights: your music now: no beat found, a normal part
+[19:34:19] custom-radio: your station Awesome 80s: music runs
+[19:34:21] native radio: station 10's track starts (sound 002FFEBE)
+[19:34:21] native radio: station 10's track starts (sound 002FFEBE)
+[19:34:21] custom-radio: your station BBC 1Xtra: music runs
+[19:34:21] custom-radio: [BBC 1Xtra] BBC 1Xtra
+[19:34:30] native radio: Custom's voice stopped
+[19:34:31] custom-radio: your station BBC 1Xtra: music stops
+[19:34:31] custom-radio: your station BBC 1Xtra: music runs
+[19:34:31] native radio: Custom's voice playing
+[19:34:32] custom-radio: your station Christmas: music runs
+[19:34:32] custom-radio: radio clock: 19 s away, on to 1:03
+[19:34:33] places: interior with a list 00008978: plays station 7AB43987
+[19:34:36] places: speaker with a list 0000150C: plays station 965EF0DC
+[19:34:36] native radio: station 6's track starts (sound 002FFEAE)
+[19:34:36] native radio: station 4's track starts (sound 002FFEA6)
+[19:34:36] native radio: station 4's track starts (sound 002FFEA6)
+[19:34:36] custom-radio: your station FOB Music: music runs
+[19:34:36] level: Quốc Việt - Chưa Kịp Nói Lời Yêu Em: measured -11.9 LUFS, gain -0.1 dB
+[19:34:36] custom-radio: [FOB Music] Quốc Việt - Chưa Kịp Nói Lời Yêu Em
+[19:34:37] plex: got Hoàng Thùy Linh - See Tình (Speed Up Version) (m4a, 0.2 s)
+[19:34:37] plex: got Ho Quang Hieu - Con Bướm Xuân (m4a, 0.2 s)
+[19:34:37] custom-radio: radio clock: 1 song(s) went by, now 3:06 into the next
+[19:34:37] level: Ho Quang Hieu - Con Bướm Xuân: not measured yet (measuring it now)
+[19:34:37] custom-radio: [FOB Music] Ho Quang Hieu - Con Bướm Xuân
+[19:34:37] native radio: station 2's track starts (sound 002FFE9E)
+[19:34:37] native radio: station 2's track starts (sound 002FFE9E)
+[19:34:37] custom-radio: your station Awesome 90s: music runs
+[19:34:37] level: Corina - Temptation: measured -14.5 LUFS, gain +2.5 dB
+[19:34:37] custom-radio: [Awesome 90s] Corina - Temptation
+[19:34:37] level: measured the playing song: -11.3 LUFS (0.6 s to measure)
+[19:34:37] plex: got Faith Evans - You Used to Love Me (Bad Boy Remix) (mp3, 0.2 s)
+[19:34:38] plex: got The KLF - 3AM Eternal (Live at the S.S.L.) (m4a, 0.2 s)
+[19:34:38] custom-radio: radio clock: 1 song(s) went by, now 2:07 into the next
+[19:34:38] level: The KLF - 3AM Eternal (Live at the S.S.L.): not measured yet (measuring it now)
+[19:34:38] custom-radio: [Awesome 90s] The KLF - 3AM Eternal (Live at the S.S.L.)
+[19:34:38] level: Ho Quang Hieu - Con Bướm Xuân: measured -11.3 LUFS, gain now -0.7 dB
+[19:34:38] plex: got EPMD - So Whatcha Sayin' (m4a, 0.2 s)
+[19:34:38] level: measured the playing song: -10.0 LUFS (0.7 s to measure)
+[19:34:39] level: The KLF - 3AM Eternal (Live at the S.S.L.): measured -10.0 LUFS, gain now -2.0 dB
+[19:34:40] native radio: a voice of station buffer 10 ended after 18.9 s (playing; position 61665790 of 481352000; 0.69 s of music ready)
+[19:34:41] native radio: station 7's track starts (sound 002FFEB2)
+[19:34:41] native radio: station 7's track starts (sound 002FFEB2)
+[19:34:41] custom-radio: your station K-Pop: music runs
+[19:34:41] level: Outsider - 외톨이: measured -6.9 LUFS, gain -5.1 dB
+[19:34:41] custom-radio: [K-Pop] Outsider - 외톨이
+[19:34:41] native radio: a voice of station buffer 4 ended after 4.8 s (playing; position 61893630 of 481352000; 0.70 s of music ready)
+[19:34:41] native radio: a voice of station buffer 2 ended after 4.0 s (playing; position 61885950 of 481352000; 0.73 s of music ready)
+[19:34:41] plex: got AOA - Good Luck (m4a, 0.2 s)
+[19:34:41] custom-radio: your station BBC 1Xtra: music stops
+[19:34:41] native radio: station 6's track starts (sound 002FFEAE)
+[19:34:41] native radio: station 4's track starts (sound 002FFEA6)
+[19:34:41] native radio: station 4's track starts (sound 002FFEA6)
+[19:34:41] custom-radio: your station Italo-Disco: music runs
+[19:34:41] native radio: station 2's track starts (sound 002FFE9E)
+[19:34:41] custom-radio: radio clock: on to 0:14
+[19:34:41] level: Sabrina - Boys (Summertime Love): not measured yet (measuring it now)
+[19:34:41] custom-radio: [Italo-Disco] Sabrina - Boys (Summertime Love)
+[19:34:41] native radio: a voice of station buffer 7 ended after 0.4 s (waiting for music; position 61917182 of 481352000; 0.00 s of music ready)
+[19:34:41] native radio: ... it had waited 0.4 s for music
+[19:34:41] plex: got Trouble Maker - Trouble Maker (m4a, 0.1 s)
+[19:34:41] native radio: station 2's track starts (sound 002FFE9E)
+[19:34:41] custom-radio: radio clock: 2 song(s) went by, now 0:45 into the next
+[19:34:41] level: Trouble Maker - Trouble Maker: not measured yet (measuring it now)
+[19:34:41] custom-radio: [K-Pop] Trouble Maker - Trouble Maker
+[19:34:42] plex: got Facts & Fiction - Give Me the Night (Single-Version) (m4a, 0.2 s)
+[19:34:42] level: measured the playing song: -13.1 LUFS (0.8 s to measure)
+[19:34:42] level: Sabrina - Boys (Summertime Love): measured -13.1 LUFS, gain now +1.1 dB
+[19:34:43] level: measured the playing song: -7.7 LUFS (0.7 s to measure)
+[19:34:43] custom-radio: your station K-Pop: music stops
+[19:34:44] native radio: a voice of station buffer 2 ended after 2.2 s (playing; position 62169086 of 481352000; 0.70 s of music ready)
+[19:34:44] native radio: station 7's track starts (sound 002FFEB2)
+[19:34:44] native radio: station 7's track starts (sound 002FFEB2)
+[19:34:44] custom-radio: your station K-Pop: music runs
+[19:34:44] level: Trouble Maker - Trouble Maker: measured -7.7 LUFS, gain now -4.3 dB
+[19:34:45] custom-radio: your station Awesome 90s: music stops
+[19:34:45] places: speaker 000008EB: station C2FAF71C -> E22BFFCC
+[19:34:45] places: interior with a list 00002FA6: plays station BD4F1E73
+[19:34:46] native radio: a voice of station buffer 4 ended after 5.1 s (playing; position 62435326 of 481352000; 0.72 s of music ready)
+[19:34:46] native radio: station 4's track starts (sound 002FFEA6)
+[19:34:47] native radio: station 4's track starts (sound 002FFEA6)
+[19:34:47] native radio: a voice of station buffer 4 ended after 0.0 s (playing; position 62450686 of 481352000; 0.71 s of music ready)
+[19:34:47] places: speaker 000008EB: station 5A9BF03C stays
+[19:34:47] places: interior with a list 00002AA0: plays station 7AB43987
+[19:34:48] custom-radio: your station FOB Music: music stops
+[19:34:49] native radio: a voice of station buffer 7 ended after 5.0 s (playing; position 62652926 of 481352000; 0.70 s of music ready)
+[19:34:49] custom-radio: your station FOB Music: music runs
+[19:34:50] native radio: a voice of station buffer 4 ended after 1.1 s (playing; position 62767614 of 481352000; 0.71 s of music ready)
+[19:34:50] custom-radio: your station K-Pop: music stops
+[19:34:51] custom-radio: your station FOB Music: music stops
+[19:34:56] places: interior with a list 00002AA0: plays station 965EF0DC
+[19:34:57] custom-radio: car radio off
+[19:34:57] native radio: a voice of station buffer 1 ended after 129.5 s (playing; position 263235884 of 481352000; 0.70 s of music ready)
+[19:34:57] radios: radio object 000201BF6B330C5A: off (station 8422CC64)
+[19:34:57] custom-radio: your station FOB Music: music runs
+[19:34:57] custom-radio: radio clock: 6 s away, on to 3:29
+[19:34:58] custom-radio: your station Awesome 80s: music stops
+[19:35:05] places: speaker 000008EB: station 6A029C7C stays
+[19:35:06] level: Luu Anh Loan - Thuong Qua Viet Nam: not measured yet (measuring it now)
+[19:35:06] custom-radio: [FOB Music] Luu Anh Loan - Thuong Qua Viet Nam
+[19:35:06] level: measured the playing song: -10.1 LUFS (0.3 s to measure)
+[19:35:06] level: Luu Anh Loan - Thuong Qua Viet Nam: measured -10.1 LUFS, gain now -1.9 dB
+[19:35:12] native radio: station 8's track starts (sound 002FFEB6)
+[19:35:12] native radio: station 8's track starts (sound 002FFEB6)
+[19:35:12] custom-radio: your station Old Skool Hip-Hop: music runs
+[19:35:12] custom-radio: radio clock: 51 s away, on to 0:51
+[19:35:12] level: Smif-N-Wessun - Sound Bwoy Bureill (Jaguar Skills Bucktown Remix): measured -10.6 LUFS, gain now -1.4 dB
+[19:35:15] song: the radio wheel now gets Custom's song / artist lines
+[19:35:15] custom-radio: the controls follow your station Old Skool Hip-Hop (the radio you use on foot)
+[19:35:15] radio HUD: speaker enter, quick-select shown, last query 31 ms ago
+[19:35:15] bar: shown
+[19:35:15] radio HUD fit: speaker wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=0 scale=1.00 edges=0
+[19:35:15] cover: 192x192 for Smif-N-Wessun - Sound Bwoy Bureill (Jaguar Skills Bucktown Remix)
+[19:35:17] wheel: the wheel opened with 34 entries; its list window was raised from 30 to 112
+[19:35:17] native radio: a voice of station buffer 4 ended after 20.1 s (playing; position 65386494 of 481352000; 0.71 s of music ready)
+[19:35:17] native radio: a voice of station buffer 8 ended after 5.3 s (playing; position 65385470 of 481352000; 0.71 s of music ready)
+[19:35:17] native radio: station 7's track starts (sound 002FFEB2)
+[19:35:17] custom-radio: the controls follow your station K-Pop (the radio you use on foot)
+[19:35:17] radios: radio object 000200066B330B89: on (station AF92A343)
+[19:35:17] native radio: station 7's track starts (sound 002FFEB2)
+[19:35:17] cover: 192x143 for Trouble Maker - Trouble Maker
+[19:35:17] custom-radio: your station K-Pop: music runs
+[19:35:17] custom-radio: radio clock: 27 s away, on to 1:21
+[19:35:19] native radio: 468 s of music played; music in 0.0/s, taken 147790.3/s (+0.000%); cushion 0.69 s, rebuilt 0, waiting pumps 517; lowest game buffer 0 bytes, short pumps 8, cushion used 14
+[19:35:19] club lights: your music now: no beat found, a normal part
+[19:35:19] custom-radio: your station Old Skool Hip-Hop: music stops
+[19:35:19] native radio: a voice of station buffer 7 ended after 1.6 s (playing; position 65552382 of 481352000; 0.71 s of music ready)
+[19:35:19] custom-radio: the controls follow your station Italo-Disco (the radio you use on foot)
+[19:35:19] cover: 192x192 for Sabrina - Boys (Summertime Love)
+[19:35:19] radios: radio object 000200066B330B89: on (station 7AB43987)
+[19:35:20] native radio: a voice of station buffer 4 ended after 3.1 s (playing; position 65690622 of 481352000; 0.73 s of music ready)
+[19:35:20] custom-radio: the controls follow your station Freestyle (the radio you use on foot)
+[19:35:20] radios: radio object 000200066B330B89: on (station CB0A5A32)
+[19:35:20] custom-radio: your station K-Pop: music stops
+[19:35:20] cover: 192x192 for Seduction - Seduction's Theme
+[19:35:20] custom-radio: your station Freestyle: music runs
+[19:35:20] custom-radio: radio clock: on to 0:02
+[19:35:20] level: The Jets - Cross My Broken Heart: not measured yet (measuring it now)
+[19:35:20] custom-radio: [Freestyle] The Jets - Cross My Broken Heart
+[19:35:21] cover: 192x191 for The Jets - Cross My Broken Heart
+[19:35:21] plex: got Trinere - I'll Be All You Ever Need (m4a, 0.2 s)
+[19:35:21] level: measured the playing song: -12.4 LUFS (0.7 s to measure)
+[19:35:22] level: The Jets - Cross My Broken Heart: measured -12.4 LUFS, gain now +0.4 dB
+[19:35:22] custom-radio: the controls follow your station FOB Music (the radio you use on foot)
+[19:35:22] radios: radio object 000200066B330B89: on (station 965EF0DC)
+[19:35:22] cover: no picture for Luu Anh Loan - Thuong Qua Viet Nam
+[19:35:23] custom-radio: the controls follow your station Christmas (the radio you use on foot)
+[19:35:23] cover: 192x192 for Andy Williams - It's the Most Wonderful Time of the Year
+[19:35:23] radios: radio object 000200066B330B89: on (station 689D1559)
+[19:35:23] custom-radio: your station Freestyle: music stops
+[19:35:24] native radio: station 2's track starts (sound 002FFE9E)
+[19:35:24] custom-radio: the controls follow your station Awesome 90s (the radio you use on foot)
+[19:35:24] cover: 192x192 for The KLF - 3AM Eternal (Live at the S.S.L.)
+[19:35:24] native radio: station 2's track starts (sound 002FFE9E)
+[19:35:24] custom-radio: your station Awesome 90s: music runs
+[19:35:24] custom-radio: radio clock: 39 s away, on to 2:55
+[19:35:24] radios: radio object 000200066B330B89: on (station 33E8ABF1)
+[19:35:26] radios: radio object 000200066B330B89: on (station 8422CC64)
+[19:35:26] song: the game had no song text for vehicle 6649401d9c6079fa:000200066b330b89 (Custom's vehicle 0000000000000000:0000000000000000)
+[19:35:26] custom-radio: the controls follow your station Awesome 80s (the radio you use on foot)
+[19:35:26] cover: 192x185 for Keith Sweat - I Want Her
+[19:35:26] custom-radio: your station Awesome 80s: music runs
+[19:35:26] custom-radio: radio clock: 27 s away, on to 2:03
+[19:35:27] custom-radio: your station Awesome 90s: music stops
+[19:35:28] radio HUD: speaker exit, quick-select hidden, last query 125 ms ago
+[19:35:28] bar: hidden
+[19:35:32] custom-radio: your station Christmas: music stops
+[19:35:36] custom-radio: your station FOB Music: music stops
+[19:35:40] club lights: station 6: 119.9 beats per minute
+[19:35:41] places: interior with a list 0000150E: plays station 9AA7EDD0
+[19:35:59] custom-radio: your station FOB Music: music runs
+[19:35:59] custom-radio: radio clock: 23 s away, on to 0:56
+[19:36:01] custom-radio: your station Freestyle: music runs
+[19:36:01] custom-radio: radio clock: 38 s away, on to 0:43
+[19:36:02] custom-radio: your station FOB Music: music stops
+[19:36:02] native radio: station 9's track starts (sound 002FFEBA)
+[19:36:02] native radio: station 9's track starts (sound 002FFEBA)
+[19:36:02] custom-radio: your station Deep House: music runs
+[19:36:02] level: Alexander Hristov & Sheri Marshel - You (Nikko Culture Remix): measured -8.9 LUFS, gain -3.1 dB
+[19:36:02] custom-radio: [Deep House] Alexander Hristov & Sheri Marshel - You (Nikko Culture Remix)
+[19:36:03] plex: got Nando Fortunato & Pete Bellis & Tommy - Don't Lie To Me (m4a, 0.3 s)
+[19:36:03] plex: got Stefre Roland - It's Too Late (m4a, 0.2 s)
+[19:36:03] custom-radio: radio clock: 1 song(s) went by, now 0:18 into the next
+[19:36:03] level: Stefre Roland - It's Too Late: not measured yet (measuring it now)
+[19:36:03] custom-radio: [Deep House] Stefre Roland - It's Too Late
+[19:36:04] level: measured the playing song: -8.4 LUFS (1.0 s to measure)
+[19:36:04] level: Stefre Roland - It's Too Late: measured -8.4 LUFS, gain now -3.6 dB
+[19:36:19] native radio: 648 s of music played; music in 0.0/s, taken 143831.5/s (+0.000%); cushion 0.69 s, rebuilt 0, waiting pumps 108; lowest game buffer 0 bytes, short pumps 2, cushion used 9
+[19:36:19] club lights: your music now: no beat found, a normal part
+[19:36:46] custom-radio: your station Awesome 90s: music runs
+[19:36:46] custom-radio: radio clock: on to 0:25
+[19:36:46] level: EPMD - So Whatcha Sayin': not measured yet (measuring it now)
+[19:36:46] custom-radio: [Awesome 90s] EPMD - So Whatcha Sayin'
+[19:36:46] plex: got Amber - This Is Your Night (m4a, 0.3 s)
+[19:36:47] level: measured the playing song: -7.5 LUFS (0.8 s to measure)
+[19:36:47] level: EPMD - So Whatcha Sayin': measured -7.5 LUFS, gain now -4.5 dB
+[19:36:47] custom-radio: your station Freestyle: music stops
+[19:37:02] level: Real Life - Send Me an Angel: not measured yet (measuring it now)
+[19:37:02] custom-radio: [Awesome 80s] Real Life - Send Me an Angel
+[19:37:02] cover: 192x188 for Real Life - Send Me an Angel
+[19:37:03] plex: got The Deele - Two Occasions (m4a, 0.2 s)
+[19:37:03] level: measured the playing song: -10.1 LUFS (0.7 s to measure)
+[19:37:03] level: Real Life - Send Me an Angel: measured -10.1 LUFS, gain now -1.9 dB
+[19:37:05] custom-radio: your station Freestyle: music runs
+[19:37:05] custom-radio: radio clock: 18 s away, on to 1:48
+[19:37:06] custom-radio: your station Deep House: music stops
+[19:37:11] native radio: station 9's track starts (sound 002FFEBA)
+[19:37:11] native radio: station 9's track starts (sound 002FFEBA)
+[19:37:11] custom-radio: your station Deep House: music runs
+[19:37:11] custom-radio: radio clock: 4 s away, on to 1:27
+[19:37:12] custom-radio: your station Freestyle: music stops
+[19:37:19] native radio: 888 s of music played; music in 0.0/s, taken 191960.5/s (+0.000%); cushion 0.72 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 7, cushion used 4
+[19:37:19] club lights: your music now: no beat found, a normal part
+[19:37:29] club lights: station 1: 130.0 beats per minute
+[19:37:29] custom-radio: your station Deep House: music stops
+[19:37:30] club lights: station 6: 119.9 beats per minute
+[19:37:43] club lights: station 2: 101.8 beats per minute
+[19:37:43] custom-radio: your station Freestyle: music runs
+[19:37:43] custom-radio: radio clock: 31 s away, on to 2:27
+[19:37:45] club lights: station 6: 119.9 beats per minute
+[19:37:49] native radio: station 9's track starts (sound 002FFEBA)
+[19:37:49] native radio: station 9's track starts (sound 002FFEBA)
+[19:37:49] custom-radio: your station Deep House: music runs
+[19:37:49] custom-radio: radio clock: 19 s away, on to 2:06
+[19:37:50] custom-radio: your station Awesome 90s: music stops
+[19:37:52] club lights: station 9: 133.7 beats per minute
+[19:37:52] club lights: station 6: 119.9 beats per minute
+[19:37:53] custom-radio: your station Freestyle: music stops
+[19:37:59] custom-radio: your station Freestyle: music runs
+[19:37:59] custom-radio: radio clock: 7 s away, on to 2:45
+[19:38:02] custom-radio: your station Freestyle: music stops
+[19:38:05] custom-radio: your station Deep House: music stops
+[19:38:13] custom-radio: your station Awesome 90s: music runs
+[19:38:13] club lights: station 2: 101.8 beats per minute
+[19:38:13] custom-radio: radio clock: 23 s away, on to 1:54
+[19:38:15] club lights: station 6: 119.9 beats per minute
+[19:38:19] native radio: 1076 s of music played; music in 0.0/s, taken 150197.8/s (+0.000%); cushion 0.69 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 3, cushion used 6
+[19:38:19] club lights: your music now: no beat found, a normal part
+[19:38:24] level: Facts & Fiction - Give Me the Night (Single-Version): not measured yet (measuring it now)
+[19:38:24] custom-radio: [Italo-Disco] Facts & Fiction - Give Me the Night (Single-Version)
+[19:38:24] custom-radio: your station Deep House: music runs
+[19:38:24] custom-radio: radio clock: 19 s away, on to 2:43
+[19:38:25] plex: got Fake - Frogs N Spain (m4a, 0.2 s)
+[19:38:25] level: measured the playing song: -14.6 LUFS (0.7 s to measure)
+[19:38:25] level: Facts & Fiction - Give Me the Night (Single-Version): measured -14.6 LUFS, gain now +2.6 dB
+[19:38:26] custom-radio: your station Awesome 90s: music stops
+[19:38:27] custom-radio: your station Freestyle: music runs
+[19:38:27] custom-radio: radio clock: 25 s away, on to 3:14
+[19:38:28] custom-radio: your station Deep House: music stops
+[19:38:28] club lights: station 6: 112.4 beats per minute
+[19:38:38] custom-radio: your station Deep House: music runs
+[19:38:38] custom-radio: radio clock: 10 s away, on to 2:58
+[19:38:39] custom-radio: your station Freestyle: music stops
+[19:38:50] places: you hear Custom's music on foot (interior 0, room 00000000, at -342 192 3)
+[19:38:50] custom-radio: music runs (car 0, left car 0, speaker 0, place 1, passing 0, paused 0)
+[19:38:50] custom-radio: your station FOB Music: music runs
+[19:38:50] custom-radio: radio clock: 167 s away, on to 3:47
+[19:38:50] custom-radio: Local Music has no songs yet; songs put in the music folder play a few seconds later
+[19:38:50] custom-radio: wheel label now shows songs, e.g. "Custom"
+[19:38:51] custom-radio: your station Deep House: music stops
+[19:38:51] custom-radio: your station Italo-Disco: music stops
+[19:38:52] club lights: station 4: 81.9 beats per minute
+[19:38:53] club lights: station 4: 109.6 beats per minute
+[19:38:53] club lights: station 1: 130.0 beats per minute
+[19:38:53] club lights: station 4: 109.9 beats per minute
+[19:38:53] club lights: station 4: 82.2 beats per minute
+[19:39:00] custom-radio: your station Italo-Disco: music runs
+[19:39:00] club lights: station 6: 112.5 beats per minute
+[19:39:00] custom-radio: radio clock: 9 s away, on to 0:35
+[19:39:01] level: Bùi Vĩnh Phúc - Khi Nỗi Đau Quá Lớn: measured -8.5 LUFS, gain -3.5 dB
+[19:39:01] custom-radio: [FOB Music] Bùi Vĩnh Phúc - Khi Nỗi Đau Quá Lớn
+[19:39:04] places: you no longer hear Custom's music on foot (interior 0, room 00000000, at -341 200 3)
+[19:39:04] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[19:39:16] custom-radio: your station Deep House: music runs
+[19:39:16] custom-radio: radio clock: 25 s away, on to 3:37
+[19:39:19] native radio: 1248 s of music played; music in 0.0/s, taken 137802.2/s (+0.000%); cushion 0.72 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 4, cushion used 6
+[19:39:19] club lights: your music now: no beat found, a normal part
+[19:39:19] native radio: station 10's track starts (sound 002FFEBE)
+[19:39:19] native radio: station 10's track starts (sound 002FFEBE)
+[19:39:19] custom-radio: your station BBC 1Xtra: music runs
+[19:39:19] custom-radio: [BBC 1Xtra] BBC 1Xtra
+[19:39:20] club lights: station 10: 125.9 beats per minute
+[19:39:20] custom-radio: your station Deep House: music stops
+[19:39:20] club lights: station 6: 112.5 beats per minute
+[19:39:55] custom-radio: your station BBC 1Xtra: music stops
+[19:39:57] places: speaker 000008EB: station 36E1BFEF -> CB0A5A32
+[19:40:19] native radio: 1462 s of music played; music in 0.0/s, taken 170999.4/s (+0.000%); cushion 0.70 s, rebuilt 0, waiting pumps 233; lowest game buffer 0 bytes, short pumps 0, cushion used 2
+[19:40:19] club lights: your music now: no beat found, a normal part
+[19:40:32] custom-radio: your station Freestyle: music runs
+[19:40:32] custom-radio: radio clock: on to 1:13
+[19:40:32] level: Trinere - I'll Be All You Ever Need: not measured yet (measuring it now)
+[19:40:32] custom-radio: [Freestyle] Trinere - I'll Be All You Ever Need
+[19:40:33] plex: got Noel - Silent Morning (m4a, 0.2 s)
+[19:40:33] level: measured the playing song: -11.6 LUFS (0.9 s to measure)
+[19:40:33] level: Trinere - I'll Be All You Ever Need: measured -11.6 LUFS, gain now -0.4 dB
+[19:40:51] custom-radio: your station Awesome 90s: music runs
+[19:40:51] club lights: station 2: 101.7 beats per minute
+[19:40:51] custom-radio: radio clock: on to 0:04
+[19:40:51] level: Amber - This Is Your Night: not measured yet (measuring it now)
+[19:40:51] custom-radio: [Awesome 90s] Amber - This Is Your Night
+[19:40:51] plex: got Ice Cube - Check Yo Self (Remix) (m4a, 0.2 s)
+[19:40:52] level: measured the playing song: -6.9 LUFS (0.6 s to measure)
+[19:40:52] club lights: station 6: 112.4 beats per minute
+[19:40:52] level: Amber - This Is Your Night: measured -6.9 LUFS, gain now -5.1 dB
+[19:40:52] custom-radio: your station Freestyle: music stops
+[19:40:55] level: The Deele - Two Occasions: not measured yet (measuring it now)
+[19:40:55] custom-radio: [Awesome 80s] The Deele - Two Occasions
+[19:40:55] cover: 192x192 for The Deele - Two Occasions
+[19:40:55] plex: got Heart - What About Love? (Remastered) (m4a, 0.2 s)
+[19:40:56] level: measured the playing song: -12.3 LUFS (0.8 s to measure)
+[19:40:56] level: The Deele - Two Occasions: measured -12.3 LUFS, gain now +0.3 dB
+[19:40:57] custom-radio: your station Freestyle: music runs
+[19:40:57] custom-radio: radio clock: 5 s away, on to 1:39
+[19:41:02] custom-radio: your station FOB Music: music stops
+[19:41:07] custom-radio: your station FOB Music: music runs
+[19:41:07] custom-radio: radio clock: 5 s away, on to 2:07
+[19:41:08] club lights: station 2: 128.0 beats per minute
+[19:41:08] native radio: station 8's track starts (sound 002FFEB6)
+[19:41:08] native radio: station 8's track starts (sound 002FFEB6)
+[19:41:08] custom-radio: your station Old Skool Hip-Hop: music runs
+[19:41:08] plex: got Noreaga - 40 Island (feat. Kool G Rap & Musolini) (m4a, 0.2 s)
+[19:41:08] plex: got Various Artists - Whutcha Want? (m4a, 0.2 s)
+[19:41:08] custom-radio: radio clock: on to 2:15
+[19:41:08] level: Various Artists - Whutcha Want?: not measured yet (measuring it now)
+[19:41:08] custom-radio: [Old Skool Hip-Hop] Various Artists - Whutcha Want?
+[19:41:09] custom-radio: your station FOB Music: music stops
+[19:41:09] level: measured the playing song: -11.9 LUFS (0.7 s to measure)
+[19:41:09] custom-radio: your station Freestyle: music stops
+[19:41:09] level: Various Artists - Whutcha Want?: measured -11.9 LUFS, gain now -0.1 dB
+[19:41:13] club lights: station 8: 96.8 beats per minute
+[19:41:19] native radio: 1692 s of music played; music in 0.0/s, taken 183660.9/s (+0.000%); cushion 0.69 s, rebuilt 1, waiting pumps 63; lowest game buffer 0 bytes, short pumps 21, cushion used 7
+[19:41:19] club lights: your music now: no beat found, a normal part
+[19:41:21] club lights: station 6: 112.4 beats per minute
+[19:41:26] custom-radio: your station Awesome 90s: music stops
+[19:41:32] custom-radio: your station Awesome 90s: music runs
+[19:41:32] custom-radio: radio clock: 6 s away, on to 0:47
+[19:41:33] custom-radio: your station Old Skool Hip-Hop: music stops
+[19:41:46] custom-radio: your station BBC 1Xtra: music runs
+[19:41:46] custom-radio: [BBC 1Xtra] BBC 1Xtra
+[19:41:46] club lights: station 10: 91.3 beats per minute
+[19:41:47] custom-radio: your station Awesome 90s: music stops
+[19:41:52] custom-radio: your station KISSTORY: music runs
+[19:41:52] custom-radio: [KISSTORY] KISSTORY
+[19:41:54] custom-radio: your station BBC 1Xtra: music stops
+[19:41:54] native radio: a voice of station buffer 11 has waited 2 s for music (0.00 s ready)
+[19:42:01] places: you hear Custom's music on foot (interior 0, room 00000000, at -391 347 3)
+[19:42:01] custom-radio: music runs (car 0, left car 0, speaker 0, place 1, passing 0, paused 0)
+[19:42:01] custom-radio: your station BBC 1Xtra: music runs
+[19:42:01] custom-radio: [BBC 1Xtra] BBC 1Xtra
+[19:42:02] custom-radio: your station Italo-Disco: music stops
+[19:42:02] custom-radio: your station Awesome 80s: music stops
+[19:42:03] custom-radio: your station Old Skool Hip-Hop: music runs
+[19:42:03] custom-radio: radio clock: 30 s away, on to 3:10
+[19:42:04] custom-radio: your station BBC 1Xtra: music stops
+[19:42:10] custom-radio: your station BBC 1Xtra: music runs
+[19:42:10] custom-radio: [BBC 1Xtra] BBC 1Xtra
+[19:42:11] cover: no picture for No songs yet
+[19:42:11] custom-radio: the controls follow your station Awesome 80s (the radio you use on foot)
+[19:42:11] custom-radio: your station Awesome 80s: music runs
+[19:42:11] custom-radio: radio clock: 9 s away, on to 1:16
+[19:42:11] club lights: station 1: 84.8 beats per minute
+[19:42:13] custom-radio: your station BBC 1Xtra: music stops
+[19:42:14] custom-radio: your station Christmas: music runs
+[19:42:14] custom-radio: radio clock: 2 song(s) went by, now 1:11 into the next
+[19:42:14] level: Living Strings - Oh Come, All Ye Faithful / The First Noel /  The Coventry Carol / O Holy Night: measured -15.5 LUFS, gain +3.5 dB
+[19:42:14] custom-radio: [Christmas] Living Strings - Oh Come, All Ye Faithful / The First Noel /  The Coventry Carol / O Holy Night
+[19:42:14] plex: got Doris Day - Here Comes Santa Claus (Down Santa Claus Lane) (m4a, 0.2 s)
+[19:42:15] custom-radio: your station BBC 1Xtra: music runs
+[19:42:15] places: you no longer hear Custom's music on foot (interior 0, room 00000000, at -405 360 3)
+[19:42:15] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[19:42:16] custom-radio: your station Old Skool Hip-Hop: music stops
+[19:42:18] custom-radio: your station Christmas: music stops
+[19:42:18] custom-radio: your station Christmas: music runs
+[19:42:19] native radio: 1868 s of music played; music in 0.0/s, taken 140817.9/s (+0.000%); cushion 0.71 s, rebuilt 0, waiting pumps 695; lowest game buffer 0 bytes, short pumps 3, cushion used 12
+[19:42:19] club lights: your music now: no beat found, a normal part
+[19:42:24] custom-radio: your station Christmas: music stops
+[19:42:28] custom-radio: your station Christmas: music runs
+[19:42:28] custom-radio: radio clock: 4 s away, on to 1:27
+[19:42:29] custom-radio: your station KISSTORY: music stops
+[19:42:36] custom-radio: your station KISSTORY: music runs
+[19:42:36] custom-radio: [KISSTORY] KISSTORY
+[19:42:38] custom-radio: your station Christmas: music stops
+[19:42:38] native radio: a voice of station buffer 11 has waited 2 s for music (0.00 s ready)
+[19:42:40] custom-radio: your station Christmas: music runs
+[19:42:47] custom-radio: your station Christmas: music stops
+[19:42:59] custom-radio: your station Deep House: music runs
+[19:42:59] club lights: station 9: 123.5 beats per minute
+[19:42:59] custom-radio: radio clock: on to 1:39
+[19:42:59] level: Ellin Spring & Fillix - Frozen Heart (feat. VetLove) [VetLove Remix]: measured -9.0 LUFS, gain -3.0 dB
+[19:42:59] custom-radio: [Deep House] Ellin Spring & Fillix - Frozen Heart (feat. VetLove) [VetLove Remix]
+[19:42:59] plex: got Bobina & May-Britt Scheffer - Born Again (Filatov & Karas Extended Remix) (m4a, 0.3 s)
+[19:43:00] custom-radio: your station KISSTORY: music stops
+[19:43:00] club lights: station 10: 73.4 beats per minute
+[19:43:04] custom-radio: your station K-Pop: music runs
+[19:43:04] club lights: station 7: 115.0 beats per minute
+[19:43:04] plex: got Jessi - Ssenunni (mp3, 0.3 s)
+[19:43:04] plex: got 브라운 아이드 걸스 (Brown Eyed Girls) - 레시피 (mp3, 0.2 s)
+[19:43:04] custom-radio: radio clock: 1 song(s) went by, now 1:58 into the next
+[19:43:04] level: 브라운 아이드 걸스 (Brown Eyed Girls) - 레시피: not measured yet (measuring it now)
+[19:43:04] custom-radio: [K-Pop] 브라운 아이드 걸스 (Brown Eyed Girls) - 레시피
+[19:43:05] level: measured the playing song: -8.9 LUFS (0.3 s to measure)
+[19:43:05] level: 브라운 아이드 걸스 (Brown Eyed Girls) - 레시피: measured -8.9 LUFS, gain now -3.1 dB
+[19:43:07] custom-radio: your station Italo-Disco: music runs
+[19:43:07] custom-radio: radio clock: on to 0:46
+[19:43:07] level: Fake - Frogs N Spain: not measured yet (measuring it now)
+[19:43:07] custom-radio: [Italo-Disco] Fake - Frogs N Spain
+[19:43:07] plex: got Ranko - Happy World (Instrumental Version) (m4a, 0.2 s)
+[19:43:08] level: measured the playing song: -11.1 LUFS (1.1 s to measure)
+[19:43:08] level: Fake - Frogs N Spain: measured -11.1 LUFS, gain now -0.9 dB
+[19:43:08] custom-radio: your station Deep House: music stops
+[19:43:08] club lights: station 1: 84.8 beats per minute
+[19:43:10] custom-radio: your station BBC 1Xtra: music stops
+[19:43:10] custom-radio: your station BBC 1Xtra: music runs
+[19:43:12] custom-radio: your station Italo-Disco: music stops
+[19:43:19] native radio: 2057 s of music played; music in 0.0/s, taken 151742.3/s (+0.000%); cushion 0.71 s, rebuilt 1, waiting pumps 555; lowest game buffer 0 bytes, short pumps 19, cushion used 10
+[19:43:19] club lights: your music now: no beat found, a normal part
+[19:43:26] custom-radio: your station KISSTORY: music runs
+[19:43:26] custom-radio: [KISSTORY] KISSTORY
+[19:43:27] custom-radio: your station Deep House: music runs
+[19:43:27] custom-radio: radio clock: 19 s away, on to 2:09
+[19:43:28] custom-radio: your station BBC 1Xtra: music stops
+[19:43:28] custom-radio: your station K-Pop: music stops
+[19:43:28] native radio: a voice of station buffer 11 has waited 2 s for music (0.00 s ready)
+[19:43:48] custom-radio: your station BBC 1Xtra: music runs
+[19:43:48] custom-radio: [BBC 1Xtra] BBC 1Xtra
+[19:43:50] custom-radio: your station FOB Music: music runs
+[19:43:50] custom-radio: radio clock: on to 0:47
+[19:43:50] level: Quang Linh - Thuong Qua Viet Nam: measured -12.2 LUFS, gain +0.2 dB
+[19:43:50] custom-radio: [FOB Music] Quang Linh - Thuong Qua Viet Nam
+[19:43:50] plex: got Top Ca - Thuong Qua Viet Nam (mp3, 0.2 s)
+[19:43:51] radios: radio object 000201276B331057: off (station 00000000)
+[19:43:52] custom-radio: your station BBC 1Xtra: music stops
+[19:43:52] club lights: station 4: 95.0 beats per minute
+[19:43:53] club lights: station 11: 84.5 beats per minute
+[19:43:56] custom-radio: your station BBC 1Xtra: music runs
+[19:43:56] custom-radio: [BBC 1Xtra] BBC 1Xtra
+[19:43:57] club lights: station 11: 135.9 beats per minute
+[19:44:04] club lights: station 4: 97.6 beats per minute
+[19:44:04] club lights: station 11: 136.3 beats per minute
+[19:44:04] club lights: station 4: 97.6 beats per minute
+[19:44:04] club lights: station 11: 136.3 beats per minute
+[19:44:05] club lights: station 4: 97.6 beats per minute
+[19:44:05] club lights: station 10: 89.3 beats per minute
+[19:44:07] club lights: station 4: 97.7 beats per minute
+[19:44:07] club lights: station 10: 89.4 beats per minute
+[19:44:07] club lights: station 9: 115.0 beats per minute
+[19:44:07] club lights: station 10: 89.4 beats per minute
+[19:44:07] club lights: station 4: 97.7 beats per minute
+[19:44:08] club lights: station 10: 89.1 beats per minute
+[19:44:08] club lights: station 4: 97.7 beats per minute
+[19:44:08] club lights: station 10: 89.1 beats per minute
+[19:44:08] club lights: station 4: 97.7 beats per minute
+[19:44:08] club lights: station 10: 88.9 beats per minute
+[19:44:08] club lights: station 4: 97.7 beats per minute
+[19:44:08] club lights: station 10: 88.9 beats per minute
+[19:44:08] club lights: station 4: 97.7 beats per minute
+[19:44:08] club lights: station 10: 88.9 beats per minute
+[19:44:08] club lights: station 4: 97.8 beats per minute
+[19:44:08] club lights: station 10: 88.9 beats per minute
+[19:44:11] radios: a radio object is gone
+[19:44:15] custom-radio: your station Deep House: music stops
+[19:44:19] native radio: 2282 s of music played; music in 0.0/s, taken 179568.1/s (+0.000%); cushion 0.70 s, rebuilt 0, waiting pumps 586; lowest game buffer 0 bytes, short pumps 4, cushion used 5
+[19:44:19] club lights: your music now: no beat found, a normal part
+[19:44:34] custom-radio: your station KISSTORY: music stops
+[19:44:40] custom-radio: your station K-Pop: music runs
+[19:44:40] custom-radio: radio clock: 72 s away, on to 3:35
+[19:44:41] custom-radio: your station Awesome 90s: music runs
+[19:44:41] custom-radio: radio clock: 174 s away, on to 3:57
+[19:44:41] level: Ice Cube - Check Yo Self (Remix): not measured yet (measuring it now)
+[19:44:41] custom-radio: [Awesome 90s] Ice Cube - Check Yo Self (Remix)
+[19:44:42] level: measured the playing song: -9.4 LUFS (0.7 s to measure)
+[19:44:42] plex: got Notorious B.I.G., Redman, Buckshot, Busta Rhymes, Coolio, Doodlebug, Helter Skelter, Ill Al Skratch, Jamal, Menace Clan,  Big Mike, Bone Thugs-N-Harmony - The Points (Easy's Points Dirty) (mp3, 0.7 s)
+[19:44:42] level: Ice Cube - Check Yo Self (Remix): measured -9.4 LUFS, gain now -2.6 dB
+[19:44:43] custom-radio: your station FOB Music: music stops
+[19:44:43] custom-radio: your station Christmas: music runs
+[19:44:43] custom-radio: radio clock: 116 s away, on to 3:42
+[19:44:44] custom-radio: your station BBC 1Xtra: music stops
+[19:44:46] level: Jessi - Ssenunni: not measured yet (measuring it now)
+[19:44:46] custom-radio: [K-Pop] Jessi - Ssenunni
+[19:44:46] level: measured the playing song: -6.0 LUFS (0.2 s to measure)
+[19:44:46] level: Jessi - Ssenunni: measured -6.0 LUFS, gain now -6.0 dB
+[19:45:00] custom-radio: your station Italo-Disco: music runs
+[19:45:00] custom-radio: radio clock: 108 s away, on to 2:40
+[19:45:01] custom-radio: your station Awesome 90s: music stops
+[19:45:07] custom-radio: your station KISSTORY: music runs
+[19:45:07] custom-radio: [KISSTORY] KISSTORY
+[19:45:09] custom-radio: your station K-Pop: music stops
+[19:45:09] native radio: a voice of station buffer 11 has waited 2 s for music (0.00 s ready)
+[19:45:13] level: Heart - What About Love? (Remastered): not measured yet (measuring it now)
+[19:45:13] custom-radio: [Awesome 80s] Heart - What About Love? (Remastered)
+[19:45:13] cover: 192x192 for Heart - What About Love? (Remastered)
+[19:45:13] plex: got Tom Tom Club - Genius Of Love (m4a, 0.2 s)
+[19:45:13] level: measured the playing song: -10.4 LUFS (0.6 s to measure)
+[19:45:14] level: Heart - What About Love? (Remastered): measured -10.4 LUFS, gain now -1.6 dB
+[19:45:15] custom-radio: your station Christmas: music stops
+[19:45:18] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[19:45:19] native radio: 2506 s of music played; music in 0.0/s, taken 179180.8/s (+0.000%); cushion 0.70 s, rebuilt 0, waiting pumps 433; lowest game buffer 0 bytes, short pumps 4, cushion used 6
+[19:45:19] club lights: your music now: no beat found, a normal part
+[19:45:20] native radio: Custom's voice stopped
+[19:45:20] native radio: sidebar: radio action accepted
+[19:45:20] native radio: sidebar: launching radio tabs
+[19:45:20] native radio: opening Custom Radio Settings
+[19:45:39] custom-radio: your station Awesome 80s: music stops
+[19:45:39] custom-radio: your station Italo-Disco: music stops
+[19:45:39] custom-radio: your station KISSTORY: music stops
+[19:45:39] native radio: Custom's voice playing
+[19:45:39] custom-radio: the controls follow your station Awesome 80s (the radio you use on foot)
+[19:45:39] custom-radio: your station Awesome 80s: music runs
+[19:45:39] custom-radio: your station Italo-Disco: music runs
+[19:45:39] custom-radio: your station KISSTORY: music runs
+[19:45:39] custom-radio: [KISSTORY] KISSTORY
+[19:45:41] native radio: a voice of station buffer 11 has waited 2 s for music (0.00 s ready)
+[19:45:48] custom-radio: your station Awesome 90s: music runs
+[19:45:48] custom-radio: radio clock: 26 s away, on to 0:47
+[19:45:48] custom-radio: your station KISSTORY: music stops
+[19:45:50] custom-radio: your station Christmas: music runs
+[19:45:50] custom-radio: radio clock: 15 s away, on to 4:30
+[19:45:52] custom-radio: your station Italo-Disco: music stops
+[19:45:55] custom-radio: your station Awesome 90s: music stops
+[19:45:55] custom-radio: your station Awesome 90s: music runs
+[19:45:56] custom-radio: your station Christmas: music stops
+[19:46:01] custom-radio: your station K-Pop: music runs
+[19:46:01] custom-radio: radio clock: 31 s away, on to 0:54
+[19:46:06] places: you hear Custom's music on foot (interior 0, room 00000000, at -414 522 3)
+[19:46:06] custom-radio: music runs (car 0, left car 0, speaker 0, place 1, passing 0, paused 0)
+[19:46:06] custom-radio: your station BBC 1Xtra: music runs
+[19:46:06] custom-radio: [BBC 1Xtra] BBC 1Xtra
+[19:46:07] custom-radio: your station Awesome 80s: music stops
+[19:46:09] custom-radio: your station K-Pop: music stops
+[19:46:15] custom-radio: your station Freestyle: music runs
+[19:46:15] custom-radio: radio clock: on to 1:13
+[19:46:15] level: Noel - Silent Morning: not measured yet (measuring it now)
+[19:46:15] custom-radio: [Freestyle] Noel - Silent Morning
+[19:46:16] plex: got The Cover Girls - Show Me (m4a, 0.2 s)
+[19:46:16] cover: no picture for No songs yet
+[19:46:16] custom-radio: the controls follow your station Awesome 80s (the radio you use on foot)
+[19:46:16] custom-radio: your station Awesome 80s: music runs
+[19:46:16] custom-radio: radio clock: 9 s away, on to 0:43
+[19:46:16] level: measured the playing song: -15.5 LUFS (0.7 s to measure)
+[19:46:17] level: Noel - Silent Morning: measured -15.5 LUFS, gain now +3.5 dB
+[19:46:17] custom-radio: your station BBC 1Xtra: music stops
+[19:46:19] native radio: 2606 s of music played; music in 0.0/s, taken 80377.5/s (+0.000%); cushion 0.70 s, rebuilt 1, waiting pumps 520; lowest game buffer 0 bytes, short pumps 18, cushion used 12
+[19:46:19] club lights: your music now: no beat found, a normal part
+[19:46:20] places: you no longer hear Custom's music on foot (interior 0, room 00000000, at -411 535 3)
+[19:46:20] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[19:46:25] custom-radio: your station Freestyle: music stops
+[19:46:28] custom-radio: your station Deep House: music runs
+[19:46:28] custom-radio: radio clock: on to 0:19
+[19:46:28] level: Bobina & May-Britt Scheffer - Born Again (Filatov & Karas Extended Remix): not measured yet (measuring it now)
+[19:46:28] custom-radio: [Deep House] Bobina & May-Britt Scheffer - Born Again (Filatov & Karas Extended Remix)
+[19:46:28] level: measured the playing song: -7.6 LUFS (0.7 s to measure)
+[19:46:29] custom-radio: your station FOB Music: music runs
+[19:46:29] custom-radio: radio clock: 86 s away, on to 3:06
+[19:46:29] level: Bobina & May-Britt Scheffer - Born Again (Filatov & Karas Extended Remix): measured -7.6 LUFS, gain now -4.4 dB
+[19:46:29] custom-radio: your station Awesome 90s: music stops
+[19:46:30] custom-radio: your station K-Pop: music runs
+[19:46:30] custom-radio: radio clock: 20 s away, on to 1:25
+[19:46:31] custom-radio: your station Deep House: music stops
+[19:46:32] custom-radio: your station Christmas: music runs
+[19:46:32] custom-radio: radio clock: 35 s away, on to 5:12
+[19:46:36] custom-radio: your station FOB Music: music stops
+[19:46:47] custom-radio: your station Deep House: music runs
+[19:46:47] custom-radio: radio clock: 16 s away, on to 0:40
+[19:46:49] custom-radio: your station Christmas: music stops
+[19:46:50] custom-radio: your station FOB Music: music runs
+[19:46:50] custom-radio: radio clock: 14 s away, on to 3:28
+[19:46:54] custom-radio: your station Awesome 90s: music runs
+[19:46:54] custom-radio: radio clock: 25 s away, on to 1:56
+[19:46:56] custom-radio: your station Deep House: music stops
+[19:46:59] custom-radio: your station Christmas: music runs
+[19:46:59] custom-radio: radio clock: 11 s away, on to 5:41
+[19:47:01] custom-radio: your station K-Pop: music stops
+[19:47:06] custom-radio: your station KISSTORY: music runs
+[19:47:06] custom-radio: [KISSTORY] KISSTORY
+[19:47:08] custom-radio: your station Christmas: music stops
+[19:47:08] native radio: a voice of station buffer 11 has waited 2 s for music (0.00 s ready)
+[19:47:09] custom-radio: your station Old Skool Hip-Hop: music runs
+[19:47:09] custom-radio: radio clock: on to 3:27
+[19:47:09] level: Noreaga - 40 Island (feat. Kool G Rap & Musolini): not measured yet (measuring it now)
+[19:47:09] custom-radio: [Old Skool Hip-Hop] Noreaga - 40 Island (feat. Kool G Rap & Musolini)
+[19:47:09] plex: got Dr. Dre - F**k wit Dre Day (And Everybody's Celebratin') (m4a, 0.2 s)
+[19:47:10] level: measured the playing song: -9.2 LUFS (0.8 s to measure)
+[19:47:10] level: Noreaga - 40 Island (feat. Kool G Rap & Musolini): measured -9.2 LUFS, gain now -2.8 dB
+[19:47:12] custom-radio: your station KISSTORY: music stops
+[19:47:12] custom-radio: your station BBC 1Xtra: music runs
+[19:47:12] custom-radio: [BBC 1Xtra] BBC 1Xtra
+[19:47:13] level: Top Ca - Thuong Qua Viet Nam: not measured yet (measuring it now)
+[19:47:13] custom-radio: [FOB Music] Top Ca - Thuong Qua Viet Nam
+[19:47:13] level: measured the playing song: -8.9 LUFS (0.2 s to measure)
+[19:47:13] custom-radio: your station Old Skool Hip-Hop: music stops
+[19:47:14] level: Top Ca - Thuong Qua Viet Nam: measured -8.9 LUFS, gain now -3.1 dB
+[19:47:14] custom-radio: your station Awesome 90s: music stops
+[19:47:14] custom-radio: your station Italo-Disco: music runs
+[19:47:14] custom-radio: radio clock: 82 s away, on to 4:35
+[19:47:15] custom-radio: your station Deep House: music runs
+[19:47:15] custom-radio: radio clock: 19 s away, on to 1:09
+[19:47:16] custom-radio: your station BBC 1Xtra: music stops
+[19:47:16] custom-radio: your station Awesome 90s: music runs
+[19:47:18] custom-radio: your station FOB Music: music stops
+[19:47:19] native radio: 2810 s of music played; music in 0.0/s, taken 163118.1/s (+0.000%); cushion 0.69 s, rebuilt 0, waiting pumps 491; lowest game buffer 0 bytes, short pumps 16, cushion used 20
+[19:47:19] club lights: your music now: no beat found, a normal part
+[19:47:22] radios: a radio object is gone
+[19:47:26] custom-radio: your station Freestyle: music runs
+[19:47:26] custom-radio: radio clock: 61 s away, on to 2:25
+[19:47:27] custom-radio: your station Deep House: music stops
+[19:47:29] custom-radio: your station Christmas: music runs
+[19:47:29] custom-radio: radio clock: on to 0:10
+[19:47:29] level: Doris Day - Here Comes Santa Claus (Down Santa Claus Lane): not measured yet (measuring it now)
+[19:47:29] custom-radio: [Christmas] Doris Day - Here Comes Santa Claus (Down Santa Claus Lane)
+[19:47:29] plex: got Living Strings - White Christmas (m4a, 0.2 s)
+[19:47:30] custom-radio: your station Freestyle: music stops
+[19:47:30] level: measured the playing song: -18.1 LUFS (0.5 s to measure)
+[19:47:30] level: Doris Day - Here Comes Santa Claus (Down Santa Claus Lane): measured -18.1 LUFS, gain now +6.1 dB
+[19:47:31] custom-radio: your station FOB Music: music runs
+[19:47:31] custom-radio: radio clock: 13 s away, on to 0:18
+[19:47:34] custom-radio: your station Christmas: music stops
+[19:47:34] custom-radio: your station Christmas: music runs
+[19:47:42] places: interior with a list 00004D8A: plays station 55AC405C
+[19:47:47] custom-radio: your station Old Skool Hip-Hop: music runs
+[19:47:47] custom-radio: radio clock: 33 s away, on to 4:06
+[19:47:48] custom-radio: your station Awesome 90s: music stops
+[19:47:48] custom-radio: your station FOB Music: music stops
+[19:47:50] custom-radio: your station Awesome 90s: music runs
+[19:47:51] custom-radio: your station Christmas: music stops
+[19:47:52] places: interior with a list 00004D8A: plays station 33E8ABF1
+[19:47:52] custom-radio: your station Awesome 90s: music stops
+[19:47:55] custom-radio: your station Awesome 90s: music runs
+[19:47:57] custom-radio: your station KISSTORY: music runs
+[19:47:57] custom-radio: [KISSTORY] KISSTORY
+[19:47:59] custom-radio: your station Awesome 90s: music stops
+[19:47:59] native radio: a voice of station buffer 11 has waited 2 s for music (0.00 s ready)
+[19:48:01] places: you hear Custom's music on foot (interior 0, room 00000000, at -422 683 3)
+[19:48:01] custom-radio: music runs (car 0, left car 0, speaker 0, place 1, passing 0, paused 0)
+[19:48:03] custom-radio: your station Awesome 80s: music stops
+[19:48:06] custom-radio: your station Awesome 90s: music runs
+[19:48:06] custom-radio: radio clock: 7 s away, on to 3:06
+[19:48:07] custom-radio: your station FOB Music: music runs
+[19:48:07] custom-radio: radio clock: 18 s away, on to 0:55
+[19:48:07] custom-radio: your station Old Skool Hip-Hop: music stops
+[19:48:08] custom-radio: your station KISSTORY: music stops
+[19:48:11] cover: no picture for No songs yet
+[19:48:12] custom-radio: the controls follow your station Awesome 80s (the radio you use on foot)
+[19:48:12] custom-radio: your station Awesome 80s: music runs
+[19:48:12] custom-radio: radio clock: 9 s away, on to 2:39
+[19:48:16] places: you no longer hear Custom's music on foot (interior 0, room 00000000, at -418 698 4)
+[19:48:16] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[19:48:19] native radio: 3042 s of music played; music in 0.0/s, taken 185630.4/s (+0.000%); cushion 0.71 s, rebuilt 0, waiting pumps 459; lowest game buffer 0 bytes, short pumps 10, cushion used 16
+[19:48:19] club lights: your music now: no beat found, a normal part
+[19:48:24] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[19:48:25] native radio: Custom's voice stopped
+[19:48:26] native radio: sidebar: radio action accepted
+[19:48:26] native radio: sidebar: launching radio tabs
+[19:48:26] native radio: opening Custom Radio Settings
+[19:48:41] custom-radio: your station Awesome 80s: music stops
+[19:48:41] custom-radio: your station Awesome 90s: music stops
+[19:48:41] custom-radio: your station FOB Music: music stops
+[19:48:41] custom-radio: your station Italo-Disco: music stops
+[19:48:42] native radio: Custom's voice playing
+[19:48:42] custom-radio: the controls follow your station Awesome 80s (the radio you use on foot)
+[19:48:42] custom-radio: your station Awesome 80s: music runs
+[19:48:42] custom-radio: your station Awesome 90s: music runs
+[19:48:42] custom-radio: your station FOB Music: music runs
+[19:48:42] custom-radio: your station Italo-Disco: music runs
+[19:48:42] custom-radio: your station KISSTORY: music runs
+[19:48:42] custom-radio: [KISSTORY] KISSTORY
+[19:48:43] custom-radio: your station Italo-Disco: music stops
+[19:48:44] native radio: a voice of station buffer 11 has waited 2 s for music (0.00 s ready)
+[19:48:47] custom-radio: your station Awesome 90s: music stops
+[19:48:48] custom-radio: your station Deep House: music runs
+[19:48:48] custom-radio: radio clock: 63 s away, on to 2:25
+[19:48:48] custom-radio: your station FOB Music: music stops
+[19:48:50] custom-radio: your station Awesome 90s: music runs
+[19:48:50] custom-radio: your station Old Skool Hip-Hop: music runs
+[19:48:50] custom-radio: radio clock: on to 0:17
+[19:48:50] level: Dr. Dre - F**k wit Dre Day (And Everybody's Celebratin'): not measured yet (measuring it now)
+[19:48:50] custom-radio: [Old Skool Hip-Hop] Dr. Dre - F**k wit Dre Day (And Everybody's Celebratin')
+[19:48:50] plex: got Another Bad Creation - Playground (m4a, 0.2 s)
+[19:48:50] level: measured the playing song: -9.4 LUFS (0.8 s to measure)
+[19:48:51] level: Dr. Dre - F**k wit Dre Day (And Everybody's Celebratin'): measured -9.4 LUFS, gain now -2.6 dB
+[19:48:51] custom-radio: your station KISSTORY: music stops
+[19:49:07] custom-radio: your station Old Skool Hip-Hop: music stops
+[19:49:12] custom-radio: your station Old Skool Hip-Hop: music runs
+[19:49:12] custom-radio: radio clock: 5 s away, on to 0:40
+[19:49:19] native radio: 3197 s of music played; music in 0.0/s, taken 123489.2/s (+0.000%); cushion 0.69 s, rebuilt 0, waiting pumps 467; lowest game buffer 0 bytes, short pumps 4, cushion used 5
+[19:49:19] club lights: your music now: no beat found, a normal part
+[19:49:25] custom-radio: your station Awesome 90s: music stops
+[19:49:31] level: Tom Tom Club - Genius Of Love: not measured yet (measuring it now)
+[19:49:31] custom-radio: [Awesome 80s] Tom Tom Club - Genius Of Love
+[19:49:31] cover: 192x192 for Tom Tom Club - Genius Of Love
+[19:49:32] plex: got Don Henley - The Boys of Summer (m4a, 0.2 s)
+[19:49:32] level: measured the playing song: -17.2 LUFS (0.9 s to measure)
+[19:49:32] level: Tom Tom Club - Genius Of Love: measured -17.2 LUFS, gain now +5.2 dB
+[19:49:48] custom-radio: your station Deep House: music stops
+[19:49:54] custom-radio: your station Old Skool Hip-Hop: music stops
+[19:50:19] native radio: 3323 s of music played; music in 0.0/s, taken 101186.9/s (+0.000%); cushion 0.73 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[19:50:19] club lights: your music now: no beat found, a normal part
+[19:51:19] native radio: 3383 s of music played; music in 0.0/s, taken 47996.5/s (+0.000%); cushion 0.72 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[19:51:19] club lights: your music now: no beat found, a normal part
+[19:52:19] native radio: 3443 s of music played; music in 0.0/s, taken 48000.0/s (+0.000%); cushion 0.70 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[19:52:19] club lights: your music now: no beat found, a normal part
+[19:53:19] native radio: 3503 s of music played; music in 0.0/s, taken 48000.8/s (+0.000%); cushion 0.69 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[19:53:19] club lights: your music now: no beat found, a normal part
+[19:54:06] places: interior with a list 000014F2: plays station 9AA7EDD0
+[19:54:19] native radio: 3563 s of music played; music in 0.0/s, taken 47995.7/s (+0.000%); cushion 0.73 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[19:54:19] club lights: your music now: no beat found, a normal part
+[19:54:44] custom-radio: your station Awesome 90s: music runs
+[19:54:44] custom-radio: radio clock: on to 5:10
+[19:54:44] level: Notorious B.I.G., Redman, Buckshot, Busta Rhymes, Coolio, Doodlebug, Helter Skelter, Ill Al Skratch, Jamal, Menace Clan,  Big Mike, Bone Thugs-N-Harmony - The Points (Easy's Points Dirty): not measured yet (measuring it now)
+[19:54:44] custom-radio: [Awesome 90s] Notorious B.I.G., Redman, Buckshot, Busta Rhymes, Coolio, Doodlebug, Helter Skelter, Ill Al Skratch, Jamal, Menace Clan,  Big Mike, Bone Thugs-N-Harmony - The Points (Easy's Points Dirty)
+[19:54:45] level: measured the playing song: -13.6 LUFS (0.7 s to measure)
+[19:54:45] level: Notorious B.I.G., Redman, Buckshot, Busta Rhymes, Coolio, Doodlebug, Helter Skelter, Ill Al Skratch, Jamal, Menace Clan,  Big Mike, Bone Thugs-N-Harmony - The Points (Easy's Points Dirty): measured -13.6 LUFS, gain now +1.6 dB
+[19:55:06] level: Don Henley - The Boys of Summer: not measured yet (measuring it now)
+[19:55:06] custom-radio: [Awesome 80s] Don Henley - The Boys of Summer
+[19:55:06] cover: 192x192 for Don Henley - The Boys of Summer
+[19:55:07] plex: got The Police - Don't Stand So Close to Me (Remastered 2003) (m4a, 0.2 s)
+[19:55:07] level: measured the playing song: -11.5 LUFS (0.8 s to measure)
+[19:55:07] level: Don Henley - The Boys of Summer: measured -11.5 LUFS, gain now -0.5 dB
+[19:55:19] native radio: 3658 s of music played; music in 0.0/s, taken 75792.1/s (+0.000%); cushion 0.72 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 4, cushion used 1
+[19:55:19] club lights: your music now: no beat found, a normal part
+[19:55:42] custom-radio: your station Awesome 90s: music stops
+[19:56:19] native radio: 3740 s of music played; music in 0.0/s, taken 65451.4/s (+0.000%); cushion 0.70 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[19:56:19] club lights: your music now: no beat found, a normal part
+[19:56:25] custom-radio: your station Deep House: music runs
+[19:56:25] custom-radio: radio clock: on to 5:49
+[19:56:25] level: Housenick - Memory: not measured yet (measuring it now)
+[19:56:25] custom-radio: [Deep House] Housenick - Memory
+[19:56:25] plex: got Obzkure - Lost Sky (Lifebirds Remix) (m4a, 0.3 s)
+[19:56:26] level: measured the playing song: -7.2 LUFS (1.3 s to measure)
+[19:56:27] level: Housenick - Memory: measured -7.2 LUFS, gain now -4.8 dB
+[19:56:30] custom-radio: your station K-Pop: music runs
+[19:56:30] custom-radio: radio clock: 2 song(s) went by, now 0:59 into the next
+[19:56:30] level: SE7EN - Passion: measured -8.9 LUFS, gain -3.1 dB
+[19:56:30] custom-radio: [K-Pop] SE7EN - Passion
+[19:56:30] plex: got BTS - FAKE LOVE (m4a, 0.2 s)
+[19:56:36] custom-radio: your station FOB Music: music runs
+[19:56:36] custom-radio: radio clock: 1 song(s) went by, now 3:26 into the next
+[19:56:36] level: Quang Linh - Thuong Qua Viet Nam: measured -12.2 LUFS, gain +0.2 dB
+[19:56:36] custom-radio: [FOB Music] Quang Linh - Thuong Qua Viet Nam
+[19:57:02] custom-radio: your station K-Pop: music stops
+[19:57:02] level: Top Ca - Thuong Qua Viet Nam: measured -8.9 LUFS, gain -3.1 dB
+[19:57:02] custom-radio: [FOB Music] Top Ca - Thuong Qua Viet Nam
+[19:57:05] custom-radio: your station KISSTORY: music runs
+[19:57:05] custom-radio: [KISSTORY] KISSTORY
+[19:57:07] native radio: a voice of station buffer 11 has waited 2 s for music (0.00 s ready)
+[19:57:08] custom-radio: your station Awesome 90s: music runs
+[19:57:08] custom-radio: radio clock: 86 s away, on to 7:35
+[19:57:09] custom-radio: your station KISSTORY: music stops
+[19:57:10] custom-radio: your station Christmas: music runs
+[19:57:10] custom-radio: radio clock: 2 song(s) went by, now 1:22 into the next
+[19:57:10] level: Living Strings - O Christmas Tree / Deck the Halls / The Wassail Song / Silent Night: measured -15.6 LUFS, gain +3.6 dB
+[19:57:10] custom-radio: [Christmas] Living Strings - O Christmas Tree / Deck the Halls / The Wassail Song / Silent Night
+[19:57:10] plex: got Burl Ives - A Holly Jolly Christmas (Single Version) (m4a, 0.1 s)
+[19:57:10] custom-radio: your station Awesome 90s: music stops
+[19:57:19] native radio: 3934 s of music played; music in 0.0/s, taken 155154.4/s (+0.000%); cushion 0.71 s, rebuilt 0, waiting pumps 431; lowest game buffer 0 bytes, short pumps 10, cushion used 8
+[19:57:19] club lights: your music now: no beat found, a normal part
+[19:57:20] custom-radio: your station Christmas: music stops
+[19:57:22] level: Obzkure - Lost Sky (Lifebirds Remix): not measured yet (measuring it now)
+[19:57:22] custom-radio: [Deep House] Obzkure - Lost Sky (Lifebirds Remix)
+[19:57:23] level: measured the playing song: -9.0 LUFS (0.9 s to measure)
+[19:57:23] level: Obzkure - Lost Sky (Lifebirds Remix): measured -9.0 LUFS, gain now -3.0 dB
+[19:57:44] custom-radio: your station BBC 1Xtra: music runs
+[19:57:44] custom-radio: [BBC 1Xtra] BBC 1Xtra
+[19:57:45] custom-radio: your station Deep House: music stops
+[19:58:04] custom-radio: your station FOB Music: music stops
+[19:58:19] native radio: 4097 s of music played; music in 0.0/s, taken 130510.3/s (+0.000%); cushion 0.72 s, rebuilt 0, waiting pumps 130; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[19:58:19] club lights: your music now: no beat found, a normal part
+[19:58:55] custom-radio: your station Deep House: music runs
+[19:58:55] custom-radio: radio clock: 70 s away, on to 1:33
+[19:59:00] custom-radio: your station Awesome 90s: music runs
+[19:59:00] custom-radio: radio clock: on to 0:23
+[19:59:00] level: Janet Jackson - That's the Way Love Goes: measured -13.0 LUFS, gain +1.0 dB
+[19:59:00] custom-radio: [Awesome 90s] Janet Jackson - That's the Way Love Goes
+[19:59:00] plex: got TLC - Ain't 2 Proud 2 Beg (Smoothed Down Radio Remix) (m4a, 0.2 s)
+[19:59:06] custom-radio: your station Christmas: music runs
+[19:59:06] custom-radio: radio clock: 107 s away, on to 3:20
+[19:59:06] custom-radio: your station KISSTORY: music runs
+[19:59:06] custom-radio: [KISSTORY] KISSTORY
+[19:59:06] custom-radio: your station BBC 1Xtra: music stops
+[19:59:08] custom-radio: your station Awesome 90s: music stops
+[19:59:08] custom-radio: your station KISSTORY: music stops
+[19:59:10] custom-radio: your station KISSTORY: music runs
+[19:59:10] custom-radio: [KISSTORY] KISSTORY
+[19:59:10] custom-radio: your station FOB Music: music runs
+[19:59:10] custom-radio: radio clock: 66 s away, on to 2:10
+[19:59:11] custom-radio: your station Deep House: music stops
+[19:59:12] native radio: a voice of station buffer 11 has waited 2 s for music (0.00 s ready)
+[19:59:16] custom-radio: your station BBC 1Xtra: music runs
+[19:59:16] custom-radio: [BBC 1Xtra] BBC 1Xtra
+[19:59:18] custom-radio: your station Christmas: music stops
+[19:59:19] native radio: 4250 s of music played; music in 0.0/s, taken 122618.9/s (+0.000%); cushion 0.69 s, rebuilt 0, waiting pumps 627; lowest game buffer 0 bytes, short pumps 3, cushion used 8
+[19:59:19] club lights: your music now: no beat found, a normal part
+[19:59:25] custom-radio: your station Italo-Disco: music runs
+[19:59:25] custom-radio: radio clock: 2 song(s) went by, now 1:01 into the next
+[19:59:25] level: Mike Cannon - Goin' Crazy (Extended Vocal Mix): not measured yet (measuring it now)
+[19:59:25] custom-radio: [Italo-Disco] Mike Cannon - Goin' Crazy (Extended Vocal Mix)
+[19:59:25] plex: got Savage - Don't Cry Tonight (m4a, 0.2 s)
+[19:59:26] level: measured the playing song: -11.3 LUFS (1.1 s to measure)
+[19:59:26] level: Mike Cannon - Goin' Crazy (Extended Vocal Mix): measured -11.3 LUFS, gain now -0.7 dB
+[19:59:29] custom-radio: your station Italo-Disco: music stops
+[19:59:30] custom-radio: your station Italo-Disco: music runs
+[19:59:31] custom-radio: your station KISSTORY: music stops
+[19:59:37] custom-radio: your station Awesome 90s: music runs
+[19:59:37] custom-radio: radio clock: 30 s away, on to 1:02
+[19:59:39] custom-radio: your station BBC 1Xtra: music stops
+[19:59:40] custom-radio: your station BBC 1Xtra: music runs
+[19:59:41] radios: radio object 000201576B33140C: on (station 13302F6D)
+[19:59:41] custom-radio: your station Italo-Disco: music stops
+[19:59:42] custom-radio: your station FOB Music: music stops
+[19:59:44] custom-radio: your station FOB Music: music runs
+[19:59:44] places: you hear Custom's music on foot (interior 0, room 00000000, at -152 1890 3)
+[19:59:44] custom-radio: music runs (car 0, left car 0, speaker 0, place 1, passing 0, paused 0)
+[19:59:44] custom-radio: your station Italo-Disco: music runs
+[19:59:44] custom-radio: radio clock: 4 s away, on to 1:22
+[19:59:46] custom-radio: your station Awesome 90s: music stops
+[19:59:46] custom-radio: your station Awesome 80s: music stops
+[19:59:46] custom-radio: your station Christmas: music runs
+[19:59:46] custom-radio: radio clock: 29 s away, on to 4:01
+[19:59:46] custom-radio: your station Old Skool Hip-Hop: music runs
+[19:59:46] plex: got Frankenstein - Lab Experiment (m4a, 0.2 s)
+[19:59:47] plex: got Miilkbone - Keep It Real (Remix) (m4a, 0.2 s)
+[19:59:47] custom-radio: radio clock: 1 song(s) went by, now 2:14 into the next
+[19:59:47] level: Miilkbone - Keep It Real (Remix): not measured yet (measuring it now)
+[19:59:47] custom-radio: [Old Skool Hip-Hop] Miilkbone - Keep It Real (Remix)
+[19:59:47] level: measured the playing song: -14.5 LUFS (0.6 s to measure)
+[19:59:47] custom-radio: your station BBC 1Xtra: music stops
+[19:59:48] custom-radio: your station Christmas: music stops
+[19:59:48] level: Miilkbone - Keep It Real (Remix): measured -14.5 LUFS, gain now +2.5 dB
+[19:59:50] custom-radio: your station Christmas: music runs
+[19:59:51] custom-radio: your station FOB Music: music stops
+[19:59:54] cover: no picture for No songs yet
+[19:59:55] custom-radio: the controls follow your station Awesome 80s (the radio you use on foot)
+[19:59:55] custom-radio: your station Awesome 80s: music runs
+[19:59:55] custom-radio: radio clock: 9 s away, on to 4:48
+[19:59:55] level: The Police - Don't Stand So Close to Me (Remastered 2003): not measured yet (measuring it now)
+[19:59:55] custom-radio: [Awesome 80s] The Police - Don't Stand So Close to Me (Remastered 2003)
+[19:59:55] custom-radio: your station Italo-Disco: music stops
+[19:59:55] cover: 192x192 for The Police - Don't Stand So Close to Me (Remastered 2003)
+[19:59:55] plex: got Devo - Whip It (m4a, 0.2 s)
+[19:59:56] level: measured the playing song: -18.7 LUFS (0.8 s to measure)
+[19:59:56] custom-radio: your station Italo-Disco: music runs
+[19:59:56] level: The Police - Don't Stand So Close to Me (Remastered 2003): measured -18.7 LUFS, gain now +6.7 dB
+[19:59:57] custom-radio: your station Christmas: music stops
+[19:59:59] custom-radio: your station Deep House: music runs
+[19:59:59] custom-radio: radio clock: 48 s away, on to 2:38
+[19:59:59] places: you no longer hear Custom's music on foot (interior 0, room 00000000, at -137 1909 3)
+[19:59:59] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[20:00:00] custom-radio: your station Freestyle: music runs
+[20:00:00] plex: got Stevie B - I Wanna Be the One (m4a, 0.2 s)
+[20:00:00] plex: got Sa-Fire - Don't Break My Heart (Radio Version) (m4a, 0.2 s)
+[20:00:00] custom-radio: radio clock: 2 song(s) went by, now 2:52 into the next
+[20:00:00] level: Sa-Fire - Don't Break My Heart (Radio Version): not measured yet (measuring it now)
+[20:00:00] custom-radio: [Freestyle] Sa-Fire - Don't Break My Heart (Radio Version)
+[20:00:00] custom-radio: your station Italo-Disco: music stops
+[20:00:01] level: measured the playing song: -10.2 LUFS (0.8 s to measure)
+[20:00:01] level: Sa-Fire - Don't Break My Heart (Radio Version): measured -10.2 LUFS, gain now -1.8 dB
+[20:00:02] custom-radio: your station Old Skool Hip-Hop: music stops
+[20:00:03] custom-radio: your station Awesome 90s: music runs
+[20:00:03] custom-radio: radio clock: 18 s away, on to 1:29
+[20:00:04] custom-radio: your station Freestyle: music stops
+[20:00:05] custom-radio: your station Deep House: music stops
+[20:00:06] places: speaker 000008EB: station C842379E -> ABE99348
+[20:00:06] places: interior with a list 00002903: plays station CB0A5A32
+[20:00:07] custom-radio: your station Freestyle: music runs
+[20:00:07] custom-radio: radio clock: 3 s away, on to 3:01
+[20:00:09] custom-radio: your station Awesome 90s: music stops
+[20:00:10] custom-radio: your station Old Skool Hip-Hop: music runs
+[20:00:10] custom-radio: radio clock: 8 s away, on to 2:39
+[20:00:11] custom-radio: your station Awesome 90s: music runs
+[20:00:12] custom-radio: your station Old Skool Hip-Hop: music stops
+[20:00:12] custom-radio: your station Christmas: music runs
+[20:00:12] custom-radio: radio clock: 15 s away, on to 4:27
+[20:00:14] custom-radio: your station Awesome 90s: music stops
+[20:00:15] custom-radio: your station Christmas: music stops
+[20:00:15] custom-radio: your station Christmas: music runs
+[20:00:17] custom-radio: your station Awesome 90s: music runs
+[20:00:18] custom-radio: your station Christmas: music stops
+[20:00:19] native radio: 4444 s of music played; music in 0.0/s, taken 154821.6/s (+0.000%); cushion 0.70 s, rebuilt 2, waiting pumps 115; lowest game buffer 0 bytes, short pumps 38, cushion used 26
+[20:00:19] club lights: your music now: no beat found, a normal part
+[20:00:36] custom-radio: your station Awesome 90s: music stops
+[20:00:37] custom-radio: your station BBC 1Xtra: music runs
+[20:00:37] custom-radio: [BBC 1Xtra] BBC 1Xtra
+[20:00:43] custom-radio: your station BBC 1Xtra: music stops
+[20:00:53] custom-radio: your station Deep House: music runs
+[20:00:53] custom-radio: radio clock: 48 s away, on to 3:34
+[20:00:53] custom-radio: your station K-Pop: music runs
+[20:00:53] custom-radio: radio clock: on to 2:03
+[20:00:53] level: BTS - FAKE LOVE: not measured yet (measuring it now)
+[20:00:53] custom-radio: [K-Pop] BTS - FAKE LOVE
+[20:00:54] level: measured the playing song: -7.6 LUFS (0.7 s to measure)
+[20:00:54] level: BTS - FAKE LOVE: measured -7.6 LUFS, gain now -4.4 dB
+[20:00:56] custom-radio: your station K-Pop: music stops
+[20:00:59] custom-radio: your station Deep House: music stops
+[20:00:59] custom-radio: your station Awesome 90s: music runs
+[20:00:59] custom-radio: radio clock: 23 s away, on to 2:23
+[20:01:01] radios: radio object 000200066B330B89: off (station 8422CC64)
+[20:01:01] custom-radio: your station FOB Music: music runs
+[20:01:01] custom-radio: radio clock: on to 0:43
+[20:01:01] level: Quốc Việt - Chưa Kịp Nói Lời Yêu Em: measured -11.9 LUFS, gain -0.1 dB
+[20:01:01] custom-radio: [FOB Music] Quốc Việt - Chưa Kịp Nói Lời Yêu Em
+[20:01:03] custom-radio: your station Awesome 80s: music stops
+[20:01:04] custom-radio: your station KISSTORY: music runs
+[20:01:04] custom-radio: [KISSTORY] KISSTORY
+[20:01:05] custom-radio: your station Awesome 90s: music stops
+[20:01:06] native radio: a voice of station buffer 11 has waited 2 s for music (0.00 s ready)
+[20:01:07] custom-radio: your station FOB Music: music stops
