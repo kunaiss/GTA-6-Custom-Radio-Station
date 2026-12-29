@@ -1,0 +1,33 @@
+[20:58:16] custom-radio: session started
+[20:58:16] custom-radio: GTA6 Custom Radio 2.0.4, game started by C:\Users\Romain\AppData\Local\vodka-continued-win64\vodka-continued.exe
+[20:58:16] vise: VISE 0.9.10 (vise_core.dll has no version, vise-bundle.json 0.9.10) in C:\Users\Romain\AppData\Local\vodka-continued-win64
+[20:58:16] vise: its plugins here: vise-luau ?, vise-mnk ?, vise-textures ?, vise-vfs ?
+[20:58:16] vise: picture site asset (game+4037A10): FF 25 00 00 00 00 90 E7 CD D2 FA 7F 00 00 90 4D 89 CE 4C 89 -> jumps to vise_core.dll+12E790
+[20:58:16] vise: picture site ready (game+13B8A20): FF 25 00 00 00 00 40 2F CE D2 FA 7F 00 00 90 90 90 90 90 8B -> jumps to vise_core.dll+132F40
+[20:58:16] vise: picture site size (game+15BE960): FF 25 00 00 00 00 B0 31 CE D2 FA 7F 00 00 90 74 55 48 89 CE -> jumps to vise_core.dll+1331B0
+[20:58:16] custom-radio: Spotify levels (call 15, dialogue 100, cutscene 25)
+[20:58:16] custom-radio: parked Spotify early fade, range 35.0 m, outside 70%
+[20:58:16] club lights: ready (the game's lights and dancers can follow the beat of your music)
+[20:58:16] club lights: dancers ready
+[20:58:16] club lights: calm and wild parts ready
+[20:58:16] native radio: on (Custom is a station of its own: own track, song and decoder); 90 native stations
+[20:58:16] custom-radio: game audio requested 1, attached 1, auto car 0, tap count 2
+[20:58:16] places: clubs, bars and shops with fixed music can play your stations too (place_music=1), not during a mission
+[20:58:16] places: speakers ready, interiors ready
+[20:58:16] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any)
+[20:58:16] world mix: Custom: about 10.00% of the picks for cars and 10.00% for places
+[20:58:16] custom-radio: TIDAL is not installed; its source stays hidden
+[20:58:16] custom-radio: 3 music files, mode=wheel, data folder C:\Users\Romain\AppData\Local\vodka-continued-win64\plugins\gta6-custom-radio
+[20:58:16] custom-radio: Custom starts on its last source: Spotify
+[20:58:16] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[20:58:16] stations: separate_stations=0: Custom holds all your sources (as always); stations\ folders are not on the wheel
+[20:58:16] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[20:58:16] radios: watching the game's radio objects (hook at game+4BF73E0)
+[20:58:16] custom-radio: remembered: last choice Custom
+[20:58:16] logo: using bundled CUSTOM artwork as Custom's logo
+[20:58:16] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[20:58:16] native radio: VISE 0.9 or newer; using the radio's own pause row
+[20:58:16] native radio: sharing pause commands with VISE (verified UI handler)
+[20:58:16] native radio: registered Settings callbacks, 111 rows
+[20:58:16] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[20:58:16] controller: no PlayStation controller found yet (keeps looking)
