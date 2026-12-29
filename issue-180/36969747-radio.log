@@ -1,0 +1,509 @@
+[14:37:04] custom-radio: session started
+[14:37:04] custom-radio: GTA6 Custom Radio 2.1.0, game started by C:\Users\*\AppData\Local\AmericasLauncher\releases\custom2\native\tequila.exe
+[14:37:04] vise: VISE 1.2.1 (vise_core.dll has no version, vise-bundle.json 1.2.1) in C:\Users\****\AppData\Local\AmericasLauncher\releases\custom2\native
+[14:37:04] vise: its plugins here: vise-luau ?, vise-menu ?, vise-mnk ?, vise-textures ?, vise-vfs ?
+[14:37:04] vise: picture site asset (game+4037A10): 41 56 56 57 53 48 83 EC 58 48 89 CF 4C 89 C1 4D 89 CE E9 D9 
+[14:37:04] vise: picture site ready (game+13B8A20): 41 57 41 56 41 55 41 54 56 57 53 48 83 EC 30 4C 8B 79 08 8B 
+[14:37:04] vise: picture site size (game+15BE960): 56 48 83 EC 20 48 C7 01 00 00 00 00 48 85 D2 74 55 E9 8A 16 
+[14:37:04] custom-radio: language=en (configured auto)
+[14:37:04] custom-radio: Spotify levels (call 15, dialogue 25, cutscene 20)
+[14:37:04] custom-radio: parked Spotify early fade, range 35.0 m, outside 70%
+[14:37:04] club lights: ready (the game's lights and dancers can follow the beat of your music)
+[14:37:04] club lights: dancers ready
+[14:37:05] club lights: calm and wild parts ready
+[14:37:05] native radio: on (Custom is a station of its own: own track, song and decoder); 90 native stations
+[14:37:05] custom-radio: game audio requested 1, attached 1, auto car 0, tap count 2
+[14:37:05] places: clubs, bars and shops with fixed music can play your stations too (place_music=1), not during a mission
+[14:37:05] places: speakers ready, interiors ready
+[14:37:05] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any)
+[14:37:05] world mix: Custom: about 10.00% of the picks for cars and 10.00% for places
+[14:37:05] custom-radio: the shortcut CustomRadioMP3s.lnk: 457 songs in E:\GTAVI\CustomRadioMP3s
+[14:37:05] custom-radio: 457 music files, mode=wheel, data folder C:\Users\****\AppData\Local\AmericasLauncher\releases\custom2\native\plugins\gta6-custom-radio
+[14:37:05] custom-radio: Custom starts on its last source: Local Music
+[14:37:05] controller: no PlayStation controller found yet (keeps looking)
+[14:37:05] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[14:37:05] custom-radio: the shortcut CustomRadioMP3s.lnk: 457 songs in E:\GTAVI\CustomRadioMP3s
+[14:37:05] stations: Global News is hidden: its source (stream:https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/.m3u8) is turned off
+[14:37:05] stations: group folder C:\Users\****\AppData\Local\AmericasLauncher\releases\custom2\native\plugins\gta6-custom-radio\stations\Vice FM has no station folders in it; not on the wheel
+[14:37:05] wheel: the wheel can show up to 112 entries (list window raised from 30 when needed); room for 89 stations of your own
+[14:37:05] stations: your station 1: "Psychedelicized Radio" (id 2, 8422CC64): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 2: "Ultimate Oldies Radio" (id 3, 33E8ABF1): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 3: "SomaFM Left Coast 70s" (id 5, 965EF0DC): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 4: "SomaFM Underground 80s" (id 6, CB0A5A32): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 5: "SomaFM Seven Inch Soul" (id 7, 7AB43987): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 6: "SECTOR 90s" (id 8, AF92A343): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 7: "Party Vibe Dubstep" (id 9, DD59FED1): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 8: "Party Vibe Drum & Bass" (id 10, CF9F5AB3): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 9: "SomaFM Tiki Time" (id 11, E22BFFCC): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 10: "WNYC 93.9 FM" (id 12, ABE99348): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 11: "Y100 Miami" (id 14, 86A7C8C5): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 12: "Big 105.9" (id 15, 98826C7A): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 13: "NewsRadio 610 WIOD" (id 16, 634401FE): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 14: "La Salsa Cubana" (id 17, 754F2614): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 15: "Sheena's Jungle Room" (id 20, 32E69B64): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 16: "Magic FM Movie Hits" (id 21, 45293FE9): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 17: "The Bubba Radio Network" (id 22, 6AE50B60): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 18: "GTA III Chatterbox FM" (id 23, 7D2BAFED): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 19: "GTA IV Radio Broker" (id 24, 8D71D079): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 20: "GTA III Head Radio" (id 25, 9FAF74F4): plays an internet radio stream, its own logo
+[14:37:05] stations: your station 21: "GTA IV Vice City FM" (id 26, C1C2B91A): plays an internet radio stream, its own logo
+[14:37:05] stations: 21 source(s) moved from Custom to stations of their own; Custom plays your music folder
+[14:37:05] world mix: Custom: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: Psychedelicized Radio: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: Ultimate Oldies Radio: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: SomaFM Left Coast 70s: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: SomaFM Underground 80s: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: SomaFM Seven Inch Soul: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: SECTOR 90s: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: Party Vibe Dubstep: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: Party Vibe Drum & Bass: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: SomaFM Tiki Time: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: WNYC 93.9 FM: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: Y100 Miami: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: Big 105.9: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: NewsRadio 610 WIOD: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: La Salsa Cubana: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: Sheena's Jungle Room: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: Magic FM Movie Hits: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: The Bubba Radio Network: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: GTA III Chatterbox FM: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: GTA IV Radio Broker: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: GTA III Head Radio: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] world mix: GTA IV Vice City FM: about 0.45% of the picks for cars and 0.45% for places
+[14:37:05] stations: 4 station number(s) not on the wheel now (hidden or removed); a car or save tuned to one plays Custom
+[14:37:05] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[14:37:05] radios: watching the game's radio objects (hook at game+4BF73E0)
+[14:37:05] custom-radio: remembered: last choice another station
+[14:37:05] logo: using logo.png as Custom's logo
+[14:37:05] logo: logo-off.png shows while Custom isn't tuned in
+[14:37:05] logo: 21 station(s) of yours get their own logo from VISE's pictures
+[14:37:05] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[14:37:05] native radio: VISE 0.9 or newer; using the radio's own pause row
+[14:37:05] native radio: pause entries: settings tabs is hooked by VISE (its Settings Pages); hooking in front of it
+[14:37:05] native radio: pause entries: settings rows is hooked by VISE (its Settings Pages); hooking in front of it
+[14:37:05] native radio: pause entries: settings update is hooked by VISE (its Settings Pages); hooking in front of it
+[14:37:05] native radio: sharing pause commands with VISE (verified UI handler)
+[14:37:05] native radio: registered Settings callbacks, 112 rows
+[14:37:05] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[14:37:27] places: interior with a list 00008982: plays station 9B76AC83
+[14:37:27] places: interior with a list 00008981: plays station C93A6878
+[14:37:30] overlay: game picture 3840x2160, game window 2560x1440
+[14:37:30] logo: Custom's logo comes from VISE's pictures
+[14:37:30] logo: gta6cr_station_1's logo comes from VISE's pictures
+[14:37:30] logo: gta6cr_station_2's logo comes from VISE's pictures
+[14:37:30] logo: gta6cr_station_3's logo comes from VISE's pictures
+[14:37:30] logo: gta6cr_station_4's logo comes from VISE's pictures
+[14:37:30] logo: gta6cr_station_5's logo comes from VISE's pictures
+[14:37:30] logo: gta6cr_station_6's logo comes from VISE's pictures
+[14:37:30] logo: gta6cr_station_7's logo comes from VISE's pictures
+[14:37:30] logo: gta6cr_station_8's logo comes from VISE's pictures
+[14:37:30] logo: gta6cr_station_9's logo comes from VISE's pictures
+[14:37:30] logo: gta6cr_station_10's logo comes from VISE's pictures
+[14:37:30] logo: gta6cr_station_11's logo comes from VISE's pictures
+[14:37:30] logo: gta6cr_station_12's logo comes from VISE's pictures
+[14:37:30] logo: gta6cr_station_13's logo comes from VISE's pictures
+[14:37:30] logo: gta6cr_station_14's logo comes from VISE's pictures
+[14:37:30] logo: gta6cr_station_15's logo comes from VISE's pictures
+[14:37:30] logo: VISE loaded gta6cr_station_16's logo but didn't put it on its place (status 5)
+[14:37:30] logo: VISE loaded gta6cr_station_17's logo but didn't put it on its place (status 5)
+[14:37:30] logo: VISE loaded gta6cr_station_18's logo but didn't put it on its place (status 5)
+[14:37:30] logo: VISE loaded gta6cr_station_19's logo but didn't put it on its place (status 5)
+[14:37:30] logo: VISE loaded gta6cr_station_20's logo but didn't put it on its place (status 5)
+[14:37:30] logo: VISE loaded gta6cr_station_21's logo but didn't put it on its place (status 5)
+[14:37:30] song: entity station lookup found; song lines follow each radio's station exactly
+[14:37:30] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[14:37:30] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[14:37:30] world mix: the game's station list picker answers the mod's own station lists (tuning by name)
+[14:37:30] text: template +00: 00007ff672301a20 000000110c162c72
+[14:37:30] text: template +10: 00007ff672301a20 000000110c162c8d
+[14:37:30] text: template +20: 00007ff672301a20 000000110c162c97
+[14:37:30] text: template +30: 00007ff672301a20 000000110c162dac
+[14:37:30] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[14:37:30] text: station label 8422CC64 reads "Psychedelicized Radio"
+[14:37:30] text: station label 33E8ABF1 reads "Ultimate Oldies Radio"
+[14:37:30] text: station label 965EF0DC reads "SomaFM Left Coast 70s"
+[14:37:30] text: station label CB0A5A32 reads "SomaFM Underground 80s"
+[14:37:30] text: station label 7AB43987 reads "SomaFM Seven Inch Soul"
+[14:37:30] text: station label AF92A343 reads "SECTOR 90s"
+[14:37:30] text: station label DD59FED1 reads "Party Vibe Dubstep"
+[14:37:30] text: station label CF9F5AB3 reads "Party Vibe Drum & Bass"
+[14:37:30] text: station label E22BFFCC reads "SomaFM Tiki Time"
+[14:37:30] text: station label ABE99348 reads "WNYC 93.9 FM"
+[14:37:30] text: station label 86A7C8C5 reads "Y100 Miami"
+[14:37:30] text: station label 98826C7A reads "Big 105.9"
+[14:37:30] text: station label 634401FE reads "NewsRadio 610 WIOD"
+[14:37:30] text: station label 754F2614 reads "La Salsa Cubana"
+[14:37:30] text: station label 32E69B64 reads "Sheena's Jungle Room"
+[14:37:30] text: station label 45293FE9 reads "Magic FM Movie Hits"
+[14:37:30] text: station label 6AE50B60 reads "The Bubba Radio Network"
+[14:37:30] text: station label 7D2BAFED reads "GTA III Chatterbox FM"
+[14:37:30] text: station label 8D71D079 reads "GTA IV Radio Broker"
+[14:37:30] text: station label 9FAF74F4 reads "GTA III Head Radio"
+[14:37:30] text: station label C1C2B91A reads "GTA IV Vice City FM"
+[14:37:30] text: Custom label F60CF1EA now reads "MP3 FM"
+[14:37:30] custom-radio: Custom text label check: exists
+[14:37:30] wheel: obj 10c52b860 count 141 wheel 22
+[14:37:30] wheel: tpl +000: 80f3b23001000000 0e00963001000000 2000000001000000 a0f3b23001000000
+[14:37:30] wheel: tpl +020: 308f6f8002000000 44690c9201020848 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +040: 75ccc7fa2001db23 600007c001230042 0161040008c008a0 44610c9201020808
+[14:37:30] wheel: tpl +060: 0000000000000000 0000000000000000 b63a39c92001db23 600007c001230042
+[14:37:30] wheel: tpl +080: 0161040008c008a0 44610c9201020808 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +0A0: e21e2dcc2001db23 600007c001230042 0161040008c008a0 44610c9201020808
+[14:37:30] wheel: tpl +0C0: 0000000000000000 0000000000000000 f5a61e822001db23 600007c001230042
+[14:37:30] wheel: tpl +0E0: 01610400488008a0 44600c9201020808 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +100: 9c5fe2982001db23 600027c001230042 01711c00488008a0 44690c9201020848
+[14:37:30] wheel: tpl +120: 0a0000000a000000 0000000000000000 6090aa9655bb688d 6290aa96a93699a6
+[14:37:30] wheel: tpl +140: 735aa947a32c9c1d 08caee3d6aadb47c 78adb47c54bb688d 00000000ffffffff
+[14:37:30] wheel: tpl +160: 7f00000000000000 0000000001230042 01610400e8030000 0000000000000000
+[14:37:30] wheel: tpl +180: 0000000000000000 0100000000000000 18f5b23001000000 600007c001230042
+[14:37:30] wheel: tpl +1A0: 0161040008c008a0 0000000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +1C0: 2400000000000000 600007c001230042 0161040008c008a0 44610c9201020808
+[14:37:30] wheel: tpl +1E0: 0000000000000000 0000000000000000 b06f50682001db23 600007c001230042
+[14:37:30] wheel: tpl +200: 0161040008c008a0 44610c9201020808 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +220: fb76fea92001db23 600007c001230042 0161040008c008a0 44610c9201020808
+[14:37:30] wheel: tpl +240: 0000000000000000 0000000000000000 885ebdd22001db23 ffffffff00000000
+[14:37:30] wheel: tpl +260: 0100000000000000 f0f5b23001000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[14:37:30] wheel: tpl +2A0: 0000000000000000 0000000000000000 342d92dd2001db23 600007c001230042
+[14:37:30] wheel: tpl +2C0: 0161040008c008a0 44610c9207020808 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +2E0: 79b5979a2001db23 600007cc01030042 9961040008c008a0 44610c9201c20808
+[14:37:30] wheel: tpl +300: 0000000000000000 0000000000000000 210232fb2001db23 600007c001230042
+[14:37:30] wheel: tpl +320: 01611c0048c008a0 44210c9201020808 ffffffff00000000 0000000000000000
+[14:37:30] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +360: 5071070e01000000 0000000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +380: 4822060e01000000 0000000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 a01e333001000000
+[14:37:30] wheel: tpl +3C0: 0b00000000000000 0700000000000001 30880c3001000000 1d00000000000000
+[14:37:30] wheel: tpl +3E0: 1300000008c00801 0000000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +400: 000000002001db23 0000000000000000 0000000008c008a0 0000000000000000
+[14:37:30] wheel: tpl +420: 0000000000000000 0000000000000000 000000002001db23 0000000000000000
+[14:37:30] wheel: tpl +440: 0000000008c008a0 0000000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +460: 000000002001db23 0000000000000000 0000000008c008a0 0000000000000000
+[14:37:30] wheel: tpl +480: 0000000000000000 0000000000000000 000000002001db23 0000000000000000
+[14:37:30] wheel: tpl +4A0: 0000000008c008a0 0000000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +4C0: 000000003041db23 0000000000000000 0000000008c008a0 0000000000000000
+[14:37:30] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +600: 0000000003000000 0000000000000000 030000000000db23 7b796b19ffffffff
+[14:37:30] wheel: tpl +620: 0000000005507145 0000000000000000 0000000000000000 0000000000000000
+[14:37:30] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000000000000 00000c9201020848
+[14:37:30] wheel: tpl +660: e0f9b23060060000 7006000000000104 f0f9b23001000000 1100963001000000
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8A9700000 (F60CF1EA) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[14:37:30] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[14:37:30] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010182b8c5fa
+[14:37:30] wheel: obj +020: 80b6543001000000 00000000bdfdf477 d0c9543001000000 0100000000000000
+[14:37:30] wheel: F60CF1EA's logo is the new texture 55930B4670EDF6AB
+[14:37:30] wheel: ui table 130a57970 count 24 capacity 24
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a F60CF1EA record (label F60CF1EA) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B8960000 (8422CC64) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 1 (8422CC64) added to the wheel at slot 23 (wheel now 24, total 143)
+[14:37:30] wheel: 8422CC64's logo is the new texture 97EFCE7143EAEC5A
+[14:37:30] wheel: ui table 1d8a9710000 count 25 capacity 25
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a 8422CC64 record (label 8422CC64) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B8970000 (33E8ABF1) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 2 (33E8ABF1) added to the wheel at slot 24 (wheel now 25, total 144)
+[14:37:30] wheel: 33E8ABF1's logo is the new texture 118079BF6DF568E8
+[14:37:30] wheel: ui table 1d8a9710000 count 26 capacity 26
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a 33E8ABF1 record (label 33E8ABF1) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B8980000 (965EF0DC) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 3 (965EF0DC) added to the wheel at slot 25 (wheel now 26, total 145)
+[14:37:30] wheel: 965EF0DC's logo is the new texture 02363D0240C351E4
+[14:37:30] wheel: ui table 1d8a9710000 count 27 capacity 27
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a 965EF0DC record (label 965EF0DC) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B8990000 (CB0A5A32) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 4 (CB0A5A32) added to the wheel at slot 26 (wheel now 27, total 146)
+[14:37:30] wheel: CB0A5A32's logo is the new texture 6B3E67F26EF1D94C
+[14:37:30] wheel: ui table 1d8a9710000 count 28 capacity 28
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a CB0A5A32 record (label CB0A5A32) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B89A0000 (7AB43987) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 5 (7AB43987) added to the wheel at slot 27 (wheel now 28, total 147)
+[14:37:30] wheel: 7AB43987's logo is the new texture 56C29AA4B1029FD3
+[14:37:30] wheel: ui table 1d8a9710000 count 29 capacity 29
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a 7AB43987 record (label 7AB43987) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B89C0000 (AF92A343) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 6 (AF92A343) added to the wheel at slot 28 (wheel now 29, total 148)
+[14:37:30] wheel: AF92A343's logo is the new texture BE57D15AA8971E6A
+[14:37:30] wheel: ui table 1d8a9710000 count 30 capacity 30
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a AF92A343 record (label AF92A343) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B9990000 (DD59FED1) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 7 (DD59FED1) added to the wheel at slot 29 (wheel now 30, total 149)
+[14:37:30] wheel: DD59FED1's logo is the new texture 46A7C19239B28E8D
+[14:37:30] wheel: ui table 1d8a9710000 count 31 capacity 31
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a DD59FED1 record (label DD59FED1) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B99A0000 (CF9F5AB3) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 8 (CF9F5AB3) added to the wheel at slot 30 (wheel now 31, total 150)
+[14:37:30] wheel: CF9F5AB3's logo is the new texture 5141746EE789E158
+[14:37:30] wheel: ui table 1d8a9710000 count 32 capacity 32
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a CF9F5AB3 record (label CF9F5AB3) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B99B0000 (E22BFFCC) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 9 (E22BFFCC) added to the wheel at slot 31 (wheel now 32, total 151)
+[14:37:30] wheel: E22BFFCC's logo is the new texture 0091D2A55BE62E65
+[14:37:30] wheel: ui table 1d8a9710000 count 33 capacity 33
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a E22BFFCC record (label E22BFFCC) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B99C0000 (ABE99348) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 10 (ABE99348) added to the wheel at slot 32 (wheel now 33, total 152)
+[14:37:30] wheel: ABE99348's logo is the new texture 098FC19CD507835B
+[14:37:30] wheel: ui table 1d8a9710000 count 34 capacity 34
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a ABE99348 record (label ABE99348) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B99D0000 (86A7C8C5) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 11 (86A7C8C5) added to the wheel at slot 33 (wheel now 34, total 153)
+[14:37:30] wheel: 86A7C8C5's logo is the new texture 586072178191B6D3
+[14:37:30] wheel: ui table 1d8a9710000 count 35 capacity 35
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a 86A7C8C5 record (label 86A7C8C5) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B99E0000 (98826C7A) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 12 (98826C7A) added to the wheel at slot 34 (wheel now 35, total 154)
+[14:37:30] wheel: 98826C7A's logo is the new texture FDB64D2EA85EBBD7
+[14:37:30] wheel: ui table 1d8a9710000 count 36 capacity 36
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a 98826C7A record (label 98826C7A) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B99F0000 (634401FE) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 13 (634401FE) added to the wheel at slot 35 (wheel now 36, total 155)
+[14:37:30] wheel: 634401FE's logo is the new texture A063139F8D05C15B
+[14:37:30] wheel: ui table 1d8a9710000 count 37 capacity 37
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a 634401FE record (label 634401FE) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B9A00000 (754F2614) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 14 (754F2614) added to the wheel at slot 36 (wheel now 37, total 156)
+[14:37:30] wheel: 754F2614's logo is the new texture 6182160FB818A7B1
+[14:37:30] wheel: ui table 1d8a9710000 count 38 capacity 38
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a 754F2614 record (label 754F2614) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B9A10000 (32E69B64) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 15 (32E69B64) added to the wheel at slot 37 (wheel now 38, total 157)
+[14:37:30] wheel: 32E69B64's logo is the new texture D0BBE23348FFF268
+[14:37:30] wheel: ui table 1d8a9710000 count 39 capacity 39
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a 32E69B64 record (label 32E69B64) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B9A30000 (45293FE9) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 16 (45293FE9) added to the wheel at slot 38 (wheel now 39, total 158)
+[14:37:30] wheel: 45293FE9's logo is the new texture 46EA42ED7486AF3D
+[14:37:30] wheel: ui table 1d8a9710000 count 40 capacity 40
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a 45293FE9 record (label 45293FE9) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8B9A40000 (6AE50B60) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 17 (6AE50B60) added to the wheel at slot 39 (wheel now 40, total 159)
+[14:37:30] wheel: 6AE50B60's logo is the new texture 795DB6541E628C96
+[14:37:30] wheel: ui table 1d8a9710000 count 41 capacity 41
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a 6AE50B60 record (label 6AE50B60) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8C5910000 (7D2BAFED) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 18 (7D2BAFED) added to the wheel at slot 40 (wheel now 41, total 160)
+[14:37:30] wheel: 7D2BAFED's logo is the new texture 6D79CD1325CA66C9
+[14:37:30] wheel: ui table 1d8a9710000 count 42 capacity 42
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a 7D2BAFED record (label 7D2BAFED) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8C5920000 (8D71D079) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 19 (8D71D079) added to the wheel at slot 41 (wheel now 42, total 161)
+[14:37:30] wheel: 8D71D079's logo is the new texture 96867CAC7590BB3A
+[14:37:30] wheel: ui table 1d8a9710000 count 43 capacity 43
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a 8D71D079 record (label 8D71D079) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8C8CD0000 (9FAF74F4) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 20 (9FAF74F4) added to the wheel at slot 42 (wheel now 43, total 162)
+[14:37:30] wheel: 9FAF74F4's logo is the new texture 63AF9F4CA983F5EE
+[14:37:30] wheel: ui table 1d8a9710000 count 44 capacity 44
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a 9FAF74F4 record (label 9FAF74F4) ok
+[14:37:30] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[14:37:30] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[14:37:30] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[14:37:30] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[14:37:30] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[14:37:30] wheel: clone 000001D8C8CE0000 (C1C2B91A) from template 130b2f380 (4 self-pointers rebased, asset 224 bytes)
+[14:37:30] wheel: station 21 (C1C2B91A) added to the wheel at slot 43 (wheel now 44, total 163)
+[14:37:30] wheel: C1C2B91A's logo is the new texture 75F01D2B3322154D
+[14:37:30] wheel: ui table 1d8a9710000 count 45 capacity 45
+[14:37:30] wheel: ui table moved to 000001D8A9710000 with a C1C2B91A record (label C1C2B91A) ok
+[14:37:30] spotify: follow car radio power OFF (parked fade)
+[14:37:30] custom-radio: on foot, no car radio to restore; the restore wait is over
+[14:37:30] radio HUD: for VISE's overlay: body font ready, heading font ready, 41 button pictures
+[14:37:30] game-sound: Custom set to songs only (no ads or talk segments)
+[14:37:30] radiovol: game volume sliders 6 10 10 7 9 0
+[14:37:30] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[14:37:30] radio HUD: renderer=window
+[14:37:31] native radio: Custom gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 1 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 2 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 3 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 4 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 5 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 6 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 7 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 8 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 9 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 10 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 11 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 12 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 13 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 14 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 15 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 16 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 17 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 18 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 19 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 20 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: station 21 gets its own shuffle bag (18 slots)
+[14:37:31] native radio: Custom gets its own track table
+[14:37:31] native radio: station 1 gets its own track table
+[14:37:31] native radio: station 2 gets its own track table
+[14:37:31] native radio: station 3 gets its own track table
+[14:37:31] native radio: station 4 gets its own track table
+[14:37:31] native radio: station 5 gets its own track table
+[14:37:31] native radio: station 6 gets its own track table
+[14:37:31] native radio: station 7 gets its own track table
+[14:37:31] native radio: station 8 gets its own track table
+[14:37:31] native radio: station 9 gets its own track table
+[14:37:31] native radio: station 10 gets its own track table
+[14:37:31] native radio: station 11 gets its own track table
+[14:37:31] native radio: station 12 gets its own track table
+[14:37:31] native radio: station 13 gets its own track table
+[14:37:31] native radio: station 14 gets its own track table
+[14:37:31] native radio: station 15 gets its own track table
+[14:37:31] native radio: station 16 gets its own track table
+[14:37:31] native radio: station 17 gets its own track table
+[14:37:31] native radio: station 18 gets its own track table
+[14:37:31] native radio: station 19 gets its own track table
+[14:37:31] native radio: station 20 gets its own track table
+[14:37:31] native radio: station 21 gets its own track table
+[14:37:31] places: list 02600482: plays station A7E0B216
+[14:37:32] radios: radio object 000200256B33B79C: off (station 00000000)
+[14:37:33] places: speaker 000008EB: station A4957F6F stays
+[14:37:33] places: interior 000014E1: station C842379E -> AF92A343
+[14:37:33] radio HUD: VISE overlay bound (HUD callback)
+[14:37:33] radio HUD: renderer=VISE
+[14:37:33] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[14:37:33] bar: watching the swap chain's size (VISE's overlay draws in it)
+[14:37:33] places: speaker 000008EB: station 8FB1EBD3 stays
+[14:37:33] places: speaker 000014DB: station 8FB1EBD3 stays
+[14:37:33] places: speaker 000014E1: station C842379E stays
+[14:37:34] places: speaker 000008EB: station A7E0B216 stays
+[14:37:34] radios: radio object 000201586B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 0002015A6B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 000201566B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 000201596B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 0002015C6B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 0002015D6B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 0002015E6B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 0002017F6B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 000201836B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 000201846B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 000201816B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 000201856B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 000201826B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 000201886B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 0002018A6B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 0002018B6B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 000201876B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 000201896B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 0002018E6B33B79E: off (station 00000000)
+[14:37:34] radios: radio object 000201A56B33B79E: off (station 00000000)
+[14:37:36] places: interior with a list 0000150F: plays station 6A029C7C
+[14:37:49] radios: a radio object is gone
+[14:37:50] radios: radio object 000201306B33B7AD: off (station 00000000)
+[14:37:53] wheel: the wheel opened with 45 entries; its list window was raised from 30 to 112
+[14:38:05] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[14:38:24] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
