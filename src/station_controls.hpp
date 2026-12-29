@@ -120,6 +120,7 @@ inline SourceOf wheel_source(const StationControls& c, int sources, bool pressed
 
 struct CardSong {
     std::string title, artist;   // title empty: no song (yet)
+    bool prompt = false;         // a player prompt can arrive between two songs
 };
 
 struct NowPlayingCard {
@@ -178,6 +179,12 @@ struct NowPlayingCard {
             seq = t.seq;
             const CardSong s = song();   // read after the counter: at least that new
             const bool skip = skip_ms != 0;
+            // A player can briefly disappear between songs. Retire the previous
+            // card but keep the skip's original deadline for the next real song.
+            if (skip && (s.title.empty() || s.prompt)) {
+                card_ms = 0;
+                return nullptr;
+            }
             skip_ms = 0;
             if (((t.mode == 2 && our_live) || (t.mode && (skip || up))) && !s.title.empty()) {
                 show(s, c.cur, t.now);
@@ -188,7 +195,7 @@ struct NowPlayingCard {
         // one (a station of yours with a YouTube link may take a few seconds to start).
         if (radio_ms && (t.custom_tuned || c.live)) {
             const CardSong s = song();
-            if (!s.title.empty()) {
+            if (!s.title.empty() && !(skip_ms && s.prompt)) {
                 show(s, c.cur, t.now);
                 radio_ms = 0;
                 why = "station";
@@ -199,7 +206,7 @@ struct NowPlayingCard {
         // A source was just switched: the new source's song, once it has one.
         if (src_ms) {
             const CardSong s = song();
-            if (t.seq != src_seq && !s.title.empty()) {
+            if (t.seq != src_seq && !s.title.empty() && !(skip_ms && s.prompt)) {
                 show(s, c.cur, t.now);
                 src_ms = 0;
                 why = "source";

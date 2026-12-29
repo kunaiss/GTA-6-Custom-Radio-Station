@@ -5495,7 +5495,7 @@ void VISE_CALL on_tick(void*, double dt)
                                                 g_last_station_hash == fm::kCustomHash, g_cfg.now_playing,
                                                 g_cfg.now_playing_seconds}, [] {
                 const fm::NowPlaying s = cur_engine().now_playing();
-                return s.title.empty() ? fm::CardSong{np_cut(s.text), {}} : fm::CardSong{np_cut(s.title), np_cut(s.artist)};
+                return s.title.empty() ? fm::CardSong{np_cut(s.text), {}} : fm::CardSong{np_cut(s.title), np_cut(s.artist), s.player_prompt};
             }))
             logf("card: [%s] %s%s%s (%s)", g_cur_x >= 0 ? g_extras[g_cur_x].name.c_str() : "Custom", g_np.title.c_str(),
                  g_np.artist.empty() ? "" : " - ", g_np.artist.c_str(), why);

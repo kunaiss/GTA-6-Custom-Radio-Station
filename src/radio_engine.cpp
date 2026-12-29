@@ -1022,16 +1022,18 @@ std::wstring RadioEngine::station_name(int i) const
 }
 
 void RadioEngine::publish_title(const std::string& text, const std::string& song, const std::string& artist,
-                                const std::wstring& file, std::shared_ptr<const std::vector<uint8_t>> art)
+                                const std::wstring& file, std::shared_ptr<const std::vector<uint8_t>> art, bool player_prompt)
 {
     std::lock_guard<std::mutex> lk(title_mx_);
-    if (text == np_.text && song == np_.title && artist == np_.artist && file == np_.file && art == np_.art) return;
+    if (text == np_.text && song == np_.title && artist == np_.artist && file == np_.file && art == np_.art &&
+        player_prompt == np_.player_prompt) return;
     // Streams only send one line ("Artist - Title" usually): it becomes the title.
     np_.text = text;
     np_.title = song.empty() ? text : song;
     np_.artist = artist;
     np_.file = file;
     np_.art = std::move(art);
+    np_.player_prompt = player_prompt;
     title_seq_++;
 }
 
@@ -1416,13 +1418,13 @@ void RadioEngine::worker()
             }
             if (!sp.found && spot_song != ~0u) {
                 spot_song = ~0u;
-                publish_title(app, app, std::string("Open ") + app + " to play");
+                publish_title(app, app, std::string("Open ") + app + " to play", {}, {}, true);
             }
             if (sp.found && sp.song_id != spot_song) {
                 spot_song = sp.song_id;
                 if (sp.title.empty()) {
                     log_("custom-radio: [%s] nothing loaded in the player yet", app);
-                    publish_title(app, app, std::string("Play a song in ") + app);
+                    publish_title(app, app, std::string("Play a song in ") + app, {}, {}, true);
                 } else {
                     const std::string text = sp.artist.empty() ? sp.title : sp.artist + " - " + sp.title;
                     log_("custom-radio: [%s] %s", app, text.c_str());

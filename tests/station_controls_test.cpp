@@ -263,7 +263,49 @@ bool place_ok() {
     return true;
 }
 
+// The engine can publish a player prompt between a skip and the next song.
+// A slow player may take longer than the card's normal lifetime.
+bool delayed_song_ok() {
+    for (const fm::CardSong& gap : {fm::CardSong{}, fm::CardSong{"Spotify", "Open Spotify to play", true},
+                                    fm::CardSong{"Apple Music", "Play a song in Apple Music", true}}) {
+        fm::StationControls c;
+        fm::NowPlayingCard card;
+        const auto tick = [&](Ms now, unsigned seq, fm::CardSong song) {
+            return card.tick(c, {now, seq, c.cur == -1, c.cur == -1, 1, 4.f}, [&] { return song; });
+        };
+        // The same prompt still belongs on a freshly tuned, idle station.
+        if (gap.prompt) {
+            card.radio_ms = 1;
+            if (!tick(20, 0, gap) || card.title != gap.title) {
+                std::puts("FAIL: a station prompt was suppressed outside a skip"); return false;
+            }
+            card.clear();
+        }
+        card.skipped(-1, 100);
+        if (tick(200, 1, gap) || !card.skip_ms || card.card_ms) {
+            std::puts("FAIL: the gap after a skip consumed the next song's card"); return false;
+        }
+        if (!tick(6100, 2, {"Next", "Artist"}) || card.title != "Next" || card.skip_ms) {
+            std::puts("FAIL: no card for the delayed song"); return false;
+        }
+        card.skipped(-1, 6200);
+        if (tick(6300, 3, gap) || card.card_ms || card.skip_ms != 6200) {
+            std::puts("FAIL: the previous song stayed up during a skip"); return false;
+        }
+        if (tick(6201 + card.kWait, 4, {"Late", "Artist"}) || card.skip_ms) {
+            std::puts("FAIL: a skip survived its timeout"); return false;
+        }
+        card.skipped(-1, 27000);
+        c.in_car(1, true);
+        if (tick(27100, 7, {"Other station", "Artist"}) || card.skip_ms) {
+            std::puts("FAIL: a skip crossed onto another station"); return false;
+        }
+    }
+    return true;
+}
+
 int main(int argc, char** argv) {
+    if (!delayed_song_ok()) return 1;
     if (!passing_ok() || !world_pick_ok() || !app_station_ok() || !place_ok()) return 1;
     if (argc > 2) return run(1, unsigned(std::atoi(argv[2])), Bug::none, true) != 0;
     const unsigned n = argc > 1 ? unsigned(std::atoi(argv[1])) : 3000;
