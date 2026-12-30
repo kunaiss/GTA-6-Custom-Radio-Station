@@ -63,7 +63,7 @@ bool is_target_exe(int target, const wchar_t* exe)
     if (target == 4) return !g_media_exe.empty() && !_wcsicmp(exe, g_media_exe.c_str());
     // TIDAL.exe is the app; its sound plays in the child TIDALPlayer.exe (inside the same tree).
     if (target == 3) return !_wcsicmp(exe, L"TIDAL.exe") || !_wcsicmp(exe, L"TIDALPlayer.exe");
-    return !_wcsicmp(exe, L"Spotify.exe") || !_wcsicmp(exe, L"spotifast.exe");   // Spotifast plays in itself (#65)
+    return !_wcsicmp(exe, L"Spotify.exe") || !_wcsicmp(exe, L"spotifast.exe") || !_wcsicmp(exe, L"soloist.exe");   // Spotifast / Soloist (#65, #99)
 }
 
 struct Activation
