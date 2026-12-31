@@ -5822,8 +5822,9 @@ void VISE_CALL on_tick(void*, double dt)
             static uint64_t s_here_ms[fm::kMaxExtraStations] = {};
             const uint64_t t = GetTickCount64();
             if (tuned_here) s_here_ms[i] = t;
-            const bool heard_here = fm::AppStation{e->media_source(e->station_index()), tuned_here}.runs(
-                fm::game_audio_custom_heard(grace, int(i) + 1), in_vehicle, t - s_here_ms[i]);
+            const bool is_app = e->media_source(e->station_index());
+            const bool heard_here = fm::AppStation{is_app, tuned_here}.runs(
+                (!is_app && tuned_here) || fm::game_audio_custom_heard(grace, int(i) + 1), in_vehicle, t - s_here_ms[i]);
             const bool run = g_game_sound && heard_here && clock_ok && !held;
             fm::game_feed_set_held(!clock_ok, int(i) + 1);   // paused: its voices get nothing (no snippets in a call)
             e->set_clock_running(clock_ok);

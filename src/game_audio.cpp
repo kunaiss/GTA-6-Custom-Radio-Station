@@ -40,6 +40,7 @@ struct Feed {
     std::atomic<unsigned long long> last_heard{0};
     float last_gain = 1.0f;          // the live gain at the end of the last read (under mu)
     std::atomic<bool> held{false};   // the station is paused (a call, your pause): its voices get nothing
+    std::atomic<bool> fast{false};   // local file source: decodes far faster than real time
     PartFinder part;                // the same, for calm and wild parts
     BeatTracker beat;                // listens to what is written (under mu; at() from any thread)
 };
@@ -182,6 +183,8 @@ size_t game_feed_peek(uint64_t* cursor, int16_t* out, size_t max_frames, int fee
 }
 
 void game_feed_set_held(bool held, int feed) { feed_of(feed).held = held; }
+void game_feed_set_fast(bool fast, int feed) { feed_of(feed).fast = fast; }
+bool game_feed_is_fast(int feed) { return feed_of(feed).fast.load(); }
 
 int game_feed_part(int feed) { return feed_of(feed).part.part(); }
 Beat game_feed_beat(double frame, int feed) { return feed_of(feed).beat.at(frame); }

@@ -703,8 +703,9 @@ std::atomic<uint64_t> g_frames_taken{0};   // frames Custom's voices took from t
 // it plays and in bursts, so the cushion is what carries the voice over a burst that comes late. It is built before a
 // voice plays (at its start, after a skip or a source switch, and if it ever runs out) and then kept: the voice only
 // reads into it while the game's own buffer is low, and never below the floor.
-constexpr long long kCushion = 48000LL * 30 / 100;   // 0.3 s
-constexpr long long kFloor = 48000LL * 5 / 100;      // 0.05 s
+constexpr long long kCushion = 48000LL * 30 / 100;      // 0.3 s (live / network sources)
+constexpr long long kFastCushion = 48000LL * 8 / 100;   // 0.08 s (local files decode far faster than real time)
+constexpr long long kFloor = 48000LL * 5 / 100;         // 0.05 s
 
 Voice* voice_by_dec(uint64_t dec)
 {
@@ -773,14 +774,19 @@ uint64_t __fastcall my_pump(void* dec, void*, void*, void*)
     thread_local int16_t buf[0x5A00 / 2];
     if (space > int32_t(sizeof buf)) space = int32_t(sizeof buf);
     const size_t frames = size_t(space / 4);
-    if (!t->cursor_set.load()) { t->cursor = game_feed_reader_start(48000 * 45 / 100, feed); t->cursor_set = true; }
+    const bool fast = game_feed_is_fast(feed);
+    const long long cushion = fast ? kFastCushion : kCushion;
+    if (!t->cursor_set.load()) {
+        t->cursor = game_feed_reader_start(fast ? 48000 * 15 / 100 : 48000 * 45 / 100, feed);
+        t->cursor_set = true;
+    }
     uint64_t c = t->cursor.load();
     t->last_pump = GetTickCount();
     const bool low = fill < int32_t(cap / 3);
     const long long ready = game_feed_reader_ahead(c, feed);
     if (t->filling.load()) {
         if (!t->fill_since.load()) t->fill_since = GetTickCount();
-        if (ready < kCushion) {
+        if (ready < cushion) {
             g_fill_pumps.fetch_add(1);
             static int logs = 0;
             if (!t->said_wait.load() && GetTickCount() - t->fill_since.load() > 2000 && logs++ < 30) {
@@ -799,7 +805,7 @@ uint64_t __fastcall my_pump(void* dec, void*, void*, void*)
         return 0;
     }
     if (low) g_pump_low.fetch_add(1);
-    const long long ahead = ready - (low ? kFloor : kCushion);
+    const long long ahead = ready - (low ? kFloor : cushion);
     size_t allow = ahead > 0 ? size_t(ahead) : 0;
     if (allow > frames) allow = frames;
     const size_t got = allow ? game_feed_peek(&c, buf, allow, feed) : 0;

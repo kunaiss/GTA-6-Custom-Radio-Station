@@ -93,8 +93,11 @@ static void apply_live_option(const fm::menu::Field& f) {
     }
     if (f.key == "repeat_count")
         g_engine.set_repeat_count(g_cfg.repeat_count);
-    if (f.key == "radio_clock")
+    if (f.key == "radio_clock") {
         g_engine.set_radio_clock(g_cfg.radio_clock);
+        for (size_t i = 0; i < g_extras.size(); ++i)
+            if (g_xeng[i]) g_xeng[i]->set_radio_clock(g_cfg.radio_clock);
+    }
     if (f.key == "game_radio_volume") {
         volume_saves.builtin={};
         g_game_vol = g_cfg.game_radio_volume;

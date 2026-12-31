@@ -7,6 +7,7 @@
 
 #include <array>
 #include <atomic>
+#include <condition_variable>
 #include <cstdint>
 #include <memory>
 #include <mutex>
@@ -169,12 +170,17 @@ public:
 
 private:
     void worker();
+    void wake();
+    void wait_ms(int ms, uint64_t& seen);
     void publish_title(const std::string& text, const std::string& song, const std::string& artist,
                        const std::wstring& file = {}, std::shared_ptr<const std::vector<uint8_t>> art = {});
 
     mutable std::mutex title_mx_;
     NowPlaying np_;
     std::atomic<unsigned> title_seq_{0};
+    std::mutex wake_mu_;
+    std::condition_variable wake_cv_;
+    uint64_t wake_seq_ = 0;
 
     LogFn log_ = nullptr;
     // Room for kMaxStations is reserved at start, so adding one never moves the others: readers on

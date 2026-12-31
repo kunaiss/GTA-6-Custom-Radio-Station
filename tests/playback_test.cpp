@@ -59,8 +59,11 @@ void write_silence(const fs::path& path) {
 }
 struct Fixture {
     fm::RadioEngine engine;
-    explicit Fixture(const std::vector<std::wstring>& files, const std::wstring& resume = {}) {
+    explicit Fixture(const std::vector<std::wstring>& files, const std::wstring& resume = {},
+                     int feed = 0, bool game_feed = false) {
         if (!resume.empty()) engine.set_resume(0, resume, 4.0);
+        engine.set_feed(feed);
+        engine.set_game_feed(game_feed);
         engine.start(silent, {{L"Local",""}, {L"Offline Spotify","",false,1},
                               {L"Offline playlist","fixture",true}}, files, false, 0, 0);
         engine.set_radio_clock(true);
@@ -209,6 +212,71 @@ bool detour(const std::vector<std::wstring>& files, bool pause, bool cross_end) 
     }
     return true;
 }
+// Tuning away with radio_clock=1 flushes stale ring audio immediately, rolls local tracks forward
+// in the background while away (updating now_playing for the wheel), and resumes at the right spot.
+bool away_background_rollover(const std::vector<std::wstring>& files) {
+    fm::game_audio_install(silent);
+    Fixture f(files, {}, 7, true);
+    CHECK(f.hear("A", 0.15));
+    f.engine.seek_by(10800);
+    CHECK(f.hear("A", 10.7));
+    f.pump(120ms);
+    const uint64_t before_cursor = fm::game_feed_reader_start(48000 * 15 / 100, 7);
+    CHECK(fm::game_feed_reader_ahead(before_cursor, 7) > 0);
+    f.engine.set_playing(false);
+    // Stale audio must be flushed while away so tuning back cannot briefly replay Song A.
+    auto flush_deadline = std::chrono::steady_clock::now() + 500ms;
+    while (fm::game_feed_reader_ahead(before_cursor, 7) > 0 && std::chrono::steady_clock::now() < flush_deadline)
+        f.pump(10ms);
+    CHECK(fm::game_feed_reader_ahead(before_cursor, 7) == 0);
+    // While still away (playing_ == false), Song A ends and rolls over to Song B in the background.
+    CHECK(f.until([](const fm::NowPlaying& n) { return n.title == "B"; }));
+    CHECK(fm::game_feed_reader_ahead(before_cursor, 7) == 0);
+    f.pump(350ms);
+    f.engine.set_playing(true);
+    CHECK(f.hear("B", 0.25));
+    auto ready_deadline = std::chrono::steady_clock::now() + 500ms;
+    const uint64_t after_cursor = fm::game_feed_reader_start(48000 * 15 / 100, 7);
+    while (fm::game_feed_reader_ahead(after_cursor, 7) < 48000 * 8 / 100 && std::chrono::steady_clock::now() < ready_deadline)
+        f.pump(10ms);
+    CHECK(fm::game_feed_reader_ahead(after_cursor, 7) >= 48000 * 8 / 100);
+    CHECK(fm::game_feed_is_fast(7));
+    return true;
+}
+// Short away detours (< 3 s) on local files still advance continuously instead of snapping back.
+bool away_short_advance(const std::vector<std::wstring>& files) {
+    Fixture f(files);
+    CHECK(f.hear("A", 0.2));
+    f.engine.seek_by(2000);
+    CHECK(f.hear("A", 1.9));
+    const double before = f.engine.now_playing().pos_s;
+    f.engine.set_playing(false);
+    f.pump(1100ms);
+    f.engine.set_playing(true);
+    CHECK(f.hear("A", before + 0.7));
+    const double moved = f.engine.now_playing().pos_s - before;
+    CHECK(moved >= 0.7 && moved < 2.2);
+    return true;
+}
+// Pause menu (clock_running=false) keeps buffered ring audio intact and holds song position.
+bool pause_keeps_ring(const std::vector<std::wstring>& files) {
+    fm::game_audio_install(silent);
+    Fixture f(files, {}, 8, true);
+    CHECK(f.hear("A", 0.15));
+    f.pump(150ms);
+    const uint64_t cursor = fm::game_feed_reader_start(48000 * 15 / 100, 8);
+    CHECK(fm::game_feed_reader_ahead(cursor, 8) > 0);
+    const double before = f.engine.now_playing().pos_s;
+    f.engine.set_clock_running(false);
+    f.engine.set_playing(false);
+    f.pump(500ms);
+    CHECK(fm::game_feed_reader_ahead(cursor, 8) > 0);
+    f.engine.set_clock_running(true);
+    f.engine.set_playing(true);
+    CHECK(f.hear("A"));
+    CHECK(f.engine.now_playing().pos_s - before < 0.60);
+    return true;
+}
 }
 // A group: each source has its own volume, or the one all share.
 static bool check_source_settings() {
@@ -303,6 +371,9 @@ int wmain(int argc, wchar_t** argv) {
     run("Subsonic songs that can't be had", server_trouble(files));
     run("clock Off, Spotify detour holds position and order", clock_off(files, true));
     run("clock Off, library detour holds position and order", clock_off(files, false));
+    run("away background rollover and stale ring flush", away_background_rollover(files));
+    run("away short advance without 3s cliff", away_short_advance(files));
+    run("pause menu keeps ring and position", pause_keeps_ring(files));
     run("a group: volume and shuffle for each source", check_source_settings());
     fm::fixture_plex.stop();
     fm::fixture_subsonic.stop();

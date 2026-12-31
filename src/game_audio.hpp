@@ -54,6 +54,9 @@ void game_feed_new_song(int feed = 0);
 // ---- Spotify in cars (PR #124 by jon2281): the buffer the app's recording goes into (Custom's by default) ----
 // That buffer is a live source (Spotify recorded as it plays).
 void game_feed_set_live(bool on, int feed = 0);
+// Local file sources decode far faster than real time and need only a tiny cushion on switch/resume.
+void game_feed_set_fast(bool fast, int feed = 0);
+bool game_feed_is_fast(int feed = 0);
 // Spotify's live gain (dialogue, parked car), applied as Custom's voices read, so what is buffered follows at once.
 void game_feed_set_spotify_gain(float gain);
 // Parked car: when the car's radio powers down, the plugin's own output carries on from where Custom's voices
