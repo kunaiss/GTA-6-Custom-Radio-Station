@@ -1,0 +1,463 @@
+[13:44:06] custom-radio: session started
+[13:44:06] custom-radio: GTA6 Custom Radio 2.1.0, game started by F:\Launcher\GTA 6-Launcher\VIctoryBogdy\versions\VIctoryBogdy\v3.5.0\native\victory-amd.exe
+[13:44:06] vise: VISE 1.2.6 (vise_core.dll 1.2.6, vise-bundle.json 1.2.6) in F:\Launcher\GTA 6-Launcher\VIctoryBogdy\versions\VIctoryBogdy\v3.5.0
+[13:44:06] vise: its plugins here: vise-luau 1.2.6, vise-menu 1.2.6, vise-mnk 1.2.6, vise-textures 1.2.6, vise-vfs 1.2.6
+[13:44:06] vise: picture site asset (game+4037A10): 41 56 56 57 53 48 83 EC 58 48 89 CF 4C 89 C1 4D 89 CE E9 D9 
+[13:44:06] vise: picture site ready (game+13B8A20): 41 57 41 56 41 55 41 54 56 57 53 48 83 EC 30 4C 8B 79 08 8B 
+[13:44:06] vise: picture site size (game+15BE960): 56 48 83 EC 20 48 C7 01 00 00 00 00 48 85 D2 74 55 E9 8A 16 
+[13:44:06] custom-radio: language=en (configured auto)
+[13:44:06] custom-radio: Spotify levels (call 15, dialogue 25, cutscene 20)
+[13:44:06] custom-radio: parked Spotify early fade, range 35.0 m, outside 70%
+[13:44:07] club lights: ready (the game's lights and dancers can follow the beat of your music)
+[13:44:07] club lights: dancers ready
+[13:44:07] club lights: calm and wild parts ready
+[13:44:07] native radio: on (Custom is a station of its own: own track, song and decoder); 90 native stations
+[13:44:07] custom-radio: game audio requested 1, attached 1, auto car 0, tap count 2
+[13:44:07] places: clubs, bars and shops with fixed music can play your stations too (place_music=1), not during a mission
+[13:44:07] places: speakers ready, interiors ready
+[13:44:07] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any)
+[13:44:07] world mix: Custom: about 10.00% of the picks for cars and 10.00% for places
+[13:44:07] custom-radio: no songs in F:\Launcher\GTA 6-Launcher\_GLOBAL\Temp\Staging\plugins\gta6-custom-radio\music yet: Custom plays them as you add them (Multiple stations)
+[13:44:07] custom-radio: 0 music files, mode=wheel, data folder F:\Launcher\GTA 6-Launcher\_GLOBAL\Temp\Staging\plugins\gta6-custom-radio
+[13:44:07] custom-radio: Custom starts on its last source: Radio Altstadtwelle
+[13:44:07] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[13:44:07] custom-radio: 1 source(s) switched off (Your sources)
+[13:44:07] controller: no PlayStation controller found yet (keeps looking)
+[13:44:07] wheel: the wheel can show up to 112 entries (list window raised from 30 when needed); room for 89 stations of your own
+[13:44:07] stations: your station 1: "Leedercheck 2026" (id 2, 8422CC64): plays a YouTube link, its own logo
+[13:44:07] stations: your station 2: "Ballermann-Radio" (id 3, 33E8ABF1): plays an internet radio stream, Custom's logo
+[13:44:07] stations: your station 3: "Radio Altstadtwelle" (id 4, 689D1559): plays an internet radio stream, Custom's logo
+[13:44:07] stations: 3 source(s) moved from Custom to stations of their own; Custom plays your music folder
+[13:44:07] world mix: Custom: about 2.50% of the picks for cars and 2.50% for places
+[13:44:07] world mix: Leedercheck 2026: about 2.50% of the picks for cars and 2.50% for places
+[13:44:07] world mix: Ballermann-Radio: about 2.50% of the picks for cars and 2.50% for places
+[13:44:07] world mix: Radio Altstadtwelle: about 2.50% of the picks for cars and 2.50% for places
+[13:44:07] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[13:44:07] radios: watching the game's radio objects (hook at game+4BF73E0)
+[13:44:07] custom-radio: remembered: last choice another station
+[13:44:07] logo: using bundled CUSTOM artwork as Custom's logo
+[13:44:07] logo: 1 station(s) of yours get their own logo from VISE's pictures
+[13:44:07] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[13:44:07] native radio: VISE 0.9 or newer; using the radio's own pause row
+[13:44:07] native radio: pause entries: page enter slot holds 0x7ffafb935bd0, not the expected function; nothing installed
+[13:44:07] native radio: Settings already in use. Using the pause-only compatibility panel.
+[13:44:07] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[13:44:09] youtube: reading https://www.youtube.com/playlist?list=PLBIanQvk74eU
+[13:44:11] youtube: 42 song(s) in https://www.youtube.com/playlist?list=PLBIanQvk74eU
+[13:44:11] level: background measuring done: 0 songs in 0 s
+[13:44:30] places: interior with a list 00008982: plays station 9B76AC83
+[13:44:30] places: interior with a list 00008981: plays station C93A6878
+[13:44:32] overlay: game picture 3840x2160, game window 2560x1440
+[13:44:32] controller: reading 1 controller(s) through the runner's SDL3
+[13:44:32] logo: Custom's logo comes from VISE's pictures
+[13:44:32] logo: gta6cr_station_1's logo comes from VISE's pictures
+[13:44:32] song: entity station lookup found; song lines follow each radio's station exactly
+[13:44:32] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[13:44:32] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[13:44:32] world mix: the game's station list picker answers the mod's own station lists (tuning by name)
+[13:44:32] text: template +00: 00007ff626fd1a20 00000003c8b301af
+[13:44:32] text: template +10: 00007ff626fd1a20 00000003c8b301ca
+[13:44:32] text: template +20: 00007ff626fd1a20 00000003c8b301d4
+[13:44:32] text: template +30: 00007ff626fd1a20 00000003c8b30324
+[13:44:32] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[13:44:32] text: station label 8422CC64 reads "Leedercheck 2026"
+[13:44:32] text: station label 33E8ABF1 reads "Ballermann-Radio"
+[13:44:32] text: station label 689D1559 reads "Radio Altstadtwelle"
+[13:44:32] text: Custom label F60CF1EA now reads "Custom"
+[13:44:32] custom-radio: Custom text label check: exists
+[13:44:32] wheel: obj 10db27780 count 141 wheel 22
+[13:44:32] wheel: tpl +000: 401bc62e01000000 0e00000000000000 2000000005000000 601bc62e01000000
+[13:44:32] wheel: tpl +020: 3060408002000000 f046428002000000 8011468002000000 b812468002000000
+[13:44:32] wheel: tpl +040: 8023468002000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +060: 0000000000000000 0000000000000000 a5b98f6500000000 0000000000000000
+[13:44:32] wheel: tpl +080: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +0A0: 161d289f00000000 0000000000010000 0000000000000000 0000001001000000
+[13:44:32] wheel: tpl +0C0: 0000000000000000 0000000000000000 9454acc100000000 0000000000000000
+[13:44:32] wheel: tpl +0E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +100: 12b7c09000000000 0000000000000000 0000000000000000 0000000001000000
+[13:44:32] wheel: tpl +120: 0a0000000a000000 0000000000000000 e81db52ab977ef9d 55bb688d67adb47c
+[13:44:32] wheel: tpl +140: 65463456a49a4505 69f4bf56ad2c9c1d 6fadb47c1e4c13b0 00000000ffffffff
+[13:44:32] wheel: tpl +160: 7f00000000000000 0000000000030000 00000000e8030000 0000000000000000
+[13:44:32] wheel: tpl +180: 0000000000000000 0100000000000000 d81cc62e01000000 0000000000230000
+[13:44:32] wheel: tpl +1A0: 0120040000000880 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +1C0: 2400000000000000 400007c00127005a 0121040040803888 74a1001201020808
+[13:44:32] wheel: tpl +1E0: 0000000000000000 0000000000000000 6a3ccc430011d020 4000000001030042
+[13:44:32] wheel: tpl +200: 0001000000000080 0001081001000008 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +220: ef8272cf00010000 0000000000030000 0000000000000080 0001001001000000
+[13:44:32] wheel: tpl +240: 0000000000000000 0000000000000000 a4fb1f8800010000 ffffffff00000000
+[13:44:32] wheel: tpl +260: 0100000000000000 b01dc62e01000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[13:44:32] wheel: tpl +2A0: 0000000000000000 0000000000000000 600f975200000000 0000000000000000
+[13:44:32] wheel: tpl +2C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +2E0: 7def4b2100018000 0000000000030000 0000000000000080 0001001000000000
+[13:44:32] wheel: tpl +300: 0000000000000000 0000000000000000 76b55fe600010000 0000000000030000
+[13:44:32] wheel: tpl +320: 0000000000000080 0001001001000000 ffffffff00000000 0000000000000000
+[13:44:32] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +360: 20fedd0d01000000 0000000000000000 0000000000000000 9437de0d01000000
+[13:44:32] wheel: tpl +380: 18afdc0d01000000 0000000000000000 0000000000000000 1f2fdd240681d53f
+[13:44:32] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 401bb62e01000000
+[13:44:32] wheel: tpl +3C0: 0b00000000000000 0700000000000001 c044102f01000000 1d00000000000000
+[13:44:32] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +400: 0000000000018000 0000000000000000 0000000000000080 0000000000000000
+[13:44:32] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +440: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +480: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +4A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +4C0: 0000000000005800 0000000000000000 0000000000000020 0000000000000000
+[13:44:32] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +600: 0000000007000000 0000000000000000 0700000000000000 2df80bfcffffffff
+[13:44:32] wheel: tpl +620: 00000000e74c9544 0000000000000000 0000000000000000 0000000000000000
+[13:44:32] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000100000000 0000000000000000
+[13:44:32] wheel: tpl +660: a021c62e60060000 7006000000000104 b021c62e01000000 1100000000000000
+[13:44:32] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[13:44:32] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[13:44:32] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[13:44:32] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[13:44:32] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[13:44:32] wheel: clone 0000019FECD90000 (F60CF1EA) from template 12ec61b40 (4 self-pointers rebased, asset 224 bytes)
+[13:44:32] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[13:44:32] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[13:44:32] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010169a77442
+[13:44:32] wheel: obj +020: f0a0c52e01000000 00000000bfb5a08f 40b4c52e01000000 01000000c61f0ab8
+[13:44:32] wheel: F60CF1EA's logo is the new texture 55930B4670EDF6AB
+[13:44:32] wheel: ui table 12ed7d6a0 count 24 capacity 24
+[13:44:32] wheel: ui table moved to 0000019FECDA0000 with a F60CF1EA record (label F60CF1EA) ok
+[13:44:32] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[13:44:32] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[13:44:32] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[13:44:32] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[13:44:32] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[13:44:32] wheel: clone 0000019FECDB0000 (8422CC64) from template 12ec61b40 (4 self-pointers rebased, asset 224 bytes)
+[13:44:32] wheel: station 1 (8422CC64) added to the wheel at slot 23 (wheel now 24, total 143)
+[13:44:32] wheel: 8422CC64's logo is the new texture 97EFCE7143EAEC5A
+[13:44:32] wheel: ui table 19fecda0000 count 25 capacity 25
+[13:44:32] wheel: ui table moved to 0000019FECDA0000 with a 8422CC64 record (label 8422CC64) ok
+[13:44:32] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[13:44:32] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[13:44:32] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[13:44:32] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[13:44:32] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[13:44:32] wheel: clone 0000019FECDC0000 (33E8ABF1) from template 12ec61b40 (4 self-pointers rebased, asset 224 bytes)
+[13:44:32] wheel: station 2 (33E8ABF1) added to the wheel at slot 24 (wheel now 25, total 144)
+[13:44:32] wheel: 33E8ABF1's logo is the new texture 118079BF6DF568E8
+[13:44:32] wheel: ui table 19fecda0000 count 26 capacity 26
+[13:44:32] wheel: ui table moved to 0000019FECDA0000 with a 33E8ABF1 record (label 33E8ABF1) ok
+[13:44:32] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[13:44:32] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[13:44:32] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[13:44:32] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[13:44:32] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[13:44:32] wheel: clone 0000019FECDD0000 (689D1559) from template 12ec61b40 (4 self-pointers rebased, asset 224 bytes)
+[13:44:32] wheel: station 3 (689D1559) added to the wheel at slot 25 (wheel now 26, total 145)
+[13:44:32] wheel: 689D1559's logo is the new texture 02363D0240C351E4
+[13:44:32] wheel: ui table 19fecda0000 count 27 capacity 27
+[13:44:32] wheel: ui table moved to 0000019FECDA0000 with a 689D1559 record (label 689D1559) ok
+[13:44:32] spotify: follow car radio power OFF (parked fade)
+[13:44:32] custom-radio: on foot, no car radio to restore; the restore wait is over
+[13:44:32] radio HUD: for VISE's overlay: body font ready, heading font ready, 41 button pictures
+[13:44:32] game-sound: Custom set to songs only (no ads or talk segments)
+[13:44:32] radiovol: game volume sliders 10 10 10 7 10 0
+[13:44:32] native radio: Custom gets its own shuffle bag (18 slots)
+[13:44:32] native radio: station 1 gets its own shuffle bag (18 slots)
+[13:44:32] native radio: station 2 gets its own shuffle bag (18 slots)
+[13:44:32] native radio: station 3 gets its own shuffle bag (18 slots)
+[13:44:32] native radio: Custom gets its own track table
+[13:44:32] native radio: station 1 gets its own track table
+[13:44:32] native radio: station 2 gets its own track table
+[13:44:32] native radio: station 3 gets its own track table
+[13:44:32] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[13:44:32] radio HUD: renderer=window
+[13:44:32] places: list 02600482: plays station A7E0B216
+[13:44:33] radios: radio object 0002000D6B379FB1: off (station 00000000)
+[13:44:34] radio HUD: VISE overlay bound (HUD callback)
+[13:44:34] radio HUD: renderer=VISE
+[13:44:34] radios: radio object 0002007A6B379FB2: off (station 00000000)
+[13:44:34] bar: watching the swap chain's size (VISE's overlay draws in it)
+[13:44:34] places: speaker 000008EB: station D1394ACD stays
+[13:44:35] radios: radio object 000200E16B379FB3: off (station 00000000)
+[13:44:35] radios: radio object 000200E26B379FB3: off (station 00000000)
+[13:44:35] radios: radio object 000200DF6B379FB3: off (station 00000000)
+[13:44:35] radios: radio object 000200E56B379FB3: off (station 00000000)
+[13:44:35] radios: radio object 000201116B379FB3: off (station 00000000)
+[13:44:35] radios: radio object 000201106B379FB3: off (station 00000000)
+[13:44:35] radios: radio object 0002011D6B379FB3: off (station 00000000)
+[13:44:38] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[13:44:38] radios: radio object 0002000D6B379FB1: off (station 52D5C2C4)
+[13:44:38] radios: radio object 0002007A6B379FB2: off (station 33E8ABF1)
+[13:44:38] radios: radio object 000200E26B379FB3: off (station A9A65866)
+[13:44:38] radios: radio object 000200DF6B379FB3: off (station A9A65866)
+[13:44:38] radios: radio object 000200E56B379FB3: off (station A9A65866)
+[13:44:38] radios: radio object 000201116B379FB3: off (station A9A65866)
+[13:44:38] radios: radio object 000201106B379FB3: off (station A9A65866)
+[13:44:38] radios: radio object 0002011D6B379FB3: off (station A9A65866)
+[13:44:38] radios: radio object 0002000D6B379FB1: off (station 00000000)
+[13:44:38] radios: radio object 000201106B379FB3: off (station 00000000)
+[13:44:39] radios: radio object 0002007A6B379FB2: off (station 00000000)
+[13:44:39] radios: radio object 000200E26B379FB3: off (station 00000000)
+[13:44:39] radios: radio object 000200E56B379FB3: off (station 00000000)
+[13:44:39] radios: radio object 0002011D6B379FB3: off (station 00000000)
+[13:44:39] radios: radio object 000200DF6B379FB3: off (station 00000000)
+[13:44:39] radios: radio object 000201116B379FB3: off (station 00000000)
+[13:45:33] radios: a radio object is gone
+[13:45:34] places: speaker 000008EB: station C842379E -> 689D1559
+[13:45:34] native radio: station 3's track starts (sound 002FFEA2)
+[13:45:34] native radio: station 3's track starts (sound 002FFEA2)
+[13:45:34] native radio: station 3's voice plays your music (song FF81, buffer 3)
+[13:45:34] native radio: Custom's voice playing
+[13:45:34] native radio: 0 s of music played; music in 0.0/s, taken 0.0/s (+0.000%); cushion 0.00 s, rebuilt 0, waiting pumps 2; lowest game buffer 0 bytes, short pumps 0, cushion used 0
+[13:45:34] club lights: your music now: no beat found, a normal part
+[13:45:34] custom-radio: your station Radio Altstadtwelle: music runs
+[13:45:34] custom-radio: [Radio Altstadtwelle] Radio Altstadtwelle
+[13:45:36] radios: radio object 000203AF6B379FF0: off (station 00000000)
+[13:45:39] club lights: station 3: 146.0 beats per minute
+[13:45:41] club lights: station 3: 76.3 beats per minute
+[13:45:43] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[13:45:43] custom-radio: car radio off
+[13:45:43] custom-radio: game radio station 52D5C2C4 (wheel current=clone: 0)
+[13:45:43] radios: radio object 0002000D6B379FB1: off (station 52D5C2C4)
+[13:45:44] radios: radio object 0002000F6B379FF8: off (station 00000000)
+[13:45:47] custom-radio: car radio on
+[13:45:47] radios: radio object 0002000D6B379FB1: on (station 52D5C2C4)
+[13:45:47] places: speaker 000008EB: station 9B76AC83 stays
+[13:45:47] radio HUD: car enter, quick-select shown, last query 15 ms ago
+[13:45:47] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[13:45:48] bar: VISE overlay draws at 2560x1440 (game window 2560x1440)
+[13:45:48] radio HUD: VISE loaded the body font (36 px letters, 45.6 px line)
+[13:45:48] radio HUD: VISE loaded the heading font (33 px letters, 43.2 px line)
+[13:45:48] custom-radio: game radio station CBECB4F9 (wheel current=clone: 0)
+[13:45:48] radios: radio object 0002000D6B379FB1: on (station CBECB4F9)
+[13:45:49] custom-radio: game radio station 2D31AB60 (wheel current=clone: 0)
+[13:45:49] radios: radio object 0002000D6B379FB1: on (station 2D31AB60)
+[13:45:49] custom-radio: game radio station 1E46DD6F (wheel current=clone: 0)
+[13:45:49] custom-radio: game radio station 0D1D1DEF (wheel current=clone: 0)
+[13:45:49] radios: radio object 0002000D6B379FB1: on (station 0D1D1DEF)
+[13:45:49] custom-radio: game radio station EF31C3E4 (wheel current=clone: 0)
+[13:45:50] radios: radio object 0002000D6B379FB1: on (station EF31C3E4)
+[13:45:50] custom-radio: game radio station BD4F1E73 (wheel current=clone: 0)
+[13:45:50] radios: radio object 0002000D6B379FB1: on (station BD4F1E73)
+[13:45:50] custom-radio: game radio station BD3EE99F (wheel current=clone: 0)
+[13:45:50] custom-radio: game radio station 89290E4E (wheel current=clone: 0)
+[13:45:50] radios: radio object 0002000D6B379FB1: on (station 89290E4E)
+[13:45:50] custom-radio: game radio station 6C585BEC (wheel current=clone: 0)
+[13:45:50] song: the game had no song text for vehicle 0310001454800d0c:0002000d6b379fb1 (Custom's vehicle 0000000000000000:0000000000000000)
+[13:45:51] custom-radio: game radio station CBC02B72 (wheel current=clone: 0)
+[13:45:51] radios: radio object 0002000D6B379FB1: on (station CBC02B72)
+[13:45:51] custom-radio: game radio station A9A65866 (wheel current=clone: 0)
+[13:45:51] radios: radio object 0002000D6B379FB1: on (station A9A65866)
+[13:45:51] custom-radio: game radio station E3D4F136 (wheel current=clone: 0)
+[13:45:51] custom-radio: game radio station 5869FB39 (wheel current=clone: 0)
+[13:45:51] radios: radio object 0002000D6B379FB1: on (station 5869FB39)
+[13:45:51] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[13:45:51] bar: shown
+[13:45:51] custom-radio: music runs (car 1, left car 0, speaker 0, place 0, passing 0, paused 0)
+[13:45:51] custom-radio: [Radio Altstadtwelle] Radio Altstadtwelle
+[13:45:51] custom-radio: wheel label now shows songs, e.g. "Custom"
+[13:45:51] card: [Custom] Radio Altstadtwelle (station)
+[13:45:51] cover: no picture for Radio Altstadtwelle
+[13:45:51] native radio: Custom's track starts (sound 002FFE96)
+[13:45:51] native radio: Custom's track starts (sound 002FFE96)
+[13:45:51] radios: radio object 0002000D6B379FB1: on, on Custom (station F60CF1EA)
+[13:45:51] native radio: Custom's track starts (sound 002FFE96)
+[13:45:51] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[13:45:51] song: the radio wheel now gets Custom's song / artist lines
+[13:45:53] custom-radio: game radio station 8422CC64 = your station Leedercheck 2026 (wheel current=clone: 1)
+[13:45:53] custom-radio: the controls follow your station Leedercheck 2026
+[13:45:53] native radio: a voice of station buffer 0 ended after 1.6 s (playing; position 3257342 of 481352000; 0.74 s of music ready)
+[13:45:53] native radio: station 1's track starts (sound 002FFE9A)
+[13:45:53] native radio: station 1's track starts (sound 002FFE9A)
+[13:45:53] native radio: station 1's track starts (sound 002FFE9A)
+[13:45:53] radios: radio object 0002000D6B379FB1: on (station 8422CC64)
+[13:45:53] native radio: station 1's voice plays your music (song FF7F, buffer 1)
+[13:45:53] custom-radio: your station Leedercheck 2026: music runs
+[13:45:53] level: LAUT ABER SCHIEF - "KANTEWANTE" (Offizielles Video): measured -10.5 LUFS, gain -1.5 dB
+[13:45:53] custom-radio: [Leedercheck 2026] LAUT ABER SCHIEF - "KANTEWANTE" (Offizielles Video)
+[13:45:53] card: [Leedercheck 2026] "KANTEWANTE" (Offizielles Video) - LAUT ABER SCHIEF (station)
+[13:45:53] custom-radio: radio clock: 35 s away, on to 0:35
+[13:45:53] cover: 192x192 for LAUT ABER SCHIEF - "KANTEWANTE" (Offizielles Video)
+[13:45:55] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[13:45:56] custom-radio: game radio station 33E8ABF1 = your station Ballermann-Radio (wheel current=clone: 0)
+[13:45:56] custom-radio: the controls follow your station Ballermann-Radio
+[13:45:56] native radio: a voice of station buffer 1 ended after 2.4 s (playing; position 3484670 of 481352000; 0.73 s of music ready)
+[13:45:56] native radio: station 2's track starts (sound 002FFE9E)
+[13:45:56] native radio: station 2's track starts (sound 002FFE9E)
+[13:45:56] native radio: station 2's track starts (sound 002FFE9E)
+[13:45:56] native radio: station 2's voice plays your music (song FF80, buffer 2)
+[13:45:56] custom-radio: your station Ballermann-Radio: music runs
+[13:45:56] custom-radio: [Ballermann-Radio] Ballermann-Radio
+[13:45:56] card: [Ballermann-Radio] Ballermann-Radio (station)
+[13:45:56] cover: no picture for Ballermann-Radio
+[13:45:56] radios: radio object 0002000D6B379FB1: on (station 33E8ABF1)
+[13:45:57] custom-radio: your station Leedercheck 2026: music stops
+[13:45:57] custom-radio: game radio station 689D1559 = your station Radio Altstadtwelle (wheel current=clone: 0)
+[13:45:57] custom-radio: the controls follow your station Radio Altstadtwelle
+[13:45:57] card: [Radio Altstadtwelle] Radio Altstadtwelle (station)
+[13:45:57] cover: no picture for Radio Altstadtwelle
+[13:45:57] native radio: a voice of station buffer 2 ended after 1.8 s (playing; position 3617278 of 481352000; 0.74 s of music ready)
+[13:45:58] radios: radio object 0002000D6B379FB1: on (station 689D1559)
+[13:45:58] custom-radio: game radio station 33E8ABF1 = your station Ballermann-Radio (wheel current=clone: 0)
+[13:45:58] custom-radio: the controls follow your station Ballermann-Radio
+[13:45:58] card: [Ballermann-Radio] Ballermann-Radio (station)
+[13:45:58] cover: no picture for Ballermann-Radio
+[13:45:58] native radio: station 2's track starts (sound 002FFE9E)
+[13:45:59] native radio: station 2's track starts (sound 002FFE9E)
+[13:45:59] radios: radio object 0002000D6B379FB1: on (station 33E8ABF1)
+[13:45:59] native radio: station 2's track starts (sound 002FFE9E)
+[13:45:59] native radio: station 2's voice plays your music (song FF80, buffer 2)
+[13:45:59] club lights: station 2: 138.0 beats per minute
+[13:45:59] custom-radio: game radio station 8422CC64 = your station Leedercheck 2026 (wheel current=clone: 0)
+[13:45:59] custom-radio: the controls follow your station Leedercheck 2026
+[13:45:59] card: [Leedercheck 2026] "KANTEWANTE" (Offizielles Video) - LAUT ABER SCHIEF (station)
+[13:45:59] custom-radio: your station Leedercheck 2026: music runs
+[13:45:59] radios: radio object 0002000D6B379FB1: on (station 8422CC64)
+[13:45:59] native radio: a voice of station buffer 2 ended after 0.2 s (playing; position 3815422 of 481352000; 0.73 s of music ready)
+[13:45:59] native radio: station 1's track starts (sound 002FFE9A)
+[13:45:59] native radio: station 1's track starts (sound 002FFE9A)
+[13:45:59] native radio: station 1's track starts (sound 002FFE9A)
+[13:45:59] native radio: station 1's voice plays your music (song FF7F, buffer 1)
+[13:45:59] club lights: station 1: 80.3 beats per minute
+[13:46:00] radio HUD: car exit, quick-select unknown, last query 15 ms ago
+[13:46:00] bar: hidden
+[13:46:00] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[13:46:00] custom-radio: your station Ballermann-Radio: music stops
+[13:46:06] native radio: Custom's voice stopped
+[13:46:09] custom-radio: your station Radio Altstadtwelle: music stops
+[13:46:09] native radio: Custom's voice playing
+[13:46:09] custom-radio: your station Radio Altstadtwelle: music runs
+[13:46:09] custom-radio: [Radio Altstadtwelle] Radio Altstadtwelle
+[13:46:11] native radio: Custom's voice stopped
+[13:46:23] custom-radio: your station Leedercheck 2026: music stops
+[13:46:23] custom-radio: your station Radio Altstadtwelle: music stops
+[13:46:24] native radio: Custom's voice playing
+[13:46:24] custom-radio: your station Leedercheck 2026: music runs
+[13:46:24] custom-radio: your station Radio Altstadtwelle: music runs
+[13:46:24] custom-radio: [Radio Altstadtwelle] Radio Altstadtwelle
+[13:46:26] native radio: Custom's voice stopped
+[13:46:37] custom-radio: your station Leedercheck 2026: music stops
+[13:46:37] custom-radio: your station Radio Altstadtwelle: music stops
+[13:46:37] custom-radio: your station Leedercheck 2026: music runs
+[13:46:37] custom-radio: your station Radio Altstadtwelle: music runs
+[13:46:37] native radio: Custom's voice playing
+[13:46:37] native radio: 43 s of music played; music in 3269.7/s, taken 32686.9/s (+899.690%); cushion 0.00 s, rebuilt 2, waiting pumps 375; lowest game buffer 0 bytes, short pumps 30, cushion used 8
+[13:46:37] club lights: your music now: 76.4 beats per minute, a wild part
+[13:46:37] custom-radio: [Radio Altstadtwelle] Radio Altstadtwelle
+[13:47:37] native radio: 163 s of music played; music in 0.0/s, taken 95876.3/s (+0.000%); cushion 0.72 s, rebuilt 1, waiting pumps 34; lowest game buffer 512 bytes, short pumps 12, cushion used 1
+[13:47:37] club lights: your music now: 76.4 beats per minute, a wild part
+[13:48:12] native radio: Custom's voice stopped
+[13:48:12] custom-radio: your station Radio Altstadtwelle: music stops
+[13:48:12] native radio: Custom's voice playing
+[13:48:12] custom-radio: your station Radio Altstadtwelle: music runs
+[13:48:16] native radio: Custom's voice stopped
+[13:48:17] custom-radio: your station Radio Altstadtwelle: music stops
+[13:48:17] custom-radio: your station Radio Altstadtwelle: music runs
+[13:48:17] native radio: Custom's voice playing
+[13:48:37] native radio: 274 s of music played; music in 0.0/s, taken 88697.4/s (+0.000%); cushion 0.72 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[13:48:37] club lights: your music now: 76.4 beats per minute, a wild part
+[13:48:58] club lights: station 1: 96.9 beats per minute
+[13:49:27] club lights: station 1: 121.0 beats per minute
+[13:49:37] native radio: 394 s of music played; music in 0.0/s, taken 96001.6/s (+0.000%); cushion 0.71 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[13:49:37] club lights: your music now: 76.4 beats per minute, a wild part
+[13:50:00] native radio: station 2's voice plays your music (song FF80, buffer 2)
+[13:50:00] custom-radio: your station Ballermann-Radio: music runs
+[13:50:00] custom-radio: [Ballermann-Radio] Ballermann-Radio
+[13:50:17] radio HUD: car enter, quick-select shown, last query 15 ms ago
+[13:50:17] bar: shown
+[13:50:17] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[13:50:19] custom-radio: car radio off
+[13:50:19] bar: hidden
+[13:50:20] native radio: a voice of station buffer 1 ended after 260.6 s (playing; position 25457150 of 481352000; 0.71 s of music ready)
+[13:50:20] radios: radio object 0002000D6B379FB1: off (station 8422CC64)
+[13:50:20] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[13:50:21] custom-radio: your station Leedercheck 2026: music stops
+[13:50:37] native radio: 533 s of music played; music in 0.0/s, taken 111268.5/s (+0.000%); cushion 0.69 s, rebuilt 0, waiting pumps 92; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[13:50:37] club lights: your music now: 76.4 beats per minute, a wild part
+[13:50:42] native radio: a voice of station buffer 2 ended after 41.9 s (playing; position 27564032 of 481352000; 0.69 s of music ready)
+[13:50:43] custom-radio: your station Ballermann-Radio: music stops
+[13:51:28] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[13:51:29] custom-radio: car radio on
+[13:51:29] custom-radio: the controls follow your station Leedercheck 2026
+[13:51:29] bar: shown
+[13:51:29] card: [Leedercheck 2026] "KANTEWANTE" (Offizielles Video) - LAUT ABER SCHIEF (station)
+[13:51:29] native radio: station 1's voice plays your music (song FF7F, buffer 1)
+[13:51:29] custom-radio: your station Leedercheck 2026: music runs
+[13:51:29] custom-radio: radio clock: 68 s away, on to 5:36
+[13:51:29] radios: radio object 0002000D6B379FB1: on (station 8422CC64)
+[13:51:30] radio HUD: car exit, quick-select unknown, last query 15 ms ago
+[13:51:30] bar: hidden
+[13:51:30] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[13:51:32] club lights: station 1: 97.9 beats per minute
+[13:51:37] native radio: 606 s of music played; music in 0.0/s, taken 58166.9/s (+0.000%); cushion 0.72 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 13, cushion used 1
+[13:51:37] club lights: your music now: 76.4 beats per minute, a wild part
+[13:51:39] club lights: station 1: 100.9 beats per minute
+[13:51:44] club lights: station 1: 80.0 beats per minute
+[13:51:48] native radio: Custom's track starts (sound 002FFE96)
+[13:51:48] native radio: Custom's track starts (sound 002FFE96)
+[13:51:48] native radio: Custom's track starts (sound 002FFE96)
+[13:51:48] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[13:51:48] custom-radio: music runs (car 0, left car 0, speaker 0, place 0, passing 1, paused 0)
+[13:51:48] custom-radio: [Radio Altstadtwelle] Radio Altstadtwelle
+[13:51:59] custom-radio: car radio off
+[13:51:59] radios: radio object 0002000D6B379FB1: off (station 8422CC64)
+[13:52:00] native radio: a voice of station buffer 1 ended after 30.2 s (playing; position 35061760 of 481352000; 0.72 s of music ready)
+[13:52:01] places: you hear Custom's music on foot (interior 0, room 00000000, at -2576 -3165 9)
+[13:52:01] cover: no picture for Radio Altstadtwelle
+[13:52:01] custom-radio: your station Leedercheck 2026: music stops
+[13:52:05] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[13:52:05] places: you no longer hear Custom's music on foot (interior 0, room 00000000, at -2578 -3165 9)
+[13:52:05] custom-radio: game radio station 8422CC64 = your station Leedercheck 2026 (wheel current=clone: 0)
+[13:52:08] custom-radio: car radio on
+[13:52:08] custom-radio: the controls follow your station Leedercheck 2026
+[13:52:08] card: [Leedercheck 2026] "KANTEWANTE" (Offizielles Video) - LAUT ABER SCHIEF (station)
+[13:52:08] custom-radio: your station Leedercheck 2026: music runs
+[13:52:08] custom-radio: radio clock: 7 s away, on to 6:15
+[13:52:08] radios: radio object 0002000D6B379FB1: on (station 8422CC64)
+[13:52:08] native radio: a voice of station buffer 0 ended after 19.9 s (playing; position 35850752 of 481352000; 0.71 s of music ready)
+[13:52:08] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[13:52:08] native radio: station 1's voice plays your music (song FF7F, buffer 1)
+[13:52:12] radios: radio object 000201526B37A17B: on (station 8422CC64)
+[13:52:13] radios: a radio object is gone
+[13:52:13] club lights: station 1: 89.9 beats per minute
+[13:52:15] club lights: station 1: 96.3 beats per minute
+[13:52:18] native radio: a voice of station buffer 3 ended after 404.3 s (playing; position 36729342 of 481352000; 0.73 s of music ready)
+[13:52:20] custom-radio: your station Radio Altstadtwelle: music stops
+[13:52:25] level: Chanterella - Alaaf, Peace & Happiness (offizielles Video): measured -7.9 LUFS, gain -4.1 dB
+[13:52:25] custom-radio: [Leedercheck 2026] Chanterella - Alaaf, Peace & Happiness (offizielles Video)
+[13:52:25] cover: 192x192 for Chanterella - Alaaf, Peace & Happiness (offizielles Video)
+[13:52:28] native radio: a voice of station buffer 0 ended after 19.5 s (playing; position 37751296 of 481352000; 0.70 s of music ready)
+[13:52:29] club lights: station 1: 92.1 beats per minute
+[13:52:29] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[13:52:34] radios: radio object 000201C36B37A18B: on (station A7E557A1)
+[13:52:35] radios: a radio object is gone
+[13:52:37] native radio: 738 s of music played; music in 34111.5/s, taken 105682.4/s (+209.815%); cushion 0.71 s, rebuilt 0, waiting pumps 40; lowest game buffer 0 bytes, short pumps 0, cushion used 3
+[13:52:37] club lights: your music now: 122.2 beats per minute, a wild part
+[13:53:09] radios: a radio object is gone
+[13:53:37] native radio: 798 s of music played; music in 0.0/s, taken 48000.0/s (+0.000%); cushion 0.69 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[13:53:37] club lights: your music now: 122.2 beats per minute, a wild part
+[13:54:04] radios: radio object 000202056B37A1EC: off (station 00000000)
+[13:54:37] native radio: 858 s of music played; music in 0.0/s, taken 48005.1/s (+0.000%); cushion 0.72 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[13:54:37] club lights: your music now: 122.2 beats per minute, a wild part
+[13:55:37] native radio: 918 s of music played; music in 0.0/s, taken 47995.7/s (+0.000%); cushion 0.71 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[13:55:37] club lights: your music now: 122.2 beats per minute, a wild part
+[13:56:09] level: Knittler - Hurra mir sin am Arsch!: measured -7.2 LUFS, gain -4.8 dB
+[13:56:09] custom-radio: [Leedercheck 2026] Knittler - Hurra mir sin am Arsch!
+[13:56:09] cover: 192x192 for Knittler - Hurra mir sin am Arsch!
+[13:56:13] club lights: station 1: 138.9 beats per minute
+[13:56:37] native radio: 978 s of music played; music in 0.0/s, taken 48000.0/s (+0.000%); cushion 0.71 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[13:56:37] club lights: your music now: 122.2 beats per minute, a wild part
+[13:57:01] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[13:57:01] custom-radio: music runs (car 0, left car 0, speaker 0, place 0, passing 1, paused 0)
+[13:57:01] custom-radio: [Radio Altstadtwelle] Radio Altstadtwelle
+[13:57:17] native radio: a voice of station buffer 0 ended after 15.5 s (playing; position 65481214 of 481352000; 0.70 s of music ready)
+[13:57:18] custom-radio: music stops (car 0, left car 0, speaker 0, place 0, passing 0, paused 0)
+[13:57:37] native radio: 1053 s of music played; music in 14356.4/s, taken 60356.1/s (+320.412%); cushion 0.69 s, rebuilt 0, waiting pumps 41; lowest game buffer 0 bytes, short pumps 0, cushion used 1
+[13:57:37] club lights: your music now: 131.9 beats per minute, a wild part
+[13:58:37] native radio: 1113 s of music played; music in 0.0/s, taken 47995.7/s (+0.000%); cushion 0.73 s, rebuilt 0, waiting pumps 0; lowest game buffer 20992 bytes, short pumps 0, cushion used 0
+[13:58:37] club lights: your music now: 131.9 beats per minute, a wild part
