@@ -1,0 +1,518 @@
+2027-01-01T12:31:53.265265Z  INFO tequila_pc::start: the game's PC version, build 156812b6f3e6-20261231111311
+2027-01-01T12:31:53.265306Z  INFO tequila_pc::start: our own allocator has 128 MiB in large pages (LARP_LARGE_PAGES)
+2027-01-01T12:31:53.265320Z  INFO tequila_pc::start: loading: startup thread thread=15076 process_ms=47
+2027-01-01T12:31:53.265603Z  INFO tequila_pc::start: this version: 156812b6f3e6-20261231111311 75c14b99d2ebf6ee
+2027-01-01T12:31:53.265945Z  INFO tequila_pc::start: the game's files: G:\Game Files\Grand Theft Auto VI\game; the player's: G:\Game Files\GTA6\tequila-data\7952987A; what can be made again: G:\Game Files\GTA6\tequila-cache
+2027-01-01T12:31:53.266549Z  INFO tequila_pc::start: the PC: AMD RYZEN 7 9800X3D 8-CORE, 16 threads, 4691 MHz (2 sticks, 6000 MT/s); 47.6 GiB of memory, 36.6 free, 50.6 with the page file; Windows build 26300
+2027-01-01T12:31:53.266679Z  INFO tequila_pc::render::space: PC renderer: 1024 MiB of low addresses at 0x3ffe0000 are kept for the card
+2027-01-01T12:31:53.266853Z  INFO tequila_pc::mods::title_size: mods: keeping original title SizeOfImage (0x0b06d000) for mod compatibility (LARP_MOD_TITLE_SIZE=0 restores the mapped size)
+2027-01-01T12:31:53.266934Z  INFO tequila_pc::mods: mods: exposed original import directory for GameInput discovery (LARP_MOD_PE_COMPAT=0 disables)
+2027-01-01T12:31:53.267164Z  INFO tequila_pc::mods: mods: folders read: G:\Game Files\GTA6\tequila-stable\mods
+2027-01-01T12:31:53.267569Z  INFO tequila_pc::mods: mods: handed HUSTLER2 image to vise_core_set_game_image base=0x7ff7c1a00000 mapped_size=0xb06d000
+2027-01-01T12:31:53.269385Z  INFO tequila_pc::mods::vicehook: mods: waiting for ViceHook script API path=G:\Game Files\GTA6\tequila-stable\mods\SprintIndoorsHotelFastTravel.asi
+2027-01-01T12:31:53.427579Z  INFO tequila_input: input: external input mod detected mod_name="native_input.dll"
+2027-01-01T12:31:53.427592Z  INFO tequila_pc::mods: mod loaded mod_name=native_input path=G:\Game Files\GTA6\tequila-stable\mods\native_input.dll
+2027-01-01T12:31:53.427691Z  INFO tequila_pc::mods: mods summary loaded=1 failed=0 disabled=0
+2027-01-01T12:31:53.475806Z  INFO tequila_pc::mods: mods: CPU job hooks disabled for compatibility. Set LARP_MODS_KEEP_JOB_HOOKS=1 to keep them mods=["native_input.dll", "SprintIndoorsHotelFastTravel.asi"] disabled=["LARP_JOB_FUTEX", "LARP_PC_JOB_LOOK", "LARP_TTAS_SPINFIX", "LARP_JOIN_WAKE", "LARP_JOINWAKE_5DF640", "LARP_SYSDEP_LINKED_RECHECK"] why=["SprintIndoorsHotelFastTravel.asi loads after them, with ViceHook"]
+2027-01-01T12:31:53.475990Z  INFO larp_loader::console_insn: console instruction wait patches configured has_mwaitx=true patch_waits=false
+2027-01-01T12:31:53.476287Z  INFO dlss_state: dlss/rr state reason="rr_ask" rr_asked=true rr_offered=false rr_on=false rr_no_room=false rr_forced=false rr_backoff=false raw_armed=false raw_backoff=false firefly_bias_fix=true sr_asked_preset=auto rr_asked_preset=auto active_preset=none active_rr=false
+2027-01-01T12:31:53.476299Z  INFO tequila_pc::render::warp: Frame Warp: asked for
+2027-01-01T12:31:53.476317Z  INFO dlss_state: dlss/rr state reason="rr_ask_model" rr_asked=true rr_offered=false rr_on=false rr_no_room=false rr_forced=false rr_backoff=false raw_armed=false raw_backoff=false firefly_bias_fix=true sr_asked_preset=auto rr_asked_preset=F active_preset=none active_rr=false
+2027-01-01T12:31:53.476321Z  INFO dlss_state: dlss/rr state reason="dlss_ask_model" rr_asked=true rr_offered=false rr_on=false rr_no_room=false rr_forced=false rr_backoff=false raw_armed=false raw_backoff=false firefly_bias_fix=true sr_asked_preset=K rr_asked_preset=F active_preset=none active_rr=false
+2027-01-01T12:31:53.476496Z  INFO tequila_pc::rows: the menu's ram_trim is driver-cache
+2027-01-01T12:31:53.476506Z  INFO tequila_pc::rows: the menu's fog_filter is 1
+2027-01-01T12:31:53.477257Z  INFO tequila_pc::start: a script's call on an object that is gone is answered (LARP_SCRIPT_NULL=0: not)
+2027-01-01T12:31:53.478172Z  INFO tequila_pc::engine::placement: threads: the processors each kind is held on (-: any); ideals and preferences are hints mode=Auto game="-" renderer="-" threads that draw="-" work ahead="-" draw and record ideals="-" main and queue preference="-" of=16
+2027-01-01T12:31:53.496336Z  INFO tequila_pc::render::unlock: MFG Unlocker: loaded (G:\Game Files\GTA6\tequila-stable\mfg\MFGUnlocker.dll)
+2027-01-01T12:31:53.496609Z  INFO tequila_pc::render::unlock: MFG Unlocker: Rtx30FlipMetering is not set: an RTX 20 or 30 uses the driver's flip metering and may stay at 2x
+2027-01-01T12:31:53.618696Z  WARN tequila_pc::render::driver_profile: PC renderer: could not update NVIDIA ReBAR setting 0x000f00ba (administrator required): NvAPI_DRS_SetSetting: -137
+2027-01-01T12:31:53.618712Z  WARN tequila_pc::render::driver_profile: PC renderer: could not update NVIDIA ReBAR setting 0x000f00bb (administrator required): NvAPI_DRS_SetSetting: -137
+2027-01-01T12:31:53.618717Z  WARN tequila_pc::render::driver_profile: PC renderer: could not update NVIDIA ReBAR setting 0x000f00ff (administrator required): NvAPI_DRS_SetSetting: -137
+2027-01-01T12:31:53.627613Z  INFO tequila_pc::render::startup_profiles: fast startup: leaving NVAPI lookup alone
+2027-01-01T12:31:53.627625Z  INFO tequila_pc::render::driver_profile: PC renderer: the driver keeps 2048 MiB for this program's programs
+2027-01-01T12:31:54.109905Z  INFO tequila_pc::render::driver: PC renderer: the driver compiles no programs anew beside the game (LARP_D3D_BG_WORK=1 lets it)
+2027-01-01T12:31:54.109925Z  INFO tequila_pc::render::card: PC renderer: NVIDIA GeForce RTX 4080 SUPER (LUID 000000000000e05d) uses Windows GPU_UPLOAD
+2027-01-01T12:31:54.139623Z  INFO tequila_pc::render::card: PC renderer: the card: NVIDIA GeForce RTX 4080 SUPER, LUID 000000000000e05d, 16045 MiB, driver 32.0.16.2140; Can { model: 66, binding: 3, tiles: 4, mesh: a, rays: c, barriers: true, in_place: true }
+2027-01-01T12:31:54.139846Z  INFO tequila_pc::render::driver_cache_eh: loading: NVIDIA's profile was read beside the device waited_ms=0
+2027-01-01T12:31:54.139856Z  INFO tequila_pc::start: loading: device and recording setup card_ms=661 recording_ms=207 join_ms=0 total_ms=661
+2027-01-01T12:31:54.159863Z  INFO tequila_pc::render::streamline: Streamline: resolving exports through the main executable's GetProcAddress IAT hooked=true
+2027-01-01T12:31:58.727735Z  INFO tequila_pc::render::streamline: Streamline: [13-31-58][streamline][info][tid:15076][4s:568ms:126us]flipMetering.cpp:68[initialize] pfnNvAPI_SetFlipConfig API available
+2027-01-01T12:31:58.727753Z  INFO tequila_pc::render::streamline: Streamline: [13-31-58][streamline][info][tid:15076][4s:568ms:173us]flipMetering.cpp:83[initialize] Driver reports SetFlipConfig V2 support
+2027-01-01T12:31:58.728089Z  INFO tequila_pc::render::streamline: Streamline: ready; DLSS's generated pictures, Reflex and the window go through it
+2027-01-01T12:31:58.730487Z  INFO tequila_pc::render::rr: Ray Reconstruction: to be had
+2027-01-01T12:31:58.730504Z  INFO tequila_pc::render::dlss: DLSS: Native host frame API ready (6 NGX entries)
+2027-01-01T12:31:58.730510Z  INFO tequila_pc::render::generate: frame generation: DLSS makes up to 3 pictures to a frame here; the driver offers 1 for this card
+2027-01-01T12:31:58.730519Z  INFO dlss_state: dlss/rr state reason="init" rr_asked=true rr_offered=true rr_on=true rr_no_room=false rr_forced=false rr_backoff=false raw_armed=false raw_backoff=false firefly_bias_fix=true sr_asked_preset=K rr_asked_preset=F active_preset=none active_rr=false
+2027-01-01T12:31:58.730538Z  INFO tequila_pc::render::dlss: DLSS: ready (C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_a627cd0923d8a1e4\_nvngx.dll; models: ["G:\\Game Files\\GTA6\\tequila-stable\\dlss", "G:\\Game Files\\GTA6\\tequila-stable\\streamline"])
+2027-01-01T12:31:58.733839Z  INFO tequila_pc::render::generate: frame generation: FSR makes one picture to a frame here; versions: 3.1.6
+2027-01-01T12:31:58.733851Z  INFO tequila_pc::render::fsr: FSR: ready (G:\Game Files\GTA6\tequila-stable\fsr\amd_fidelityfx_loader_dx12.dll; versions: 3.1.6, 2.3.4)
+2027-01-01T12:31:58.734467Z  INFO tequila_pc::render::upscaler: upscaler: DLSS, the engine draws 0.667 of the output's width and height
+2027-01-01T12:31:58.736646Z  INFO tequila_pc::render::rr: Ray Reconstruction: glass-ray decimation disabled while RR is active (LARP_RR_GLASS_RAYS=0 or LARP_RAW_KEEPS=glass restores)
+2027-01-01T12:31:58.736671Z  INFO tequila_pc::start: loading: scale and upscaler on startup thread ms=4596
+2027-01-01T12:31:58.746113Z  INFO tequila_sound: sound: 25 places of the game's program are ours
+2027-01-01T12:31:58.756016Z  INFO tequila_pc::engine::threads: recording threads: 8, async compute off
+2027-01-01T12:31:58.756080Z  INFO tequila_pc::engine::patch_pair: LARP_TICK_CSCENE_B: installed
+2027-01-01T12:31:58.756164Z  INFO tequila_pc::engine::audio_cmd_ring: LARP_AUDIO_RING_8=1 audio_cmd_ring: enabled=true slots=8 min_age_mixes=3 slot_bytes=65536 entry_mismatch_fallbacks=0
+2027-01-01T12:31:58.756187Z  INFO tequila_pc::engine::title_code: the engine: two flags of a sound: in place
+2027-01-01T12:31:58.756822Z  INFO tequila_pc::engine::patch_pair: title buffer deadlines in unpaused milliseconds: installed
+2027-01-01T12:31:58.756931Z  INFO tequila_pc::engine::patch_pair: early frame heap retry: installed
+2027-01-01T12:31:58.756963Z  INFO tequila_pc::engine::patch_pair: visible object and batch bounds: installed
+2027-01-01T12:31:58.756983Z  INFO tequila_pc::engine::shared_pages: shared pages: indexed render target overlap checks installed
+2027-01-01T12:31:58.757005Z  INFO tequila_pc::engine::bvh_pool: BVH pool: 1024 moving objects, 16045 MiB of dedicated memory
+2027-01-01T12:31:58.757053Z  INFO tequila_pc::engine::pt_plants: RT plants: hooked scene fill for path traced plant shadows and wind (LARP_PT_PLANT_SHADOWS=0 to disable)
+2027-01-01T12:31:58.757099Z  INFO tequila_pc::engine::far_objects: ray tracing: moving objects are taken in from 1 degree on, at every quality
+2027-01-01T12:31:58.757226Z  INFO tequila_pc::engine::steady_reflections: ray tracing: objects at the edge of the reflections stay in them
+2027-01-01T12:31:58.757266Z  INFO tequila_pc::engine::photo_mode: the engine: Photo Mode keeps camera-centered shadows and still-frame RT/GI convergence (LARP_PHOTO_MODE_QUALITY)
+2027-01-01T12:31:58.757297Z  INFO tequila_pc::engine::patch_pair: streamed chunks in one list: installed
+2027-01-01T12:31:58.757314Z  INFO tequila_pc::engine::drawn_steps: ray tracing: things drawn beside their entity's place no longer count as moving
+2027-01-01T12:31:58.757345Z  INFO tequila_pc::engine::patch_pair: phone exposure: installed
+2027-01-01T12:31:58.757620Z  INFO tequila_pc::engine::pipeline_eh: interface pipelines: filtering startup requests
+2027-01-01T12:31:58.757705Z  INFO tequila_pc::engine::patch_pair: LARP_TICK_2628: installed
+2027-01-01T12:31:58.758007Z  INFO tequila_pc::engine::title_code: the engine: light-grid index uploads: in place
+2027-01-01T12:31:58.758059Z  INFO tequila_pc::engine::depth_copy: depth copy: enabled whole D16 light-map transfers
+2027-01-01T12:31:58.758137Z  INFO tequila_pc::engine::patch_pair: aim and speed vignette off: installed
+2027-01-01T12:31:58.758150Z  INFO tequila_pc::engine::title_code: the engine: graph node completion: in place
+2027-01-01T12:31:58.758159Z  INFO tequila_pc::engine::joinwake: join wake (LARP_JOIN_WAKE=0): disabled
+2027-01-01T12:31:58.758174Z  INFO tequila_pc::engine::jobs: the engine: its workers look on before they sleep: [Look { micros: 0, at_once: 64 }]
+2027-01-01T12:31:58.760185Z  INFO tequila_pc::engine::futex: SysDependency futex: off (LARP_JOB_FUTEX=0)
+2027-01-01T12:31:58.760191Z  INFO tequila_pc::engine::jobs: the engine: job polling and wakes (LARP_PC_JOB_OPT) optimized=true share_tail=false
+2027-01-01T12:31:58.760313Z  INFO tequila_pc::engine::hand_over: graphics batches: send 8 or more lists before a recording wait
+2027-01-01T12:31:58.761418Z  INFO tequila_pc::engine::order: the engine: the longest recording jobs go first tune=true long_us=1500 five=false pages_lent=false order_v2=false
+2027-01-01T12:31:58.762697Z  INFO tequila_pc::engine::patch_pair: Sharper textures: installed
+2027-01-01T12:31:58.762734Z  INFO tequila_pc::engine::patch_pair: texture distance: installed
+2027-01-01T12:31:58.762752Z  INFO tequila_pc::engine::at_speed: textures at speed: installed (LARP_TEXTURES_AT_SPEED, 0 restores Sharper Textures)
+2027-01-01T12:31:58.763064Z  INFO tequila_pc::engine::steady_areas: steady areas: places the scripts name now and then stay named in between
+2027-01-01T12:31:58.763096Z  INFO tequila_pc::engine::title_code: the engine: short runs of world records: in place
+2027-01-01T12:31:58.763112Z  INFO tequila_pc::engine::title_code: the engine: world child bounds: in place
+2027-01-01T12:31:58.763252Z  INFO tequila_pc::engine::tree_change: trees: delayed imposter handoff, individual prop fades and large-tree overlap (LARP_TREE_CHANGE)
+2027-01-01T12:31:58.763306Z  INFO tequila_pc::engine::title_code: the engine: frames without projected decals: in place
+2027-01-01T12:31:58.763330Z  INFO tequila_pc::engine::csm_tuning: csm_tuning: CSM dynamic half-res fallback disabled (0x03282450)
+2027-01-01T12:31:58.763954Z  INFO tequila_pc::engine::ultra: RT Ultra: always-on Q3 guards active; experimental RT and live denoiser preset off guarded=5
+2027-01-01T12:31:58.763970Z  INFO tequila_pc::engine::hair: title patch: hair in the hair tile shadows whatever rt_local_shadows is (LARP_HAIR_TILE_SHADOWS=off leaves it out)
+2027-01-01T12:31:58.764120Z  INFO tequila_pc::engine::tree_quality: trees: 3D reach 1x, mesh detail live tree_quality, stock imposter loading distance
+2027-01-01T12:31:58.764168Z  INFO tequila_pc::engine::tree_fade: trees: imposter-to-3D crossfade lengthened from 5 m to 10 m (LARP_TREE_FADE=0 for stock)
+2027-01-01T12:31:58.764189Z  INFO tequila_pc::engine::tree_reflections: ray tracing: trees keep their meshes 4 times as far in reflections (LARP_RT_TREE_DISTANCE=0: the title's distance)
+2027-01-01T12:31:58.765401Z  INFO tequila_pc::engine::record_guard: hook: record guard on (LARP_RECORD_GUARD=0 turns it off): placed at the type-0x1a pusher title+0x4e4e010; a push past 0xff00 live bytes drops the set's oldest records to 0x8000 and compacts it first
+2027-01-01T12:31:58.765452Z  INFO tequila_pc::engine::record_room: record pool: a full pool is answered with the none record
+2027-01-01T12:31:58.765495Z  INFO tequila_pc::engine::title_cap_eh: record pool: laid out with 40000 records where the title has 20000
+2027-01-01T12:31:58.765553Z  INFO tequila_pc::engine::map_instances_eh: map instances: a list that changes goes to the card again for the fires on it
+2027-01-01T12:31:58.765560Z  INFO tequila_pc::engine::guards: the parachute mission's guard: on
+2027-01-01T12:31:58.765565Z  INFO tequila_pc::engine::guards: a script's field of no object: reads as zero
+2027-01-01T12:31:58.765581Z  INFO tequila_pc::engine::guards: the engine: entity field guard at +0x20f36d9 in place
+2027-01-01T12:31:58.765664Z  INFO tequila_pc::engine::crashguard: part guard: a part of an object that is gone is skipped (LARP_CHILD_GUARD=0 turns it off)
+2027-01-01T12:31:58.765669Z  INFO tequila_pc::engine::crashguard: child guard: a child entity with no vtable is skipped (LARP_CHILD_GUARD=0 turns it off)
+2027-01-01T12:31:58.765691Z  INFO tequila_pc::engine::repairguard: vehicle repair guard: repeated repairs of a whole vehicle are left out (LARP_VEHICLE_REPAIR_GUARD=0 turns it off)
+2027-01-01T12:31:58.765716Z  INFO tequila_pc::engine::vehicleguard: vehicle search guard: a vehicle whose model information is gone is passed over (LARP_VEHICLE_SEARCH_GUARD=0 turns it off)
+2027-01-01T12:31:58.765780Z  INFO tequila_pc::engine::junctionguard: junction guard: a vehicle whose junction is gone goes on without it (LARP_JUNCTION_GUARD=0 turns it off)
+2027-01-01T12:31:58.765788Z  INFO tequila_pc::engine::jobpool: job pool: a batch that finds every context taken waits for one (LARP_JOBPOOL_WAIT)
+2027-01-01T12:31:58.765843Z  INFO tequila_pc::engine::poolfull: hook: a full pool's take returns empty instead of trapping at title+0xc32642; empty takes are counted
+2027-01-01T12:31:58.765900Z  INFO tequila_pc::engine::vehfree: veh pool: walks of the vehicle buffer pool's lists are capped at its node count; a walk that would not end is not run and the title gets "no room" (LARP_VEH_FREELIST_GUARD, on by default; all 3 functions detoured; allocs for a still-linked owner node free it first (LARP_VEH_REALLOC_FREE))
+2027-01-01T12:31:58.765937Z  INFO tequila_pc::engine::vehlock: veh pool: serialize allocation and free detours (LARP_VEH_LOCK) on=true
+2027-01-01T12:31:58.765976Z  INFO tequila_pc::engine::title_code: the engine: triangles that hide things: in place
+2027-01-01T12:31:58.765997Z  INFO tequila_pc::engine::title_code: the engine: a filter of the mixer's: in place
+2027-01-01T12:31:58.766020Z  INFO tequila_pc::engine::vehcontacts: vehicle contacts: let go of once, whichever thread is first (LARP_VEH_CONTACTS=0 turns it off)
+2027-01-01T12:31:58.766073Z  INFO tequila_pc::engine::node_lock: hook: motion task locks paired (LARP_NODE_LOCK_PAIR)
+2027-01-01T12:31:58.766794Z  INFO tequila_pc::engine::node_wait: hook: sleeps on motion tasks' nodes watched (LARP_NODE_WAIT_S) calls=7 seconds=15
+2027-01-01T12:31:58.766820Z  INFO tequila_pc::engine::title_perf_eh: the engine: slow frames in a row do not end the game
+2027-01-01T12:31:58.766843Z  INFO tequila_pc::engine::title_perf_eh: the engine: the search for an instance ends where the entry cannot be (LARP_DRAW_SEARCH)
+2027-01-01T12:31:58.766868Z  INFO tequila_pc::engine::wheelguard: wheel guard: a wheel whose ground is gone stands on still ground (LARP_WHEEL_GUARD=0 turns it off)
+2027-01-01T12:31:58.767356Z  INFO tequila_pc::engine::water_order: water order: on for build 1.0.2.1 (LARP_WATER_DISTURBER_ORDER=0 turns it off): water disturbers kept in the frame they were made for, the water pass's count reads held steady
+2027-01-01T12:31:58.767405Z  INFO tequila_pc::engine::water_step: shallow water: its waves go by the clock at any frame rate (LARP_WATER_STEP=game: a thirtieth of a second a frame)
+2027-01-01T12:31:58.767442Z  INFO tequila_pc::engine::title_code: the engine: event pool: in place
+2027-01-01T12:31:58.767466Z  INFO tequila_pc::engine::title_code: the engine: vehicle distances: in place
+2027-01-01T12:31:58.767488Z  INFO tequila_pc::engine::title_code: the engine: interior bounds: in place
+2027-01-01T12:31:58.767529Z  INFO tequila_pc::engine::title_code: the engine: entity parts: in place
+2027-01-01T12:31:58.767561Z  INFO tequila_pc::engine::title_code: the engine: page transition: in place
+2027-01-01T12:31:58.767579Z  INFO tequila_pc::engine::title_code: the engine: the check of a model that is none: in place
+2027-01-01T12:31:58.767634Z  INFO tequila_pc::engine::title_code: the engine: a search for a type that finds nothing: in place
+2027-01-01T12:31:58.767659Z  INFO tequila_pc::engine::title_code: the engine: direction weights: in place
+2027-01-01T12:31:58.767699Z  INFO tequila_pc::engine::title_code: the engine: add-on cars' wheels and lamps: in place
+2027-01-01T12:31:58.767716Z  INFO tequila_pc::engine::title_code: the engine: a list of work that went on after its end: in place
+2027-01-01T12:31:58.767749Z  INFO tequila_pc::engine::aim_selection: aim_selection: active (ADS/zoom range capped to 1.0, 400 ms release hold; LARP_AIM_SELECTION=0 disables)
+2027-01-01T12:31:58.768352Z  INFO tequila_pc::engine::release_lists: release lists: the title's two lists of the records a frame gives back moved to a block of 4 MiB, 262144 records a frame instead of 40000 (LARP_RELEASE_LISTS=0 disables) home=0x7ff7ccbb0000
+2027-01-01T12:31:58.768428Z  INFO tequila_pc::engine::street_lamps: street lamps: the distant ones light the street too (LARP_STREET_LAMPS=0: as the game has them)
+2027-01-01T12:31:58.768561Z  INFO tequila_pc::engine::gradient: LOD gradient: 16-step masks, 400 ms standalone transitions, 25% group bands (LARP_LOD_GRADIENT)
+2027-01-01T12:31:58.768585Z  INFO tequila_pc::engine::patch_pair: 15-frame streaming fade (LARP_FADE_IN): installed
+2027-01-01T12:31:58.768608Z  INFO tequila_pc::engine::title_code: the engine: the mask of Focus mode under the game's own upscaler: in place
+2027-01-01T12:31:58.768649Z  INFO tequila_pc::engine::budget: the engine: 82 MiB for the back buffers of an output of 1920x1080
+2027-01-01T12:31:58.768841Z  INFO tequila_pc::mods::vicehook: mods: ViceHook script API ready count=1 wait_ms=0
+2027-01-01T12:31:58.768959Z  INFO tequila_pc::mods::vicehook: mods: ViceHook client before explicit load path=G:\Game Files\GTA6\tequila-stable\mods\SprintIndoorsHotelFastTravel.asi already_loaded=false
+2027-01-01T12:31:58.771851Z  INFO tequila_pc::mods: mod loaded mod_name=SprintIndoorsHotelFastTravel path=G:\Game Files\GTA6\tequila-stable\mods\SprintIndoorsHotelFastTravel.asi
+2027-01-01T12:31:58.778595Z  INFO tequila_pc::render::renewed: PC renderer: steady indirect light is on
+2027-01-01T12:31:58.778675Z  INFO tequila_pc::render::samplers: PC renderer: 16 texels for the anisotropic samplers in programs (LARP_PC_STATIC_ANISO) on=true
+2027-01-01T12:31:58.795352Z  INFO tequila_pc::render::start: PC renderer: compiled pipelines are kept in G:\Game Files\GTA6\tequila-cache\pipelines\pc; the driver's own cache off="is off"
+2027-01-01T12:31:58.805458Z  INFO tequila_pc::mods::profiles: Mod profile jf-input active (auto), COPY=false, input=true, keys=[2]
+2027-01-01T12:31:58.805503Z  INFO tequila_pc::mods::profiles: Mod runtime loaded: ViceHook.dll
+2027-01-01T12:31:58.805515Z  INFO tequila_pc::mods::profiles: Mod runtime loaded: vise_core.dll
+2027-01-01T12:31:58.805529Z  INFO tequila_pc::mods::profiles: Mod runtime loaded: vise-luau.asi
+2027-01-01T12:31:58.805538Z  INFO tequila_pc::mods::profiles: Mod runtime loaded: vise-vfs.asi
+2027-01-01T12:31:58.807116Z  INFO tequila_pc::render::pack::enhanced: Enhanced Gore: base pack selected (plugin absent, disabled, or swap enabled)
+2027-01-01T12:31:58.807199Z  INFO tequila_pc::render::theirs: PC renderer: 8 of 8 mesh programs written for this version run in the place of the title's own
+2027-01-01T12:31:58.807244Z  INFO tequila_pc::render::hdr: RenoDX.4 HDR LUT pack loaded. Presentation tone mapping bypassed.
+2027-01-01T12:31:58.811051Z  INFO tequila_pc::render::raw: Max Ray Tracing: the engine is changed for it: Ray Reconstruction gets every ray of what is mirrored as it came
+2027-01-01T12:31:58.811068Z  INFO dlss_state: dlss/rr state reason="raw_install" rr_asked=true rr_offered=true rr_on=true rr_no_room=false rr_forced=false rr_backoff=false raw_armed=true raw_backoff=false firefly_bias_fix=true sr_asked_preset=K rr_asked_preset=F active_preset=none active_rr=false
+2027-01-01T12:31:58.811095Z  INFO tequila_pc::render::preload: PC renderer: pipelines made while the game loads: 34.3 of 47.6 GiB of memory are free, 34.1 with the page file how=Auto limit=14336 wait=true paced=true
+2027-01-01T12:31:58.821080Z  INFO tequila_pc::render::start: PC renderer: targets and depth rest in COMMON
+2027-01-01T12:31:58.832406Z  INFO tequila_pc::render::files_card: PC renderer: file streaming: LARP_PC_STUTTER_GUARD=1, LARP_PC_FILE_NEW_MS=4, LARP_PC_FILE_FINER_MIB=48, LARP_PC_FILE_AT_ONCE_MIB=64
+2027-01-01T12:31:58.876670Z  INFO tequila_pc::render::start: PC renderer: in-world graphics pipelines wait up to 8 ms per frame before deferring (LARP_PIPELINE_WAIT_MS=0 blocks as before) budget_ms=8
+2027-01-01T12:31:58.876705Z  INFO tequila_pc::render::no_drop_once: PC renderer: draws the engine may make only once wait for their pipeline and are never left out (LARP_PC_NO_DROP_ONCE) on=true
+2027-01-01T12:31:58.951832Z  INFO tequila_pc::render::submit: dispatch queues: async compute on
+2027-01-01T12:31:59.206252Z  INFO tequila_pc::render::rays: PC renderer: ray structures that take updates are made smaller when the engine asks (LARP_PC_RT_KEEP_WHOLE)
+2027-01-01T12:31:59.209199Z  INFO tequila_pc::render::start: loading: renderer setup on startup thread prepared=true check_ms=8 cache_ms=24 pack_ms=2 pipelines_ms=6 memory_views_ms=63 device_renderer_ms=332
+2027-01-01T12:31:59.211377Z  INFO tequila_pc::render::start: pc-ahead: compute check and wait prepared=true compute=0 ms=0
+2027-01-01T12:31:59.238724Z  INFO tequila_pc::render::meshtrim::untraced_rays_opt: PC renderer: 1069ceb574bc92ca takes no colour of rays that were not traced
+2027-01-01T12:31:59.434429Z  INFO tequila_pc::render::start: pc-kin: what stands beside what is known (LARP_SHADER_KIN=0: no guesses in play) ms=223
+2027-01-01T12:31:59.449808Z  INFO tequila_pc::render::meshtrim::untraced_rays_opt: PC renderer: 441c0b3940ddfa2d takes no colour of rays that were not traced
+2027-01-01T12:31:59.493321Z  INFO tequila_pc::render::space: pc-memory: first heaps ahead=416 on_demand=0 ms=282
+2027-01-01T12:32:00.943257Z  INFO tequila_pc::render::start: PC renderer: the driver's compiler is awake after 326 ms
+2027-01-01T12:32:01.074353Z  INFO tequila_pc::render::start: pc-ahead: looked up frequent pipelines ms=131 priority=23 others=333
+2027-01-01T12:32:01.081679Z  INFO tequila_pc::render::meshtrim::untraced_rays_opt: PC renderer: 34992f2b65a789a5 takes no colour of rays that were not traced
+2027-01-01T12:32:01.185769Z  INFO tequila_pc::render::meshtrim::untraced_rays_opt: PC renderer: 5bd8c98d531f1ffb takes no colour of rays that were not traced
+2027-01-01T12:32:01.209130Z  INFO tequila_pc::render::meshtrim::untraced_rays_opt: PC renderer: 70b205a9bd63b9f0 takes no colour of rays that were not traced
+2027-01-01T12:32:01.270828Z  INFO tequila_pc::render::meshtrim::untraced_rays_opt: PC renderer: a1e398046e064c21 takes no colour of rays that were not traced
+2027-01-01T12:32:01.355253Z  INFO tequila_pc::render::meshtrim::untraced_rays_opt: PC renderer: b1ef93ea4cf24e66 takes no colour of rays that were not traced
+2027-01-01T12:32:01.403572Z  INFO tequila_pc::render::meshtrim::untraced_rays_opt: PC renderer: c2e79432ea3aa5fe takes no colour of rays that were not traced
+2027-01-01T12:32:01.420411Z  INFO tequila_pc::render::meshtrim::untraced_rays_opt: PC renderer: c6e25bcbf786246b takes no colour of rays that were not traced
+2027-01-01T12:32:01.426378Z  INFO tequila_pc::render::meshtrim::untraced_rays_opt: PC renderer: cdaa46da629ca631 takes no colour of rays that were not traced
+2027-01-01T12:32:01.480909Z  INFO tequila_pc::render::meshtrim::untraced_rays_opt: PC renderer: efa08e9c39dd660b takes no colour of rays that were not traced
+2027-01-01T12:32:01.498972Z  INFO tequila_pc::render::start: PC renderer: 1260 of 1260 compute programs not drawn with yet are made ahead
+2027-01-01T12:32:01.666799Z  INFO tequila_pc::render::start: PC renderer: 5803 pipelines of earlier runs, 23 priority, 1260 compute, and 293 of 293 that are often drawn with are made ahead; 30930 MiB of memory are free
+2027-01-01T12:32:02.626103Z  INFO tequila_pc::render::preload: PC renderer: 7469 of 7469 pipelines nothing was drawn with yet are made ahead, after 0.8 s
+2027-01-01T12:32:02.663998Z  INFO tequila_pc::render::preload: PC renderer: the game waited 3.5 s for 13987 pipelines
+2027-01-01T12:32:02.666525Z  INFO tequila_pc::render::asked: PC renderer: rows for the title's processor: only of textures whose address it has
+2027-01-01T12:32:02.666534Z  INFO tequila_pc::render::hooks: PC renderer: 84 functions of the engine's are replaced or watched
+2027-01-01T12:32:02.666539Z  INFO tequila_pc::render::start: PC renderer: it is in the engine's place
+2027-01-01T12:32:02.666555Z  INFO tequila_pc::render::desc_eh: PC renderer: the engine's shared tables are filled as a whole (LARP_PC_DESC_EH=0: entry by entry)
+2027-01-01T12:32:02.667259Z  INFO tequila_pc::achievements: achievements: kept in G:\Game Files\GTA6\tequila-data\7952987A\achievements.json
+2027-01-01T12:32:02.681066Z  INFO tequila_pc::system::store: files: 57570 textures of earlier runs, 8137 MiB of 262144 at the most, in G:\Game Files\GTA6\tequila-cache\dstorage
+2027-01-01T12:32:02.681266Z  INFO tequila_pc::system::warm: files: 256 MiB for streams unpacked a short time ago uninit=true reuse=true
+2027-01-01T12:32:02.681294Z  INFO tequila_pc::system::reads: files: the threads that read for a waiting frame are lifted for urgent textures on reader 0 or for late reads workers=6 logical=16 base=4 frame_threads=16 shared_behind=false scale=true background=5 dstorage_opt=true batch=true rebase=true lazy_places=true prefetch_guard=true unpin=false shield=true
+2027-01-01T12:32:02.681487Z  INFO tequila_pc::system::storage: mods: Native texture storage service ready
+2027-01-01T12:32:02.691531Z  INFO tequila_pc::system::services: Story save API: 9 service entries in the Native executable
+2027-01-01T12:32:02.691544Z  INFO tequila_pc::system::services: 83 services of the system are ours: 7952987A, saves in G:\Game Files\GTA6\tequila-data\7952987A\saves, files in G:\Game Files\GTA6\tequila-data\7952987A\storage
+2027-01-01T12:32:02.693562Z  INFO tequila_input::mnk: mouse and keyboard: off (LARP_MNK=0)
+2027-01-01T12:32:02.694955Z  INFO tequila_input::playstation: adaptive triggers: hooks ready in standby (will activate automatically when a PlayStation pad connects; LARP_DS_TRIGGERS=0 disables)
+2027-01-01T12:32:02.695652Z  INFO tequila_input::haptics: haptics: DualSense PS5 feel ps5_gain=false engine_haptics=false shake_levels=false
+2027-01-01T12:32:02.695698Z  INFO tequila_input::haptics: haptics: pad speaker off by default (LARP_DS_SPEAKER=1 enables, =police for the police radio alone); controller-speaker and police-radio audio stay on main output
+2027-01-01T12:32:02.695705Z  INFO tequila_input::haptics: haptics: mixer hook ready in standby (will start automatically when a PlayStation pad connects; LARP_DS_HAPTICS=0 disables)
+2027-01-01T12:32:02.696294Z  INFO tequila_input::mapmark: map: a marker goes where the cursor is
+2027-01-01T12:32:02.696299Z  INFO tequila_input::mouselook: mouse aiming: external input mod loaded; skipping LOOK_PULL hook and raw-input thread
+2027-01-01T12:32:02.697181Z  INFO tequila_input::linearlook: linear mouse look: turn ramp hook placed (no stick acceleration while the mouse is in use)
+2027-01-01T12:32:02.697194Z  INFO tequila_input: input: pads, keyboard and mouse are ours
+2027-01-01T12:32:02.698221Z  INFO tequila_pc::scripthook: script update: hooked
+2027-01-01T12:32:02.698506Z  INFO tequila_pc::engine::fast_startup: fast startup: first load only (LARP_FAST_STARTUP=0 disables)
+2027-01-01T12:32:02.698530Z  INFO tequila_pc::trainer: trainer: on functions=166 missing=0
+2027-01-01T12:32:02.698534Z  INFO tequila_pc::impulse: impulse triggers: the vehicle is read after each script update
+2027-01-01T12:32:02.698698Z  INFO tequila_pc::engine::weather: weather: dynamic weather & season fixes installed (11/11 hooks)
+2027-01-01T12:32:02.700024Z  INFO tequila_pc::engine::rain: the engine: its rain is watched over enabled=true
+2027-01-01T12:32:02.700030Z  INFO tequila_pc::start: the engine: every change is in place
+2027-01-01T12:32:02.700106Z  INFO tequila_pc::engine::rt_gather: ray tracing: the scene's instances are gathered here, with a second thread (avx512; LARP_RT_GATHER=0: by the engine)
+2027-01-01T12:32:02.700131Z  INFO tequila_pc::engine::hotspots::priority_scan: native priority scan installed (LARP_FAST_SCAN_4D9D9F0=1)
+2027-01-01T12:32:02.700138Z  INFO tequila_pc::engine::spins: the engine: its lock and its jobs' queue stay its own (LARP_TTAS_SPINFIX=0)
+2027-01-01T12:32:02.770325Z  INFO tequila_pc::engine::hotspots: the engine: 44-site [gfxContext+0x12198] CAS -> LOCK ADD/XADD active (LARP_CAS_TO_LOCK_ADD=1) total=44 direct_add=12 xadd_full=31 xadd_nocmp=1
+2027-01-01T12:32:02.770377Z  INFO tequila_pc::engine::hotspots: the engine: 0x4d9f200 div-by-4 patched to 1-cycle shr eax, 2 (LARP_DIV4_PATCH=1)
+2027-01-01T12:32:02.770401Z  INFO tequila_pc::engine::hotspots: the engine: AVX-512F 256B sparse scan installed (LARP_FAST_SCAN_4DA9EC0=1) target=0x4da9ec0
+2027-01-01T12:32:02.821261Z  INFO tequila_pc::engine::hotspots: RT collector four-record prefetch installed
+2027-01-01T12:32:02.835492Z  INFO tequila_input::sdl: pads: read by SDL 3.4.20 (G:\Game Files\GTA6\tequila-stable\SDL3.dll)
+2027-01-01T12:32:03.322320Z  WARN tequila_pc::system::storage: mods: no texture provider registered in time, plugin textures stay off
+2027-01-01T12:32:03.322345Z  INFO tequila_pc::mods::late_plugins: mods: title available to late plugins after import binding ms=500
+2027-01-01T12:32:03.822638Z  INFO tequila_pc::engine::exit_game: the engine: Exit Game in the pause menu ends the game (LARP_EXIT_GAME=0: no such row)
+2027-01-01T12:32:03.831998Z  INFO tequila_pc::achievements::pause::native_exit: pause menu entries: native QUIT GAME? hooked
+2027-01-01T12:32:03.832017Z  INFO tequila_pc::engine::exit_game: the engine: Game->Exit row visibility shown=false ok=true err=None
+2027-01-01T12:32:03.832022Z  INFO tequila_pc::achievements::pause: pause menu entries: ready chained=1
+2027-01-01T12:32:03.832065Z  INFO tequila_pc::start: everything is in place; the game begins
+2027-01-01T12:32:04.242786Z  INFO tequila_pc::render::hdr: HDR: off (the setting `hdr`)
+2027-01-01T12:32:04.242926Z  INFO tequila_pc::render::raw: Max Ray Tracing: the quality of reflections stays at its highest
+2027-01-01T12:32:04.242951Z  INFO tequila_pc::settings: settings: the engine's first ones: frame_rate = 80 (it had 30), taa = 1 (it had 2), motion_blur = off (it had on), desired_fps = 60 (it had 30), directional_shadow_quality = high (it had high), global_illumination_quality = high (it had medium), lighting_quality = high (it had medium), local_shadow_quality = high (it had high), mirror_quality = high (it had high), particle_quality = high (it had medium), reflection_quality = ultra (it had low), subsurface_scatter_quality = high (it had medium), tessellation = high (it had high), texture_quality = high (it had high), volumetrics_quality = medium (it had 4), water_quality = high (it had 4), async_compute_enabled = off (it had on), bvh_quality = ultra (it had high), damage_models_enabled = on (it had on), decal_quality = high (it had high), decoration_resolution_shift = 0 (it had 0), deepsurface_quality = high (it had high), directional_screen_space_shadow_quality = 0 (it had 0), fur_display_quality = high (it had medium), hair_gpu_memory_budget = high (it had high), hair_simulation_quality = high (it had high), texture_streaming_quality = high (it had medium), ped_max_texture_quality = ultra (it had ultra), ped_prop_max_texture_quality = ultra (it had ultra), pom_quality = high (it had medium), rt_directional_shadows = low (it had low), rt_lod_light_shadows = on (it had off), rt_dynamic_shadows = on (it had on), shadow_alpha_shadow_quality = high (it had medium), shadow_alpha_tinted_shadows = on (it had on), shadow_grass_shadows = high (it had medium), shadow_long_shadows = on (it had off), shadow_particle_shadows = on (it had on), shadow_soft_shadows = high (it had high), tree_tessellation_enabled = off (it had off), vehicle_max_texture_quality = ultra (it had ultra), vehicle_hd_count = 2 (it had 2), volumetrics_lighting_quality = medium (it had medium), volumetrics_raymarch_resolution_unclamped = off (it had off), water_lighting_quality = high (it had high), water_simulation_quality = high (it had high), water_surface_wave_sim_quality = high (it had high), weapon_max_texture_quality = high (it had medium), map_msaa = on (it had off), vrs_enabled = off (it had off), timecycle_quality = medium (it had medium), the picture is 1920x1080
+2027-01-01T12:32:04.244782Z  INFO tequila_pc::system::window: window: 1920x1080 at 0,0 for pictures of 1920x1080; it covers its screen
+2027-01-01T12:32:04.253468Z  INFO tequila_pc::render::pace: PC renderer: the engine wants a frame every 16667 microseconds; it gets one every 16.667ms
+2027-01-01T12:32:04.274342Z  INFO tequila_pc::render::space: PC renderer: 121 MiB of card and 122 MiB of ordinary memory in a row, try 1
+2027-01-01T12:32:04.290723Z  INFO tequila_pc::render::hooks: PC renderer: the frames' data (216 pages of 131072 bytes at 0x284700000, 243 MiB with the heaps behind) lies in memory of ours
+2027-01-01T12:32:04.305517Z  INFO tequila_pc::render::samplers: PC renderer: -0.585 is added to the level of most textures (part of the output that is drawn: Some(0.6666667))
+2027-01-01T12:32:04.305549Z  INFO tequila_pc::system::streamed: streamed memory: a pool of 8192 MiB in the place of the engine's 6236 MiB, for the card has room
+2027-01-01T12:32:04.305673Z  INFO tequila_pc::system::streamed: streamed memory: pool configuration off_lock=true kept_mib=512 smooth=true
+2027-01-01T12:32:04.449560Z  INFO tequila_pc::render::reflex: Reflex: low latency mode on, with boost, through Streamline, for the pictures it makes; we hold the ticks
+2027-01-01T12:32:04.451041Z  INFO tequila_pc::render::budget_news: PC renderer: Windows says when the room on the card changes (LARP_PC_BUDGET_NEWS)
+2027-01-01T12:32:04.451202Z  INFO tequila_pc::render::cardawake: the card stays awake behind menus and black screens (LARP_CARD_AWAKE) boost=true load=true rounds=125000
+2027-01-01T12:32:04.451602Z  INFO tequila_pc::system::icon::imp: window: it has the game's own icon, 32 and 16 pixels wide
+2027-01-01T12:32:04.453855Z  INFO tequila_pc::render::pace: PC renderer: the engine wants a frame every 16667 microseconds; it gets one every 16.667ms
+2027-01-01T12:32:04.528383Z  INFO tequila_pc::render::screen: PC renderer: the window shows 1920x1080 of format 28, through Streamline, in 3 buffers, not held by the screen's refresh
+2027-01-01T12:32:04.528414Z  INFO tequila_pc::render::screen::generated: frame generation: on, 2x by DLSS (2x was asked for); the screen shows 270 pictures a second
+2027-01-01T12:32:04.553879Z  WARN tequila_pc::render::streamline: Streamline: [13-32-04][streamline][warn][tid:9504][10s:394ms:278us]dlfgPresent.cpp:421[sanitizeResourceExtent] Invalid backbuffer resource extent, IF optionally specified by the client! Either extent not provided or one of the extent dimensions (0 x 0) is incorrectly zero. Resetting extent to full backbuffer resource size (1920 x 1080)
+2027-01-01T12:32:04.588267Z  INFO tequila_pc::render::streamline: Streamline: DLSS's pictures go with V-Sync here
+2027-01-01T12:32:04.588323Z  INFO tequila_pc::render::frames: loading: first present thread=9504 frame=1 presented=0 queue_ms=0 draw_wait_ms=0 texture_wait_ms=0 heap_ms=0 awake_sent=0 awake_busy=0
+2027-01-01T12:32:04.593433Z  INFO tequila_pc::engine::jobpool: job pool: the title's config gives the frame task graph's batch contexts (pool 0x2b868553, title+0x99aad38) 3 (an entry of 3, default 1; 0.1 MiB); made with 12 (0.4 MiB), LARP_JOBPOOL_SCALE=4
+2027-01-01T12:32:04.598383Z  INFO tequila_pc::render::textures_impl: PC renderer: pictures anew in frame 2: 104 MiB made, 0 given up, 0 freed; 1036 of 15277 MiB on the card, 1521 beside it (DXGI); WDDM 1038 MiB requested, 1038 resident, 0 demoted, 2395 local across all processes, 13885 allowed, 12847 free, cache pressure false
+2027-01-01T12:32:04.598932Z  INFO tequila_pc::system::services: the game asks for a service there is none of: +55de017, asked at +55dce9e
+2027-01-01T12:32:04.598936Z  INFO tequila_pc::system::services: the game asks for a service there is none of: +55dceb6, asked at +5a75f9e
+2027-01-01T12:32:04.599506Z  INFO tequila_pc::render::pace: PC renderer: the engine wants a frame every 16667 microseconds; it gets one every 16.667ms
+2027-01-01T12:32:04.601657Z  INFO tequila_pc::achievements::pause: pause menu entries: a press is the game's: no page read
+2027-01-01T12:32:04.605015Z  INFO tequila_sound::endpoint: sound: the output is speakers (form Some(1), channels Some(2)), taken for loudspeakers (LARP_AUDIO_HEADPHONES=auto)
+2027-01-01T12:32:04.620950Z  INFO tequila_pc::render::reflex: Reflex: low latency mode on, with boost, through Streamline, for the pictures it makes; we hold the ticks; the card's clocks are kept up while next to nothing is drawn
+2027-01-01T12:32:04.632290Z  INFO tequila_sound::endpoint: sound: plays on the output Windows names (worn on the head: false, another than before: true)
+2027-01-01T12:32:04.632928Z  INFO tequila_sound::endpoint: sound: the playback device is Gunnr (Schiit Gunnr): Windows mixes 2 channels (0x3), 48000 Hz, 32 bits, period 10.0 ms
+2027-01-01T12:32:04.633110Z  INFO tequila_sound::crew: sound: 3 threads decode at priority 1
+2027-01-01T12:32:04.653551Z  INFO tequila_sound::memory: sound: 401 MB of memory for the engine's waves
+2027-01-01T12:32:05.150026Z  INFO tequila_pc::render::streamline: Streamline: [13-32-05][streamline][info][tid:9504][10s:990ms:428us]flipMetering.cpp:173[setFlipConfig] Achieved 'good' FC feedback state
+2027-01-01T12:32:05.154527Z  INFO tequila_pc::engine::audio_cmd_ring: audio_cmd_ring: attached client=2 slots=8 slot_bytes=65536
+2027-01-01T12:32:05.173587Z  INFO tequila_pc::system::saves: saves: 5 slots, 1446853 bytes, in G:\Game Files\GTA6\tequila-data\7952987A\saves\0009000000000001\00000000-0000-0000-0000-00007952987a
+2027-01-01T12:32:05.209318Z  INFO tequila_pc::render::dlss: upscaler: the engine begins with it: at most [1280, 720], to [1920, 1080], marks 0x29
+2027-01-01T12:32:05.279229Z  INFO tequila_pc::engine::record32: the engine: 40000 of the card's small records where it had 14000
+2027-01-01T12:32:05.279525Z  INFO tequila_pc::engine::record_room: record pool: keeping the title's capacity records=40000
+2027-01-01T12:32:05.309911Z  INFO tequila_pc::render::dlss: Ray Reconstruction: made for [1280, 720] to [1920, 1080], mode 2, model F, number 1
+2027-01-01T12:32:05.322358Z  INFO tequila_pc::render::dlss: upscaler: made ahead in 112.4225ms: Ray Reconstruction true, DLSS false
+2027-01-01T12:32:05.347645Z  INFO tequila_pc::render::pace: PC renderer: the engine wants a frame every 16667 microseconds; it gets one every 16.667ms
+2027-01-01T12:32:05.350576Z  INFO tequila_pc::render::hooks::rays: PC renderer: the engine has 700 MiB for structures it makes itself
+2027-01-01T12:32:05.364398Z  INFO tequila_pc::render::pace: PC renderer: the engine wants a frame every 16667 microseconds; it gets one every 16.667ms
+2027-01-01T12:32:05.508638Z  INFO tequila_pc::engine::tree_fade: trees: the change from flat to far trees takes 50 m, not 25 (LARP_TREE_FAR_FADE=0 for the title's own)
+2027-01-01T12:32:05.658357Z  INFO tequila_pc::system::title: the game asks whether 9PN4LLBR8RCH is owned: true
+2027-01-01T12:32:05.658367Z  INFO tequila_pc::system::title: the game asks whether 9PLVSSH8849X is owned: true
+2027-01-01T12:32:05.717652Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex7 4096x1 format 41, 16 KiB at 0x1608d0000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:05.717664Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex8 4096x1 format 41, 16 KiB at 0x1608e0000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:05.717685Z  INFO tequila_pc::render::textures_impl: PC renderer: pictures anew in frame 60: 64 MiB made, 63 given up, 0 freed; 2182 of 15277 MiB on the card, 1609 beside it (DXGI); WDDM 2182 MiB requested, 2182 resident, 0 demoted, 3543 local across all processes, 13881 allowed, 11698 free, cache pressure false
+2027-01-01T12:32:06.502465Z  INFO tequila_pc::achievements::pause: pause menu entries: a press is the game's: no page read
+2027-01-01T12:32:06.604910Z  INFO tequila_pc::system::skip: films: one of 3840x2160 with 450 pictures is left out
+2027-01-01T12:32:06.604916Z  INFO tequila_pc::render::frames: loading: intro opened thread=11352 frame=114 presented=113 queue_ms=86 draw_wait_ms=0 texture_wait_ms=0 heap_ms=153 awake_sent=216 awake_busy=4
+2027-01-01T12:32:06.670883Z  INFO tequila_pc::system::skip: loading: intro lifetime skipped=true ms=65
+2027-01-01T12:32:06.670888Z  INFO tequila_pc::render::frames: loading: intro closed thread=11352 frame=118 presented=117 queue_ms=86 draw_wait_ms=0 texture_wait_ms=1 heap_ms=153 awake_sent=224 awake_busy=4
+2027-01-01T12:32:07.556380Z  INFO tequila_sound::endpoint: sound: plays on the output Windows names (worn on the head: false, another than before: false)
+2027-01-01T12:32:07.556972Z  INFO tequila_sound::endpoint: sound: the playback device is Gunnr (Schiit Gunnr): Windows mixes 2 channels (0x3), 48000 Hz, 32 bits, period 10.0 ms
+2027-01-01T12:32:07.984962Z  INFO tequila_pc::engine::color_filter: color filter: found at places 1137 and 1139 of 1407
+2027-01-01T12:32:07.985480Z  INFO tequila_pc::engine::csm_tuning: csm_tuning: blocked dynamic half-res CSM shadow fallback (0x03282450) blocked_frames=1
+2027-01-01T12:32:07.999905Z  INFO tequila_pc::engine::texture_distance: texture streaming: Menu, target 2.90x, memory allowance 2.90x, now 2.90x
+2027-01-01T12:32:08.000368Z  INFO tequila_pc::settings::held::tex_upgrades: settings: max_tex_upgrades_per_frame follows the card's memory: 20, with 2341 of 14799 MiB in use (LARP_TITLE_TEX_UPGRADES=1 keeps the title's own) fast=true gap=true small=false tight=false budget_mib=15277
+2027-01-01T12:32:08.000396Z  INFO tequila_pc::settings: settings: the engine changes: max_tex_upgrades_per_frame = 20
+2027-01-01T12:32:08.012283Z  INFO tequila_pc::render::pace: PC renderer: the engine wants a frame every 16667 microseconds; it gets one every 12.5ms
+2027-01-01T12:32:08.024801Z  INFO tequila_pc::render::pace: PC renderer: the engine wants a frame every 16667 microseconds; it gets one every 12.5ms
+2027-01-01T12:32:08.263153Z  INFO tequila_pc::render::cardawake: behind a black screen: the card has counted 428 times so far, since the last one for 560.2 ms, 1.84 ms the longest
+2027-01-01T12:32:09.249872Z  INFO tequila_pc::render::hooks: PC renderer: recorded: 1693 draws, 335 dispatches (0 of both with arguments of the card's; 0 dispatches in parts), 600 clears (0 of a depth that is only tested: kept), 5 copies in 901 lists (0 with nothing in them); left out 1 (1 of them because the engine has no pipeline for them yet) and 0 by their quad mask; 2028 tables of 1601 words, 335 ready ones (0 copied); 2 runs of views copied, 0 kept, 0 in place, 0 copied before in the frame; 7568 entries of ready tables written; 0 constants copied for a list (0 KiB); pieces: at most 1 a frame, 0 too many; []; 2484 barriers with 2621 changes of layouts (0 at the beginning of a list, 0 by a copy); trimmed_34fb=0; vram guard: level 0 of 4, tier 0, late false, 2325 of 15277 MiB (effective 15277 MiB, target 14799 MiB), 50 band checks
+2027-01-01T12:32:09.262509Z  INFO tequila_pc::render::hooks: PC renderer: constants off 256 bytes: 0 copies made, 0 made again, 0 gone, asked for 0 times; 0 MiB; 0 looked at again, 0 not the same though nobody wrote them
+2027-01-01T12:32:09.275073Z  INFO tequila_pc::render::hooks: PC renderer: space: 907 MiB behind addresses, 1377 MiB in heaps (948 of them dealt out in pieces: 17 heaps empty, 3 not half full; 587 made ahead, 278 when needed at once; at most 1377; 391 went back; 1810 mappings, 157 ms, 0 granules over a seam), 17637 writes with 425 MiB, 0 outside; title memory shown in place: 2 blocks, 1204 MiB, 0 opened by their address, 0 refused; 0 granules of it got the card's instead, 2 are named by addresses alone, 0 buffers of the card's lay there with others; 490 granules with a second address, 0 constants without one, 4 granules in windows for texels of 12 bytes; 0 MiB of explicit spills, 0 spill fallbacks, 0 heaps kept on a card with room (768 MiB are to be left), 0 MiB of dealt heaps in shared fallback, 1255 MiB on the card in all; the frames' data: 121 MiB of the card's and 122 MiB of ordinary memory, the last 122 MiB with a copy on the card: 142 stretches the engine was done with since the last line (485 MiB) copied there, the large ones (485 MiB) in 24.6 ms, 0 blocks of them again because somebody was at work there; mappings: 1813 rows in 691 calls behind 153 signals; a queue waited for them 9 times; ranges=true scratch=true release_after_unlock=true range_batches=67 avoided_entries=18271 range_fallbacks=0 lock_max_us=0 submit_max_us=1141 repeated_waits_avoided=8 space_opt=true
+2027-01-01T12:32:09.287536Z  INFO tequila_pc::render::hooks: PC renderer: textures: 8 there with 145 MiB; 0 given back as idle with 0 MiB; 0 cold-reclaimed with 0 MiB (0 reborn, 0 pinned); 10 made (0 at a used address, 2 released, 0 failed, 0 depth ones with another for shaders to write, 0 in place of a file's), 240 MiB asked for in all; 2 the title's processor may read, for which 94 copies carried 1 MiB (0 put off by a frame, 0 with 0 MiB left out as nobody has the address; in each of the last 303 frames 0.3 with 0.00 MiB, and 0.0 with 0.00 MiB left out); live flags (overlap): 4 targets, 1 depth, 7 UAV; 0 extra planes, 2 in place; 0 MiB retired, 4 allocation queries reused; 0 copy destinations prepared, 0 used; 0 targets made ahead, 0 used, 0 KiB ready; twins: 0 of 0 depth ones shaders may write have theirs, twins_mib 0 (0 made again, 0 refused; 0 evicted with 0 MiB, 0 MiB of them on their way); 0 given up are held yet with 0 MiB, 0 places emptied of such
+2027-01-01T12:32:09.299913Z  INFO tequila_pc::render::hooks: PC renderer: views: 0 own slots of borrowers emptied, 0 slots found with a texture they did not keep; 2 textures (95 MiB) ended with a place that was given back; 1170 textures nothing was done with yet have 5575 (1010 have some for shaders to write); 41699 records written (highest number 40707, 0 past the title's slots; 0 by the emulation, for want of room; 341 kinds of placed textures), 7974 places of ready tables (7974 of them another record's, 0 given views of their own when that one changed): 7792 of buffers, 9765 of constants (8954 off 256 bytes; 0 copied, 0 KiB, 0 of some looked at again had changed), 5618 of our textures, 739 of file textures without memory, 17803 of others (17445 shown; 4 waited for by the work that reads them, 0 of them in vain, 1.7 ms in all, the longest 0.8), 86 samplers, 36 for one draw, 2 of memory without a buffer, 0 constants without a short address; ring: at most 1 of 1535 blocks in a frame, 0 too many, 0 buffer SRVs reused; structures of instances: 0 built, named by 1 slots, shown 0 times; showing nothing: []
+2027-01-01T12:32:09.312356Z  INFO tequila_pc::render::hooks: PC renderer: pipelines: 12 objects of the engine's (0 not understood), 13987 made in 33576 ms of threads (longest 601 ms), 13987 of them from disk in 33576 ms, 0 gone again (16384 may stay), 0 waiting, 0 failed; 0 draws left out until theirs is there (0 deferred by wait budget), 0 for good; waited 0 ms; 0 waited past the budget (may be drawn only once); 0 guessed from what is beside them; 1781 root signatures; 93444 kept on disk; 13987 found there (0 refused by the driver, 0 damaged), 0 written (0 MiB), 0 not; interface: 79758 builder requests skipped, 865 PC warmups deferred; cache hits: 1688.1 ms setup, 432.4 ms read+verify (758 MiB), 31455.7 ms driver, longest setup/read/driver 3.5/0.6/600.9 ms, peak 11 of 12 workers, peak 245 pending ahead, 8361 layouts reused, peak 11 boosted ahead; 7163 drawn with so far, in all runs; 0 begun ahead and then waited for; 24741 MiB of memory free, 24741 at the least, short 0 times; 2314 mesh pipelines without outputs that nothing reads
+2027-01-01T12:32:09.324935Z  INFO tequila_pc::render::hooks: PC renderer: structures: 0 built (0 of the game's files, 0 in place of an update), 0 brought up to date, 0 of instances (0 instances), 0 made smaller; 0 buffers unpacked, 0 triangles kept; 0 lists of builds beside the graphics queue with 0 KiB copied for them, 0 times in its order; 3 there (0 built), 0 MiB in pieces of the engine's 700 MiB, 700 MiB in all with 4 MiB of memory, triangles beside them 0 of 2 MiB; 3 sizes asked, 3 taken, 0 given back, 0 without memory; 0 times one was named before it was built; build calls: 0 compute context, 0 graphics with async off, 0 captured, 0 without a compute queue, 0 eligible for async; 0 file builds with matching metadata, packed indices reused 0 on builds and 0 on refits; 0 of those made smaller kept their full size, 0 had no room for it; 0 updates of such copies, full or smaller; 0 MiB among all others in place of pieces
+2027-01-01T12:32:09.337368Z  INFO tequila_pc::render::hooks: PC renderer: buffers: 17144 made (161 shown in place, 10 beside memory of the card's, 0 in the frames' data, 125 the card's alone, 0 without memory), 4759 gone, 0 streamed out, 12224 held; 1070 unlocks (0 of a part), 0 filled; 425 MiB copied, 235.3 ms; {}; 12 MiB already in place; 152 shown now, 0 coherent in streamed memory, 0 held replaced on remake, 4825 stream ranges returned; diff: 105 MiB unchanged, 0 shadow invalidations, 0 bypasses
+2027-01-01T12:32:09.350014Z  INFO tequila_pc::render::hooks: PC renderer: lists: 923+0+0+0+0+0+0+0 run in 614+0+0+0+0+0+0+0 calls, on the graphics queue, the four compute queues, the one for builds beside them (0 times a list waited for those, 0 times they were through by then) and the two for the end of a frame, 0 of them behind a word that others wait for; 11.4 ms in those calls; 613 signals; 7 lists made, 0 given new memory, 0 begun anew only when wanted, 0.0 ms; the card was through with one 55 ms after its beginning at the latest since the last line, 6 are begun now, the oldest 12 ms ago; 0 never ran because the engine's list began anew, 0 had none to run in, 0 of the wrong kind, 0 torn from the one they go on from; 1 words between the queues: 307 waits, 0 writes of the card's, 35 of the processor's; 1 waits for one nobody was seen to write, 0 writes of less than was there, 0 words whose memory was gone; 0 waits already complete; 0 waits already ordered; the engine's threads waited for a queue 12+0+300+0 times (over at once + soon + woken + not woken), 110 ms asleep in all; 0 times all but the end of a frame was through first; 0 adjacent copies combined; 0 empty compute batches shared a signal; compute calls at wait+write+send+signal: 0+0+0+0; 0 calls took 5 ms or more, 0.0 ms together, 0 of them with memory made since the call before or meanwhile
+2027-01-01T12:32:09.362466Z  INFO tequila_pc::render::hooks: PC renderer: screen: 307 frames shown, 307 with something laid over the picture (1920x1080 of format 28, not held by the screen's refresh); 358.7 ms in that; 1 lists; not shown: {}
+2027-01-01T12:32:09.374848Z  INFO tequila_pc::render::hooks: PC renderer: places of single views: 11538 given back, 0 held until no list reads them (11157 at the most), 0 went back early
+2027-01-01T12:32:09.387498Z  INFO tequila_pc::render::hooks: PC renderer: files: 11024 handles in 11501 slots (420 whole, 82 that grow, 16675 loaded so far; 6254 given up), 0 times finer, 0 coarser, 0 changes open, 0 on their way; 1086 reads with 58 MiB (0 failed), 0 answered from the card (0 MiB not read); 364 MiB laid out in 30 ms; 17300 shown, 5.31 ms after their first bytes, 15 at the most; 0 came to nothing, 0 patched; 25 kept with 0 MiB, 0 let go; the processor looked into 4, took 0 beginnings; 1 objects; 0 stale; in the title's own memory 101: written 509 times, and 0 without a word; 268 read, 145 the same as before, 0 forgotten; 0 dynamic picture rechecks; 11049 textures there with 312 MiB in 9 heaps and 22 small ones (376 MiB, 63 free); 17300 made in 76 ms (0 failed); 485 lists copied 346 MiB in 23268 parts and 0 from older textures; 3 buffers for rows, 0 waits for room; 4 read back; 0 moved with 0 MiB, 0 heaps emptied so, 0 not; 0 MiB of heaps beside the card, 0 MiB moved out by Windows; VRAM Normal, 0 burst checks, 0 empty lists avoided, 0 extra jobs batched, 17011 allocation queries reused, 0 lists ahead of finer levels, 0 heaps made again after compaction, 0 times too much waited for a later frame, 2 small textures taken over from others and 8 MiB kept for more; cache totals in MiB: 0 charged after upload, 0 trimmed under pressure; 3048 loaded neighbours grouped, 0 reused after read
+2027-01-01T12:32:09.399836Z  INFO tequila_pc::render::hooks: PC renderer: materials' constants: 1109 blocks taken on 256 bytes, 0 for want of room on 16, 0 the spare piece; 132 of 65471 KiB in use, 132 at the most
+2027-01-01T12:32:09.412430Z  INFO tequila_pc::render::hooks: PC renderer: device: pace: a frame every 12.5ms (the engine asks for 16.667ms); 309 waits for an event, 5 of them over at once, 312 that only looked; slept 4280 ms in all; the engine has 4638 objects of memory in 6144 places; 55395 pipelines created, 0 of them in no list so far, 0 programs not in the pack
+2027-01-01T12:32:09.425204Z  INFO tequila_pc::render::hooks: PC renderer: the engine's allocators: graphics 0 of 216 free, 0 at the least; compute 216 of 216 free, 216 at the least; 0 stayed over a segment's end
+2027-01-01T12:32:09.437561Z  INFO tequila_pc::render::hooks: PC renderer: the engine's sizes: 315 pages of the frames' memory taken since the last line, in 0.3 ms (0 waited for, the longest 0.0 ms); the most of the frame heaps, in KiB: 2068 of 18432, 11 of 2560, 0 of 10240, 36 of 16384, 0 of 1024; they begin at 0x2241c7f0000..0x2241ebf0000, 0x2241fdf0000..0x224202f0000, 0x22420570020..0x22421970120, 0x224169f0000..0x224169f0000, 0x224179f0000..0x22417af0000
+2027-01-01T12:32:09.450139Z  INFO tequila_pc::render::hooks: PC renderer: the frames' data: 35 frames went to the card since the last line, begun 0.01 ms after the engine counted, in 0.69 ms each, the longest after 1.1 ms; 0 were not over when the heaps turned, 0 turns had to wait for one (0.0 ms)
+2027-01-01T12:32:09.462362Z  INFO tequila_pc::render::hooks: system: streamed memory: 544 of 8192 MiB in use, 684 at the most, 195 MiB more kept; since the last line 5433 lists out, 4362 back, 0 refused for the budget and 0 for want of room, 0 blocks came back before their data had arrived; pool_lock_max_us=0 commits=537 decommits=1; files: 87447 reads, 1528.1 MiB to 2199.6 MiB, 161 textures as they were kept, 25 streams unpacked before (254 MiB of them), 3481 buffers reused; 536 ms reading, 1106 ms unpacking, 78 ms the longest wait, 0 waiting, 0 tried again, 0 failed; 57570 textures kept, 0 new ones, 8137 MiB; urgent=26438 soon=0 background=0 urgent_queue_max_us=78079 soon_queue_max_us=0 background_queue_max_us=0 caller_wait_max_us=30700 prefetch_max_us=376 to_decode_max_us=78088 zlib_max_us=38031 bcpack_max_us=0 shield_high=0 shield_step=12 shield_limited=0 shield_failed=0; the heap for both processors has 1216 MiB, 3 blocks in two pieces of it
+2027-01-01T12:32:09.474880Z  INFO tequila_pc::render::hooks: sound: 0 voices begun, 0 now; 0 waves, 0 frames in 0 ms, 0 of them in the mixer, 0 rings dry, 0 frames bad; Opus 134 packets in 5 ms, 0 bad; reverb 0 blocks in 0 ms, 0 late, the longest 0.0 ms
+2027-01-01T12:32:09.500108Z  INFO tequila_pc::render::hooks: Reflex: 0 sleeps of the driver's before a tick, 0.0 ms each, the longest 0.0 ms; 34 presents with a tick's number, 284 with one of their own; 0 calls refused
+2027-01-01T12:32:09.512310Z  INFO tequila_pc::render::hooks: tick hold since the last line: 22 of 36 ticks held, 5.2 ms each, the longest 13.7 ms; 30 frames, 0 behind a present that stood, from the tick to the card being done 47.7 ms each; the most urgent submission early by -11.6 ms on average; the card without work in 30 frames, 15.58 ms per frame; needed 0.0 ms before the card is free, a frame every 0.0 ms; a picture off the world's time by 1.56 ms, 95th percentile 12.73; the card's time from one frame to the next off by 0.17 ms, 95th percentile 18.84
+2027-01-01T12:32:09.524940Z  INFO tequila_pc::render::hooks: Frame Warp: 0 pictures turned. Waits for a frame of the game's world.
+2027-01-01T12:32:09.587314Z  INFO tequila_pc::render::hooks: the world's objects there in full: 0 of 3000, at most 0 since the last line and 0 in all; things by name: 477 of 60000, at most 477
+2027-01-01T12:32:09.599803Z  INFO tequila_pc::render::frames: 64.9 fps, 15.4 ms a frame, the longest 154.5 ms; 2325 of 15277 MiB on the card, 1609 beside it (DXGI); WDDM 2325 MiB requested, 2325 resident, 0 demoted, 3686 local across all processes, 13881 allowed, 11556 free, cache pressure false
+2027-01-01T12:32:09.599818Z  INFO tequila_pc::render::frames: frame 60 took 154.5 ms and was over at 12:32:05.718840; meanwhile, all threads together: buffers 179.9 ms (129), mapping memory 137.7 ms (127), making memory for that 135.2 ms (245), asleep until the card was so far 14.3 ms (1), making the engine's textures 2.3 ms (3), handing the picture over 0.8 ms (1), making textures 0.8 ms (43)
+2027-01-01T12:32:09.599825Z  INFO tequila_pc::render::frames: frame 38 took 30.0 ms and was over at 12:32:05.214264; meanwhile, all threads together: memory from Windows 4.2 ms (2), making textures 1.9 ms (47), handing the picture over 0.9 ms (1), making the engine's textures 0.3 ms (1)
+2027-01-01T12:32:09.599844Z  INFO larp_gpu::host: times between presents over 325 frames: shortest 4.2 ms, median 16.5, 95th percentile 17.1, 99th 22.4, longest 154.5
+2027-01-01T12:32:09.599847Z  INFO larp_gpu::host: 64.9 fps, 15.4 ms/frame, 5 draws/frame
+2027-01-01T12:32:09.599848Z  INFO larp_gpu::host: card memory: the card's own in use 2325 MB of a budget of 15277 MB, the PC's shared with the card in use 1609 MB
+2027-01-01T12:32:09.600057Z  INFO tequila_pc::render::hooks: the engine's jobs written down: 0 of 1792, at most 0 when a frame began; waited for: 0 of 512, at most 0
+2027-01-01T12:32:09.612733Z  INFO tequila_pc::render::hooks: PC renderer: 329 frames, 7 s; 1 contexts, 0 panics; 0 of 329 frames did not count, as the card was not through with older lists (at most 0 in a row, 0 ms), 0 did without that
+2027-01-01T12:32:09.788301Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: left out from now on of tex7 4096x1 format 41, 16 KiB at 0x1608d0000 (64 copied, 1 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:09.788306Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: left out from now on of tex8 4096x1 format 41, 16 KiB at 0x1608e0000 (64 copied, 1 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:10.036632Z  INFO tequila_pc::engine::csm_tuning: csm_tuning: blocked dynamic half-res CSM shadow fallback (0x03282450) blocked_frames=60
+2027-01-01T12:32:10.086940Z  INFO tequila_pc::render::tickhold: hitch: the card was done with frame 359 100.0 ms after the one before, usual 12.5: it worked 4.8 and stood without work 95.2; the tick began 13.9 after the one before (the driver held it 0.0), took 96.5, waited 11.7 for the render thread, and 24.7 later the card was done
+2027-01-01T12:32:10.236640Z  INFO tequila_pc::render::textures_impl: PC renderer: pictures anew in frame 377: 172 MiB made, 0 given up, 0 freed; 2848 of 15277 MiB on the card, 1641 beside it (DXGI); WDDM 2848 MiB requested, 2848 resident, 0 demoted, 4209 local across all processes, 13882 allowed, 11033 free, cache pressure false
+2027-01-01T12:32:10.375873Z  INFO tequila_pc::engine::packed_bvh: packed BVH: 60 KiB discarded since startup
+2027-01-01T12:32:10.503549Z  INFO tequila_pc::achievements::pause: pause menu entries: a press is the game's: no page read
+2027-01-01T12:32:10.544430Z  INFO tequila_pc::engine::steady_reflections: ray tracing: an object at the edge of the reflections stays in them held=1
+2027-01-01T12:32:10.559700Z  INFO tequila_pc::engine::steady_reflections: ray tracing: an object at the edge of the reflections stays in them held=2
+2027-01-01T12:32:10.571005Z  INFO tequila_pc::engine::steady_reflections: ray tracing: an object at the edge of the reflections stays in them held=4
+2027-01-01T12:32:10.574416Z  INFO tequila_pc::render::tickhold: hitch: the card was done with frame 406 37.4 ms after the one before, usual 12.2: it worked 2.5 and stood without work 34.9; the tick began 14.0 after the one before (the driver held it 0.0), took 21.4, waited 12.6 for the render thread, and 23.3 later the card was done
+2027-01-01T12:32:10.584459Z  INFO tequila_pc::engine::steady_reflections: ray tracing: an object at the edge of the reflections stays in them held=8
+2027-01-01T12:32:10.634414Z  INFO tequila_pc::engine::steady_reflections: ray tracing: an object at the edge of the reflections stays in them held=16
+2027-01-01T12:32:10.722773Z  INFO tequila_pc::engine::steady_reflections: ray tracing: an object at the edge of the reflections stays in them held=32
+2027-01-01T12:32:10.990026Z  INFO tequila_pc::engine::steady_reflections: ray tracing: an object at the edge of the reflections stays in them held=64
+2027-01-01T12:32:11.234989Z  INFO tequila_pc::engine::steady_reflections: ray tracing: an object at the edge of the reflections stays in them held=128
+2027-01-01T12:32:11.573802Z  INFO tequila_pc::engine::steady_reflections: ray tracing: an object at the edge of the reflections stays in them held=256
+2027-01-01T12:32:11.587112Z  INFO tequila_pc::render::tickhold: hitch: the card was done with frame 488 50.2 ms after the one before, usual 12.5: it worked 2.9 and stood without work 47.3; the tick began 14.7 after the one before (the driver held it 0.0), took 39.8, waited 12.2 for the render thread, and 18.4 later the card was done
+2027-01-01T12:32:11.656569Z  INFO tequila_pc::engine::water_order: water order (on): 0 pass sets since start (0 records, 0 refused by the title): 0 appended at once, 0 held for their rotation, 0 replayed at it (0 of them late)
+  title's order kept: 0 before the first rotation, 0 with rotations stopped, 0 past 128 records, 0 with a set already waiting, 0 after the switch went off
+  waiting sets: 0 appended early, 0 after another rotation (expected 0), 0 dropped (expected 0)
+  unlocked count reads held to the locked one: 0, 0 of them would have read another count
+2027-01-01T12:32:11.900044Z  INFO tequila_pc::engine::steady_reflections: ray tracing: an object at the edge of the reflections stays in them held=512
+larp: first-chance exception 0xc0000005 at 0x0 (execute 0x0: nothing mapped there)
+  rax 0x0 rbx 0x0 rcx 0x223d4dd00b0 rdx 0x0 rsi 0x223d4e56750 rdi 0x0 rsp 0xf7acff9358 rbp 0x200
+  r8 0x200 r9 0x7ffe5000 r10 0x1 r11 0xf7acff9318 r12 0x7ff808e23780 r13 0x0 r14 0x0 r15 0x223d4dd00b0
+  #0  0x0
+  #1  gameoverlayrenderer64.dll+0x87129
+  #2  vise-menu.asi+0x337b23
+  #3  MFGUnlocker.dll+0x1937b7
+  #4  sl.dlss_g.dll+0x487ec
+  #5  sl.dlss_g.dll+0x49d9a
+  #6  sl.dlss_g.dll+0x442dd
+  #7  sl.dlss_g.dll+0x47b7d
+  #8  sl.dlss_g.dll+0x5458d
+  #9  sl.dlss_g.dll+0x54791
+  #10 sl.interposer.dll+0x2a8ef
+  #11 sl.interposer.dll+0x2a843
+  #12 tequila_native.dll+0x4ceae8
+  #13 tequila_native.dll+0xc572b0
+  #14 tequila_native.dll+0xc5183f
+  #15 tequila.exe+0x24824c7
+  #16 tequila.exe+0x2215eca
+  #17 tequila_native.dll+0x9b3f25
+  #18 KERNEL32.DLL+0x2dda7
+  #19 ntdll.dll+0xc9c6c
+2027-01-01T12:32:11.912784Z  INFO tequila_pc::engine::fast_startup::shaders: fast startup: released shaders.rpf reads=833
+2027-01-01T12:32:11.912794Z  INFO tequila_pc::engine::fast_startup::flight: fast startup: first load finished asked=true scenes=5 flight=true waits=2
+2027-01-01T12:32:11.913768Z ERROR tequila_pc::render::streamline: Streamline: [13-32-11][streamline][error][tid:9504][17s:754ms:169us]exception.cpp:73[writeMiniDump] Exception detected - thread 9504 - creating mini-dump 'C:\ProgramData/NVIDIA/Streamline/tequila/1798806731912810/sl-sha-b742680bf.dmp'
+2027-01-01T12:32:12.162336Z  WARN tequila_pc::render::screen: PC renderer: not shown: a present: Operation aborted (0x80004004)
+2027-01-01T12:32:12.186959Z  INFO tequila_pc::system::skip: films: one of 1920x1080 with 824 pictures is played
+2027-01-01T12:32:12.203252Z  INFO tequila_pc::engine::wide_clear: projected decals: 1 of 1 frames had none, and their target was not looked through; it was not cleared again 0 times (said at 1, 2, 4, 8, ...)
+2027-01-01T12:32:12.209853Z  WARN tequila_pc::render::recorder: PC renderer: something is not drawn as the engine wants it (counted from here on) why="constants that are read past their end"
+2027-01-01T12:32:12.209871Z  INFO tequila_pc::render::recorder: PC renderer: for example what="32 bytes at 0x28539f200, read up to 36" why="constants that are read past their end"
+2027-01-01T12:32:12.209883Z  INFO tequila_pc::render::recorder: PC renderer: for example what="32 bytes at 0x28539f100, read up to 36" why="constants that are read past their end"
+2027-01-01T12:32:12.209887Z  INFO tequila_pc::render::recorder: PC renderer: for example what="32 bytes at 0x28539f000, read up to 36" why="constants that are read past their end"
+2027-01-01T12:32:12.209894Z  INFO tequila_pc::render::recorder: PC renderer: for example what="32 bytes at 0x28539ef00, read up to 36" why="constants that are read past their end"
+2027-01-01T12:32:12.209902Z  INFO tequila_pc::render::recorder: PC renderer: for example what="32 bytes at 0x28539ee00, read up to 36" why="constants that are read past their end"
+2027-01-01T12:32:12.209957Z  INFO tequila_pc::render::recorder: PC renderer: for example what="32 bytes at 0x28539ed00, read up to 36" why="constants that are read past their end"
+2027-01-01T12:32:12.243014Z  INFO tequila_pc::render::recorder::structures: PC renderer: async ray builds off (LARP_PC_RT_ASYNC_BUILD, fallback LARP_T4_P78_BUILDS)
+2027-01-01T12:32:12.263684Z  INFO dlss_state: dlss/rr state reason="eval_switch" rr_asked=true rr_offered=true rr_on=true rr_no_room=false rr_forced=false rr_backoff=false raw_armed=true raw_backoff=false firefly_bias_fix=true sr_asked_preset=K rr_asked_preset=F active_preset=F active_rr=true
+2027-01-01T12:32:12.263688Z  INFO tequila_pc::render::rr: Ray Reconstruction: makes the pictures now
+2027-01-01T12:32:12.263724Z  INFO tequila_pc::render::sharpen: sharpening: RCAS at 0.6 on a picture of light, 1920x1080
+2027-01-01T12:32:12.264587Z  INFO tequila_pc::render::generate: copies of a frame's depth and movement (4-slot ring): [CopyShape { width: 1280, height: 720, format: 19, mips: 1, depth_stencil: true }, CopyShape { width: 1280, height: 720, format: 34, mips: 1, depth_stencil: false }]
+2027-01-01T12:32:12.287670Z  INFO tequila_pc::render::submit::warm: PC renderer: a call that hands lists over took 13.4 ms (27 lists, queue 0): 0.0 of it before the driver had them; of the 13.4 ms up to its end the thread was running for 5.2; since the call before 0 heaps for buffers made and 0 gone, 2.1 ms of making the files' textures, 293.7 ms of the engine's; while it lasted 0 heaps for buffers made and 0 gone, 0.0 ms of making the files' textures, 1.2 ms of the engine's
+2027-01-01T12:32:12.296358Z  INFO tequila_pc::render::submit::warm: PC renderer: a call that hands lists over took 6.2 ms (32 lists, queue 0): 0.0 of it before the driver had them; of the 6.2 ms up to its end the thread was running for 2.5; since the call before 0 heaps for buffers made and 0 gone, 0.0 ms of making the files' textures, 2.9 ms of the engine's; while it lasted 0 heaps for buffers made and 0 gone, 0.0 ms of making the files' textures, 0.2 ms of the engine's
+2027-01-01T12:32:12.328497Z  INFO tequila_pc::render::raw: Max Ray Tracing: the rays go to Ray Reconstruction as they came n=1
+2027-01-01T12:32:12.348786Z  INFO tequila_pc::render::smooth: fog and smoke: filtered
+2027-01-01T12:32:12.390181Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex36 64x320 format 41, 80 KiB at 0x161cf0000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:12.390188Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex35 64x150 format 29, 37 KiB at 0x161cd0000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:12.390193Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex34 64x128 format 28, 32 KiB at 0x161ce0000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:12.390245Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex311 256x256 format 41, 256 KiB at 0x18d300000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x1fe2eca
+2027-01-01T12:32:12.390253Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex351 128x128 format 36, 64 KiB at 0x18c6d0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390258Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex302 256x256 format 41, 256 KiB at 0x18d2c0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x1fe2eca
+2027-01-01T12:32:12.390261Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex353 64x64 format 16, 32 KiB at 0x18c720000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390268Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex373 256x256 format 41, 256 KiB at 0x11e4a0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390274Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex287 256x256 format 41, 256 KiB at 0x18d280000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x1fe2eca
+2027-01-01T12:32:12.390283Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex344 1x1 format 42, 0 KiB at 0x18c3c0000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:12.390287Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex316 256x256 format 41, 256 KiB at 0x18d200000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x1fe2eca
+2027-01-01T12:32:12.390293Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex304 256x256 format 41, 256 KiB at 0x18d080000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x1fe2eca
+2027-01-01T12:32:12.390343Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex345 256x256 format 16, 512 KiB at 0x18bf00000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:12.390352Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex352 4096x64 format 62, 256 KiB at 0x18c730000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390357Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex348 256x256 format 41, 256 KiB at 0x18bec0000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:12.390364Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex346 256x256 format 41, 256 KiB at 0x18bf80000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:12.390368Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex335 1x1 format 42, 0 KiB at 0x18cd50000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:12.390374Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex308 256x256 format 41, 256 KiB at 0x18d1c0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x1fe2eca
+2027-01-01T12:32:12.390381Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex379 256x256 format 41, 256 KiB at 0x11e660000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390388Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex378 256x256 format 16, 512 KiB at 0x11e5d0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390395Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex323 256x256 format 41, 256 KiB at 0x18d240000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x1fe2eca
+2027-01-01T12:32:12.390399Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex347 256x256 format 41, 256 KiB at 0x18bfc0000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:12.390404Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex359 64x64 format 16, 32 KiB at 0x18c7c0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390411Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex340 512x512 format 41, 1024 KiB at 0x18cb50000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:12.390418Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex357 4096x64 format 57, 512 KiB at 0x18c7d0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390424Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex290 256x256 format 41, 256 KiB at 0x18d3c0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x1fe2eca
+2027-01-01T12:32:12.390429Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex211 256x256 format 54, 128 KiB at 0x18d400000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x1fe2eca
+2027-01-01T12:32:12.390434Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex313 256x256 format 41, 256 KiB at 0x18d0c0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x1fe2eca
+2027-01-01T12:32:12.390441Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex320 256x256 format 41, 256 KiB at 0x18d100000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x1fe2eca
+2027-01-01T12:32:12.390446Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex342 512x512 format 41, 1024 KiB at 0x18cc50000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:12.390466Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex383 256x256 format 16, 512 KiB at 0x11e790000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390473Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex376 256x256 format 41, 256 KiB at 0x11e580000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390476Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex356 64x64 format 16, 32 KiB at 0x18c770000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390482Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex294 256x256 format 41, 256 KiB at 0x18d040000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x1fe2eca
+2027-01-01T12:32:12.390487Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex371 256x256 format 16, 512 KiB at 0x11e870000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390493Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex298 256x256 format 41, 256 KiB at 0x18d180000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x1fe2eca
+2027-01-01T12:32:12.390500Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex343 512x512 format 41, 1024 KiB at 0x18c850000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:12.390503Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex326 256x256 format 41, 256 KiB at 0x18d380000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x1fe2eca
+2027-01-01T12:32:12.390510Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex369 256x256 format 41, 256 KiB at 0x11e820000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390515Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex380 256x256 format 16, 512 KiB at 0x11e6b0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390521Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex283 256x256 format 41, 256 KiB at 0x18d140000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x1fe2eca
+2027-01-01T12:32:12.390526Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex318 256x256 format 41, 256 KiB at 0x18d340000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x1fe2eca
+2027-01-01T12:32:12.390531Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex349 2048x128 format 62, 256 KiB at 0x18c6e0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390534Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex381 256x256 format 41, 256 KiB at 0x11e740000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390541Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex338 512x512 format 16, 2048 KiB at 0x18c950000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:12.390546Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex355 4096x64 format 62, 256 KiB at 0x18c780000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390551Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex375 256x256 format 16, 512 KiB at 0x11e4f0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.390555Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex393 1x1 format 2, 0 KiB at 0x160b00000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:12.390585Z  INFO tequila_pc::render::textures_impl: PC renderer: pictures anew in frame 505: 1112 MiB made, 66 given up, 0 freed; 6724 of 15277 MiB on the card, 1781 beside it (DXGI); WDDM 6724 MiB requested, 6724 resident, 0 demoted, 8091 local across all processes, 13876 allowed, 7151 free, cache pressure false
+2027-01-01T12:32:12.390984Z  INFO tequila_pc::render::frames: loading: first world frame thread=11352 frame=505 presented=503 queue_ms=355 draw_wait_ms=0 texture_wait_ms=1 heap_ms=153 awake_sent=974 awake_busy=10
+2027-01-01T12:32:12.390991Z  INFO tequila_pc::render::objects: loading: engine queue waits before first world frame thread=11352 calls=519 total_ms=355 already_sent_ms=1 longest_us=234234
+2027-01-01T12:32:12.391000Z  INFO tequila_pc::render::cardawake: behind a black screen: the card has counted 974 times so far, since the last one for 714.5 ms, 2.06 ms the longest
+2027-01-01T12:32:12.395974Z  INFO tequila_pc::engine::view_log: view: go repro -4920.91 -3431.44 1.92 - | camera -4922.23 -3432.14 3.62 -8.0 -77.7 37.3 | clock 00:08 | weather 0x36a83d84
+2027-01-01T12:32:12.404193Z  INFO tequila_pc::render::submit::warm: PC renderer: a call that hands lists over took 17.4 ms (71 lists, queue 0): 0.0 of it before the driver had them; of the 17.4 ms up to its end the thread was running for 8.4; since the call before 0 heaps for buffers made and 0 gone, 0.0 ms of making the files' textures, 54.7 ms of the engine's; while it lasted 0 heaps for buffers made and 0 gone, 0.1 ms of making the files' textures, 0.0 ms of the engine's
+2027-01-01T12:32:12.404404Z  INFO tequila_pc::render::streamline: Streamline: waiting for 3 seconds of steady world frames before generating pictures
+2027-01-01T12:32:12.404922Z  INFO tequila_pc::engine::weather: weather: 00:08 starts with clear (#90), by the schedule; summer 1, day 53 of 54
+2027-01-01T12:32:12.408745Z ERROR tequila_pc::render::streamline: Streamline: [13-32-12][streamline][error][tid:9504][18s:249ms:137us]exception.cpp:73[writeMiniDump] Exception detected - thread 9504 - creating mini-dump 'C:\ProgramData/NVIDIA/Streamline/tequila/1798806732405333/sl-sha-b742680bf.dmp'
+2027-01-01T12:32:12.414455Z  INFO tequila_pc::engine::wide_clear: projected decals: 2 of 2 frames had none, and their target was not looked through; it was not cleared again 1 times (said at 1, 2, 4, 8, ...)
+2027-01-01T12:32:12.431336Z  INFO tequila_sound::scheduling: sound: the mixer's thread is under Windows' Pro Audio
+2027-01-01T12:32:12.438700Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex583 4096x64 format 62, 256 KiB at 0x18c480000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.438708Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex574 2048x128 format 62, 256 KiB at 0x18c3e0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.438720Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex581 64x64 format 16, 32 KiB at 0x18c420000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.438724Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex585 64x64 format 16, 32 KiB at 0x18c470000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.438732Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex586 4096x64 format 57, 512 KiB at 0x18c4d0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.438738Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex577 128x128 format 36, 64 KiB at 0x18c3d0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.438744Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex591 64x64 format 16, 32 KiB at 0x18c4c0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.438750Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex578 4096x64 format 62, 256 KiB at 0x18c430000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.438755Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex605 1x1 format 2, 0 KiB at 0x160af0000 (1 copied, 0 left out): nobody asked for its address so far, and unless somebody does only the first 64 copies are made
+2027-01-01T12:32:12.438780Z  INFO tequila_pc::render::textures_impl: PC renderer: pictures anew in frame 506: 64 MiB made, 0 given up, 0 freed; 6851 of 15277 MiB on the card, 1800 beside it (DXGI); WDDM 6724 MiB requested, 6724 resident, 0 demoted, 8091 local across all processes, 13876 allowed, 7151 free, cache pressure false
+2027-01-01T12:32:12.641290Z ERROR tequila_pc::render::streamline: Streamline: [13-32-12][streamline][error][tid:9504][18s:481ms:687us]exception.cpp:73[writeMiniDump] Exception detected - thread 9504 - creating mini-dump 'C:\ProgramData/NVIDIA/Streamline/tequila/1798806732640338/sl-sha-b742680bf.dmp'
+2027-01-01T12:32:12.641599Z  INFO tequila_pc::render::long_noise: PC renderer: the engine's noise counts 64 pictures, not 8
+2027-01-01T12:32:12.654644Z  INFO tequila_pc::system::saves: saves: Player: 2 parts, 2308 bytes, after 13 ms: Ok(())
+2027-01-01T12:32:12.669334Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex627 64x64 format 16, 32 KiB at 0x18c5f0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.669349Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex626 4096x64 format 62, 256 KiB at 0x18c600000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.669355Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex628 4096x64 format 57, 512 KiB at 0x18c650000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.669363Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex621 2048x128 format 62, 256 KiB at 0x18c560000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.669369Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex629 64x64 format 16, 32 KiB at 0x18c640000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.669378Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex622 128x128 format 36, 64 KiB at 0x18c550000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.669389Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex625 64x64 format 16, 32 KiB at 0x18c5a0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.669397Z  INFO tequila_pc::render::textures_impl: PC renderer: rows for the title's processor: the first copy of tex624 4096x64 format 62, 256 KiB at 0x18c5b0000 (1 copied, 0 left out): its address was asked for at title+0x4fd2995 < 0x4fd2949 < 0x2913480
+2027-01-01T12:32:12.878836Z ERROR tequila_pc::render::streamline: Streamline: [13-32-12][streamline][error][tid:9504][18s:719ms:220us]exception.cpp:73[writeMiniDump] Exception detected - thread 9504 - creating mini-dump 'C:\ProgramData/NVIDIA/Streamline/tequila/1798806732877832/sl-sha-b742680bf.dmp'
+2027-01-01T12:32:12.886740Z  INFO tequila_pc::engine::wide_clear: projected decals: 4 of 4 frames had none, and their target was not looked through; it was not cleared again 3 times (said at 1, 2, 4, 8, ...)
+2027-01-01T12:32:13.120051Z ERROR tequila_pc::render::streamline: Streamline: [13-32-13][streamline][error][tid:9504][18s:960ms:446us]exception.cpp:73[writeMiniDump] Exception detected - thread 9504 - creating mini-dump 'C:\ProgramData/NVIDIA/Streamline/tequila/1798806733118103/sl-sha-b742680bf.dmp'
+2027-01-01T12:32:13.131104Z  INFO tequila_pc::engine::audio_cmd_ring: audio_cmd_ring: submits=162 consumed=162 immediate_stamp0=0 frame_waits=163 frame_waits_over_100us=0 frame_max_wait_us=3 frame_total_wait_us=88 other_waits=0 other_waits_over_100us=0 other_max_wait_us=0 other_total_wait_us=0 two_slot_would_wait=3 peak_inflight=3 other_submits=691 other_consumed=691 commands=96368 attach_refusals=0 entry_mismatch_fallbacks=0 at=5s
+2027-01-01T12:32:13.348886Z ERROR tequila_pc::render::streamline: Streamline: [13-32-13][streamline][error][tid:9504][19s:189ms:277us]exception.cpp:73[writeMiniDump] Exception detected - thread 9504 - creating mini-dump 'C:\ProgramData/NVIDIA/Streamline/tequila/1798806733347627/sl-sha-b742680bf.dmp'
+2027-01-01T12:32:13.581368Z ERROR tequila_pc::render::streamline: Streamline: [13-32-13][streamline][error][tid:9504][19s:421ms:763us]exception.cpp:73[writeMiniDump] Exception detected - thread 9504 - creating mini-dump 'C:\ProgramData/NVIDIA/Streamline/tequila/1798806733579659/sl-sha-b742680bf.dmp'
+2027-01-01T12:32:13.812807Z ERROR tequila_pc::render::streamline: Streamline: [13-32-13][streamline][error][tid:9504][19s:653ms:154us]exception.cpp:73[writeMiniDump] Exception detected - thread 9504 - creating mini-dump 'C:\ProgramData/NVIDIA/Streamline/tequila/1798806733811079/sl-sha-b742680bf.dmp'
+2027-01-01T12:32:13.814979Z  INFO tequila_pc::engine::wide_clear: projected decals: 8 of 8 frames had none, and their target was not looked through; it was not cleared again 7 times (said at 1, 2, 4, 8, ...)
+2027-01-01T12:32:14.041751Z  WARN tequila_pc::render::streamline: Streamline: left alone until the next start: 8 frames in a row were not shown; DLSS's generated pictures are made through NGX, and Reflex is the driver's own
+2027-01-01T12:32:14.041790Z  INFO tequila_pc::render::reflex: Reflex: low latency mode on, with boost; we hold the ticks; the card's clocks are kept up while next to nothing is drawn
+2027-01-01T12:32:14.058617Z ERROR tequila_pc::render::streamline: Streamline: [13-32-14][streamline][error][tid:9504][19s:899ms:019us]exception.cpp:73[writeMiniDump] Exception detected - thread 9504 - creating mini-dump 'C:\ProgramData/NVIDIA/Streamline/tequila/1798806734057595/sl-sha-b742680bf.dmp'
+2027-01-01T12:32:14.278675Z  INFO tequila_pc::render::busy: threads over 503 frames (30.0 ms each), by their share of one processor (near 100%: works all the time; far below: waits, or gets no processor when the PC is full): 15076 (no name, began in tequila.exe) 21% (22% of it in Windows), 7768 "pipelines 11" 19% (15% of it in Windows), 9504 (no name, began in tequila_native.dll) 18% (57% of it in Windows), 6380 "pipelines 6" 18% (14% of it in Windows), 4468 "pipelines 9" 18% (15% of it in Windows), 468 "pipelines 5" 18% (7% of it in Windows), 19432 "pipelines 7" 17% (19% of it in Windows), 9164 "pipelines 10" 17% (12% of it in Windows), 18916 "pipelines 0" 17% (14% of it in Windows), 10112 "pipelines 1" 17% (6% of it in Windows), 16880 "pipelines 4" 16% (10% of it in Windows), 18424 "pipelines 8" 15% (9% of it in Windows); 5 more over 10%; load of all processors: this process 28%, the PC 37%; per frame 7434 page faults, 9.32 MB read
+2027-01-01T12:32:14.290965Z  WARN tequila_pc::render::streamline: Streamline: [13-32-14][streamline][warn][tid:9504][20s:131ms:380us]dxgiSwapchain.cpp:225[Release] We are releasing the SL SwapChain, but the native swap chain still has refcount 1
+2027-01-01T12:32:14.312944Z  INFO tequila_pc::render::screen: PC renderer: the window has a queue of its own
+2027-01-01T12:32:14.323399Z  WARN tequila_pc::render::screen: PC renderer: HWND swap chain unavailable (Access is denied. (0x80070005)), presenting through DirectComposition
+2027-01-01T12:32:14.323425Z  INFO tequila_pc::render::screen: PC renderer: the window shows 1920x1080 of format 28
+2027-01-01T12:32:14.324671Z  INFO tequila_pc::render::reflex: Reflex: low latency mode on, with boost; we hold the ticks
+larp: first-chance exception 0xc0000005 at 0x0 (execute 0x0: nothing mapped there)
+  rax 0x0 rbx 0x0 rcx 0x2242fa73960 rdx 0x0 rsi 0x225954b9640 rdi 0x0 rsp 0xf7acffb348 rbp 0x0
+  r8 0x0 r9 0x7ffe5000 r10 0x1 r11 0xf7acffb308 r12 0x7ff808e23780 r13 0xf7acffd98c r14 0x0 r15 0x2242fa73960
+  #0  0x0
+  #1  gameoverlayrenderer64.dll+0x87129
+  #2  vise-menu.asi+0x337b6b
+  #3  tequila_native.dll+0x4ceae8
+  #4  tequila_native.dll+0xc572b0
+  #5  tequila_native.dll+0xc5183f
+  #6  tequila.exe+0x24824c7
+  #7  tequila.exe+0x2215eca
+  #8  tequila_native.dll+0x9b3f25
+  #9  KERNEL32.DLL+0x2dda7
+  #10 ntdll.dll+0xc9c6c
+larp: unhandled exception 0xc0000005 at 0x0 (execute 0x0: nothing mapped there)
+  rax 0x0 rbx 0x0 rcx 0x2242fa73960 rdx 0x0 rsi 0x225954b9640 rdi 0x0 rsp 0xf7acffb348 rbp 0x0
+  r8 0x0 r9 0x7ffe5000 r10 0x1 r11 0xf7acffb308 r12 0x7ff808e23780 r13 0xf7acffd98c r14 0x0 r15 0x2242fa73960
+  #0  0x0
+  #1  gameoverlayrenderer64.dll+0x87129
+  #2  vise-menu.asi+0x337b6b
+  #3  tequila_native.dll+0x4ceae8
+  #4  tequila_native.dll+0xc572b0
+  #5  tequila_native.dll+0xc5183f
+  #6  tequila.exe+0x24824c7
+  #7  tequila.exe+0x2215eca
+  #8  tequila_native.dll+0x9b3f25
+  #9  KERNEL32.DLL+0x2dda7
+  #10 ntdll.dll+0xc9c6c
+  at rcx: 0x0 0x82b8d6c6eb1ad09 [dxgi.dll+0xd32a0] dxgi.dll+0xd3148 dxgi.dll+0xd3120 0x0 0x0 0x0 0x7fff00000001 0x2
+  at rsi: 0x0 0x8728fecbfb1aedb [gameoverlayrenderer64.dll+0x114388] 0x0 0x1 0x1 0x3d4268aa 0x0 0x524d0000524d 0x524d
+  at r9: - - [0x1] 0x8bb41d90823586 0x0 0x0 0x0 0x0 0x0 0x0
+  at r11: 0x0 0x220eb8ef0e0 [0x2242fa73960] 0x0 0xf7acffd98c gameoverlayrenderer64.dll+0x153780 0x0 0x225954b9640 0x0 0x0
+  at r13: 0x220ae725498 0x0 [0x1c00000000] 0x0 0xbf70622060000000 0x0 0x101010000000000 0x1010101010199d2 0x220ae725018 0x101010100020190
+2027-01-01T12:32:14.552787Z  INFO tequila_pc::render::files: PC renderer: a file's texture: 0x169fb00000: Some(Desc { dimension: Tex2d, width: 960, height: 544, depth: 1, mips: 1, element_bytes: 1, block: 1, samples: 1, swizzle: Swizzle(0) }) what="a texture in memory the title wrote without a word"
+2027-01-01T12:32:14.552831Z  INFO tequila_pc::render::files: PC renderer: a file's texture: 0x16a1000000: Some(Desc { dimension: Tex2d, width: 960, height: 544, depth: 1, mips: 1, element_bytes: 1, block: 1, samples: 1, swizzle: Swizzle(0) }) what="a texture in memory the title wrote without a word"

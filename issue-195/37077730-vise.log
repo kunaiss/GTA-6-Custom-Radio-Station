@@ -1,0 +1,299 @@
+[INFO] vise_core bootstrap started; version=1.2.6; root=G:\Game Files\GTA6\tequila-stable\native
+[INFO] loaded config from 'vise.ini': tick_hz=60 game_tick=frame enable_plugin_watch=false poll_interval_ms=25 log_level=INFO enable_luau_watch=true enable_overlay=true overlay_defer_until_ready=true overlay_init_delay_ms=2000 frame_gen_compat=auto game_input_fallback=auto update_reminder=true profiles_dir='profiles' plugins_dir='plugins' scripts_dir='scripts'
+[INFO] language: en (setting=auto, menu=none, os=en)
+[INFO] loaded native map build='1.0.2.1' entries=6829 from 'natives.1.0.2.1.json'
+[INFO] loaded profile build='1.0.2.1' executable='game_scarlett_master.exe' image_size=184995840 coff_timestamp=0x6AF783D4 from '1.0.2.1.json'
+[INFO] native map catalog load complete: files=1, entries=6829
+[STAGE] bootstrap
+[STAGE] waiting-for-game-image
+[INFO] matched target image: build='1.0.2.1' executable='game_scarlett_master.exe' base=0x00007FF7C1A00000 image_size=184995840 coff_timestamp=0x6AF783D4
+[STAGE] image-matched
+[INFO] game ui: archive factory hooks installed
+[INFO] modshop: startup PSO hooks idle (status=idle, no declarative mods queued)
+[INFO] vehicle durability: 1.0.2.1 sites verified (hooks lazy until opt-in)
+[INFO] timecycle: 1.0.2.1 image verified (status=ready, hook lazy until opt-in)
+[INFO] weapon tuning: 1.0.2.1 catalog bound
+[INFO] plugin 'vise-textures.asi' started before the game
+[STAGE] early-plugins
+[INFO] VISE::_SET_UPDATE_REMINDER ready
+[INFO] phone comms: notifications, sms, and calls registered
+[INFO] live native handler verification: verified=6829, skipped=0
+[INFO] profile code patterns searched 95 MiB of code (1 readable runs) in 574 ms
+[INFO] save blob: waiting for the runner's own save functions
+[INFO] vehicle search guard installed (a vehicle without all its parts counts as one that does not fit)
+[INFO] IS_PED_ON_FOOT component guard installed
+[INFO] VISE::_SHOW_HINT ready (the game's hint box; found by the profile's code patterns)
+[INFO] VISE::_SET_INTERACTION_PROMPT_TEXT ready (found by the profile's code patterns)
+[INFO] VISE::_SET_TEXT_LABEL and VISE::_CLEAR_TEXT_LABEL ready (found by the profile's code patterns), 1024 overrides, 256 KiB word store
+[INFO] VISE::_ADD_TEXT_MESSAGE ready (found by the profile's code patterns)
+[INFO] VISE::_LOAD_OUTFIT_COLLECTION ready (found by the profile's code patterns)
+[INFO] VISE::_REQUEST_MODEL_OUTFIT ready (found by the profile's code patterns)
+[INFO] VISE::_GET_OUTFIT_COLLECTION_ITEM ready (found by the profile's code patterns)
+[INFO] VISE::_CREATE_VEHICLE ready (found by the profile's code patterns)
+[INFO] VISE::_SET_TIMECYCLE_VAR_OVERRIDE, VISE::_CLEAR_TIMECYCLE_VAR_OVERRIDE and VISE::_GET_TIMECYCLE_VAR ready (found by the profile's code patterns)
+[INFO] VISE::_CREATE_PED ready (PED::_CREATE_PED_OUTFIT)
+[INFO] VISE::_CREATE_OBJECT ready (OBJECT::CREATE_OBJECT_NO_OFFSET)
+[INFO] VISE::_GIVE_ITEM_TO_PED ready (WEAPON::_GIVE_WEAPON_TO_PED_WITH_OPTIONS)
+[INFO] VISE::_CREATE_*_TRACKED / _CREATE_RESULT / _CREATE_RELEASE ready
+[INFO] VISE::_*_VEHICLE_PART_PARAM* / _GET_VEHICLE_PART_* / _GET_VEHICLE_PARAM_* ready
+[INFO] VISE::_*_VEHICLE_HANDLING* / _GET_VEHICLE_MOD_KIT_* ready
+[INFO] VISE::_*_VEHICLE_PLATE_TEXT / _GET_PAINT_* / _GET_VEHICLE_PRESET_* / _GET_VEHICLE_LIGHT_GROUP_* ready
+[INFO] VISE::_POOL_GET_CAPACITY / _POOL_GET_COUNT / _POOL_SNAPSHOT* / _POOL_FIND_NEAREST / _POOL_COUNT_IN_RADIUS ready
+[INFO] VISE::_WEATHER_* / _WIND_*_DIRECTION_OVERRIDE / _CLOCK_*_MS_PER_MINUTE ready
+[INFO] VISE::_LAW_GET_PED_STATE / _LAW_GET_PED_FLAGS / _LAW_SET_PED_FLAG / _LAW_GET_MAX_WANTED / _LAW_GET_THREAT_STATE / _LAW_GET_PED_INCIDENT_ID ready
+[INFO] VISE::_DOOR_GET_COUNT / _DOOR_SNAPSHOT* / _DOOR_GET_INFO / _DOOR_GET_POS / _DOOR_FIND_NEAREST ready
+[INFO] shop catalog: 1.0.2.1 prologues verified
+[INFO] item catalog: watching 1.0.2.1 wheel singletons
+[INFO] weapon catalog: watching 1.0.2.1 weapon and weaponspec singletons
+[INFO] VISE::_PED_BONE_* pose natives ready
+[INFO] VISE::_WEAPON_INFO_* natives ready
+[INFO] VISE::_SHOW_OBJECTIVE and VISE::_CLEAR_OBJECTIVE ready (found by the profile's code patterns)
+[INFO] VISE::_START_GPS_ROUTE ready
+[INFO] VISE::_START_GPS_ROUTE_TO_BLIP ready
+[INFO] VISE::_SET_ENTITY_CAN_BREAK ready
+[INFO] VISE::_ADD_CASH ready
+[INFO] VISE::_GET_BANK_BALANCE ready
+[INFO] VISE::_LX_BANK ready
+[INFO] VISE::_BANK_CREDIT ready
+[INFO] VISE::_BANK_ROOM ready
+[INFO] VISE::_BANK_DEBIT ready
+[INFO] VISE::_SHOW_SUBTITLE and VISE::_CLEAR_SUBTITLE ready (1.0.2.1 SubtitleData verified)
+[INFO] VISE::_SOCIAL_* ready (catalog matched, feed writer unverified)
+[INFO] VISE::_WARDROBE_ITEM_COUNT / _GET_ITEM / _HAS_ITEM / _ADD_ITEM ready
+[INFO] VISE::_ITEM_INFO_ADD / _WARDROBE_GRANT / _WARDROBE_SLOT_OF / _ITEM_SET_ADD_LIKE / _ITEM_SET_ADD_SECTION / _TEXT_SET / _ITEM_SET_NAME ready
+[INFO] VISE::_ITEM_COST_SET / _ITEM_COST_CLEAR / _STORE_ITEM_ADD / _ITEM_SET_ADD_TO_NODE / _STORE_ITEM_INFO ready
+[INFO] VISE::_VEHICLE_KIT_ADD ready
+[INFO] VISE::_STORE_RACKS_WATCH / _STORE_COUNTER_OPEN ready
+[STAGE] native-discovery
+[INFO] live native discovery complete: named=6829, pdata_total=6820, total_registered=6989
+[STAGE] game-ui-hooks
+[INFO] game ui: text lookup hook installed (entry preserved)
+[INFO] game ui: alert button hook installed
+[INFO] game ui: alert tick hook installed
+[INFO] game ui pages: ready (text and button hooks installed)
+[INFO] game ui pause rows: ready (four detours installed)
+[INFO] game ui pause rows: ready
+[INFO] game ui settings rows: ready (two detours installed)
+[INFO] game ui settings rows: ready
+[INFO] game ui settings pages: ready (eight detours installed)
+[INFO] game ui settings pages: ready
+[INFO] game ui: picture asset override and image gates installed
+[INFO] game ui picture override: ready
+[INFO] game ui: radio station parser hook installed
+[INFO] game ui radio: ready
+[INFO] game ui: phone home and grid hooks installed
+[INFO] game ui: phone flow hook installed
+[INFO] game ui: phone item source hook installed
+[INFO] game ui phone: ready
+[INFO] game ui phone: page turns keep the column (focus pick hook installed)
+[INFO] game ui: map style search and style set test hooks installed
+[INFO] game ui map styles: ready
+[INFO] game ui: map sprite hooks installed (lookup=1 list=1 sizing=1)
+[INFO] game ui map sprites: ready
+[INFO] game ui: map filter row hooks installed (colour=1)
+[INFO] game ui address table: hud verified=15 missing=0; pause verified=7 of 7; settings verified=7 of 7 (no game call is made until every required byte matches); ready=yes
+[INFO] native registry attached to core (count=6989)
+[INFO] script ticks wait for a game script with a resource container (check at 0x00007FF7C2454D90, rva=0x00A54D90, found by the profile's code pattern)
+[INFO] script-thread inline hook installed at 0x00007FF7C57E2550 (rva=0x03DE2550, patch_len=19)
+[INFO] VISE::_IS_MISSION_ACTIVE ready
+[INFO] VISE::_FLOW_RUN ready
+[INFO] VISE::_FLOW_STATUS ready
+[WARN] VISE::_STORY_SAVE_WRITE_COUNT unavailable (story save tracking is inactive)
+[INFO] VISE::_FLOW_IS_RUNNING ready
+[INFO] VISE::_FLOW_ACTIVE_COUNT ready
+[INFO] VISE::_FLOW_ACTIVE_NODE ready
+[INFO] VISE::_FLOW_REFRESH ready
+[INFO] VISE::_FLOW_PASS_NODE ready
+[INFO] VISE::_FLOW_POST_NODE ready
+[INFO] game ui map rows: ready
+[INFO] game ui surfaces: hud=ready (types 0,1,3,4,6,7,8,11,12; verified 15 of 15); prompt=ready (verified 2 of 2); groups=prompts; pictures=ready (verified 10 of 10, override=ready); text=ready; pages=ready (verified 6 of 6); radio=ready (verified 2 of 2); phone=ready (verified 14 of 14); phone_app_events=ready; phone_contacts=ready; phone_call_screen=ready; phone_grid_v1=ready; map=ready (verified 24 of 24); map_sprites=ready (verified 17 of 17); map_rows=ready (verified 24 of 24); pause/settings=ready
+[INFO] attached ViceHook compatibility bridge from 'G:\Game Files\GTA6\tequila-stable\native\ViceHook.dll'
+[STAGE] package-scan
+[STAGE] plugin-load
+[INFO] custom-radio: session started
+[INFO] custom-radio: GTA6 Custom Radio 2.1.0, game started by G:\Game Files\GTA6\tequila-stable\native\tequila.exe
+[INFO] vise: VISE 1.2.6 (vise_core.dll 1.2.6, vise-bundle.json 1.2.6) in G:\Game Files\GTA6\tequila-stable\native
+[INFO] vise: its plugins here: vise-luau 1.2.6, vise-menu 1.2.6, vise-mnk 1.2.6, vise-textures 1.2.6, vise-vfs 1.2.6
+[INFO] vise: picture site asset (game+4037A10): 41 56 56 57 53 48 83 EC 58 48 89 CF 4C 89 C1 4D 89 CE E9 D9 
+[INFO] vise: picture site ready (game+13B8A20): 41 57 41 56 41 55 41 54 56 57 53 48 83 EC 30 4C 8B 79 08 8B 
+[INFO] vise: picture site size (game+15BE960): 56 48 83 EC 20 48 C7 01 00 00 00 00 48 85 D2 74 55 E9 8A 16 
+[INFO] custom-radio: language=en (configured auto)
+[INFO] custom-radio: Spotify levels (call 15, dialogue 25, cutscene 20)
+[INFO] custom-radio: parked Spotify early fade, range 35.0 m, outside 70%
+[INFO] club lights: ready (the game's lights and dancers can follow the beat of your music)
+[INFO] club lights: dancers ready
+[INFO] club lights: calm and wild parts ready
+[INFO] native radio: on (Custom is a station of its own: own track, song and decoder); 90 native stations
+[INFO] custom-radio: game audio requested 1, attached 1, auto car 0, tap count 2
+[INFO] places: clubs, bars and shops with fixed music can play your stations too (place_music=1), not during a mission
+[INFO] places: speakers ready, interiors ready
+[INFO] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any)
+[INFO] world mix: Custom: about 10.00% of the picks for cars and 10.00% for places
+[INFO] custom-radio: Spotify is not installed; its source stays hidden
+[INFO] custom-radio: TIDAL is not installed; its source stays hidden
+[INFO] custom-radio: 5 music files, mode=wheel, data folder G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio
+[INFO] custom-radio: Custom starts on its last source: Local Music
+[INFO] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[INFO] stations: separate_stations=0: Custom holds all your sources (as always); stations\ folders are not on the wheel
+[INFO] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[INFO] radios: watching the game's radio objects (hook at game+4BF73E0)
+[INFO] custom-radio: remembered: last choice another station
+[INFO] logo: using bundled CUSTOM artwork as Custom's logo
+[INFO] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[INFO] native radio: VISE 0.9 or newer; using the radio's own pause row
+[INFO] native radio: pause entries: settings tabs is hooked by VISE (its Settings Pages); hooking in front of it
+[INFO] native radio: pause entries: settings rows is hooked by VISE (its Settings Pages); hooking in front of it
+[INFO] native radio: pause entries: settings update is hooked by VISE (its Settings Pages); hooking in front of it
+[INFO] native radio: sharing pause commands with VISE (verified UI handler)
+[INFO] native radio: registered Settings callbacks, 112 rows
+[INFO] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[INFO] vise-menu loaded (live DX12 or D3D11 overlay starting [frame generation host; vise_core's DX12 hook decides]; press Insert or F4)
+[INFO] [vise-mnk] standby: tequila.exe provides native mouse and keyboard (tequila). Set enabled=1 or force_enable=1 in vise-mnk.ini to opt in.
+[INFO] [vise-mnk] registered submenu inside vise-menu Extensions
+[INFO] [vise-vfs] initial scan: mods folder not present at 'G:\Game Files\GTA6\tequila-stable\native\mods' (create mods/<mount>/<path>, e.g. mods/common/data/...)
+[INFO] [vise-vfs] patch scan: 0 file(s), 0 target(s), 0 conflict(s), 0 binary-skip(s)
+[INFO] [vise-vfs] initial stream scan: stream folder not present at 'G:\Game Files\GTA6\tequila-stable\native\mods/stream' (drop single streaming assets into mods/stream/)
+[INFO] [vise-vfs] standby: 0 loose overrides (fiDevice hook stays unpatched for zero I/O overhead until Rescan)
+[INFO] [vise-vfs] standby: 0 stream assets (RawStreamer hook stays unpatched until Rescan)
+[WARN] [vise-vfs] preset discovery skipped: mods root is not a directory
+[INFO] [vise-vfs] registered submenu inside vise-menu Extensions
+[INFO] also loaded 0 plugin(s) from mods
+[INFO] loaded plugin 'gta6-custom-radio.asi'
+[INFO] loaded plugin 'vise-luau.asi'
+[INFO] loaded plugin 'vise-menu.asi'
+[INFO] loaded plugin 'vise-mnk.asi'
+[INFO] loaded plugin 'vise-textures.asi'
+[INFO] loaded plugin 'vise-vfs.asi'
+[INFO] plugin directory load complete: loaded=6, failed=0, plain=0
+[INFO] Luau game UI bridge bound (available=yes)
+[INFO] Luau spawn interception bridge bound
+[INFO] Luau anim pose FK bridge bound (ready=yes)
+[INFO] Luau shop catalog bridge bound (ready=yes)
+[INFO] Luau item catalog bridge bound (ready=no)
+[INFO] Luau weapon catalog bridge bound (ready=no)
+[STAGE] luau-watch
+[INFO] luau directory watch active: 'G:\Game Files\GTA6\tequila-stable\native\scripts'
+[INFO] Frame generation stack detected while in-process overlay consumers are active; keeping DX12 overlay enabled (set frame_gen_compat = safe in vise.ini to prioritize DLSS/FSR Frame Generation over in-process overlays)
+[INFO] game backdrop: data/ttdb/ui/ttdb_ui.ttpf not located; using gradient fallback
+[INFO] Luau custom UI/HUD bridge bound to DX12 ImGui overlay
+[INFO] DX12 overlay probe deferred until the first script tick plus 2000 ms (avoids the NVIDIA boot shader-compile deadlock)
+[INFO] save blob: installed over the runner's save functions
+[WARN] game ui atlas: read gfxfontlib_efigs.gfx by its place in scaleform_fontlib.rpf (0: 5377451 GFX, 1: 5376191 GFX, 2: 926563 GFX, 3: 5391677 GFX, 4: 6605786 GFX, 5: 1867821 GFX)
+[WARN] game ui atlas: read input_icons.gfx by its place in scaleform_platform_xbsx.rpf (0: refused, 1: refused, 2: refused, 3: 28148 GFX, 4: 777092 GFX, 5: 824949 GFX, 6: 314641 GFX)
+[INFO] save blob: SARC0000 read by the title (read_async, caller +0x7E493780E): 0 of ours, new generation
+[INFO] save blob: SARC0000 read by the title (read_async, caller +0x7E493780E): 0 of ours, same load
+[INFO] controller: no PlayStation controller found yet (keeps looking)
+[INFO] level: background measuring done: 5 songs in 1 s
+[INFO] places: interior with a list 00008982: plays station 9B76AC83
+[INFO] places: interior with a list 00008981: plays station C93A6878
+[WARN] game ui picture: loaded 'G:\Game Files\GTA6\tequila-stable\native\scripts\gta6-custom-radio-logo\logo.jpg' as 'gta6cr_logo' 256x256 key=0x42AC288AB66BC91B
+[WARN] game ui picture: decoded first=#43145CFF checksum=0x6D498ACE (262144 bytes)
+[INFO] [vise-menu] live tick active: ped=(0x16F817598CC277DE,0x200016B379CC7) pos=(-4975.6,-3453.1,2.5) clock=00:07 base=0x7FF7C1A00000 weathers=168
+[INFO] [vise-textures] vise-textures 0.1.0 loaded (GTA VI 1.0.2.1 / VISE)
+[INFO] [vise-textures] textures folder: G:\Game Files\GTA6\tequila-stable\native\mods\textures (0 .dgtex file(s))
+[INFO] [vise-textures] standby: no .dgtex texture files in mods/textures or packages (nothing hooked)
+[INFO] [ViceHook] [SprintIndoorsHotelFastTravel] game build 1.0.2.1: PCF_CanSprintInInterior=535, PCF_EnableShopSpeedRestrictions=507
+[INFO] [ViceHook] [SprintIndoorsHotelFastTravel] v1.1.0 started (enabled=1, sprint=1, shops=1, togglekey=0x00, fasttravel=1 key=0x4A pad=0x2, pad state yes, overlay yes)
+[INFO] [ViceHook] [SprintIndoorsHotelFastTravel] ViceHook features: pad yes, overlay yes, key blocking yes, story flow yes
+[INFO] [ViceHook] [SprintIndoorsHotelFastTravel] 0 hotel(s) of your own in SprintIndoorsHotelFastTravel-hotels.ini, 3 built in
+[INFO] [ViceHook notify] Sprint Indoors settings: Ctrl + F (pad: RB + R3)
+[WARN] perf hitch: severe 19392us top gta6-custom-radio 11897us, vise-menu 6923us, vise-luau 303us
+[INFO] overlay: game picture 3840x2160, game window 1920x1080
+[INFO] logo: Custom's logo comes from VISE's pictures
+[INFO] song: entity station lookup found; song lines follow each radio's station exactly
+[INFO] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[INFO] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[INFO] world mix: the game's station list picker answers the mod's own station lists (tuning by name)
+[INFO] text: template +00: 00007ff7c7f01a20 0000001640562c72
+[INFO] text: template +10: 00007ff7c7f01a20 0000001640562c8d
+[INFO] text: template +20: 00007ff7c7f01a20 0000001640562c97
+[INFO] text: template +30: 00007ff7c7f01a20 0000001640562dac
+[INFO] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[INFO] text: Custom label F60CF1EA now reads "Custom"
+[INFO] custom-radio: Custom text label check: exists
+[INFO] wheel: obj 10e81b1b0 count 141 wheel 22
+[INFO] wheel: tpl +000: b07a972e01000000 0e00000000000000 2000000001000000 d07a972e01000000
+[INFO] wheel: tpl +020: f0a9458002000000 0000000000000000 0000000000000000 0100000000000000
+[INFO] wheel: tpl +040: 527a13ae00000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +060: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +080: 0000000000000000 0000000000000000 d03a000001000000 0000000000000000
+[INFO] wheel: tpl +0A0: 0000000000000000 0100000000000000 e62dda4400000000 0000000000000000
+[INFO] wheel: tpl +0C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +0E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +100: 403b000001000000 0000000000000000 0000000000000000 0100000000000000
+[INFO] wheel: tpl +120: 0a0000000a000000 0000000000000000 ffac752469f4bf56 bc2c9c1da49a4505
+[INFO] wheel: tpl +140: 63adb47c6d8d746b 6badb47cbb2c9c1d adf5ba95bf2c9c1d 00000000ffffffff
+[INFO] wheel: tpl +160: 7f00000000000000 0000000000000000 b03b0000e8030000 0000000000000000
+[INFO] wheel: tpl +180: 0000000000000000 0100000000000000 487c972e01000000 0000000000000000
+[INFO] wheel: tpl +1A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +1C0: 2400000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +1E0: 203c000001000000 0000000000000000 0000000000000000 0100000000000000
+[INFO] wheel: tpl +200: ad680a8800000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +220: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +240: 0000000000000000 0000000000000000 903c000001000000 ffffffff00000000
+[INFO] wheel: tpl +260: 0100000000000000 207d972e01000000 a9de3ea000000000 0000000000000000
+[INFO] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[INFO] wheel: tpl +2A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +2C0: 003d000001000000 0000000000000000 0000000000000000 0100000000000000
+[INFO] wheel: tpl +2E0: 3984047300000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +300: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +320: 0000000000000000 0000000000000000 ffffffff00000000 0000000000000000
+[INFO] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +360: a0fb020e01000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +380: 98ac010e01000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 0019452e01000000
+[INFO] wheel: tpl +3C0: 0b00000000000000 0700000000000001 b066a92e01000000 1d00000000000000
+[INFO] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +400: 0000000000000000 0000000000000000 0000000001000000 0000000000000000
+[INFO] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +440: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +480: 0000000001000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +4A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +600: 0000000003000000 0000000000000000 0300000000000000 ad4ddf33ffffffff
+[INFO] wheel: tpl +620: 00000000476b0a44 0000000000000000 0000000000000000 0000000000000000
+[INFO] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000000000000 0000000000000000
+[INFO] wheel: tpl +660: 1081972e60060000 7006000000000104 2081972e01000000 1100000000000000
+[INFO] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[INFO] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[INFO] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[INFO] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[INFO] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[INFO] wheel: clone 00000221F5D60000 (F60CF1EA) from template 12e977ab0 (4 self-pointers rebased, asset 224 bytes)
+[INFO] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[INFO] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[INFO] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010105ce37da
+[INFO] wheel: obj +020: 6000972e01000000 0000000034e87441 b013972e01000000 01000000359deae8
+[INFO] wheel: F60CF1EA's logo is the new texture 55930B4670EDF6AB
+[INFO] wheel: ui table 12eaae940 count 24 capacity 24
+[INFO] wheel: ui table moved to 00000221F5D70000 with a F60CF1EA record (label F60CF1EA) ok
+[INFO] spotify: follow car radio power OFF (parked fade)
+[INFO] custom-radio: on foot, no car radio to restore; the restore wait is over
+[INFO] radio HUD: for VISE's overlay: body font ready, heading font ready, 41 button pictures
+[INFO] game-sound: Custom set to songs only (no ads or talk segments)
+[INFO] radiovol: game volume sliders 10 10 10 10 10 0
+[INFO] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[INFO] radio HUD: renderer=window
+[INFO] native radio: Custom gets its own shuffle bag (18 slots)
+[INFO] native radio: Custom gets its own track table
+[INFO] script-thread bridge locked onto rich scrProgram=0x0000001610800000 (script_hash=0x5B5EEFFE, ped_task=true, obj_task=true, veh_task=true, ranges=2)
+[INFO] places: list 02600482: plays station F60CF1EA
+[INFO] sprint_indoors_hotel_fast_travel: loaded (on)
+[INFO] places: interior with a list 000014F1: plays station C93A6878
+[INFO] places: speaker 000008EB: station 9B76AC83 stays
+[INFO] places: interior with a list 00007670: plays station 6329BC8D
+[INFO] places: speaker 000008EB: station 6A029C7C stays
+[INFO] vise-menu: drawing in process (DX12); vise_core keeps its DX12 hook next to frame generation
+[WARN] game ui phone: home registered home=000000029AE602B8
+[ERROR] vise_core: unhandled exception 0xC0000005 at 0x0 writing 0x0 [stage: luau-watch]
+[INFO] DX12 ImGui overlay installed (Insert toggle yielded to vise-menu.asi)

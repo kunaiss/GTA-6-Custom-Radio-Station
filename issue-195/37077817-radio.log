@@ -1,0 +1,134 @@
+[13:31:54] custom-radio: session started
+[13:31:54] custom-radio: GTA6 Custom Radio 2.1.0, game started by G:\Game Files\GTA6\tequila-stable\native\tequila.exe
+[13:31:54] vise: VISE 1.2.6 (vise_core.dll 1.2.6, vise-bundle.json 1.2.6) in G:\Game Files\GTA6\tequila-stable\native
+[13:31:54] vise: its plugins here: vise-luau 1.2.6, vise-menu 1.2.6, vise-mnk 1.2.6, vise-textures 1.2.6, vise-vfs 1.2.6
+[13:31:54] vise: picture site asset (game+4037A10): 41 56 56 57 53 48 83 EC 58 48 89 CF 4C 89 C1 4D 89 CE E9 D9 
+[13:31:54] vise: picture site ready (game+13B8A20): 41 57 41 56 41 55 41 54 56 57 53 48 83 EC 30 4C 8B 79 08 8B 
+[13:31:54] vise: picture site size (game+15BE960): 56 48 83 EC 20 48 C7 01 00 00 00 00 48 85 D2 74 55 E9 8A 16 
+[13:31:54] custom-radio: language=en (configured auto)
+[13:31:54] custom-radio: Spotify levels (call 15, dialogue 25, cutscene 20)
+[13:31:54] custom-radio: parked Spotify early fade, range 35.0 m, outside 70%
+[13:31:54] club lights: ready (the game's lights and dancers can follow the beat of your music)
+[13:31:54] club lights: dancers ready
+[13:31:54] club lights: calm and wild parts ready
+[13:31:54] native radio: on (Custom is a station of its own: own track, song and decoder); 90 native stations
+[13:31:54] custom-radio: game audio requested 1, attached 1, auto car 0, tap count 2
+[13:31:54] places: clubs, bars and shops with fixed music can play your stations too (place_music=1), not during a mission
+[13:31:54] places: speakers ready, interiors ready
+[13:31:54] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any)
+[13:31:54] world mix: Custom: about 10.00% of the picks for cars and 10.00% for places
+[13:31:54] custom-radio: Spotify is not installed; its source stays hidden
+[13:31:54] custom-radio: TIDAL is not installed; its source stays hidden
+[13:31:54] custom-radio: 5 music files, mode=wheel, data folder G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio
+[13:31:54] custom-radio: Custom starts on its last source: Local Music
+[13:31:54] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[13:31:54] stations: separate_stations=0: Custom holds all your sources (as always); stations\ folders are not on the wheel
+[13:31:54] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[13:31:54] radios: watching the game's radio objects (hook at game+4BF73E0)
+[13:31:54] custom-radio: remembered: last choice another station
+[13:31:54] logo: using bundled CUSTOM artwork as Custom's logo
+[13:31:54] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[13:31:54] native radio: VISE 0.9 or newer; using the radio's own pause row
+[13:31:54] native radio: pause entries: settings tabs is hooked by VISE (its Settings Pages); hooking in front of it
+[13:31:54] native radio: pause entries: settings rows is hooked by VISE (its Settings Pages); hooking in front of it
+[13:31:54] native radio: pause entries: settings update is hooked by VISE (its Settings Pages); hooking in front of it
+[13:31:54] native radio: sharing pause commands with VISE (verified UI handler)
+[13:31:54] native radio: registered Settings callbacks, 112 rows
+[13:31:54] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[13:31:54] controller: no PlayStation controller found yet (keeps looking)
+[13:31:55] level: background measuring done: 5 songs in 1 s
+[13:32:08] places: interior with a list 00008982: plays station 9B76AC83
+[13:32:08] places: interior with a list 00008981: plays station C93A6878
+[13:32:09] overlay: game picture 3840x2160, game window 1920x1080
+[13:32:09] logo: Custom's logo comes from VISE's pictures
+[13:32:09] song: entity station lookup found; song lines follow each radio's station exactly
+[13:32:09] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[13:32:09] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[13:32:09] world mix: the game's station list picker answers the mod's own station lists (tuning by name)
+[13:32:09] text: template +00: 00007ff7c7f01a20 0000001640562c72
+[13:32:09] text: template +10: 00007ff7c7f01a20 0000001640562c8d
+[13:32:09] text: template +20: 00007ff7c7f01a20 0000001640562c97
+[13:32:09] text: template +30: 00007ff7c7f01a20 0000001640562dac
+[13:32:09] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[13:32:09] text: Custom label F60CF1EA now reads "Custom"
+[13:32:09] custom-radio: Custom text label check: exists
+[13:32:09] wheel: obj 10e81b1b0 count 141 wheel 22
+[13:32:09] wheel: tpl +000: b07a972e01000000 0e00000000000000 2000000001000000 d07a972e01000000
+[13:32:09] wheel: tpl +020: f0a9458002000000 0000000000000000 0000000000000000 0100000000000000
+[13:32:09] wheel: tpl +040: 527a13ae00000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +060: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +080: 0000000000000000 0000000000000000 d03a000001000000 0000000000000000
+[13:32:09] wheel: tpl +0A0: 0000000000000000 0100000000000000 e62dda4400000000 0000000000000000
+[13:32:09] wheel: tpl +0C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +0E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +100: 403b000001000000 0000000000000000 0000000000000000 0100000000000000
+[13:32:09] wheel: tpl +120: 0a0000000a000000 0000000000000000 ffac752469f4bf56 bc2c9c1da49a4505
+[13:32:09] wheel: tpl +140: 63adb47c6d8d746b 6badb47cbb2c9c1d adf5ba95bf2c9c1d 00000000ffffffff
+[13:32:09] wheel: tpl +160: 7f00000000000000 0000000000000000 b03b0000e8030000 0000000000000000
+[13:32:09] wheel: tpl +180: 0000000000000000 0100000000000000 487c972e01000000 0000000000000000
+[13:32:09] wheel: tpl +1A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +1C0: 2400000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +1E0: 203c000001000000 0000000000000000 0000000000000000 0100000000000000
+[13:32:09] wheel: tpl +200: ad680a8800000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +220: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +240: 0000000000000000 0000000000000000 903c000001000000 ffffffff00000000
+[13:32:09] wheel: tpl +260: 0100000000000000 207d972e01000000 a9de3ea000000000 0000000000000000
+[13:32:09] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[13:32:09] wheel: tpl +2A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +2C0: 003d000001000000 0000000000000000 0000000000000000 0100000000000000
+[13:32:09] wheel: tpl +2E0: 3984047300000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +300: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +320: 0000000000000000 0000000000000000 ffffffff00000000 0000000000000000
+[13:32:09] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +360: a0fb020e01000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +380: 98ac010e01000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 0019452e01000000
+[13:32:09] wheel: tpl +3C0: 0b00000000000000 0700000000000001 b066a92e01000000 1d00000000000000
+[13:32:09] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +400: 0000000000000000 0000000000000000 0000000001000000 0000000000000000
+[13:32:09] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +440: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +480: 0000000001000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +4A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +600: 0000000003000000 0000000000000000 0300000000000000 ad4ddf33ffffffff
+[13:32:09] wheel: tpl +620: 00000000476b0a44 0000000000000000 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000000000000 0000000000000000
+[13:32:09] wheel: tpl +660: 1081972e60060000 7006000000000104 2081972e01000000 1100000000000000
+[13:32:09] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[13:32:09] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[13:32:09] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[13:32:09] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[13:32:09] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[13:32:09] wheel: clone 00000221F5D60000 (F60CF1EA) from template 12e977ab0 (4 self-pointers rebased, asset 224 bytes)
+[13:32:09] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[13:32:09] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[13:32:09] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010105ce37da
+[13:32:09] wheel: obj +020: 6000972e01000000 0000000034e87441 b013972e01000000 01000000359deae8
+[13:32:09] wheel: F60CF1EA's logo is the new texture 55930B4670EDF6AB
+[13:32:09] wheel: ui table 12eaae940 count 24 capacity 24
+[13:32:09] wheel: ui table moved to 00000221F5D70000 with a F60CF1EA record (label F60CF1EA) ok
+[13:32:09] spotify: follow car radio power OFF (parked fade)
+[13:32:09] custom-radio: on foot, no car radio to restore; the restore wait is over
+[13:32:09] radio HUD: for VISE's overlay: body font ready, heading font ready, 41 button pictures
+[13:32:09] game-sound: Custom set to songs only (no ads or talk segments)
+[13:32:09] radiovol: game volume sliders 10 10 10 10 10 0
+[13:32:09] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[13:32:09] radio HUD: renderer=window
+[13:32:09] native radio: Custom gets its own shuffle bag (18 slots)
+[13:32:09] native radio: Custom gets its own track table
+[13:32:09] places: list 02600482: plays station F60CF1EA
+[13:32:10] places: interior with a list 000014F1: plays station C93A6878
+[13:32:10] places: speaker 000008EB: station 9B76AC83 stays
+[13:32:10] places: interior with a list 00007670: plays station 6329BC8D
+[13:32:11] places: speaker 000008EB: station 6A029C7C stays
