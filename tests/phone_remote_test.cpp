@@ -11,6 +11,7 @@
 #include <filesystem>
 #include <fstream>
 #include <iostream>
+#include <memory>
 #include <string>
 #include <vector>
 
@@ -95,6 +96,21 @@ static PhoneState sample()
     return s;
 }
 
+static const std::vector<fm::YtTrack> kTracks = {
+    {"aaaaaaaaaa1", "Say \"hi\" \\ <b>", "Artist", 201.4}, {"sc-55", "\xD9\x84\xD9\x8A\xD9\x84", "", 0}, {"-_bbbbbbbb2", "Three", "Band", 3700}};
+static const std::vector<std::wstring> kFiles = {L"C:\\Users\\somebody\\music\\One.mp3", L"C:\\Users\\somebody\\music\\Dr. Two \u0644.flac", L"C:\\Users\\somebody\\b\\One.mp3"};
+static PhoneState with_songs()
+{
+    static const auto tracks = std::make_shared<const std::vector<fm::YtTrack>>(kTracks);
+    static const auto files = std::make_shared<const std::vector<std::wstring>>(kFiles);
+    PhoneState s = sample();
+    s.sources = {{0, "Local Music", {nullptr, files}}, {2, "Chill Mix", {tracks, nullptr}}, {3, "Live Radio", {}}};
+    s.song = L"sc-55";
+    s.queued = {{7, "Next \"one\""}};
+    s.links = {{"https://youtube.com/playlist?list=PLx", "Chill Mix", "Ready"}};
+    return s;
+}
+
 static int serve_demo(const std::wstring& dir)
 {
     std::ofstream(std::filesystem::path(dir) / "phone-pin.txt") << "2468";
@@ -102,7 +118,16 @@ static int serve_demo(const std::wstring& dir)
     std::cout << fm::phone_help() << std::endl;
     static const char* songs[][2] = {{"Night Drive", "The Example Band"}, {"\xD9\x84\xD9\x8A\xD9\x84\xD8\xA9 \xD8\xB5\xD9\x8A\xD9\x81", "\xD9\x81\xD8\xB1\xD9\x82\xD8\xA9 \xD9\x85\xD8\xAB\xD8\xA7\xD9\x84"},
                                      {"A Very Long Song Title That Goes On And On (Extended Club Remix) [Remastered]", "Someone feat. Someone Else"}};
-    PhoneState s = sample();
+    PhoneState s = with_songs();
+    std::vector<fm::YtTrack> many;
+    for (int i = 0; i < 1123; ++i) {
+        const auto& from = songs[i % 3];
+        many.push_back({"demo" + std::to_string(i), i < 3 ? from[0] : from[0] + (" " + std::to_string(i)), from[1], 120.0 + i % 200});
+    }
+    const auto list = std::make_shared<const std::vector<fm::YtTrack>>(many);
+    s.sources[1].songs.tracks = list;
+    s.queued.clear();
+    unsigned ids = 0;
     int song = 0;
     for (auto last = GetTickCount64();;) {
         Sleep(16);
@@ -111,8 +136,20 @@ static int serve_demo(const std::wstring& dir)
         last = now;
         const PhoneCommand c = fm::phone_take();
         switch (c.kind) {
-        case PhoneCommand::next_song: song = (song + 1) % 3; s.pos_s = 0; break;
-        case PhoneCommand::prev_song: song = (song + 2) % 3; s.pos_s = 0; break;
+        case PhoneCommand::next_song: song = (song + 1) % 1123; s.pos_s = 0; if (!s.queued.empty()) s.queued.erase(s.queued.begin()); break;
+        case PhoneCommand::prev_song: song = (song + 1122) % 1123; s.pos_s = 0; break;
+        case PhoneCommand::play:
+            s.source = c.value;
+            s.pos_s = 0;
+            for (int i = 0; i < 1123; ++i) if (std::wstring(many[i].id.begin(), many[i].id.end()) == c.song) song = i;
+            break;
+        case PhoneCommand::queue: s.queued.push_back({++ids, c.text}); break;
+        case PhoneCommand::unqueue: std::erase_if(s.queued, [&](const auto& q) { return (int)q.id == c.value; }); break;
+        case PhoneCommand::link_add: s.links.push_back({c.text, c.text, c.text.find("bad") == std::string::npos ? "Checking" : "Failed"});
+            fm::phone_say("Link added. Checking it now."); break;
+        case PhoneCommand::link_remove: std::erase_if(s.links, [&](const auto& l) { return l.url == c.text; });
+            fm::phone_say("Link removed. Downloaded music was kept."); break;
+        case PhoneCommand::link_retry: for (auto& l : s.links) if (l.url == c.text) l.status = "Checking"; break;
         case PhoneCommand::source: s.source = c.value; break;
         case PhoneCommand::pause: s.paused = c.value != 0; break;
         case PhoneCommand::shuffle: s.shuffle = c.value != 0; break;
@@ -121,8 +158,9 @@ static int serve_demo(const std::wstring& dir)
         case PhoneCommand::seek: s.pos_s = c.value; break;
         default: break;
         }
-        s.title = songs[song][0];
-        s.artist = songs[song][1];
+        s.title = many[song].title;
+        s.artist = many[song].artist;
+        s.song = s.source == 2 ? std::wstring(many[song].id.begin(), many[song].id.end()) : kFiles[0];
         // Files in the folder switch the made-up radio to its other states.
         s.here = !std::filesystem::exists(std::filesystem::path(dir) / "away");
         s.game_paused = std::filesystem::exists(std::filesystem::path(dir) / "paused");
@@ -205,6 +243,75 @@ int main(int argc, char** argv)
     int kept = 0;
     while (fm::phone_take().kind != PhoneCommand::none) ++kept;
     T(kept == 16);
+
+    // The songs of a source, and one of them picked or queued. A file is named by a number: its folder stays here.
+    const auto get = [&](const std::string& path) { return ask("GET", path, &token); };
+    fm::phone_publish(with_songs());
+    j = read(get("/api/state").body);
+    const auto source = [&](int i, int k) { return j.get("sources")->arr[i].arr[k].num; };
+    T(source(0, 3) == 3 && source(1, 3) == 3 && source(2, 3) == 0 && source(0, 2) > 0 && source(1, 2) > 0 && source(2, 2) == 0);
+    T(source(0, 2) != source(1, 2) && j.s("song") == "sc-55");
+    T(j.get("queued")->arr[0].arr[0].num == 7 && j.get("queued")->arr[0].arr[1].str == "Next \"one\"");
+    T(j.get("links")->arr[0].arr[1].str == "Chill Mix" && j.get("links")->arr[0].arr[2].str == "Ready");
+    const double list_no = source(1, 2);
+    fm::phone_publish(with_songs());
+    j = read(get("/api/state").body);
+    T(source(1, 2) == list_no);   // the same list
+    PhoneState renewed = with_songs();
+    renewed.sources[1].songs.tracks = std::make_shared<const std::vector<fm::YtTrack>>(kTracks);
+    renewed.source = 0;
+    renewed.song = kFiles[1];
+    fm::phone_publish(renewed);
+    j = read(get("/api/state").body);
+    T(source(1, 2) != list_no && source(1, 2) > 0);
+    r = get("/api/songs/0");
+    T(r.status == 200 && r.body.find("somebody") == std::string::npos && r.body.find("music") == std::string::npos);
+    const std::string playing = j.s("song");
+    auto l = read(r.body);
+    const auto& rows = l.get("songs")->arr;
+    T(l.n("total") == 3 && l.n("list") == source(0, 2) && rows.size() == 3 && rows[0].arr[1].str == "One" && rows[1].arr[1].str == "Dr. Two \xD9\x84");
+    T(rows[0].arr[0].str != rows[2].arr[0].str && rows[1].arr[0].str == playing);
+    const std::string file = rows[2].arr[0].str;
+    l = read(get("/api/songs/2").body);
+    T(l.get("songs")->arr[0].arr[1].str == kTracks[0].title && l.get("songs")->arr[0].arr[3].num == 201 && l.get("songs")->arr[1].arr[3].num == 0);
+    T(read(get("/api/songs/3").body).get("songs")->arr.empty());
+    for (const char* bad_path : {"/api/songs/1", "/api/songs/", "/api/songs/-2", "/api/songs/2x", "/api/songs/99999999999"}) T(get(bad_path).status == 404);
+    T(ask("GET", "/api/songs/2", nullptr).status == 403 && ask("GET", "/api/songs/2", &bad).status == 401);
+    const auto song = [&](const std::string& what, const std::string& src, const std::string& key, const std::string& station = "-1") {
+        return ask("POST", "/api/do", &token, "{\"do\":\"" + what + "\",\"value\":" + src + ",\"song\":\"" + key + "\",\"station\":" + station + "}").status;
+    };
+    T(song("play", "0", file) == 200 && song("queue", "2", "-_bbbbbbbb2") == 200 && song("unqueue", "7", "") == 200);
+    c = fm::phone_take();
+    T(c.kind == PhoneCommand::play && c.value == 0 && c.song == kFiles[2] && c.text == "One");
+    c = fm::phone_take();
+    T(c.kind == PhoneCommand::queue && c.value == 2 && c.song == L"-_bbbbbbbb2" && c.text == "Three");
+    c = fm::phone_take();
+    T(c.kind == PhoneCommand::unqueue && c.value == 7);
+    T(song("play", "0", "sc-55") == 404 && song("play", "3", "sc-55") == 404 && song("play", "2", "") == 404 && song("play", "9", file) == 404);
+    T(song("play", "0", file, "4") == 404 && song("play", "0", "C:\\\\Windows\\\\win.ini") == 404);
+
+    // Links, and what the radio says about them.
+    const auto link = [&](const std::string& what, const std::string& url) {
+        return ask("POST", "/api/do", &token, "{\"do\":\"" + what + "\",\"link\":\"" + url + "\",\"station\":-1}").status;
+    };
+    T(link("link_add", "https://youtu.be/abc") == 200 && link("link_remove", "https://youtu.be/abc") == 200 && link("link_retry", "x") == 200);
+    c = fm::phone_take();
+    T(c.kind == PhoneCommand::link_add && c.text == "https://youtu.be/abc");
+    T(fm::phone_take().kind == PhoneCommand::link_remove && fm::phone_take().kind == PhoneCommand::link_retry);
+    T(link("link_add", "") == 400 && link("link_add", "a\\nb") == 400 && link("link_add", std::string(2100, 'x')) == 400);
+    T(fm::phone_take().kind == PhoneCommand::none);
+    const double before = read(get("/api/state").body).n("said");
+    fm::phone_say("Link added.\n\nMore");
+    j = read(get("/api/state").body);
+    T(j.n("said") == before + 1 && j.s("say") == "Link added.\n\nMore");
+
+    // A very long list: its first 10000, whole.
+    std::vector<fm::YtTrack> lots(12000, kTracks[0]);
+    PhoneState big = sample();
+    big.sources = {{2, "Big", {std::make_shared<const std::vector<fm::YtTrack>>(lots), nullptr}}};
+    fm::phone_publish(big);
+    l = read(get("/api/songs/2").body);
+    T(l.n("total") == 12000 && l.get("songs")->arr.size() == 10000);
 
     // The game paused, or no tick for a while.
     PhoneState paused = sample();

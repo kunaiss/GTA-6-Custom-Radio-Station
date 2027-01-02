@@ -8,6 +8,7 @@
 
 #include <cstdint>
 #include <functional>
+#include <memory>
 #include <string>
 #include <vector>
 
@@ -42,6 +43,13 @@ struct YtTrack {
     std::string title;
     std::string artist;    // channel, without " - Topic"
     double duration = 0;   // seconds, 0 = unknown
+};
+
+// The songs of a source as they are now, to show and pick from: its links' (or server's) songs, or its files.
+// Both null: it has no list (radio streams, apps), or not yet.
+struct SongList {
+    std::shared_ptr<const std::vector<YtTrack>> tracks;
+    std::shared_ptr<const std::vector<std::wstring>> files;
 };
 
 struct YtConfig {

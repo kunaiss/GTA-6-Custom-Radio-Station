@@ -30,6 +30,8 @@ constexpr size_t kMaxRequest = 4096;                // the page's own requests a
 constexpr size_t kMaxClients = 16;
 constexpr size_t kMaxSessions = 8;
 constexpr size_t kMaxQueue = 16;
+constexpr size_t kMaxSongs = 10000;                 // of a source, on the page
+constexpr size_t kMaxLink = 2048;
 constexpr unsigned long long kClientMs = 5000;      // a request must be in, and its answer out, by then
 constexpr unsigned long long kStaleMs = 1500;       // no tick for this long: the game is paused or loading
 constexpr int kWrongPins = 5;
@@ -45,6 +47,9 @@ std::string g_help;
 PhoneState g_state;
 unsigned long long g_state_ms = 0;                  // 0 = nothing published yet
 std::deque<PhoneCommand> g_queue;
+unsigned g_list_no = 0;                             // the last number given to a source's list
+std::string g_said;
+unsigned g_said_no = 0;
 
 // Server thread only (set before it starts).
 std::string g_pin;
@@ -148,6 +153,52 @@ void quote(std::string& out, const std::string& s)
     out += '"';
 }
 
+// How the page names a song: its YouTube / server id, or a number made from the file's path (paths stay here).
+std::string file_key(const std::wstring& path)
+{
+    unsigned long long h = 14695981039346656037ull;
+    for (wchar_t c : path) h = (h ^ (unsigned)c) * 1099511628211ull;
+    char b[24];
+    snprintf(b, sizeof b, "f%016llx", h);
+    return b;
+}
+std::string utf8(const std::wstring& w)
+{
+    const int n = WideCharToMultiByte(CP_UTF8, 0, w.data(), (int)w.size(), nullptr, 0, nullptr, nullptr);
+    std::string s((size_t)std::max(n, 0), '\0');
+    if (n > 0) WideCharToMultiByte(CP_UTF8, 0, w.data(), (int)w.size(), s.data(), n, nullptr, nullptr);
+    return s;
+}
+std::wstring utf16(const std::string& s)
+{
+    const int n = MultiByteToWideChar(CP_UTF8, 0, s.data(), (int)s.size(), nullptr, 0);
+    std::wstring w((size_t)std::max(n, 0), L'\0');
+    if (n > 0) MultiByteToWideChar(CP_UTF8, 0, s.data(), (int)s.size(), w.data(), n);
+    return w;
+}
+// The file's name, without folder and ending.
+std::string file_title(const std::wstring& path)
+{
+    std::wstring name = path.substr(path.find_last_of(L"\\/") + 1);   // (npos + 1: the whole of it)
+    if (const size_t dot = name.rfind(L'.'); dot != std::wstring::npos && dot) name.resize(dot);
+    return utf8(name);
+}
+size_t song_count(const SongList& l) { return l.tracks ? l.tracks->size() : l.files ? l.files->size() : 0; }
+
+// The song with this key in a source's list, and its title. Empty: not there.
+std::wstring find_song(const SongList& l, const std::string& key, std::string& title)
+{
+    if (key.empty()) return {};
+    if (l.tracks) {
+        for (const YtTrack& t : *l.tracks)
+            if (t.id == key) { title = t.title; return utf16(t.id); }
+    } else if (l.files) {
+        for (const auto& f : *l.files)
+            if (file_key(f) == key) { title = file_title(f); return f; }
+    }
+    return {};
+}
+
 std::string state_json()
 {
     std::lock_guard<std::mutex> lk(g_mu);
@@ -162,12 +213,62 @@ std::string state_json()
     flag("here", s.here); flag("paused", s.paused); flag("shuffle", s.shuffle); flag("repeat", s.repeat);
     num("station", s.station); num("volume", s.volume); num("pos", ms(s.pos_s)); num("len", ms(s.len_s));
     text("name", s.name); text("title", s.title); text("artist", s.artist);
-    num("source", s.source);
-    j += ",\"sources\":[";
+    num("source", s.source); num("said", g_said_no); text("say", g_said);
+    std::string song;
+    j += ",\"sources\":[";   // index, name, number of its list, songs
     for (size_t i = 0; i < s.sources.size(); ++i) {
+        const PhoneSource& p = s.sources[i];
         j += i ? ",[" : "[";
-        j += std::to_string(s.sources[i].first) + ",";
-        quote(j, s.sources[i].second);
+        j += std::to_string(p.index) + ",";
+        quote(j, p.name);
+        j += "," + std::to_string(p.list) + "," + std::to_string(song_count(p.songs)) + "]";
+        if (p.index == s.source && !s.song.empty()) song = p.songs.files ? file_key(s.song) : utf8(s.song);
+    }
+    j += "],\"queued\":[";
+    for (size_t i = 0; i < s.queued.size(); ++i) {
+        j += (i ? ",[" : "[") + std::to_string(s.queued[i].id) + ",";
+        quote(j, s.queued[i].title);
+        j += "]";
+    }
+    j += "],\"links\":[";
+    for (size_t i = 0; i < s.links.size(); ++i) {
+        j += i ? ",[" : "[";
+        quote(j, s.links[i].url); j += ",";
+        quote(j, s.links[i].name); j += ",";
+        quote(j, s.links[i].status);
+        j += "]";
+    }
+    j += "]";
+    text("song", song);
+    return j + "}";
+}
+
+// A source's songs: key, title, artist, seconds. The list is only read here (nobody changes a published one).
+std::string songs_json(int source)
+{
+    PhoneSource p;
+    {
+        std::lock_guard<std::mutex> lk(g_mu);
+        const auto it = std::find_if(g_state.sources.begin(), g_state.sources.end(), [&](const auto& s) { return s.index == source; });
+        if (it == g_state.sources.end()) return {};
+        p = *it;
+    }
+    const size_t all = song_count(p.songs), n = std::min(all, kMaxSongs);
+    std::string j = "{\"list\":" + std::to_string(p.list) + ",\"total\":" + std::to_string(all) + ",\"songs\":[";
+    j.reserve(n * 96 + 64);
+    for (size_t i = 0; i < n; ++i) {
+        j += i ? ",[" : "[";
+        if (p.songs.tracks) {
+            const YtTrack& t = (*p.songs.tracks)[i];
+            quote(j, t.id); j += ",";
+            quote(j, t.title); j += ",";
+            quote(j, t.artist); j += ",";
+            j += std::to_string(std::isfinite(t.duration) && t.duration > 0 && t.duration < 1e6 ? (int)t.duration : 0);
+        } else {
+            const std::wstring& f = (*p.songs.files)[i];
+            quote(j, file_key(f)); j += ",";
+            quote(j, file_title(f)); j += ",\"\",0";
+        }
         j += "]";
     }
     return j + "]}";
@@ -223,7 +324,10 @@ std::string command(const Json& j)
         {"next_source", PhoneCommand::next_source, 0, 0}, {"prev_source", PhoneCommand::prev_source, 0, 0},
         {"source", PhoneCommand::source, 0, 1000}, {"pause", PhoneCommand::pause, 0, 1},
         {"shuffle", PhoneCommand::shuffle, 0, 1}, {"repeat", PhoneCommand::repeat, 0, 1},
-        {"volume", PhoneCommand::volume, 0, 100}, {"seek", PhoneCommand::seek, 0, 86400}};
+        {"volume", PhoneCommand::volume, 0, 100}, {"seek", PhoneCommand::seek, 0, 86400},
+        {"play", PhoneCommand::play, 0, 1000}, {"queue", PhoneCommand::queue, 0, 1000},
+        {"unqueue", PhoneCommand::unqueue, 1, 2000000000}, {"link_add", PhoneCommand::link_add, 0, 0},
+        {"link_remove", PhoneCommand::link_remove, 0, 0}, {"link_retry", PhoneCommand::link_retry, 0, 0}};
     const std::string what = j.s("do");
     const double value = j.n("value"), station = j.n("station");
     for (const auto& k : known) {
@@ -232,7 +336,16 @@ std::string command(const Json& j)
         std::lock_guard<std::mutex> lk(g_mu);
         // Nothing is kept for later: a pile of presses must not go off when the game comes back.
         if (!g_state_ms || GetTickCount64() - g_state_ms >= kStaleMs || g_state.game_paused) return answer_json(409, "{}");
-        const PhoneCommand c{k.kind, (int)value, (int)station};
+        PhoneCommand c{k.kind, (int)value, (int)station};
+        if (c.kind == PhoneCommand::play || c.kind == PhoneCommand::queue) {
+            for (const auto& s : g_state.sources)
+                if (s.index == c.value && c.station == g_state.station) c.song = find_song(s.songs, j.s("song"), c.text);
+            if (c.song.empty()) return answer_json(404, "{}");   // the page's list is an old one
+        } else if (c.kind == PhoneCommand::link_add || c.kind == PhoneCommand::link_remove || c.kind == PhoneCommand::link_retry) {
+            c.text = j.s("link");
+            if (c.text.empty() || c.text.size() > kMaxLink ||
+                std::any_of(c.text.begin(), c.text.end(), [](unsigned char ch) { return ch < 0x20 || ch == 0x7f; })) break;
+        }
         // A dragged slider: only its last place counts.
         if (!g_queue.empty() && g_queue.back().kind == c.kind && (c.kind == PhoneCommand::volume || c.kind == PhoneCommand::seek))
             g_queue.back() = c;
@@ -257,6 +370,11 @@ std::string respond(const Request& r)
         return answer_json(401, "{}");
     if (r.method == "GET" && r.path == "/api/state") return answer_json(200, state_json());
     if (r.method == "POST" && r.path == "/api/do") return command(body);
+    if (const std::string songs = "/api/songs/"; r.method == "GET" && r.path.rfind(songs, 0) == 0) {
+        const std::string n = r.path.substr(songs.size());
+        if (!n.empty() && n.size() < 5 && n.find_first_not_of("0123456789") == std::string::npos)
+            if (const std::string j = songs_json(atoi(n.c_str())); !j.empty()) return answer_json(200, j);
+    }
     return answer_json(404, "{}");
 }
 
@@ -415,6 +533,8 @@ bool phone_start(LogFn log, const std::wstring& dir, int port)
         std::lock_guard<std::mutex> lk(g_mu);
         g_queue.clear();
         g_state_ms = 0;
+        g_state = {};
+        g_said.clear();
     }
     g_sessions.clear();
     g_wrong = 0;
@@ -444,6 +564,14 @@ bool phone_running() { return g_on; }
 void phone_publish(PhoneState s)
 {
     std::lock_guard<std::mutex> lk(g_mu);
+    // The same list keeps its number. (The old lists are still held here, so a new one can't have an old one's address.)
+    for (auto& now : s.sources) {
+        if (!now.songs.tracks && !now.songs.files) continue;
+        for (const auto& old : g_state.sources)
+            if (old.index == now.index && g_state.station == s.station && old.songs.tracks == now.songs.tracks &&
+                old.songs.files == now.songs.files) now.list = old.list;
+        if (!now.list) now.list = ++g_list_no;
+    }
     g_state = std::move(s);
     g_state_ms = GetTickCount64();
 }
@@ -453,9 +581,16 @@ PhoneCommand phone_take()
     if (!g_on) return {};
     std::lock_guard<std::mutex> lk(g_mu);
     if (g_queue.empty()) return {};
-    const PhoneCommand c = g_queue.front();
+    const PhoneCommand c = std::move(g_queue.front());
     g_queue.pop_front();
     return c;
+}
+
+void phone_say(std::string text)
+{
+    std::lock_guard<std::mutex> lk(g_mu);
+    g_said = std::move(text);
+    ++g_said_no;
 }
 
 std::string phone_help()

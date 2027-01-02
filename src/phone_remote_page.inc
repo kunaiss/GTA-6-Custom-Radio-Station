@@ -1,5 +1,5 @@
 // The page the phone shows (phone_remote.cpp). One string without outside files: the phone may have no internet.
-// Keep it under 16 KB: MSVC takes no longer string literal.
+// Each piece must stay under 16 KB (MSVC takes no longer string literal), all of them together under 64 KB.
 static const char kPhonePage[] = R"PAGE(<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,7 +17,7 @@ body{min-height:100dvh;background:radial-gradient(120% 60% at 50% 0,#4a1f58,var(
 font:16px/1.4 system-ui,sans-serif;display:flex;justify-content:center;-webkit-tap-highlight-color:transparent}
 main{width:100%;max-width:440px;display:flex;flex-direction:column;gap:22px;
 padding:max(20px,env(safe-area-inset-top)) 20px max(24px,env(safe-area-inset-bottom))}
-button,input{font:inherit;color:inherit}
+button,input,select{font:inherit;color:inherit}
 button{background:none;border:0;cursor:pointer;touch-action:manipulation}
 button:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 button:active{transform:scale(.95)}
@@ -46,25 +46,49 @@ h2{font-size:15px;font-weight:600;color:var(--dim);margin-bottom:10px}
 #sources button{min-height:48px;padding:10px 16px;text-align:start;border-radius:12px;background:var(--card);border:1px solid var(--line);overflow-wrap:anywhere}
 #sources button[aria-pressed=true]{border-color:var(--hot);box-shadow:inset 4px 0 var(--hot);font-weight:700}
 :disabled{opacity:.4;cursor:default}
-form{display:flex;flex-direction:column;gap:16px;margin-top:12vh}
-form h1{font-size:32px;line-height:1.15}
-form p{color:var(--dim)}
+#login{display:flex;flex-direction:column;gap:16px;margin-top:12vh}
+#login h1{font-size:32px;line-height:1.15}
+#login p{color:var(--dim)}
 #pin{height:60px;border-radius:12px;border:1px solid var(--line);background:var(--card);text-align:center;font-size:28px;letter-spacing:.25em}
-form button{height:56px;border-radius:12px;font-weight:700;background:linear-gradient(145deg,var(--sun),var(--hot));color:#2a0a24}
-#wrong{color:var(--sun);min-height:1.4em}
+.go{height:56px;border-radius:12px;padding:0 20px;font-weight:700;background:linear-gradient(145deg,var(--sun),var(--hot));color:#2a0a24}
+#login #wrong{color:var(--sun);min-height:1.4em}
+.view{display:flex;flex-direction:column;gap:22px;padding-bottom:84px}
+#songs,#links{gap:14px}
+nav{position:fixed;inset:auto 0 0;display:flex;justify-content:center;background:var(--bg);border-top:1px solid var(--line);
+padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;max-width:146px;min-height:60px;color:var(--dim);font-size:14px;display:grid;place-items:center;align-content:center;gap:2px}
+nav svg{font-size:24px}
+nav button[aria-current]{color:var(--hot);font-weight:700}
+nav button:focus-visible{outline-offset:-4px}
+.field{width:100%;height:52px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 14px}
+.dim{color:var(--dim);font-size:14px}
+.row{display:flex;align-items:stretch;border-bottom:1px solid var(--line)}
+.row>:first-child{flex:1;min-width:0;padding:10px 4px;text-align:start}
+.row b,.row span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row b{font-weight:600}
+.row span{color:var(--dim);font-size:14px}
+.row.on b{color:var(--hot)}
+#linklist .row b,#linklist .row span{white-space:normal;overflow-wrap:anywhere}
+.row button.side{flex:none;min-width:52px;padding:0 8px;color:var(--dim);display:grid;place-items:center;font-size:24px}
+.row button.side.word{font-size:14px;color:var(--text)}
+.row button.side.sure{color:var(--sun);font-weight:700}
+#more{min-height:52px;color:var(--sun);font-weight:700}
+#toast{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom));transform:translateX(-50%);width:max-content;max-width:min(400px,90vw);
+background:var(--text);color:#2a0a24;border-radius:12px;padding:10px 16px;overflow-wrap:anywhere;pointer-events:none}
 </style>
-</head>
+)PAGE" R"PAGE(</head>
 <body>
 <main>
 <form id="login" hidden>
 <h1>Custom Radio</h1>
 <p>Type the PIN from the game: Pause, Custom Radio Settings, Controls, Phone remote.</p>
 <input id="pin" inputmode="numeric" autocomplete="off" maxlength="12" aria-label="PIN">
-<button>Connect</button>
+<button class="go">Connect</button>
 <p id="wrong" role="alert"></p>
 </form>
 <div id="radio" hidden style="display:contents">
 <p id="msg" role="status" hidden></p>
+<div id="player" class="view">
 <section id="song"><p id="station" dir="auto"></p><h1 id="title" dir="auto"></h1><p id="artist" dir="auto"></p></section>
 <div id="seekbox"><input id="seek" type="range" min="0" max="1" step="1" value="0" aria-label="Place in the song">
 <div class="times"><span id="pos"></span><span id="len"></span></div></div>
@@ -77,17 +101,41 @@ form button{height:56px;border-radius:12px;font-weight:700;background:linear-gra
 </div>
 <div class="vol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 5V4L8 9zm12-1.500v9a5 5 0 0 0 0-9z"/></svg>
 <input id="vol" type="range" min="0" max="100" value="0" aria-label="Volume"><span id="vol-n"></span></div>
+<section id="nextbox" hidden><h2>Playing next</h2><div id="queued"></div></section>
 <section id="srcbox"><h2>Music sources</h2><div id="sources"></div></section>
 </div>
+<div id="songs" class="view" hidden>
+<select id="from" class="field free" aria-label="Music source"></select>
+<input id="find" class="field free" type="search" autocomplete="off" placeholder="Search songs or artists" aria-label="Search songs or artists">
+<p id="count" class="dim" role="status"></p>
+<div id="list"></div>
+<button id="more" class="free" hidden>Show more</button>
+</div>
+<div id="links" class="view" hidden>
+<form id="add" class="view" style="padding:0;gap:12px"><h2 style="margin:0">Add a YouTube, SoundCloud, Bilibili or NetEase link</h2>
+<input id="url" class="field" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="2048" placeholder="Paste the link here" aria-label="Link">
+<button class="go">Add to the radio</button></form>
+<h2 style="margin:12px 0 0">Your links</h2>
+<p id="nolinks" class="dim">No links yet.</p>
+<div id="linklist"></div>
+</div>
+<p id="toast" role="status" hidden></p>
+<nav aria-label="Pages">
+<button class="free" data-view="player" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Player</button>
+<button class="free" data-view="songs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h12v2H3zm0 5h12v2H3zm0 5h8v2H3zM17 6h5v2h-3v9a3 3 0 1 1-2-2.800z"/></svg>Songs</button>
+<button class="free" data-view="links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z"/></svg>Links</button>
+</nav>
+</div>
 </main>
-<script>
+)PAGE" R"PAGE(<script>
 'use strict';
 const $=id=>document.getElementById(id);
 const store={get(k){try{return localStorage.getItem(k)||''}catch{return ''}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
 let token=store.get('radio-token'),state=null,at=0,timer=0,busy=false,listed='';
 const held={seek:0,vol:0};
-async function call(path,body){
-  const stop=new AbortController(),t=setTimeout(()=>stop.abort(),4000);
+let view='player',songs=null,loading='',picked=null,shown=0,found=[],marked='',said=-1,toastTimer=0,queueShown='',linksShown='';
+async function call(path,body,ms){
+  const stop=new AbortController(),t=setTimeout(()=>stop.abort(),ms||4000);
   try{return await fetch(path,{method:body?'POST':'GET',headers:{'X-Radio-Token':token},body:body&&JSON.stringify(body),signal:stop.signal,cache:'no-store'})}
   finally{clearTimeout(t)}
 }
@@ -119,14 +167,23 @@ async function poll(){
   }finally{busy=false}
   if(!document.hidden&&$('login').hidden)timer=setTimeout(poll,wait);
 }
-async function send(what,value){
-  if(!state)return;
-  try{const r=await call('/api/do',{do:what,value:value||0,station:state.station});if(r.status===401){poll();return}}catch{}
+async function send(what,value,more){
+  if(!state)return false;
+  let status=0;
+  try{status=(await call('/api/do',{do:what,value:value||0,station:state.station,...more})).status}catch{}
+  if(status===401){poll();return false}
+  if(status===409)toast('The game is paused. Try again when it runs.');
+  if(status===404){toast('That song is not in the list any more.');songs=null}
   clearTimeout(timer);timer=setTimeout(poll,200);
+  return status===200;
+}
+function toast(text){
+  $('toast').textContent=text;$('toast').hidden=!text;
+  clearTimeout(toastTimer);toastTimer=setTimeout(()=>{$('toast').hidden=true},4000);
 }
 function off(why){
   $('msg').hidden=!why;$('msg').textContent=why;
-  for(const e of document.querySelectorAll('#radio button,#radio input'))e.disabled=!!why;
+  for(const e of document.querySelectorAll('#radio button:not(.free),#radio input:not(.free)'))e.disabled=!!why;
 }
 const clock=ms=>{const s=Math.max(0,Math.floor(ms/1000)),h=Math.floor(s/3600);
   return (h?h+':'+String(Math.floor(s/60)%60).padStart(2,'0'):Math.floor(s/60))+':'+String(s%60).padStart(2,'0')};
@@ -141,13 +198,13 @@ function draw(){
   const s=state;
   show('radio');
   off(!s.running?'The game is paused or loading. The radio waits with it.':'');
-  const heard=s.here&&s.running;
+  const on=s.here&&s.running;
   if(s.running&&!s.here){$('msg').hidden=false;$('msg').textContent='Tune to '+(s.name||'Custom')+' in the game to steer its songs.'}
   $('station').textContent=s.name;
   $('title').textContent=s.title||(s.here?'Loading the song':'Not tuned in');
   $('artist').textContent=s.artist;
-  for(const id of ['prev','next','pause','repeat'])$(id).disabled=!heard;
-  $('seek').disabled=!heard||s.paused;
+  for(const id of ['prev','next','pause','repeat'])$(id).disabled=!on;
+  $('seek').disabled=!on||s.paused;
   $('pp').setAttribute('d',s.paused?'M8 5v14l11-7z':'M6 5h4v14H6zm8 0h4v14h-4z');
   $('pause').setAttribute('aria-label',s.paused?'Play':'Pause');
   $('shuffle').setAttribute('aria-pressed',s.shuffle);
@@ -156,15 +213,141 @@ function draw(){
   $('seek').max=Math.max(1,Math.floor(s.len/1000));$('len').textContent=clock(s.len);place();
   if(held.vol<performance.now()){$('vol').value=s.volume;$('vol-n').textContent=s.volume;fill($('vol'))}
   $('srcbox').hidden=s.sources.length<2;
-  const key=JSON.stringify([s.station,s.sources]);
+  const key=JSON.stringify([s.station,s.sources.map(x=>[x[0],x[1]])]);
   if(key!==listed){
     listed=key;
     $('sources').replaceChildren(...s.sources.map(([i,name])=>{
       const b=document.createElement('button');
       b.textContent=name;b.dir='auto';b.dataset.i=i;b.onclick=()=>send('source',i);return b}));
   }
-  for(const b of $('sources').children){b.setAttribute('aria-pressed',+b.dataset.i===s.source);b.disabled=!heard}
+  for(const b of $('sources').children){b.setAttribute('aria-pressed',+b.dataset.i===s.source);b.disabled=!on}
+  if(said<0)said=s.said;else if(s.said!==said){said=s.said;if(s.say)toast(s.say)}
+  drawQueued();drawFrom();drawLinks();drawSongs();
 }
+const make=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
+const heard=()=>state&&state.running&&state.here;
+// A row: a wide part with a title and a line under it, and small buttons next to it.
+function row(tag,title,under){
+  const r=make('div','','row'),m=make(tag),b=make('b',title),u=make('span',under);
+  b.dir=u.dir='auto';m.append(b,u);r.append(m);return r;
+}
+function drawQueued(){
+  $('nextbox').hidden=!state.queued.length;
+  const key=JSON.stringify(state.queued);
+  if(key!==queueShown){
+    queueShown=key;
+    $('queued').replaceChildren(...state.queued.map(([id,title])=>{
+      const r=row('div',title,''),x=make('button','Remove','side word');
+      x.setAttribute('aria-label','Remove '+title);x.onclick=()=>send('unqueue',id);r.append(x);return r}));
+  }
+}
+// ---- songs ----
+const plain=s=>s.toLowerCase().normalize('NFD').replace(/[\p{M}\u0640]/gu,'').replace(/\u0629/g,'\u0647').replace(/\u0649/g,'\u064a');
+const from=()=>state.sources.find(s=>s[0]===(picked===null?state.source:picked));
+function drawFrom(){
+  if(picked!==null&&!from())picked=null;
+  const key=JSON.stringify(state.sources.map(s=>[s[0],s[1],s[3]])),e=$('from');
+  if(e.dataset.key!==key&&document.activeElement!==e){
+    e.dataset.key=key;
+    e.replaceChildren(...state.sources.map(([i,name,,n])=>{const o=make('option',name+(n?' ('+n+')':''));o.value=i;return o}));
+  }
+  const now=from();
+  if(now&&document.activeElement!==e)e.value=now[0];
+}
+async function drawSongs(){
+  if(view!=='songs'||!state)return;
+  const s=from(),key=s?state.station+':'+s[0]+':'+s[2]:'';
+  if(!s||!s[2]||!s[3]){
+    songs=null;$('list').replaceChildren();$('more').hidden=true;
+    $('count').textContent=s&&s[2]?'No songs here.':'No song list here. Radio streams and music apps have none, and a new link is still being read.';
+    return;
+  }
+  if(!songs||songs.key!==key){
+    if(loading===key)return;
+    loading=key;
+    if(!songs||songs.key.split(':')[1]!==String(s[0])){$('list').replaceChildren();$('more').hidden=true;$('count').textContent='Loading the songs'}
+    let got=null;
+    try{const r=await call('/api/songs/'+s[0],null,15000);if(r.ok)got=await r.json()}catch{}
+    if(loading!==key)return;
+    loading='';
+    if(!got){if(!songs)$('count').textContent='The songs did not load. Trying again.';return}   // the next poll asks again
+    songs={key,source:s[0],total:got.total,all:got.songs.map(x=>({key:x[0],title:x[1],artist:x[2],len:x[3],text:plain(x[1]+' '+x[2])}))};
+    search();
+  }
+  mark();
+}
+function search(){
+  if(!songs)return;
+  const words=plain($('find').value).split(/\s+/).filter(Boolean);
+  found=songs.all.filter(s=>words.every(w=>s.text.includes(w)));
+  shown=0;$('list').replaceChildren();more();
+  $('count').textContent=words.length?(found.length?found.length+' found':'Nothing found. Try fewer letters.'):
+    songs.total>songs.all.length?'The first '+songs.all.length+' of '+songs.total+' songs':'';
+  mark();
+}
+function more(){
+  const part=found.slice(shown,shown+100);
+  $('list').append(...part.map(s=>{
+    const r=row('button',s.title||s.key,[s.artist,s.len?clock(s.len*1000):''].filter(Boolean).join(' \u00b7 ')),n=make('button','','side');
+    r.dataset.key=s.key;r.firstChild.dataset.play='';
+    n.dataset.next='';n.setAttribute('aria-label','Play next: '+s.title);
+    n.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h12v2H3zm0 5h9v2H3zm0 5h9v2H3zm14-5h2v3h3v2h-3v3h-2v-3h-3v-2h3z"/></svg>';
+    r.append(n);return r}));
+  shown+=part.length;$('more').hidden=shown>=found.length;
+  mark();
+}
+// Which row plays, and what can be pressed now.
+function mark(){
+  if(!songs)return;
+  const here=heard(),same=songs.source===state.source;
+  for(const r of $('list').children){
+    const on=same&&r.dataset.key===state.song;
+    r.classList.toggle('on',on);
+    if(on)r.setAttribute('aria-current','true');else r.removeAttribute('aria-current');
+    r.firstChild.disabled=!here;r.lastChild.disabled=!here;r.lastChild.hidden=!same;
+  }
+}
+$('list').onclick=async e=>{
+  const b=e.target.closest('button'),r=e.target.closest('.row');
+  if(!b||!r||!songs)return;
+  const s=songs.all.find(x=>x.key===r.dataset.key),play='play' in b.dataset;
+  if(s&&await send(play?'play':'queue',songs.source,{song:s.key}))toast((play?'Starting: ':'Plays next: ')+s.title);
+};
+$('find').oninput=search;
+$('more').onclick=more;
+new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)&&!$('more').hidden)more()},{rootMargin:'600px'}).observe($('more'));
+$('from').onchange=e=>{picked=+e.target.value===state.source?null:+e.target.value;e.target.blur();drawSongs()};
+// ---- links ----
+function drawLinks(){
+  $('nolinks').hidden=!!state.links.length;
+  const key=JSON.stringify(state.links);
+  if(key===linksShown)return;
+  linksShown=key;
+  const says={Checking:'Reading its songs',Failed:'Did not work: private, removed, or not a playlist or song','No free slot':'No room: remove a source and restart the game'};
+  $('linklist').replaceChildren(...state.links.map(([url,name,status])=>{
+    const r=row('div',name,says[status]||status),x=make('button','Remove','side word');
+    if(status==='Failed'){const t=make('button','Try again','side word');t.onclick=()=>send('link_retry',0,{link:url});r.append(t)}
+    x.setAttribute('aria-label','Remove '+name);
+    x.onclick=()=>{   // asks first: a second press removes it
+      if(x.classList.contains('sure')){send('link_remove',0,{link:url});return}
+      x.classList.add('sure');x.textContent='Sure?';
+      setTimeout(()=>{x.classList.remove('sure');x.textContent='Remove'},4000);
+    };
+    r.append(x);return r}));
+}
+$('add').onsubmit=async e=>{
+  e.preventDefault();
+  const link=$('url').value.trim();
+  if(link&&await send('link_add',0,{link}))$('url').value='';
+};
+for(const b of document.querySelectorAll('nav button'))b.onclick=()=>{
+  view=b.dataset.view;
+  for(const o of document.querySelectorAll('nav button')){
+    $(o.dataset.view).hidden=o!==b;
+    if(o===b)o.setAttribute('aria-current','page');else o.removeAttribute('aria-current');
+  }
+  scrollTo(0,0);drawSongs();
+};
 $('login').onsubmit=async e=>{
   e.preventDefault();
   const pin=$('pin').value.trim();

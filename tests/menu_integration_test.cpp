@@ -170,6 +170,18 @@ static int check_phone_remote(const fs::path& root) {
     pane.update(GetTickCount64());
     REQUIRE(!g_cfg.phone_remote && !fm::phone_running());
     REQUIRE(pane.items()[row()].help.find("PIN")==std::string::npos);
+    // Links from the phone: into youtube.txt and out of it, as with the menu's buttons.
+    using Phone=fm::PhoneCommand;
+    put(root/L"youtube.txt","# mine\nhttps://youtu.be/aaaaaaaaaa1\n");
+    const std::string list="https://www.youtube.com/playlist?list=PLabcdefghijklmnop";
+    const auto link=[&](Phone::Kind kind,const std::string& url){Phone c;c.kind=kind;c.text=url;phone_link(c);return get(root/L"youtube.txt");};
+    const auto before=get(root/L"youtube.txt");
+    REQUIRE(link(Phone::link_add,"https://example.com/x")==before && link(Phone::link_add,"file:///c:/x")==before);
+    REQUIRE(link(Phone::link_add,"https://youtu.be/aaaaaaaaaa1")==before);   // already there
+    REQUIRE(link(Phone::link_add,list)==before+list+"\n");
+    REQUIRE(link(Phone::next_song,list)==before+list+"\n");
+    REQUIRE(g_menu.act.links().size()==2 && g_menu.act.links()[1].first==list);
+    REQUIRE(link(Phone::link_remove,list)==before && link(Phone::link_remove,list)==before);
     pane.close();
     std::cout<<"PASS phone remote: off by default, the menu's switch starts and stops it and shows the PIN.\n";
     return 0;

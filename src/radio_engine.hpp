@@ -9,6 +9,7 @@
 #include <atomic>
 #include <condition_variable>
 #include <cstdint>
+#include <deque>
 #include <memory>
 #include <mutex>
 #include <string>
@@ -130,6 +131,12 @@ public:
         std::lock_guard<std::mutex> lk(resume_mu_);
         resume_station_ = station; resume_song_ = std::move(song); resume_pos_ = pos_s;
     }
+    SongList songs(int station) const;   // a source's songs, to show and pick from
+    // Songs to play when the one playing ends, before the rest of the round (each once; "previous" doesn't touch them).
+    struct QueuedSong { unsigned id = 0; int station = -1; std::wstring song; std::string label; };
+    bool queue_song(int station, std::wstring song, std::string label);   // false: no such source, or the queue is full
+    void unqueue_song(unsigned id);
+    std::vector<QueuedSong> queued(int station) const;
     // The song playing now (its file, or its YouTube / server id) and where in it. False for streams and apps.
     bool now_song(int& station, std::wstring& song, double& pos_s) const {
         std::lock_guard<std::mutex> lk(resume_mu_);
@@ -192,10 +199,11 @@ private:
     std::mutex add_mu_;
     int count() const { return nst_.load(std::memory_order_acquire); }
     std::vector<std::wstring> files_;        // worker thread only (after start)
-    std::mutex files_mu_;
+    mutable std::mutex files_mu_;
     std::vector<std::wstring> new_files_;    // from set_files, picked up by the worker
+    std::shared_ptr<const std::vector<std::wstring>> files_view_;   // the same list, for songs()
     std::atomic<bool> files_new_{false};
-    std::mutex yt_mu_;
+    mutable std::mutex yt_mu_;
     using Playlist = std::shared_ptr<const std::vector<YtTrack>>;
     std::vector<Playlist> yt_;   // immutable per-station snapshots; null = loading, empty = failed
     std::atomic<bool> shuffle_{true};
@@ -237,6 +245,8 @@ private:
     int resume_station_ = -1;
     std::wstring resume_song_;
     double resume_pos_ = 0;
+    std::deque<QueuedSong> queue_;   // also under resume_mu_
+    unsigned queue_id_ = 0;
     int cur_station_ = -1;
     std::wstring cur_song_;
     int pick_station_ = -1;      // play_song, until the worker has it

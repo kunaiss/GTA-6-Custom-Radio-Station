@@ -4638,7 +4638,8 @@ void VISE_CALL on_tick(void*, double dt)
     // you are in another window. (Not in the pause menu: the music waits there.)
     using Phone = fm::PhoneCommand;
     fm::PhoneCommand remote = fm::phone_take();
-    if (g_game_paused || ((remote.kind == Phone::source || remote.kind == Phone::seek) && remote.station != g_cur_x)) remote = {};
+    if (g_game_paused || ((remote.kind == Phone::source || remote.kind == Phone::seek || remote.kind == Phone::play ||
+                           remote.kind == Phone::queue || remote.kind == Phone::unqueue) && remote.station != g_cur_x)) remote = {};
     const bool k_next = ((g_keys.pressed(g_cfg.key_next, focused) || pad_combo(g_cfg.pad_next)) && input) ||
                         remote.kind == Phone::next_source;
     const bool k_prev = ((g_keys.pressed(g_cfg.key_prev, focused) || pad_combo(g_cfg.pad_prev)) && input) ||
@@ -4659,6 +4660,7 @@ void VISE_CALL on_tick(void*, double dt)
     const bool pad_repeat_on_hold = g_cfg.pad_repeat && g_cfg.pad_repeat == g_cfg.pad_wheel_hold_repeat;
     const bool k_repeat = (g_keys.pressed(g_cfg.key_repeat, focused) ||
                            (!pad_repeat_on_hold && pad_combo(g_cfg.pad_repeat))) && input;
+    phone_link(remote);
     check_youtube_txt();
     take_added_youtube();
     take_server_lists();
@@ -4711,6 +4713,24 @@ void VISE_CALL on_tick(void*, double dt)
     const fm::SourceOf key_source = k_next || k_prev
         ? fm::key_source(g_ctl, cur_sources, custom_selected_prev, g_engine.visible_count()) : fm::SourceOf::none;
     if (key_source == fm::SourceOf::station) switch_group_source(k_next);
+    // A song picked on the phone starts at once, also on another source.
+    if (remote.kind == Phone::play) {
+        fm::RadioEngine& e = cur_engine();
+        const bool other = remote.value != e.station_index();
+        if (custom_selected_prev && e.play_song(remote.value, remote.song)) {
+            logf("custom-radio: picked on the phone: %s", remote.text.c_str());
+            resume_after_pause("picked a song");
+            if (other) {
+                if (!x_here()) { announce(); remember_source(); }
+                g_source_ms = GetTickCount64();
+                if (g_cfg.now_playing) g_np.source_switched(x_here() ? g_cur_x : -1, e.now_playing_seq(), g_source_ms);
+            }
+        }
+        remote = {};
+    }
+    if (remote.kind == Phone::queue && custom_selected_prev &&
+        !cur_engine().queue_song(remote.value, remote.song, remote.text)) fm::phone_say("No more songs can wait. Let some play first.");
+    if (remote.kind == Phone::unqueue) cur_engine().unqueue_song((unsigned)remote.value);
     const bool phone_source = remote.kind == Phone::source && custom_selected_prev;
     if (phone_source && x_here()) switch_group_source(true, remote.value);
     const bool phone_custom = phone_source && !x_here() && remote.value != g_engine.station_index() &&
@@ -5589,11 +5609,16 @@ void VISE_CALL on_tick(void*, double dt)
             if (s.here) {
                 s.title = np.title.empty() ? np.text : np.title;
                 s.artist = np.artist;
+                int from = -1;
+                double at = 0;
+                if (!e.now_song(from, s.song, at) || from != s.source) s.song.clear();
             }
+            for (const auto& q : e.queued(s.source)) s.queued.push_back({q.id, q.label});
+            for (const auto& [url, name] : g_menu.act.links()) s.links.push_back({url, name, g_menu.act.link_status(url)});
             for (int i = 0; i < (int)e.station_count(); ++i) {
                 if (e.station_off(i)) continue;
                 const int m = x_here() ? group_member_of(g_cur_x, i) : -1;
-                s.sources.emplace_back(i, m >= 0 ? g_extras[g_cur_x].members[m].name : narrow(e.station_name(i)));
+                s.sources.push_back({i, m >= 0 ? g_extras[g_cur_x].members[m].name : narrow(e.station_name(i)), e.songs(i)});
             }
             fm::phone_publish(std::move(s));
         }

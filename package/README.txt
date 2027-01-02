@@ -364,6 +364,9 @@ as this PC. Turn on Controls > Phone remote, then open the address shown in that
 setting's help on your phone and type the PIN. If Windows asks, allow the game
 on private networks only. The PIN is in phone-pin.txt in the radio folder: put 4
 to 12 digits of your own there, or delete the file for a new one, then restart.
+Songs lists each source's songs, with a search: tap one to play it now, or the
+button next to it to play it next. Links adds and removes YouTube, SoundCloud,
+Bilibili and NetEase links. Radio streams and music apps have no song list there.
 
 IN-GAME SETTINGS
 ----------------
