@@ -1,0 +1,1080 @@
+[08:31:36] custom-radio: session started
+[08:31:36] custom-radio: GTA6 Custom Radio 2.1.0, game started by G:\Game Files\GTA6\tequila-stable\native\tequila.exe
+[08:31:36] vise: VISE 1.2.5 (vise_core.dll 1.2.5, vise-bundle.json 1.2.5) in G:\Game Files\GTA6\tequila-stable\native
+[08:31:36] vise: its plugins here: vise-luau 1.2.5, vise-menu 1.2.5, vise-mnk 1.2.5, vise-textures 1.2.5, vise-vfs 1.2.5
+[08:31:36] vise: picture site asset (game+4037A10): 41 56 56 57 53 48 83 EC 58 48 89 CF 4C 89 C1 4D 89 CE E9 D9 
+[08:31:36] vise: picture site ready (game+13B8A20): 41 57 41 56 41 55 41 54 56 57 53 48 83 EC 30 4C 8B 79 08 8B 
+[08:31:36] vise: picture site size (game+15BE960): 56 48 83 EC 20 48 C7 01 00 00 00 00 48 85 D2 74 55 E9 8A 16 
+[08:31:36] custom-radio: language=en (configured auto)
+[08:31:36] custom-radio: Spotify levels (call 15, dialogue 25, cutscene 20)
+[08:31:36] custom-radio: parked Spotify early fade, range 35.0 m, outside 70%
+[08:31:36] club lights: ready (the game's lights and dancers can follow the beat of your music)
+[08:31:36] club lights: dancers ready
+[08:31:36] club lights: calm and wild parts ready
+[08:31:36] native radio: on (Custom is a station of its own: own track, song and decoder); 90 native stations
+[08:31:36] custom-radio: game audio requested 1, attached 1, auto car 0, tap count 2
+[08:31:36] places: clubs, bars and shops with fixed music can play your stations too (place_music=1), not during a mission
+[08:31:36] places: speakers ready, interiors ready
+[08:31:36] world mix: any genre: about 10% of the stations picked for cars and 10% for places become Custom (world_genre=any)
+[08:31:36] world mix: Custom: about 10.00% of the picks for cars and 10.00% for places
+[08:31:36] custom-radio: 163 music files, mode=wheel, data folder G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio
+[08:31:36] custom-radio: Custom starts on its last source: Local Music
+[08:31:36] level: songs evened out to -12 LUFS (track gain first, at most +12 dB)
+[08:31:36] library: on: your music as covers under the radio wheel (auxvi_panel=off in radio.ini turns it off)
+[08:31:36] stations: separate_stations=0: Custom holds all your sources (as always); stations\ folders are not on the wheel
+[08:31:36] custom-radio: Opus songs found: they play through ffmpeg (YouTube's tools)
+[08:31:36] radiovol: hooked the audio variable setter at game+5320C60 (radio volume on variable C63CEFF9)
+[08:31:36] radios: watching the game's radio objects (hook at game+4BF73E0)
+[08:31:36] custom-radio: remembered: last choice Custom
+[08:31:36] logo: using logo.png as Custom's logo
+[08:31:36] youtube: first use: downloading the tools YouTube needs (about 150 MB, once)
+[08:31:36] youtube: downloading yt-dlp ...
+[08:31:36] text: hooked dictionary lookup at game+4FFE10; Custom label F60CF1EA
+[08:31:36] native radio: VISE 0.9 or newer; using the radio's own pause row
+[08:31:36] native radio: pause entries: settings tabs is hooked by VISE (its Settings Pages); hooking in front of it
+[08:31:36] native radio: pause entries: settings rows is hooked by VISE (its Settings Pages); hooking in front of it
+[08:31:36] native radio: pause entries: settings update is hooked by VISE (its Settings Pages); hooking in front of it
+[08:31:36] native radio: sharing pause commands with VISE (verified UI handler)
+[08:31:36] native radio: registered Settings callbacks, 114 rows
+[08:31:36] custom-radio: ready. Pick Custom on the radio wheel in a vehicle.
+[08:31:36] controller: no PlayStation controller found yet (keeps looking)
+[08:31:37] custom-radio: Opus songs play through ffmpeg (YouTube's tools), which isn't here yet: they're skipped until it is
+[08:31:37] youtube: ... 20 MB
+[08:31:37] youtube: download with automatic proxy failed: couldn't rename the download (Windows error 32)
+[08:31:37] youtube: ... 20 MB
+[08:31:37] youtube: download with Windows' proxy setting failed: couldn't rename the download (Windows error 32)
+[08:31:37] level: background measuring done: 0 songs in 1 s (some couldn't be read)
+[08:31:37] youtube: ... 20 MB
+[08:31:37] youtube: download with no proxy failed: couldn't rename the download (Windows error 32)
+[08:31:37] youtube: could not download yt-dlp
+[08:31:37] youtube: the tools aren't available, so the YouTube playlists can't play (see the lines above)
+[08:31:53] places: interior with a list 00008982: plays station 9B76AC83
+[08:31:53] places: interior with a list 00008981: plays station C93A6878
+[08:31:54] overlay: game picture 3840x2160, game window 1920x1080
+[08:31:54] controller: reading 1 controller(s) through the runner's SDL3
+[08:31:54] logo: Custom's logo comes from VISE's pictures
+[08:31:54] song: entity station lookup found; song lines follow each radio's station exactly
+[08:31:54] song: hooked the radio song / artist text natives at game+4C0BBD0 / game+4C0BD00 (answer only for Custom)
+[08:31:54] meta: hooked audio metadata lookup at game+4E7E0F0 (answers only for Custom)
+[08:31:54] world mix: the game's station list picker answers the mod's own station lists (tuning by name)
+[08:31:54] text: template +00: 00007ff6b96f1a20 0000001640562c72
+[08:31:54] text: template +10: 00007ff6b96f1a20 0000001640562c8d
+[08:31:54] text: template +20: 00007ff6b96f1a20 0000001640562c97
+[08:31:54] text: template +30: 00007ff6b96f1a20 0000001640562dac
+[08:31:54] text: template text at +08 (UTF-8): "Thrillbilly Mud Club Radio"
+[08:31:54] text: Custom label F60CF1EA now reads "Custom"
+[08:31:54] custom-radio: Custom text label check: exists
+[08:31:54] wheel: obj 10e2c8a30 count 141 wheel 22
+[08:31:54] wheel: tpl +000: e0e6c32e01000000 0e00000000000000 2000000001000000 00e7c32e01000000
+[08:31:54] wheel: tpl +020: 70a9458002000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +040: 9c00deb700000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +060: 0000000000000000 0000000000000000 c875ac7d00008001 0000000000010000
+[08:31:54] wheel: tpl +080: 0000000000000000 0000001001000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +0A0: c771ac7d00008001 0000000000010000 0000000000000000 0000001001000000
+[08:31:54] wheel: tpl +0C0: 0000000000000000 0000000000000000 4d4149d800000000 0000000000000000
+[08:31:54] wheel: tpl +0E0: 8080808080808080 8080808080808080 5f4e000b00000000 0000000000000000
+[08:31:54] wheel: tpl +100: 0800000000000000 40008710032300e6 8080808080808080 8080808080808080
+[08:31:54] wheel: tpl +120: 0a0000000a000000 0000000000000000 a85fdd377dadb47c ba2c9c1dbe2c9c1d
+[08:31:54] wheel: tpl +140: 304e0d2064e5bf95 68adb47c520dc398 bf77ef9d314e0d20 00000000ffffffff
+[08:31:54] wheel: tpl +160: 7f00000000000000 0000000080808080 c10b0000e8030000 0000000000000000
+[08:31:54] wheel: tpl +180: 0000000000000000 0100000000000000 78e8c32e01000000 0000000000000000
+[08:31:54] wheel: tpl +1A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +1C0: 2400000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +1E0: 0000000000000000 0000000000000000 82d20c5a00008000 0000000000000000
+[08:31:54] wheel: tpl +200: 8080808080808080 8080808080808080 400b000000000000 0000000000000000
+[08:31:54] wheel: tpl +220: b42ab66600000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +240: 0000000000000000 0000000000000000 8080808080808080 ffffffff00000000
+[08:31:54] wheel: tpl +260: 0100000000000000 50e9c32e01000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +280: 0000000000000000 0000000000000000 0000000000000000 2400000000000000
+[08:31:54] wheel: tpl +2A0: 8080808080808080 8080808080808080 c107000000000000 0000000000000000
+[08:31:54] wheel: tpl +2C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +2E0: 71f9755000000000 0000000000000000 8080808080808080 8080808080808080
+[08:31:54] wheel: tpl +300: 8008000000000000 0000000000000000 8e84755000000000 0000000000000000
+[08:31:54] wheel: tpl +320: 0000000000000000 0000000000000000 ffffffff00000000 0000000000000000
+[08:31:54] wheel: tpl +340: 7f00000000000000 7f00000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +360: d087cb0d01000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +380: c838ca0d01000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +3A0: 000000000000f0bf 0000000000000000 0000000000000000 80698c2e01000000
+[08:31:54] wheel: tpl +3C0: 0b00000000000000 0700000000000001 d0e7a22e01000000 1d00000000000000
+[08:31:54] wheel: tpl +3E0: 1300000000000001 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +400: 0000000080808080 0000000000000000 00000000c80b0000 0000000000000000
+[08:31:54] wheel: tpl +420: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +440: 0000000000000000 0000000000000000 0000000080808080 0000000000000000
+[08:31:54] wheel: tpl +460: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +480: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +4A0: 0000000080808080 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +4C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +4E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +500: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +520: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +540: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +560: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +580: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +5A0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +5C0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +5E0: 0000000000000000 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +600: 0000000003000000 0000000000000000 0300000000000000 422de5f8ffffffff
+[08:31:54] wheel: tpl +620: 0000000094415e44 0000000000000000 0000000000000000 0000000000000000
+[08:31:54] wheel: tpl +640: 20bcbe4c0000803f ffffffff00000100 0000000000000000 0000808080808080
+[08:31:54] wheel: tpl +660: 40edc32e60060000 7006000000000104 50edc32e01000000 1100000000000000
+[08:31:54] wheel: long show: Custom plays station 914C61B6's track list (11 entries)
+[08:31:54] wheel: tpl-asset +000: 1002a0aaaa000000 352808f2d0070000 000000007a222000 b0282000b1282000
+[08:31:54] wheel: tpl-asset +020: 7f28200042282000 43282000ffffffff db27200000000000 0600000007000000
+[08:31:54] wheel: tpl-asset +040: b2282000ffffffff 04000000b3282000 ffffffff04000000 b4282000ffffffff
+[08:31:54] wheel: tpl-asset +060: 00000000b5282000 ffffffff00000000 b6282000ffffffff 00000000b7282000
+[08:31:54] wheel: clone 0000027F387B0000 (F60CF1EA) from template 12ec3e6e0 (4 self-pointers rebased, asset 224 bytes)
+[08:31:54] world mix: Custom has no genre of its own (world_genre=any): world_share decides how often
+[08:31:54] wheel: Custom added to the wheel at slot 22 (wheel now 23, total 142)
+[08:31:54] wheel: obj +000: 0000000017000000 0000000000000000 0000000000000000 0100010196bcc761
+[08:31:54] wheel: obj +020: 906cc32e01000000 0000000004000000 e07fc32e01000000 0100000008000000
+[08:31:54] wheel: F60CF1EA's logo is the new texture 55930B4670EDF6AB
+[08:31:54] wheel: ui table 12e22fb90 count 24 capacity 24
+[08:31:54] wheel: ui table moved to 0000027F407A0000 with a F60CF1EA record (label F60CF1EA) ok
+[08:31:54] spotify: follow car radio power OFF (parked fade)
+[08:31:54] custom-radio: on foot, no car radio to restore; the restore wait is over
+[08:31:54] radio HUD: for VISE's overlay: body font ready, heading font ready, 41 button pictures
+[08:31:54] game-sound: Custom set to songs only (no ads or talk segments)
+[08:31:54] radiovol: game volume sliders 10 10 10 10 10 0
+[08:31:54] radio HUD: overlay windows bar=1 controls=1 note=1 track=1 lyric=1
+[08:31:54] radio HUD: renderer=window
+[08:31:54] native radio: Custom gets its own shuffle bag (18 slots)
+[08:31:55] native radio: Custom gets its own track table
+[08:31:55] places: list 02600482: plays station A7E0B216
+[08:31:56] places: speaker 000008EB: station E1D1C26D stays
+[08:31:56] radios: radio object 000200496B38A7EC: off (station 00000000)
+[08:31:56] radios: radio object 0002004B6B38A7EC: off (station 00000000)
+[08:32:02] radio HUD: VISE overlay bound (HUD callback)
+[08:32:02] radio HUD: renderer=VISE
+[08:32:03] radio HUD: renderer=waiting for game
+[08:32:07] native radio: no script ticks while paused (VISE 0.6); the settings page runs from the overlay's frames
+[08:32:07] radio HUD: renderer=VISE
+[08:32:07] bar: watching the swap chain's size (VISE's overlay draws in it)
+[08:32:07] radios: a radio object is gone
+[08:32:21] custom-radio: game radio station 00000000 (wheel current=clone: 0)
+[08:32:21] custom-radio: car radio off
+[08:32:21] custom-radio: game radio station F60CF1EA = Custom (wheel current=clone: 0)
+[08:32:22] radios: radio object 0002004B6B38A7EC: off, on Custom (station F60CF1EA)
+[08:32:25] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[08:32:35] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[08:32:35] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[08:32:35] bar: VISE overlay draws at 1920x1080 (game window 1920x1080)
+[08:32:35] radio HUD: VISE loaded the body font (27 px letters, 34.2 px line)
+[08:32:35] radio HUD: VISE loaded the heading font (25 px letters, 32.7 px line)
+[08:32:37] custom-radio: car radio on
+[08:32:37] library: while you browse, the wheel does not see what you press: SDL true, XInput false, keyboard false
+[08:32:37] library: this runner reads the keyboard in a way that is not known here, so the library stays away
+[08:32:37] bar: shown
+[08:32:37] custom-radio: music runs (car 1, left car 0, speaker 0, place 0, passing 0, paused 0)
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Charlotte Haining, Arcando - Release Me (Extended Mix).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 - Snowblind (feat. Tasha Baxter).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KC, Rival - Overstimulated (Original Mix).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nonsens - Better.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\MUZZ - Nemesis.opus
+[08:32:37] native radio: Custom's track starts (sound 002FFE96)
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03 - Elevator.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO - Don't Stop.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nonsens feat. Tobias Stenkjær - Heroes.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Juggernaut. - OUTERHEAVEN (Original mix).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pirapus - ENERGY (I Feel) (Extended Mix).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ESKEi83 feat. MARIELE - Run Alone.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tisoki - Bring It Back.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Kaskade - Solid Ground.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\FWLR - Hot.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Slippy & Goja - Monster (feat. Panther).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\11. Ray Volpe - CRASH OUT.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Dodge & Fuski - Next Track.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - Throwback.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Infected Mushroom - Lies and Deceptions (Bad Computer Remix).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Afinity - Afterlife.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Kage - The Grave.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank - Step Up (feat. Whizzkid).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Rezonate - Canvas.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\meganeko - Vivaldi - Storm (meganeko Remix).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Zomboy - Time Machine.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\08 - Bring It On.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Afinity - Stop Drop Roll.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\No Mana, Kuspe & Bertie Scott - Losing Focus.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds & Bossfight - Powerplay.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Excision, Dion Timmer - DABADABADABADABA (Original Mix).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\TESSERACTS - THUNDER.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pixel Terror & Dirty Chime - Collapse.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - AGONIZE.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eptic - Violence.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pixel Terror feat. EMELINE - Chroma.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Julian Calor feat. Trove - Monster.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Grabbitz & VALORANT - Die For You.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\REAPER - BARRICADE.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Gammer & Stonebank - Crank Up The Dank.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Laszlo - Better.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Soulji - Murder.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Shirobon x Lunayru - Galaxies (Nightcore Edit).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Justin OH feat. Jamie - For a Minute.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03 - Sh∗t's On F∗re.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Blanke & Grant feat. your friend polly - Heavy Heart.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO feat. McCall - She's Got a Gun.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tokyo Machine - FRESH (BALLS).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BARELY ALIVE, Skyelle - if you wanna (Original Mix).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - Exterminate.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Matduke - Bloodlip (feat. Veela).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nonsens - Poison.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BEAUZ & Dallas - Outerspace.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Modestep - Summer.opus
+[08:32:37] native radio: Custom's track starts (sound 002FFE96)
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO & Goja - Close To Hell.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tokyo Machine - PLAY (VIP).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\13 - Impeccable.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Rameses B - Old School.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Crankdat - Falling.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Direct & Killabyte feat. Matt Van - One Less Star.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King - Someone Else.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ARMNHMR & Lights - Someone To Forget (NIO & MAMBA Remix).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - BAMF.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Shirobon - Running My Head ft Camden Cox.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight - Buckshots (Original Mix).opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - OSCar.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King & Ray Volpe - The Dead March.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Topi - Backup.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Teddy Killerz, Pegboard Nerds - Pump.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank feat. Danyka Nadeau - Let You Down.opus
+[08:32:37] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Trivecta - Ghost in the Machine.opus
+[08:32:37] level: Justin Timberlake - Cry Me a River (deficio Remix): ReplayGain track tag -10.1 dB, gain -4.1 dB
+[08:32:37] custom-radio: [Local Music] Justin Timberlake - Cry Me a River (deficio Remix)
+[08:32:37] custom-radio: wheel label now shows songs, e.g. "Custom"
+[08:32:37] card: [Custom] Cry Me a River (deficio Remix) - Justin Timberlake (station)
+[08:32:37] native radio: Custom's track starts (sound 002FFE96)
+[08:32:37] custom-radio: radio clock: 30 s away, on to 0:29
+[08:32:37] radios: radio object 0002004B6B38A7EC: on, on Custom (station F60CF1EA)
+[08:32:37] native radio: Custom's track starts (sound 002FFE96)
+[08:32:37] cover: no picture for Justin Timberlake - Cry Me a River (deficio Remix)
+[08:32:37] native radio: Custom's voice plays your music (song FF7E, buffer 0)
+[08:32:37] native radio: Custom's voice playing
+[08:32:37] native radio: 0 s of music played; music in 277.3/s, taken 79.2/s (-71.429%); cushion 0.05 s, rebuilt 0, waiting pumps 0; lowest game buffer 0 bytes, short pumps 1, cushion used 1
+[08:32:37] club lights: your music now: no beat found, a normal part
+[08:32:37] song: the radio wheel now gets Custom's song / artist lines
+[08:32:37] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[08:32:37] bar: hidden
+[08:32:37] radio HUD fit: gameplay map=unknown gps=unknown stats=unknown; estimated radar=1 vehicle-name=1 right-stats=0 scale=1.00 edges=0
+[08:32:40] club lights: Custom: 95.1 beats per minute
+[08:32:55] radio HUD: car enter, quick-select shown, last query 15 ms ago
+[08:32:55] bar: shown
+[08:32:55] radio HUD fit: car wheel map=unknown gps=unknown stats=unknown; estimated radar=0 vehicle-name=0 right-stats=1 scale=1.00 edges=0
+[08:32:55] radio HUD: car exit, quick-select unknown, last query 16 ms ago
+[08:32:55] bar: hidden
+[08:32:55] radio HUD: car enter, quick-select shown, last query 0 ms ago
+[08:32:55] bar: shown
+[08:32:55] radio HUD: car exit, quick-select unknown, last query 15 ms ago
+[08:32:55] bar: hidden
+[08:32:56] radio HUD: car enter, quick-select shown, last query 0 ms ago
+[08:32:56] bar: shown
+[08:33:02] custom-radio: next track (Custom)
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bleu Clair - The Tempo.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07 - Mr. Breaks.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Crankdat feat. KC - What It Feels Like.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\SPORTMODE - FLY.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pixel Terror - Amnesia.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Habstrakt, Lizdek - SURGE (Original Mix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07 - Droid.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\05. CTRL.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\08 - Altitude Misfits.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ARMNHMR & Lights - Someone To Forget.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04 - Valhalla.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\01 - Follow You Into The Dark.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03. Turn It Up.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Effin - Unlucky.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 feat. NOHC - Goodbye.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Barely Alive - SPEED DEMON.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Muzzy - In The Night (feat. Sullivan King).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nitro Fun - World Wide Web (Original Mix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble VIP (Circadian Bootleg).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Delta Heavy - Exodus.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\nanobii - BLUSH.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank - The Government.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BEAUZ & hayve feat. Jantine - Oblivion.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\01 - Machine.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02. U Want It.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ARMNHMR & HALIENE - U & Me (MELVV Remix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Virtual Riot, Eliminate - Aura Farming (Original Mix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds, Teminite, Vgr - Disconnected Again (Original Mix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\RAIZHELL - KRUSH TO KILL (Original Mix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bensley - All Night.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO & Psycho Boys Club - D.E.A.L.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bear Grillz feat. Sullivan King - Wicked.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ShockOne - It's All Over.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\THIRST - LIGHTSHOW.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds x Quiet Disorder - Go Berzerk.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Valentino Khan feat. MERYLL - Elevator.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank feat. Whizzkid - Body Moving.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nitro Fun - So Far Away.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Curbi feat. Sarah de Warren - Kill The Lights.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 feat. Danyka Nadeau - Follow You (VIP Mix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07. Snowblind.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble VIP.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Noisestorm feat. Foreign Beggars - Breakout.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Vicetone feat. Jordan Powers & Bekah Novi - Animal.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\inverness, Anthony Russo & KANG DANIEL - State of Wonder.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bad Computer - Undefined.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Excision & Space Laces - Funk Hole.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Paper Skies feat. Dallas - Dive Deep.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Skifonix - People Say (feat. Stella Talpo).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04. BodyMove.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight - Shock Limit.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03 - EGOTRIP.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04 DJ Fresh - Gold Dust (Fox Stevenson Remix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Draper - Pressure (feat. Laura Brehm).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Protostar - No Turning Back.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\14 - Inflammable.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\SLUMBERJACK & TroyBoi - Solid.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight - Endgame.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\11 - What Are You (Wow).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tristam - I Remember.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ShockOne & The Bloody Beetroots - Run.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO - Knockin'.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\RIOT - Overkill.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\01. Take Me Higher.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Lizdek & Atura - Hyperstrike.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank - Drop Bombs.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Just A Gent feat. Khai - Pondering Minds.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Matroda - Damn Floor.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Dirtyphonics - Gumraah.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04 - SMSOU.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Ephixa & Laura Brehm - Losing You.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tokyo Machine & Guy Arthur - WATCH OUT!.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\MUZZ (ft. Skyelle) - ...Ready For It.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - Purple People Eater.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Conro - Therapy.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight, Hayve - Deadlock (Original Mix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King & Excision - Fall Apart.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Ellis - The Taste.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bad Computer & imallryt - So Lost.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO - Doji.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Grant & Ellis - Dead Man Walking.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ilan Bluestone, Stoneblue & Emma Hewitt - Hypnotized.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\AZEDIA - Calm Down.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Rezz, Virtual Riot, One True God - Give in to you (Original Mix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Protostar, Laminar & imallryt - Blood in the Water.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\longstoryshort - Rockin The Drums.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\F.O.O.L - Duality (VIP).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07 - That Choice.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Godlands & SPORTMODE - LEFT2RIGHT.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - Dawn.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King - Thrones of Blood.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Gammer & Stonebank - Crank Up The Dank.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bear Grillz feat. Sullivan King - Wicked.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bensley - All Night.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nonsens - Better.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nonsens - Poison.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\F.O.O.L - Duality (VIP).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Slippy & Goja - Monster (feat. Panther).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 feat. NOHC - Goodbye.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Habstrakt, Lizdek - SURGE (Original Mix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Noisestorm feat. Foreign Beggars - Breakout.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\No Mana, Kuspe & Bertie Scott - Losing Focus.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Direct & Killabyte feat. Matt Van - One Less Star.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ShockOne & The Bloody Beetroots - Run.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bleu Clair - The Tempo.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Modestep - Summer.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\MUZZ - Nemesis.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Muzzy - In The Night (feat. Sullivan King).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Rezonate - Canvas.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pixel Terror feat. EMELINE - Chroma.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Soulji - Murder.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\01. Take Me Higher.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - Throwback.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Lizdek & Atura - Hyperstrike.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\THIRST - LIGHTSHOW.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Afinity - Afterlife.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Dirtyphonics - Gumraah.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\05. CTRL.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Barely Alive - SPEED DEMON.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds & Bossfight - Powerplay.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Afinity - Stop Drop Roll.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble VIP (Circadian Bootleg).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ARMNHMR & HALIENE - U & Me (MELVV Remix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BEAUZ & Dallas - Outerspace.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tokyo Machine - FRESH (BALLS).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Matroda - Damn Floor.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Rezz, Virtual Riot, One True God - Give in to you (Original Mix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Teddy Killerz, Pegboard Nerds - Pump.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King - Someone Else.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble VIP.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank - Drop Bombs.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\08 - Bring It On.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03. Turn It Up.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\RAIZHELL - KRUSH TO KILL (Original Mix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Kaskade - Solid Ground.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds, Teminite, Vgr - Disconnected Again (Original Mix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Infected Mushroom - Lies and Deceptions (Bad Computer Remix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Excision & Space Laces - Funk Hole.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\longstoryshort - Rockin The Drums.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight - Endgame.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tokyo Machine - PLAY (VIP).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Crankdat - Falling.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pixel Terror & Dirty Chime - Collapse.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ESKEi83 feat. MARIELE - Run Alone.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04 - Valhalla.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank feat. Whizzkid - Body Moving.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King - Thrones of Blood.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Zomboy - Time Machine.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bad Computer & imallryt - So Lost.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BARELY ALIVE, Skyelle - if you wanna (Original Mix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\11 - What Are You (Wow).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\RIOT - Overkill.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 feat. Danyka Nadeau - Follow You (VIP Mix).opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07 - That Choice.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\inverness, Anthony Russo & KANG DANIEL - State of Wonder.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO & Goja - Close To Hell.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03 - Sh∗t's On F∗re.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Effin - Unlucky.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO - Knockin'.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Laszlo - Better.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\MUZZ (ft. Skyelle) - ...Ready For It.opus
+[08:33:02] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Blanke & Grant feat. your friend polly - Heavy Heart.opus
+[08:33:02] custom-radio: station 'Local Music' unavailable, retrying
+[08:33:02] radio HUD: car exit, quick-select unknown, last query 47 ms ago
+[08:33:02] bar: hidden
+[08:33:04] native radio: a voice of station buffer 0 has waited 2 s for music (0.00 s ready)
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tristam - I Remember.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Shirobon - Running My Head ft Camden Cox.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nitro Fun - World Wide Web (Original Mix).opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\13 - Impeccable.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Shirobon x Lunayru - Galaxies (Nightcore Edit).opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Rameses B - Old School.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King & Excision - Fall Apart.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04. BodyMove.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Godlands & SPORTMODE - LEFT2RIGHT.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\01 - Machine.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Just A Gent feat. Khai - Pondering Minds.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Grabbitz & VALORANT - Die For You.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\11. Ray Volpe - CRASH OUT.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Delta Heavy - Exodus.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight, Hayve - Deadlock (Original Mix).opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Kage - The Grave.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Vicetone feat. Jordan Powers & Bekah Novi - Animal.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pixel Terror - Amnesia.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank - The Government.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\meganeko - Vivaldi - Storm (meganeko Remix).opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\SLUMBERJACK & TroyBoi - Solid.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Paper Skies feat. Dallas - Dive Deep.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02. U Want It.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Protostar, Laminar & imallryt - Blood in the Water.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\TESSERACTS - THUNDER.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Valentino Khan feat. MERYLL - Elevator.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Ellis - The Taste.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\REAPER - BARRICADE.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank - Step Up (feat. Whizzkid).opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Protostar - No Turning Back.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Trivecta - Ghost in the Machine.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO - Don't Stop.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Excision, Dion Timmer - DABADABADABADABA (Original Mix).opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pirapus - ENERGY (I Feel) (Extended Mix).opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds x Quiet Disorder - Go Berzerk.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03 - EGOTRIP.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Topi - Backup.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\08 - Altitude Misfits.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Draper - Pressure (feat. Laura Brehm).opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Skifonix - People Say (feat. Stella Talpo).opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank feat. Danyka Nadeau - Let You Down.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Conro - Therapy.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO feat. McCall - She's Got a Gun.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Dodge & Fuski - Next Track.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO & Psycho Boys Club - D.E.A.L.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07. Snowblind.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 - Snowblind (feat. Tasha Baxter).opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Julian Calor feat. Trove - Monster.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04 - SMSOU.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - BAMF.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\SPORTMODE - FLY.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nonsens feat. Tobias Stenkjær - Heroes.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BEAUZ & hayve feat. Jantine - Oblivion.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ARMNHMR & Lights - Someone To Forget (NIO & MAMBA Remix).opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nitro Fun - So Far Away.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - OSCar.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Juggernaut. - OUTERHEAVEN (Original mix).opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight - Shock Limit.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - Exterminate.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - Dawn.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Matduke - Bloodlip (feat. Veela).opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\nanobii - BLUSH.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\01 - Follow You Into The Dark.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Justin OH feat. Jamie - For a Minute.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\AZEDIA - Calm Down.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Charlotte Haining, Arcando - Release Me (Extended Mix).opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\14 - Inflammable.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Grant & Ellis - Dead Man Walking.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Crankdat feat. KC - What It Feels Like.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\FWLR - Hot.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Ephixa & Laura Brehm - Losing You.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Virtual Riot, Eliminate - Aura Farming (Original Mix).opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eptic - Violence.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight - Buckshots (Original Mix).opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07 - Mr. Breaks.opus
+[08:33:05] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ShockOne - It's All Over.opus
+[08:33:05] level: Justin Timberlake - Cry Me a River (deficio Remix): ReplayGain track tag -10.1 dB, gain -4.1 dB
+[08:33:05] custom-radio: [Local Music] Justin Timberlake - Cry Me a River (deficio Remix)
+[08:33:06] custom-radio: next track (Custom)
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03 - Elevator.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tokyo Machine & Guy Arthur - WATCH OUT!.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Curbi feat. Sarah de Warren - Kill The Lights.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - AGONIZE.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ilan Bluestone, Stoneblue & Emma Hewitt - Hypnotized.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King & Ray Volpe - The Dead March.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KC, Rival - Overstimulated (Original Mix).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bad Computer - Undefined.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ARMNHMR & Lights - Someone To Forget.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04 DJ Fresh - Gold Dust (Fox Stevenson Remix).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - Purple People Eater.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tisoki - Bring It Back.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07 - Droid.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO - Doji.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Rameses B - Old School.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Ephixa & Laura Brehm - Losing You.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 - Snowblind (feat. Tasha Baxter).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Barely Alive - SPEED DEMON.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank feat. Danyka Nadeau - Let You Down.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO - Knockin'.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO - Doji.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - AGONIZE.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Delta Heavy - Exodus.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO & Goja - Close To Hell.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tokyo Machine & Guy Arthur - WATCH OUT!.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds & Bossfight - Powerplay.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bad Computer & imallryt - So Lost.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Justin OH feat. Jamie - For a Minute.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bleu Clair - The Tempo.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ShockOne - It's All Over.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04 DJ Fresh - Gold Dust (Fox Stevenson Remix).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Kaskade - Solid Ground.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ilan Bluestone, Stoneblue & Emma Hewitt - Hypnotized.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ARMNHMR & Lights - Someone To Forget.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Crankdat - Falling.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Zomboy - Time Machine.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Direct & Killabyte feat. Matt Van - One Less Star.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - BAMF.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\01 - Follow You Into The Dark.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03. Turn It Up.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - Exterminate.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Protostar - No Turning Back.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02. U Want It.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Skifonix - People Say (feat. Stella Talpo).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pixel Terror feat. EMELINE - Chroma.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04. BodyMove.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Infected Mushroom - Lies and Deceptions (Bad Computer Remix).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Matroda - Damn Floor.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Julian Calor feat. Trove - Monster.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 feat. Danyka Nadeau - Follow You (VIP Mix).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - OSCar.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nonsens - Poison.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\AZEDIA - Calm Down.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Excision, Dion Timmer - DABADABADABADABA (Original Mix).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Kage - The Grave.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Crankdat feat. KC - What It Feels Like.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO & Psycho Boys Club - D.E.A.L.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\meganeko - Vivaldi - Storm (meganeko Remix).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Draper - Pressure (feat. Laura Brehm).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\longstoryshort - Rockin The Drums.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble VIP.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Curbi feat. Sarah de Warren - Kill The Lights.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank - The Government.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Dirtyphonics - Gumraah.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BARELY ALIVE, Skyelle - if you wanna (Original Mix).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - Purple People Eater.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\inverness, Anthony Russo & KANG DANIEL - State of Wonder.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eptic - Violence.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ShockOne & The Bloody Beetroots - Run.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Afinity - Afterlife.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Virtual Riot, Eliminate - Aura Farming (Original Mix).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\RIOT - Overkill.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\SLUMBERJACK & TroyBoi - Solid.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Rezz, Virtual Riot, One True God - Give in to you (Original Mix).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Ellis - The Taste.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BEAUZ & hayve feat. Jantine - Oblivion.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Just A Gent feat. Khai - Pondering Minds.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble VIP (Circadian Bootleg).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\nanobii - BLUSH.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank feat. Whizzkid - Body Moving.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ARMNHMR & HALIENE - U & Me (MELVV Remix).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Conro - Therapy.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\TESSERACTS - THUNDER.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Valentino Khan feat. MERYLL - Elevator.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07. Snowblind.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight, Hayve - Deadlock (Original Mix).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ESKEi83 feat. MARIELE - Run Alone.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Vicetone feat. Jordan Powers & Bekah Novi - Animal.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tristam - I Remember.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07 - That Choice.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03 - EGOTRIP.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Shirobon - Running My Head ft Camden Cox.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Shirobon x Lunayru - Galaxies (Nightcore Edit).opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pixel Terror - Amnesia.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds x Quiet Disorder - Go Berzerk.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - Dawn.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03 - Sh∗t's On F∗re.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight - Shock Limit.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\11. Ray Volpe - CRASH OUT.opus
+[08:33:06] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07 - Droid.opus
+[08:33:06] level: Justin Timberlake - Cry Me a River (deficio Remix): ReplayGain track tag -10.1 dB, gain -4.1 dB
+[08:33:06] custom-radio: [Local Music] Justin Timberlake - Cry Me a River (deficio Remix)
+[08:33:06] radio HUD: car enter, quick-select shown, last query 15 ms ago
+[08:33:06] bar: shown
+[08:33:07] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[08:33:07] bar: hidden
+[08:33:07] radio HUD: car enter, quick-select shown, last query 16 ms ago
+[08:33:07] custom-radio: next track (Custom)
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Soulji - Murder.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Gammer & Stonebank - Crank Up The Dank.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Laszlo - Better.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\MUZZ (ft. Skyelle) - ...Ready For It.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Godlands & SPORTMODE - LEFT2RIGHT.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Rezonate - Canvas.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Slippy & Goja - Monster (feat. Panther).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nonsens feat. Tobias Stenkjær - Heroes.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\01 - Machine.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07 - Mr. Breaks.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nitro Fun - So Far Away.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Grant & Ellis - Dead Man Walking.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - Throwback.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tokyo Machine - FRESH (BALLS).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Modestep - Summer.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nonsens - Better.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 feat. NOHC - Goodbye.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Matduke - Bloodlip (feat. Veela).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Habstrakt, Lizdek - SURGE (Original Mix).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Dodge & Fuski - Next Track.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\11 - What Are You (Wow).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King - Thrones of Blood.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Excision & Space Laces - Funk Hole.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Afinity - Stop Drop Roll.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\08 - Altitude Misfits.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BEAUZ & Dallas - Outerspace.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Grabbitz & VALORANT - Die For You.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Trivecta - Ghost in the Machine.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO feat. McCall - She's Got a Gun.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Teddy Killerz, Pegboard Nerds - Pump.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\No Mana, Kuspe & Bertie Scott - Losing Focus.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight - Endgame.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Charlotte Haining, Arcando - Release Me (Extended Mix).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\THIRST - LIGHTSHOW.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nitro Fun - World Wide Web (Original Mix).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight - Buckshots (Original Mix).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04 - SMSOU.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pixel Terror & Dirty Chime - Collapse.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04 - Valhalla.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\01. Take Me Higher.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank - Step Up (feat. Whizzkid).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Topi - Backup.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\13 - Impeccable.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Paper Skies feat. Dallas - Dive Deep.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Lizdek & Atura - Hyperstrike.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Blanke & Grant feat. your friend polly - Heavy Heart.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Juggernaut. - OUTERHEAVEN (Original mix).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\SPORTMODE - FLY.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bad Computer - Undefined.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Noisestorm feat. Foreign Beggars - Breakout.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\MUZZ - Nemesis.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bensley - All Night.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tokyo Machine - PLAY (VIP).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds, Teminite, Vgr - Disconnected Again (Original Mix).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Muzzy - In The Night (feat. Sullivan King).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\RAIZHELL - KRUSH TO KILL (Original Mix).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\05. CTRL.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03 - Elevator.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\14 - Inflammable.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King - Someone Else.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KC, Rival - Overstimulated (Original Mix).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Protostar, Laminar & imallryt - Blood in the Water.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\FWLR - Hot.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King & Ray Volpe - The Dead March.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Effin - Unlucky.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ARMNHMR & Lights - Someone To Forget (NIO & MAMBA Remix).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\REAPER - BARRICADE.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO - Don't Stop.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tisoki - Bring It Back.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pirapus - ENERGY (I Feel) (Extended Mix).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\F.O.O.L - Duality (VIP).opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank - Drop Bombs.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bear Grillz feat. Sullivan King - Wicked.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King & Excision - Fall Apart.opus
+[08:33:07] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\08 - Bring It On.opus
+[08:33:07] level: Justin Timberlake - Cry Me a River (deficio Remix): ReplayGain track tag -10.1 dB, gain -4.1 dB
+[08:33:07] custom-radio: [Local Music] Justin Timberlake - Cry Me a River (deficio Remix)
+[08:33:07] bar: shown
+[08:33:08] custom-radio: next track (Custom)
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO feat. McCall - She's Got a Gun.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Draper - Pressure (feat. Laura Brehm).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Habstrakt, Lizdek - SURGE (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds & Bossfight - Powerplay.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Grabbitz & VALORANT - Die For You.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Afinity - Stop Drop Roll.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\MUZZ - Nemesis.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pirapus - ENERGY (I Feel) (Extended Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Infected Mushroom - Lies and Deceptions (Bad Computer Remix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\No Mana, Kuspe & Bertie Scott - Losing Focus.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Rameses B - Old School.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble VIP (Circadian Bootleg).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Crankdat feat. KC - What It Feels Like.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eptic - Violence.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\F.O.O.L - Duality (VIP).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO - Knockin'.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Grant & Ellis - Dead Man Walking.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Lizdek & Atura - Hyperstrike.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Noisestorm feat. Foreign Beggars - Breakout.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Conro - Therapy.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds, Teminite, Vgr - Disconnected Again (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04 DJ Fresh - Gold Dust (Fox Stevenson Remix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07 - That Choice.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Trivecta - Ghost in the Machine.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Topi - Backup.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Matroda - Damn Floor.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bleu Clair - The Tempo.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Valentino Khan feat. MERYLL - Elevator.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Protostar - No Turning Back.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Julian Calor feat. Trove - Monster.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight - Endgame.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ilan Bluestone, Stoneblue & Emma Hewitt - Hypnotized.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Excision & Space Laces - Funk Hole.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds x Quiet Disorder - Go Berzerk.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King & Excision - Fall Apart.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO & Goja - Close To Hell.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02. U Want It.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\SLUMBERJACK & TroyBoi - Solid.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\01 - Machine.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Rezz, Virtual Riot, One True God - Give in to you (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\TESSERACTS - THUNDER.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Kaskade - Solid Ground.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble VIP.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO & Psycho Boys Club - D.E.A.L.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Justin OH feat. Jamie - For a Minute.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03 - Elevator.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\RIOT - Overkill.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tokyo Machine - FRESH (BALLS).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KC, Rival - Overstimulated (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Excision, Dion Timmer - DABADABADABADABA (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\08 - Bring It On.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Slippy & Goja - Monster (feat. Panther).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\longstoryshort - Rockin The Drums.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight, Hayve - Deadlock (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Skifonix - People Say (feat. Stella Talpo).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Zomboy - Time Machine.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pixel Terror & Dirty Chime - Collapse.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Just A Gent feat. Khai - Pondering Minds.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Rezonate - Canvas.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07. Snowblind.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King & Ray Volpe - The Dead March.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tokyo Machine - PLAY (VIP).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\SPORTMODE - FLY.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Laszlo - Better.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Kage - The Grave.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bad Computer & imallryt - So Lost.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Muzzy - In The Night (feat. Sullivan King).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bad Computer - Undefined.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\11 - What Are You (Wow).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Effin - Unlucky.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King - Thrones of Blood.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nonsens - Poison.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - Throwback.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Teddy Killerz, Pegboard Nerds - Pump.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank - Drop Bombs.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Direct & Killabyte feat. Matt Van - One Less Star.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\08 - Altitude Misfits.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO - Doji.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Ellis - The Taste.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Dirtyphonics - Gumraah.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\11. Ray Volpe - CRASH OUT.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tisoki - Bring It Back.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\THIRST - LIGHTSHOW.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BARELY ALIVE, Skyelle - if you wanna (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Modestep - Summer.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03 - Sh∗t's On F∗re.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Paper Skies feat. Dallas - Dive Deep.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Blanke & Grant feat. your friend polly - Heavy Heart.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - Purple People Eater.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO - Don't Stop.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pixel Terror feat. EMELINE - Chroma.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ARMNHMR & HALIENE - U & Me (MELVV Remix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Delta Heavy - Exodus.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Gammer & Stonebank - Crank Up The Dank.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank - The Government.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nitro Fun - So Far Away.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nonsens feat. Tobias Stenkjær - Heroes.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03 - EGOTRIP.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nitro Fun - World Wide Web (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ARMNHMR & Lights - Someone To Forget (NIO & MAMBA Remix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04. BodyMove.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Afinity - Afterlife.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Charlotte Haining, Arcando - Release Me (Extended Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bear Grillz feat. Sullivan King - Wicked.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\01. Take Me Higher.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\MUZZ (ft. Skyelle) - ...Ready For It.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank - Step Up (feat. Whizzkid).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Matduke - Bloodlip (feat. Veela).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\01 - Follow You Into The Dark.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bensley - All Night.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - BAMF.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nonsens - Better.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\AZEDIA - Calm Down.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04 - SMSOU.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Godlands & SPORTMODE - LEFT2RIGHT.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07 - Mr. Breaks.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Curbi feat. Sarah de Warren - Kill The Lights.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03. Turn It Up.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 feat. NOHC - Goodbye.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Ephixa & Laura Brehm - Losing You.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\05. CTRL.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BEAUZ & Dallas - Outerspace.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight - Buckshots (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King - Someone Else.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Protostar, Laminar & imallryt - Blood in the Water.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tokyo Machine & Guy Arthur - WATCH OUT!.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Crankdat - Falling.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Juggernaut. - OUTERHEAVEN (Original mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04 - Valhalla.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Barely Alive - SPEED DEMON.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Shirobon x Lunayru - Galaxies (Nightcore Edit).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Dodge & Fuski - Next Track.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\REAPER - BARRICADE.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - AGONIZE.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank feat. Whizzkid - Body Moving.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\nanobii - BLUSH.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - OSCar.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Virtual Riot, Eliminate - Aura Farming (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ShockOne - It's All Over.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Vicetone feat. Jordan Powers & Bekah Novi - Animal.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\13 - Impeccable.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tristam - I Remember.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\FWLR - Hot.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Soulji - Murder.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\meganeko - Vivaldi - Storm (meganeko Remix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 feat. Danyka Nadeau - Follow You (VIP Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - Exterminate.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\14 - Inflammable.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\inverness, Anthony Russo & KANG DANIEL - State of Wonder.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BEAUZ & hayve feat. Jantine - Oblivion.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Shirobon - Running My Head ft Camden Cox.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight - Shock Limit.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - Dawn.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ARMNHMR & Lights - Someone To Forget.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\RAIZHELL - KRUSH TO KILL (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 - Snowblind (feat. Tasha Baxter).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07 - Droid.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ShockOne & The Bloody Beetroots - Run.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pixel Terror - Amnesia.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ESKEi83 feat. MARIELE - Run Alone.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank feat. Danyka Nadeau - Let You Down.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Zomboy - Time Machine.opus
+[08:33:08] custom-radio: station 'Local Music' unavailable, retrying
+[08:33:08] custom-radio: next track (Custom)
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Grabbitz & VALORANT - Die For You.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank - The Government.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\RAIZHELL - KRUSH TO KILL (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Draper - Pressure (feat. Laura Brehm).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Habstrakt, Lizdek - SURGE (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank - Step Up (feat. Whizzkid).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Rezz, Virtual Riot, One True God - Give in to you (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04 - SMSOU.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Kaskade - Solid Ground.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO - Doji.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds x Quiet Disorder - Go Berzerk.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Matroda - Damn Floor.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Ephixa & Laura Brehm - Losing You.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03. Turn It Up.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight - Shock Limit.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Delta Heavy - Exodus.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Virtual Riot, Eliminate - Aura Farming (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\meganeko - Vivaldi - Storm (meganeko Remix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Julian Calor feat. Trove - Monster.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Matduke - Bloodlip (feat. Veela).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - BAMF.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\THIRST - LIGHTSHOW.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bleu Clair - The Tempo.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ARMNHMR & HALIENE - U & Me (MELVV Remix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Rameses B - Old School.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Dodge & Fuski - Next Track.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - AGONIZE.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Shirobon x Lunayru - Galaxies (Nightcore Edit).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - OSCar.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BEAUZ & hayve feat. Jantine - Oblivion.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Topi - Backup.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\nanobii - BLUSH.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07. Snowblind.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\14 - Inflammable.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank - Drop Bombs.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\RIOT - Overkill.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ARMNHMR & Lights - Someone To Forget (NIO & MAMBA Remix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04 DJ Fresh - Gold Dust (Fox Stevenson Remix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\TESSERACTS - THUNDER.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bear Grillz feat. Sullivan King - Wicked.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\MUZZ (ft. Skyelle) - ...Ready For It.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Teddy Killerz, Pegboard Nerds - Pump.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight - Buckshots (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King - Someone Else.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble VIP (Circadian Bootleg).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Conro - Therapy.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO & Psycho Boys Club - D.E.A.L.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KC, Rival - Overstimulated (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BEAUZ & Dallas - Outerspace.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO & Goja - Close To Hell.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nitro Fun - World Wide Web (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Paper Skies feat. Dallas - Dive Deep.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Crankdat feat. KC - What It Feels Like.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Soulji - Murder.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Barely Alive - SPEED DEMON.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\11 - What Are You (Wow).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Excision & Space Laces - Funk Hole.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\SLUMBERJACK & TroyBoi - Solid.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Laszlo - Better.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 feat. Danyka Nadeau - Follow You (VIP Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Skifonix - People Say (feat. Stella Talpo).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Afinity - Stop Drop Roll.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King & Ray Volpe - The Dead March.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Protostar - No Turning Back.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - Dawn.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\longstoryshort - Rockin The Drums.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Slippy & Goja - Monster (feat. Panther).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\13 - Impeccable.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King & Excision - Fall Apart.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\F.O.O.L - Duality (VIP).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bad Computer & imallryt - So Lost.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\AZEDIA - Calm Down.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Direct & Killabyte feat. Matt Van - One Less Star.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Rezonate - Canvas.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07 - Mr. Breaks.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nonsens feat. Tobias Stenkjær - Heroes.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\inverness, Anthony Russo & KANG DANIEL - State of Wonder.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - Throwback.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Justin OH feat. Jamie - For a Minute.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank feat. Whizzkid - Body Moving.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\REAPER - BARRICADE.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pixel Terror & Dirty Chime - Collapse.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight - Endgame.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank feat. Danyka Nadeau - Let You Down.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Sullivan King - Thrones of Blood.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Just A Gent feat. Khai - Pondering Minds.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\FWLR - Hot.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\08 - Bring It On.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tokyo Machine & Guy Arthur - WATCH OUT!.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Protostar, Laminar & imallryt - Blood in the Water.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02. U Want It.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO feat. McCall - She's Got a Gun.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bensley - All Night.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Afinity - Afterlife.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ESKEi83 feat. MARIELE - Run Alone.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04. BodyMove.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Blanke & Grant feat. your friend polly - Heavy Heart.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Vicetone feat. Jordan Powers & Bekah Novi - Animal.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03 - Elevator.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pixel Terror - Amnesia.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Lizdek & Atura - Hyperstrike.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tokyo Machine - PLAY (VIP).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Crankdat - Falling.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO - Don't Stop.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Shirobon - Running My Head ft Camden Cox.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ilan Bluestone, Stoneblue & Emma Hewitt - Hypnotized.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Charlotte Haining, Arcando - Release Me (Extended Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bossfight, Hayve - Deadlock (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tokyo Machine - FRESH (BALLS).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03 - EGOTRIP.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Valentino Khan feat. MERYLL - Elevator.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO - Knockin'.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Curbi feat. Sarah de Warren - Kill The Lights.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nitro Fun - So Far Away.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pixel Terror feat. EMELINE - Chroma.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds & Bossfight - Powerplay.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Godlands & SPORTMODE - LEFT2RIGHT.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Juggernaut. - OUTERHEAVEN (Original mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - Purple People Eater.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nonsens - Better.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eptic - Violence.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07 - Droid.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\04 - Valhalla.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Excision, Dion Timmer - DABADABADABADABA (Original Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Kage - The Grave.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Muzzy - In The Night (feat. Sullivan King).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\SPORTMODE - FLY.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ShockOne - It's All Over.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\08 - Altitude Misfits.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble VIP.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\No Mana, Kuspe & Bertie Scott - Losing Focus.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\01. Take Me Higher.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Grant & Ellis - Dead Man Walking.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Noisestorm feat. Foreign Beggars - Breakout.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\01 - Machine.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Gammer & Stonebank - Crank Up The Dank.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\05. CTRL.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Dirtyphonics - Gumraah.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ARMNHMR & Lights - Someone To Forget.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\03 - Sh∗t's On F∗re.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\01 - Follow You Into The Dark.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\ShockOne & The Bloody Beetroots - Run.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Infected Mushroom - Lies and Deceptions (Bad Computer Remix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds - Exterminate.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Ellis - The Taste.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\MUZZ - Nemesis.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tisoki - Bring It Back.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bad Computer - Undefined.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pirapus - ENERGY (I Feel) (Extended Mix).opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\11. Ray Volpe - CRASH OUT.opus
+[08:33:08] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Effin - Unlucky.opus
+[08:33:08] level: Justin Timberlake - Cry Me a River (deficio Remix): ReplayGain track tag -10.1 dB, gain -4.1 dB
+[08:33:08] custom-radio: [Local Music] Justin Timberlake - Cry Me a River (deficio Remix)
+[08:33:09] custom-radio: next track (Custom)
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 - Snowblind (feat. Tasha Baxter).opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Modestep - Summer.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds, Teminite, Vgr - Disconnected Again (Original Mix).opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tristam - I Remember.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07 - That Choice.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BARELY ALIVE, Skyelle - if you wanna (Original Mix).opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 feat. NOHC - Goodbye.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Nonsens - Poison.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Trivecta - Ghost in the Machine.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Ellis - The Taste.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pixel Terror feat. EMELINE - Chroma.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Skifonix - People Say (feat. Stella Talpo).opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\SPORTMODE - FLY.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Ephixa & Laura Brehm - Losing You.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KUURO & Goja - Close To Hell.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Soulji - Murder.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tokyo Machine - FRESH (BALLS).opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Julian Calor feat. Trove - Monster.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Delta Heavy - Exodus.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Pegboard Nerds x Quiet Disorder - Go Berzerk.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Conro - Therapy.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Just A Gent feat. Khai - Pondering Minds.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\KC, Rival - Overstimulated (Original Mix).opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Juggernaut. - OUTERHEAVEN (Original mix).opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - Dawn.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Gammer & Stonebank - Crank Up The Dank.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Topi - Backup.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Justin OH feat. Jamie - For a Minute.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bleu Clair - The Tempo.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\07. Snowblind.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Rameses B - Old School.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\02 - AGONIZE.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\longstoryshort - Rockin The Drums.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 feat. Danyka Nadeau - Follow You (VIP Mix).opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BEAUZ & hayve feat. Jantine - Oblivion.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Tisoki - Bring It Back.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Bensley - All Night.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Eliminate - Weeble Wobble VIP (Circadian Bootleg).opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Direct & Killabyte feat. Matt Van - One Less Star.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Infected Mushroom - Lies and Deceptions (Bad Computer Remix).opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\BARELY ALIVE, Skyelle - if you wanna (Original Mix).opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Au5 feat. NOHC - Goodbye.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Protostar - No Turning Back.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Zomboy - Time Machine.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Shirobon x Lunayru - Galaxies (Nightcore Edit).opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\13 - Impeccable.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Modestep - Summer.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\Stonebank feat. Danyka Nadeau - Let You Down.opus
+[08:33:09] custom-radio: skipped unreadable file G:\Game Files\GTA6\tequila-stable\native\plugins\gta6-custom-radio\music\meganeko - Vivaldi - Storm (meganeko Remix).opus
+[08:33:09] level: Justin Timberlake - Cry Me a River (deficio Remix): ReplayGain track tag -10.1 dB, gain -4.1 dB
+[08:33:09] custom-radio: [Local Music] Justin Timberlake - Cry Me a River (deficio Remix)
+[08:33:09] radio HUD: car exit, quick-select unknown, last query 31 ms ago
+[08:33:09] bar: hidden
+[08:33:10] native radio: Custom Radio Settings present directly below Settings; distinct actions bound
+[08:33:11] native radio: Custom's voice stopped
